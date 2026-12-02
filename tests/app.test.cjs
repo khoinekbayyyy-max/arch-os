@@ -1,0 +1,86 @@
+/* Browser logic smoke tests without third-party packages.
+   These run against the actual app.js, with a minimal DOM stand-in. */
+const fs=require('node:fs');
+const vm=require('node:vm');
+const assert=require('node:assert/strict');
+const {test}=require('node:test');
+const catalog=JSON.parse(fs.readFileSync('data/catalog.json','utf8'));
+const source=fs.readFileSync('app.js','utf8');
+const el=new Map(),handlers=new Map(),memory=new Map();
+const element=id=>{
+  if (!el.has(id)) el.set(id,{
+    id,innerHTML:'',textContent:'',dataset:{},value:'',checked:false,selectionStart:0,
+    classList:{toggle(){}},setAttribute(){},focus(){},setSelectionRange(){},
+    addEventListener(name,fn){handlers.set(id+':'+name,fn)},
+  });
+  return el.get(id);
+};
+const nav=['radar','calendar'].map(view=>({dataset:{view},classList:{toggle(){}},setAttribute(){},addEventListener(name,fn){handlers.set('nav:'+view,fn)}}));
+const document={
+  getElementById:element,
+  querySelectorAll(s){return s==='.nav-tab'?nav:[]},
+  body:{append(){}},
+};
+const fakeFetch=async path=>({ok:true,json:async()=>{
+  if(path.includes('catalog.json'))return catalog;
+  if(path.includes('discoveries.json'))return {items:[]};
+  return {checkedAt:'2026-12-02T17:33:11Z',sourcesChecked:13,ok:7,errors:[{source:'Test'}]};
+}});
+const storage={getItem:k=>memory.get(k)||null,setItem:(k,v)=>memory.set(k,v)};
+const qaSource=source.replace(/\}\(\)\);\s*$/, 'globalThis.__qa={state,renderRadar,calendarView,eventEntries,vietnamDay,eligibilityClass,validDeadline,saveContest};}());');
+assert.notEqual(qaSource,source,'QA hooks injected for tests');
+const sandbox={document,fetch:fakeFetch,window:{scrollTo(){}},URL,Date,Intl,Blob,localStorage:storage,console,globalThis:null};
+sandbox.globalThis=sandbox;
+vm.runInNewContext(qaSource,sandbox,{filename:'app.js'});
+const ready=new Promise(resolve=>setImmediate(async()=>{for(let i=0;i<30;i++)await Promise.resolve();resolve()}));
+test('Radar loads complete catalog, not only dated rows',async()=>{
+  await ready;
+  assert.equal(sandbox.__qa.state.catalog.length,25);
+  const html=element('app').innerHTML;
+  assert.match(html,/ASDA/);
+  assert.match(html,/NZ Timber Design Awards/);
+  assert.match(html,/Chưa có lịch mới/);
+  assert.match(html,/monitor-panel/);
+});
+test('Eligibility filter shows year-3 options only',async()=>{
+  await ready;const s=sandbox.__qa.state;s.filter='year3';sandbox.__qa.renderRadar();
+  const h=element('app').innerHTML;
+  assert.match(h,/ASDA/);assert.doesNotMatch(h,/NZ Timber Design Awards/);
+  s.filter='all';
+});
+test('Saved competitions are user-owned and persisted locally',async()=>{
+  await ready;const q=sandbox.__qa;
+  q.saveContest('asda');assert.ok(q.state.saved.includes('asda'));
+  assert.match(memory.get('arch_competition_saved'),/asda/);
+  q.saveContest('asda');assert.ok(!q.state.saved.includes('asda'));
+});
+test('Calendar shows separate confirmed and tentative entries',async()=>{
+  await ready;const q=sandbox.__qa;
+  q.state.view='calendar';q.state.month='2027-01';q.calendarView();
+  assert.match(element('app').innerHTML,/cal-chip tentative/);
+  assert.match(element('app').innerHTML,/ASDA/);
+  assert.match(element('app').innerHTML,/DỰ KIẾN/);
+  q.state.month='2027-02';q.calendarView();
+  assert.match(element('app').innerHTML,/cal-chip red/);
+  assert.match(element('app').innerHTML,/ArchDaily/);
+});
+test('Vietnam timezone moves CET deadlines to next day',async()=>{
+  await ready;const q=sandbox.__qa;
+  assert.equal(q.vietnamDay('2027-01-31T22:59:00Z'),'2027-02-01');
+  assert.equal(q.vietnamDay('2027-02-03T22:59:00Z'),'2027-02-04');
+});
+test('No green forecast on archived contests or second future year',async()=>{
+  await ready;const q=sandbox.__qa;
+  const projected=q.eventEntries(2027).filter(x=>x.tentative);
+  assert.ok(projected.length>=3);
+  assert.ok(!projected.some(x=>x.contest.id==='holcim'));
+  assert.equal(q.eventEntries(2028).filter(x=>x.tentative).length,0);
+});
+test('Year-3 calendar view excludes graduation-only entries',async()=>{
+  await ready;const q=sandbox.__qa;
+  q.state.month='2027-08';q.state.calendarOnlyYear3=true;q.calendarView();
+  const html=element('app').innerHTML;
+  assert.match(html,/Architecture MasterPrize/);
+  assert.doesNotMatch(html,/Tamayouz — International Graduation/);
+  q.state.calendarOnlyYear3=false;
+});
