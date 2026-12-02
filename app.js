@@ -2,7 +2,7 @@
 (function () {
   'use strict';
   var app=document.getElementById('app'),metrics=document.getElementById('metrics');
-  var state={view:'radar',filter:'all',query:'',month:null,selected:null,catalog:[],discoveries:[],status:null,catalogDate:null,calendarOnlyYear3:false,saved:[]};
+  var state={view:'radar',filter:'all',query:'',month:null,selected:null,catalog:[],discoveries:[],status:null,catalogDate:null,calendarOnlyYear3:false,saved:[],cacheUsed:false,cacheSavedAt:null};
   var VIETNAM='Asia/Ho_Chi_Minh';
   try { state.saved=JSON.parse(localStorage.getItem('arch_competition_saved')||'[]');if(!Array.isArray(state.saved))state.saved=[]; } catch(_){state.saved=[];}
   function saveContest(id){var idx=state.saved.indexOf(id);if(idx>=0)state.saved.splice(idx,1);else state.saved.push(id);try{localStorage.setItem('arch_competition_saved',JSON.stringify(state.saved));}catch(_){}renderRadar()}
@@ -72,9 +72,9 @@
     var scan=state.status||{},hours=scan.checkedAt?(Date.now()-new Date(scan.checkedAt).getTime())/3600000:Infinity;
     var stale=!Number.isFinite(hours)||hours>48,ok=Number(scan.ok||0),total=Number(scan.sourcesChecked||0);
     var failures=(scan.errors||[]).length,conflicts=state.catalog.filter(function(x){return Array.isArray(x.dateConflict)&&x.dateConflict.length}).length;
-    var tone=stale?'alert-danger':failures?'alert-warning':'alert-ok';
+    var tone=state.cacheUsed||stale?'alert-danger':failures?'alert-warning':'alert-ok';
     return '<aside class="monitor-panel '+tone+'" role="status" aria-live="polite">'+
-      '<div><strong>'+ (stale?'CHƯA CẬP NHẬT GẦN ĐÂY':failures?'RÀ SOÁT CHƯA ĐẦY ĐỦ':'ĐÃ KIỂM TRA NGUỒN')+'</strong>'+
+      '<div><strong>'+ (state.cacheUsed?'ĐANG DÙNG DỮ LIỆU LƯU TRÊN MÁY':stale?'CHƯA CẬP NHẬT GẦN ĐÂY':failures?'RÀ SOÁT CHƯA ĐẦY ĐỦ':'ĐÃ KIỂM TRA NGUỒN')+'</strong>'+
       '<span>'+(scan.checkedAt?'Lần quét: '+e(vietnamTime(scan.checkedAt)):'Chưa có lần quét thành công')+
       ' · '+ok+'/'+total+' nguồn truy cập được</span></div>'+
       '<div class="monitor-actions"><span>'+failures+' nguồn lỗi · '+conflicts+' lịch xung đột</span>'+
@@ -253,14 +253,31 @@
     app.innerHTML='<div class="loading">Đang đọc dữ liệu từ ARCH Competition...</div>';
     try{
       var catalog=await fetchData('catalog.json');
-      state.catalog=Array.isArray(catalog.items)?catalog.items:[];
+      if(!Array.isArray(catalog.items)||catalog.items.length===0)throw Error('Catalog không hợp lệ');
+      state.catalog=catalog.items;
       state.catalogDate=catalog.verifiedAt||null;
       var extra=await Promise.allSettled([fetchData('discoveries.json'),fetchData('status.json')]);
-      state.discoveries=extra[0].status==='fulfilled'&&Array.isArray(extra[0].value.items)?extra[0].value.items:[];
-      state.status=extra[1].status==='fulfilled'?extra[1].value:null;
+      state.discoveries=extra[0].status==='fulfilled'&&Array.isArray(extra[0].value.items)?extra[0].value.items:state.discoveries;
+      state.status=extra[1].status==='fulfilled'?extra[1].value:state.status;
+      state.cacheUsed=false;state.cacheSavedAt=new Date().toISOString();
+      try{
+        localStorage.setItem('arch_competition_cache_v1',JSON.stringify({catalog:catalog,discoveries:state.discoveries,status:state.status,savedAt:state.cacheSavedAt}));
+      }catch(_){}
       render();
     }catch(err){
-      app.innerHTML='<div class="empty">Không thể tải dữ liệu từ GitHub Pages. Vui lòng thử tải lại trang hoặc kiểm tra các file trong thư mục data.<br><br>'+e(err.message)+'</div>';
+      // Fail transparently: offline cached data is labeled and never claimed fresh.
+      if(!state.catalog.length){
+        try {
+          var cached=JSON.parse(localStorage.getItem('arch_competition_cache_v1')||'null');
+          if(cached&&Array.isArray(cached.catalog.items)&&cached.catalog.items.length){
+            state.catalog=cached.catalog.items;state.catalogDate=cached.catalog.verifiedAt||null;
+            state.discoveries=cached.discoveries||[];state.status=cached.status||null;
+            state.cacheSavedAt=cached.savedAt||null;
+          }
+        }catch(_){}
+      }
+      if(state.catalog.length){state.cacheUsed=true;render();}
+      else app.innerHTML='<div class="empty" role="alert">Không thể tải dữ liệu từ GitHub Pages và chưa có bản lưu trên máy. Kiểm tra kết nối Internet hoặc tải lại trang.<br><br>'+e(err.message)+'</div>';
     }
   }
   document.querySelectorAll('.nav-tab').forEach(function(b){b.addEventListener('click',function(){state.view=b.dataset.view;render();window.scrollTo(0,0)})});
