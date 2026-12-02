@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-02T18:26:05Z",
-  "sourcesChecked": 15,
-  "ok": 13,
+  "checkedAt": "2026-12-02T19:29:16Z",
+  "sourcesChecked": 19,
+  "ok": 17,
   "errors": [
     {
       "source": "INSPIRELI",
@@ -52,6 +52,12 @@
       "candidatesAdded": 0
     },
     {
+      "source": "Buildner · Architecture Competitions",
+      "url": "https://architecturecompetitions.com/",
+      "status": "ok",
+      "candidatesAdded": 0
+    },
+    {
       "source": "HUTECH Kiến trúc Xây dựng",
       "url": "https://www.hutech.edu.vn/khoaktxd/",
       "status": "ok",
@@ -76,6 +82,24 @@
       "candidatesAdded": 1
     },
     {
+      "source": "Khoa Kiến trúc HAU · Công bố cuộc thi",
+      "url": "https://archihau.edu.vn/",
+      "status": "ok",
+      "candidatesAdded": 4
+    },
+    {
+      "source": "TOSTEM Asia Design Award",
+      "url": "https://www.tostemasia.com/TADA/vn/index",
+      "status": "ok",
+      "candidatesAdded": 1
+    },
+    {
+      "source": "Tamayouz Award",
+      "url": "https://www.tamayouz-award.com/",
+      "status": "ok",
+      "candidatesAdded": 0
+    },
+    {
       "source": "Tạp chí Kiến trúc VN",
       "url": "https://www.tapchikientruc.com.vn/",
       "status": "ok",
@@ -85,7 +109,7 @@
       "source": "Tạp chí Kiến trúc · Cuộc thi trong nước",
       "url": "https://www.tapchikientruc.com.vn/category/cuoc-thi/ct-trong-nuoc",
       "status": "ok",
-      "candidatesAdded": 3
+      "candidatesAdded": 0
     },
     {
       "source": "iF Student Award",
@@ -106,8 +130,8 @@
       "candidatesAdded": 0
     }
   ],
-  "newCandidates": 5,
-  "candidatesInFeed": 12,
+  "newCandidates": 7,
+  "candidatesInFeed": 16,
   "mode": "discovery_only",
   "health": "partial"
 }

@@ -1,8 +1,1337 @@
 {
   "schemaVersion": 1,
-  "checkedAt": null,
+  "checkedAt": "2026-12-02T19:29:28Z",
   "mode": "evidence_review_only",
   "aiConfigured": false,
-  "items": [],
+  "items": [
+    {
+      "url": "https://www.archdaily.com/campus/awards/2027/terms-conditions",
+      "title": "ArchDaily Student Project Awards 2027",
+      "kind": "catalog",
+      "contestIds": [
+        "archdaily-2027"
+      ],
+      "checkedAt": "2026-12-02T19:29:28Z",
+      "verified": false,
+      "status": "evidence_found",
+      "finalUrl": "https://www.archdaily.com/campus/awards/2027/terms-conditions",
+      "evidence": {
+        "deadline": [
+          "Submissions Close The deadline to submit your project is on January 31, 2027, at 11:59 p.m. CET. Mid-February 2027"
+        ],
+        "eligibility": [
+          "Student Project Awards 2027: Rules and Submission Guidelines Submit Your Project",
+          "The Student Project Awards is an initiative dedicated to recognizing the creativity and vision of students who are redefining architectural discourse. With its own identity and a jury-based evaluation, the award is exclusively accessible to all ArchDaily Campus subscribers, ensuring a space designed to spotlight emerging voices and ideas.",
+          "For the 2027 edition, developed in partnership with Dropcity, the Awards invite students to translate an urban question into a tangible architectural proposition. Beyond international recognition, this edition offers a rare opportunity to bring those ideas into physical form: developing and building prototypes at Dropcity in Milan, and presenting them live to an international audience during one of the most significant moments in the global design agenda.",
+          "For the second edition of the ArchDaily Student Project Award , we invite students around the world to look closely at their own urban environments and ask: What can architecture enable in the city?",
+          "For the second edition of the ArchDaily Student Project Award , we invite students around the world to look closely at their own urban environments and ask: What can architecture enable in the city? Students are invited to identify a condition, need, or opportunity within their own urban context and address it through a spatial intervention, structure, system, or architectural device. The challenge is to think at the scale of the city, but respond at the scale of an intervention.",
+          "This edition builds on ArchDaily’s ongoing exploration of agency: architecture’s capacity to act upon social, environmental, cultural, material, and spatial conditions. Through Making the City , we invite students to move between the scale of the city and the scale of making: to identify a condition within their own urban reality, imagine what architecture could enable, and translate that idea into something that can be tested. About Dropcity",
+          "Longlist Announcement All participants whose work meets the eligibility criteria will have their projects showcased on the official Awards site. Early March 2027",
+          "Review the Awards brief and requirements. Choose either a previously designed project that fits the theme, ensuring you have all the necessary materials; or prepare a new project specifically for the Student Project Awards. Click on Submit Project and fill out the form with all the requested information, providing all required project details and visuals.",
+          "Required Deliverables Participants must upload the following materials in order to participate in the Student Project Awards: A project title (15 - 50 characters)",
+          "Educational Tiers & Level of Study Submissions are categorized into three distinct tiers based on the student's current level/year of study at the time of submission: Tier 1: Foundation Level (Years 1–2 / Early Undergraduate)",
+          "Submissions are categorized into three distinct tiers based on the student's current level/year of study at the time of submission: Tier 1: Foundation Level (Years 1–2 / Early Undergraduate) Eligible: Students in their 1st or 2nd year of undergraduate/bachelor studies.",
+          "Tier 1: Foundation Level (Years 1–2 / Early Undergraduate) Eligible: Students in their 1st or 2nd year of undergraduate/bachelor studies. Tier 2: Intermediate Level (Years 3–4 / Advanced Undergraduate or Early Professional Track)"
+        ],
+        "other": [
+          "Desirable – Creating meaningful, engaging, and inspiring experiences. Prizes and Recognition Participating in the Student Project Awards is an opportunity to gain international visibility and connect with the global design community. Beyond the recognition of the jury, all submissions will be showcased and celebrated through ArchDaily’s platforms:",
+          "Honorable mentions will be awarded at the jury’s discretion, with the number determined by the quality and relevance of the submissions. The 3 winning projects will each receive a cash prize of USD 1,500, offered as support for their future endeavors. Each of the three winning projects will receive round-trip travel to and from Milan for one representative from each of the three winning teams, to build a prototype of the winning project in Dropcity’s workshops. The projects will be unveiled by the winners at a launch event and talk during Milan Design Week with Dropcity and ArchDaily.",
+          "advancing at each stage are notified by email. Prizes Each of the three winning projects receives a cash prize of USD 1,500, awarded to",
+          "Prizes Each of the three winning projects receives a cash prize of USD 1,500, awarded to the project as a whole. For collaborative projects the cash prize is paid to the submitting author, who serves as",
+          "Each of the three winning projects receives a cash prize of USD 1,500, awarded to the project as a whole. For collaborative projects the cash prize is paid to the submitting author, who serves as the team’s official representative; ArchDaily is not responsible for how the prize is shared among team",
+          "the project as a whole. For collaborative projects the cash prize is paid to the submitting author, who serves as the team’s official representative; ArchDaily is not responsible for how the prize is shared among team members.",
+          "retain it for its Archive or dispose of it, without liability. Prize conditions, travel, insurance and liability The travel and experience are subject to the nominated representative holding valid",
+          "prototype or exhibition cannot proceed in whole or in part, ArchDaily may modify, substitute or withdraw that element without liability, and the USD 1,500 cash prize remains unaffected. Prizes are non-transferable and, except for the stated cash prize, not exchangeable",
+          "element without liability, and the USD 1,500 cash prize remains unaffected. Prizes are non-transferable and, except for the stated cash prize, not exchangeable for cash; there is no cash alternative to the travel or experience.",
+          "for cash; there is no cash alternative to the travel or experience. Prize payment The cash prize is paid in USD by bank transfer to the account the winner nominates.",
+          "Prize payment The cash prize is paid in USD by bank transfer to the account the winner nominates. The winner must provide accurate payment details, including the full legal name and address of the account owner",
+          "receiving-side fees are borne by the recipient and may reduce the amount received. The winner is responsible for any taxes due on the prize. We may withhold payment pending identity or tax verification, or where a project is later disqualified."
+        ]
+      },
+      "evidenceHash": "a53946fbb9b956f08f6c8d980534263947aa0680d92691e89f879920e81e818a",
+      "lastSuccessfulAt": "2026-12-02T19:29:28Z"
+    },
+    {
+      "url": "https://ifdesign.com/en/if-design-student-award",
+      "title": "iF DESIGN STUDENT AWARD 2027",
+      "kind": "catalog",
+      "contestIds": [
+        "if-student-2027"
+      ],
+      "checkedAt": "2026-12-02T19:29:28Z",
+      "verified": false,
+      "status": "source_error",
+      "error": "HTTP 403",
+      "lastSuccessfulAt": null,
+      "evidence": {},
+      "evidenceHash": null,
+      "staleEvidence": true
+    },
+    {
+      "url": "https://ifdesign.com/en/if-design-student-award-faqs",
+      "title": "iF DESIGN STUDENT AWARD 2027",
+      "kind": "catalog",
+      "contestIds": [
+        "if-student-2027"
+      ],
+      "checkedAt": "2026-12-02T19:29:28Z",
+      "verified": false,
+      "status": "source_error",
+      "error": "HTTP 403",
+      "lastSuccessfulAt": null,
+      "evidence": {},
+      "evidenceHash": null,
+      "staleEvidence": true
+    },
+    {
+      "url": "https://asda.americanstandard-apac.com/vn/",
+      "title": "ASDA — American Standard Design Award",
+      "kind": "catalog",
+      "contestIds": [
+        "asda"
+      ],
+      "checkedAt": "2026-12-02T19:29:28Z",
+      "verified": false,
+      "status": "evidence_found",
+      "finalUrl": "https://asda.americanstandard-apac.com/vn/",
+      "evidence": {
+        "deadline": [
+          "30 tháng 1 năm 2026 Hạn nộp đơn 10 tháng 4 năm 2026"
+        ],
+        "eligibility": [
+          "Leader, LIXIL Global Design “Giải thưởng Thiết kế Quốc tế American Standard mang đến cho các sinh viên thiết kế trẻ một nền tảng để trình bày những giải pháp sáng tạo của họ.” Jihae Kim",
+          "Mỗi người chiến thắng sẽ nhận được một tấm bảng vinh danh. Tất cả các thí sinh đủ điều kiện sẽ nhận được Giấy Chứng Nhận Tham Gia. Giải thưởng phạm vi Châu Á - Thái Bình Dương",
+          "Các cột mốc thời gian 30 tháng 1 năm 2026 Hạn nộp đơn",
+          "Hạn nộp đơn 10 tháng 4 năm 2026 Thông báo người chiến thắng cấp Quốc gia",
+          "Thông báo người chiến thắng cấp Quốc gia 8 tháng 5 năm 2026 Thông báo người chiến thắng cấp Châu Á - Thái Bình Dương"
+        ],
+        "other": [
+          "ASDA 2026 Asia-Pacific Grand Prize Winner! Hãy cùng đón chờ danh sách Người chiến",
+          "ASDA 2026 Asia-Pacific Grand Prize Winner! Hãy cùng đón chờ danh sách Người chiến thắng cho Vòng Quốc Gia sẽ được công bố vào tháng 4 tới nhé!",
+          "Giải Thưởng Thiết Kế American Standard (ASDA) là một cuộc thi thiết kế phòng tắm nhằm tôn vinh những thiết kế có mục đích và suy nghĩ kỹ lưỡng để nâng cao tiêu chuẩn vệ sinh, đồng thời cung cấp các giải pháp đáp ứng nhu cầu luôn thay đổi của người tiêu dùng từ tối ưu hóa không gian đến sự thoải mái và tiện lợi.",
+          "Leader, LIXIL Global Design “Giải thưởng Thiết kế Quốc tế American Standard mang đến cho các sinh viên thiết kế trẻ một nền tảng để trình bày những giải pháp sáng tạo của họ.” Jihae Kim",
+          "Tất cả các thí sinh đủ điều kiện sẽ nhận được Giấy Chứng Nhận Tham Gia. Giải thưởng phạm vi Châu Á - Thái Bình Dương Giải thưởng chung cuộc",
+          "Giải thưởng phạm vi Châu Á - Thái Bình Dương Giải thưởng chung cuộc 3,000 USD",
+          "3,000 USD Giải thưởng chung cuộc 3,000 USD Ngoài ra, Người chiến thắng sẽ nhận được lời mời tham dự Triển lãm & Lễ Trao Giải ASDA 2026 và một buổi hội thảo chuyên sâu về thiết kế do các chuyên gia trong ngành dẫn dắt.",
+          "Ngoài ra, Người chiến thắng sẽ nhận được lời mời tham dự Triển lãm & Lễ Trao Giải ASDA 2026 và một buổi hội thảo chuyên sâu về thiết kế do các chuyên gia trong ngành dẫn dắt. Giải thưởng phạm vi Quốc gia Giải Nhất"
+        ]
+      },
+      "evidenceHash": "0e86025f9720ed6caef7892f8740e20d93700fa3378237cef896b7b38f801cc2",
+      "lastSuccessfulAt": "2026-12-02T19:29:28Z"
+    },
+    {
+      "url": "https://asda.americanstandard-apac.com/faq/",
+      "title": "ASDA — American Standard Design Award",
+      "kind": "catalog",
+      "contestIds": [
+        "asda"
+      ],
+      "checkedAt": "2026-12-02T19:29:28Z",
+      "verified": false,
+      "status": "evidence_found",
+      "finalUrl": "https://asda.americanstandard-apac.com/faq/",
+      "evidence": {
+        "deadline": [
+          "2) Full Bathroom Rendering (JPG, max size: 10MB) What is the submission deadline for ASDA 2026? Entry submission will be closed on 30 January 2026 , for all participating countries.",
+          "2) Full Bathroom Rendering (JPG, max size: 10MB) What is the submission deadline for ASDA 2026? Entry submission will be closed on 30 January 2026, for all participating countries."
+        ],
+        "eligibility": [
+          "Awards and Results Eligibility and Participation What is the American Standard Design Award (ASDA) about?",
+          "What is the American Standard Design Award (ASDA) about? The American Standard Design Award (ASDA) is a bathroom space design competition for design students in Asia Pacific. The competition offers a platform for students to put their theoretical knowledge into practice and is open to Year 2 or higher undergraduate architecture and interior design students. First launched in 2015 as a one-time design competition, the inaugural competition invited participants from 4 markets – Thailand, Singapore, Indonesia, and the Philippines. ASDA was relaunched in 2022, institutionalizing the award as part of our mission as a purposeful brand.",
+          "What are the eligibility criteria for participation?",
+          "In order to participate in this competition, participants must be enrolled in a full-time Architecture or Interior Design undergraduate program as at 30 January 2026 . The undergraduate program can be with any university or educational institution worldwide, but to take part in a country’s / region’s design competition, the participant must be residing in that country / region as at 30 January 2026 . For the avoidance of doubt, a participant does not have to hold the nationality of the country’s design competition that they enter, but must be residing in that country as at 30 January 2026 .",
+          "Which products can I use for my bathroom design? Participants should refer to the Product List available and download the product list of his/ her respective country from the official ASDA portal. The students should use the Products from their own country list for the Bathroom Space Design. Download the Product List",
+          "Awards and Results Eligibility and Participation All Categories",
+          "We are targeting to announce National Award Winners on 10 April 2026 , followed by Asia-Pacific winner announcement on 8 May 2026 . Eligibility and Participation What are the eligibility criteria for participation?",
+          "Eligibility and Participation What are the eligibility criteria for participation? In order to participate in this competition, participants must be enrolled in a full-time Architecture or Interior Design undergraduate program as at 30 January 2026 . The undergraduate program can be with any university or educational institution worldwide, but to take part in a country’s / region’s design competition, the participant must be residing in that country / region as at 30 January 2026 . For the avoidance of doubt, a participant does not have to hold the nationality of the country’s design competition that they enter, but must be residing in that country as at 30 January 2026 ."
+        ],
+        "other": [
+          "What is the judging process? Qualified entries will be judged at 2 levels: National Level and Asia-Pacific Level. At the National Level, the judging panel will evaluate the entries received from local participants. 1st Prize Winners from each country will advance to the Regional Level competition where their entries will be evaluated by the Asia-Pacific Judging Panel to determine the Grand Prize Winner. How are the entries evaluated?",
+          "Find out more about the judging criteria What are the prizes? All qualified participants will receive a Certificate of Participation, while each winner will receive an Award plaque.",
+          "All qualified participants will receive a Certificate of Participation, while each winner will receive an Award plaque. Under the National Awards held in each country, there will be 1st prize (USD 2,000), 2nd prize (USD 1,500), 3rd prize (USD 1,000) winners. Separately, at the Asia-Pacific Award level, which is judged regionally, there will be a Grand Prize of USD 3,000 for the Grand Prize Winner. He/she will also have a chance to attend the ASDA 2026 Exhibit & Award Ceremony and a Design Masterclass led by industry experts.",
+          "Awards and Resutls What are the prizes? All qualified participants will receive a Certificate of Participation, while each winner will receive an Award plaque."
+        ]
+      },
+      "evidenceHash": "fff335ab14d726c7903d66f5c94bb8b43e0fc13a57fac15b4fb884e6b47f9fec",
+      "lastSuccessfulAt": "2026-12-02T19:29:28Z"
+    },
+    {
+      "url": "https://ayda.com.vn/",
+      "title": "AYDA — Asia Young Designer Awards",
+      "kind": "catalog",
+      "contestIds": [
+        "ayda"
+      ],
+      "checkedAt": "2026-12-02T19:29:28Z",
+      "verified": false,
+      "status": "evidence_found",
+      "finalUrl": "https://ayda.com.vn/",
+      "evidence": {
+        "deadline": [
+          "Khái niệm “Hội tụ” trong chủ đề năm nay là sự cộng hưởng của nhiều yếu tố đa dạng, có liên kết chặt chẽ với nhau: giữa truyền thống và đổi mới, giữa tri thức địa phương và tính phù hợp toàn cầu, giữa nhu cầu con người và trách nhiệm với môi trường. Chính từ sự hội tụ này, những giải pháp toàn diện và có tác động rõ rệt sẽ được hình thành. Hạn nộp bài dự thi: 01/12/2026 Hiểu về sự hội tụ trong thiết kế: Góc nhìn lấy con người làm trung tâm"
+        ],
+        "eligibility": [
+          "AYDA AWARD – Cuộc thi hàng đầu châu Á dành cho Sinh viên Kiến trúc Nội thất Skip to content",
+          "Cùng Kiến Tạo Tương Lai Với Thiết Kế Bền Vững Tham gia AYDA – Cuộc thi dành cho sinh viên thiết kế kiến trúc và nội thất toàn Châu Á. Khám phá ngay",
+          "AYDA Awards, tiền thân là Giải thưởng Nhà Thiết kế Trẻ Châu Á (Asia Young Designer Awards), cuộc thi được khởi xướng từ năm 2008 như một sáng kiến mang tính bước ngoặt, xuất phát từ cam kết dài hạn của Nippon Paint trong việc nuôi dưỡng thế hệ Nhà Thiết Kế tài năng tiếp theo.",
+          "Tôi xin cam đoan những thông tin cung cấp như trên là chính xác. Công trình của tôi được nộp để tham gia cuộc thi Nhà Thiết Kế Trẻ Châu Á 2026. Tôi đã hiểu rõ và đồng ý với tất cả các Điều kiện & Điều khoản của cuộc thi. Xác nhận đăng ký",
+          "QUY TẮC & QUY ĐỊNH Bằng cách đăng ký tại Giải thưởng AYDA, bạn đồng ý tham gia và tuân thủ Quy định chung và Điều khoản & Điều kiện của Giải thưởng AYDA. Bấm vào đây để đọc Điều khoản và Điều kiện của Giải thưởng AYDA 2026/27! Xem thêm"
+        ],
+        "other": [
+          "AYDA Awards, tiền thân là Giải thưởng Nhà Thiết kế Trẻ Châu Á (Asia Young Designer Awards), cuộc thi được khởi xướng từ năm 2008 như một sáng kiến mang tính bước ngoặt, xuất phát từ cam kết dài hạn của Nippon Paint trong việc nuôi dưỡng thế hệ Nhà Thiết Kế tài năng tiếp theo.",
+          "Kể từ những ngày đầu tiên, AYDA đã không ngừng phát triển và mở rộng đáng kể cả về quy mô lẫn tầm ảnh hưởng. Đến nay, cuộc thi đã khẳng định vị thế là một trong những giải thưởng thiết kế uy tín hàng đầu châu Á, đồng thời tạo nên những tác động sâu rộng và bền vững đối với lĩnh vực giáo dục thiết kế. Tính đến hiện tại, AYDA đã ghi nhận hơn 67.000 bài dự thi đến từ hơn 1.600 cơ sở giáo dục đại học tại 20 quốc gia và vùng lãnh thổ trên toàn cầu.",
+          "Đồng hành cùng: Giải thưởng AYDA 2026 Bạn đã sẵn sàng trở thành Nhà thiết kế trẻ của năm?",
+          "Tải xuống bộ chip màu GIẢI THƯỞNG CUỘC THI Cơ hội tham dự Chương trình “Khám Phá Thiết Kế” tại Trường Thiết Kế Sau Đại Học thuộc Đại",
+          "QUY TẮC & QUY ĐỊNH Bằng cách đăng ký tại Giải thưởng AYDA, bạn đồng ý tham gia và tuân thủ Quy định chung và Điều khoản & Điều kiện của Giải thưởng AYDA. Bấm vào đây để đọc Điều khoản và Điều kiện của Giải thưởng AYDA 2026/27! Xem thêm"
+        ]
+      },
+      "evidenceHash": "589d731d64cfdcee11165e043dbe99f49199dd8814191fe4d6f0f1340136aab3",
+      "lastSuccessfulAt": "2026-12-02T19:29:28Z"
+    },
+    {
+      "url": "https://jcworkshop.vn/",
+      "title": "JC Workshop",
+      "kind": "catalog",
+      "contestIds": [
+        "jc"
+      ],
+      "checkedAt": "2026-12-02T19:29:28Z",
+      "verified": false,
+      "status": "source_error",
+      "error": "ValueError",
+      "lastSuccessfulAt": null,
+      "evidence": {},
+      "evidenceHash": null,
+      "staleEvidence": true
+    },
+    {
+      "url": "https://uah.edu.vn/phat-dong-cuoc-thi-mass-timber-design-awards-2026-by-tdc-ket-noi-dao-tao-voi-cong-trinh-thuc-te",
+      "title": "Mass Timber Design Awards — TDC",
+      "kind": "catalog",
+      "contestIds": [
+        "mass-timber-tdc"
+      ],
+      "checkedAt": "2026-12-02T19:29:28Z",
+      "verified": false,
+      "status": "evidence_found",
+      "finalUrl": "https://uah.edu.vn/phat-dong-cuoc-thi-mass-timber-design-awards-2026-by-tdc-ket-noi-dao-tao-voi-cong-trinh-thuc-te",
+      "evidence": {
+        "deadline": [],
+        "eligibility": [
+          "Sáng 21/4/2026, Trường Đại học Kiến trúc Thành phố Hồ Chí Minh (UAH) phối hợp cùng Tập đoàn Trần Đức đã chính thức tổ chức Lễ phát động Cuộc thi Mass Timber Design Awards 2026 by TDC. Với tổng giải thưởng lên đến hàng trăm triệu đồng, cuộc thi mang đến cơ hội hiện thực hóa bản vẽ của sinh viên thành một công trình thực tế, đón đầu xu hướng kiến trúc phát thải thấp Net Zero.",
+          "Trong bối cảnh ngành xây dựng toàn cầu đang chuyển dịch mạnh mẽ sang các giải pháp bền vững, vật liệu Mass Timber ngày càng trở thành xu hướng cốt lõi của kiến trúc đương đại. Cuộc thi tiếp nối mối quan hệ hợp tác hiệu quả giữa UAH và Tập đoàn Trần Đức, đồng thời tạo không gian sáng tạo cho sinh viên tiếp cận thực tiễn, phát triển năng lực và kết nối với doanh nghiệp.",
+          "Phát biểu tại lễ khai mạc, TS.KTS. Trương Thanh Hải - Phó Hiệu trưởng Nhà trường nhấn mạnh ý nghĩa đặc biệt của cuộc thi đối với định hướng đào tạo và xu thế ngành: “Đây là một cuộc thi lớn, thực tế và tiến bộ. Chúng ta không còn làm những đồ án “chay”, mà là những đồ án gắn với vật liệu thật, chủ đầu tư thật và môi trường xã hội thật. Định hướng này hoàn toàn phù hợp với xu thế đào tạo kiến trúc trên thế giới”. Thầy bày tỏ kỳ vọng cuộc thi sẽ tạo ra những công trình chất lượng, góp phần khẳng định năng lực và dấu ấn sáng tạo của sinh viên kiến trúc.",
+          "TS.KTS Trương Thanh Hải bày tỏ kỳ vọng sân chơi này sẽ khai phá nhiều tiềm năng của sinh viên UAH",
+          "Ông Khiêm Nguyễn nhấn mạnh vai trò của thế hệ trẻ trong việc tiếp nối và phát triển kiến trúc gỗ Không chỉ dừng lại ở giá trị giải thưởng, Mass Timber Design Awards 2026 là minh chứng cho sự hợp tác chặt chẽ giữa Nhà trường và doanh nghiệp trong đào tạo gắn với thực tiễn. Thông qua cuộc thi, sinh viên không chỉ được tiếp cận đề bài mang tính ứng dụng cao, mà còn có cơ hội tham gia vào hệ sinh thái công nghệ Mass Timber của Tập đoàn Trần Đức. Buổi phát động ghi nhận nhiều câu hỏi từ sinh viên về concept và hướng tiếp cận đề bài",
+          "Không chỉ dừng lại ở giá trị giải thưởng, Mass Timber Design Awards 2026 là minh chứng cho sự hợp tác chặt chẽ giữa Nhà trường và doanh nghiệp trong đào tạo gắn với thực tiễn. Thông qua cuộc thi, sinh viên không chỉ được tiếp cận đề bài mang tính ứng dụng cao, mà còn có cơ hội tham gia vào hệ sinh thái công nghệ Mass Timber của Tập đoàn Trần Đức. Buổi phát động ghi nhận nhiều câu hỏi từ sinh viên về concept và hướng tiếp cận đề bài Ông Nguyễn Huy Hiển đánh giá cao hướng tiếp cận và tinh thần nghiên cứu nghiêm túc của sinh viên đối với đề bài cuộc thi",
+          "Ông Nguyễn Huy Hiển đánh giá cao hướng tiếp cận và tinh thần nghiên cứu nghiêm túc của sinh viên đối với đề bài cuộc thi",
+          "Đáng chú ý, các phương án xuất sắc không chỉ được trao giải mà còn có khả năng được lựa chọn để triển khai xây dựng thực tế với sự đồng hành của doanh nghiệp và sự hỗ trợ chuyên môn từ Nhà trường. Đây được xem là bước tiến quan trọng trong việc rút ngắn khoảng cách giữa đào tạo và thị trường lao động. Song song đó, đại diện Tập đoàn Trần Đức cho biết doanh nghiệp hiện có nhu cầu tuyển dụng khoảng 50 Kiến trúc sư và Kỹ sư, trong đó luôn dành 10-15 vị trí cho sinh viên mới tốt nghiệp có năng lực, đặc biệt là các thí sinh nổi bật từ cuộc thi.",
+          "Phòng Hành chính Tổng hợp Phòng Công tác sinh viên và Truyền thông Phòng Pháp chế và Kiểm tra nội bộ",
+          "Công đoàn Đoàn Thanh niên - Hội Sinh viên Đoàn Thanh Niên",
+          "Đoàn Thanh Niên Hội Sinh viên Cơ sở vật chất - Campus tour",
+          "Thông tin Tuyển sinh Đại học Chính quy Tuyển sinh Đại học Chính quy năm 2026 Tuyển sinh Đại học Chính quy năm 2025"
+        ],
+        "other": [
+          "Sáng 21/4/2026, Trường Đại học Kiến trúc Thành phố Hồ Chí Minh (UAH) phối hợp cùng Tập đoàn Trần Đức đã chính thức tổ chức Lễ phát động Cuộc thi Mass Timber Design Awards 2026 by TDC. Với tổng giải thưởng lên đến hàng trăm triệu đồng, cuộc thi mang đến cơ hội hiện thực hóa bản vẽ của sinh viên thành một công trình thực tế, đón đầu xu hướng kiến trúc phát thải thấp Net Zero.",
+          "Ông Khiêm Nguyễn nhấn mạnh vai trò của thế hệ trẻ trong việc tiếp nối và phát triển kiến trúc gỗ Không chỉ dừng lại ở giá trị giải thưởng, Mass Timber Design Awards 2026 là minh chứng cho sự hợp tác chặt chẽ giữa Nhà trường và doanh nghiệp trong đào tạo gắn với thực tiễn. Thông qua cuộc thi, sinh viên không chỉ được tiếp cận đề bài mang tính ứng dụng cao, mà còn có cơ hội tham gia vào hệ sinh thái công nghệ Mass Timber của Tập đoàn Trần Đức. Buổi phát động ghi nhận nhiều câu hỏi từ sinh viên về concept và hướng tiếp cận đề bài"
+        ]
+      },
+      "evidenceHash": "87d05e3de8ec94b318a4e94bb6c2cec42e12f861cfce0caaca30770b3df0b14b",
+      "lastSuccessfulAt": "2026-12-02T19:29:28Z"
+    },
+    {
+      "url": "https://luma.com/0k6sfvio",
+      "title": "Net-Zero Challenge",
+      "kind": "catalog",
+      "contestIds": [
+        "netzero"
+      ],
+      "checkedAt": "2026-12-02T19:29:28Z",
+      "verified": false,
+      "status": "evidence_found",
+      "finalUrl": "https://luma.com/0k6sfvio",
+      "evidence": {
+        "deadline": [],
+        "eligibility": [
+          "​ CHINH PHỤC THỬ THÁCH THIẾT KẾ XANH CÙNG CUỘC THI: MÔ PHỎNG NĂNG LƯỢNG HƯỚNG TỚI CÔNG TRÌNH NET-ZERO ​ Cuộc thi học thuật được tổ chức bởi VILANDCO và VGBA phối hợp cùng Công ty công nghệ khí hậu toàn cầu IES, Hội đồng công trình xanh VGBC và Green Transition: Hub dành cho sinh viên trên toàn quốc nhằm thúc đẩy ứng dụng mô phỏng năng lượng trong thiết kế công trình và hướng tới các giải pháp công trình Net-Zero. ​ 📌 Thông tin chi tiết: Thể lệ cuộc thi",
+          "​ 📝 THÔNG TIN CHI TIẾT ​ Đối tượng: Sinh viên ngành Kiến trúc, Xây dựng, Cơ điện (M&E), Năng lượng, Môi trường hoặc các ngành liên quan khác ​ Đội thi : 4-5 thành viên"
+        ],
+        "other": [
+          "​ Học hỏi từ chuyên gia: Tham gia các buổi Training Session và Workshop thực tế từ các đơn vị đầu ngành. ​ Giải thưởng hấp dẫn: Tổng giá trị giải thưởng tiền mặt lên đến hàng chục triệu đồng cùng cơ hội nhận License phần mềm mô phỏng IESVE cho mỗi thành viên. ​ Kết nối nghề nghiệp: Cơ hội giao lưu trực tiếp với các doanh nghiệp, tổ chức uy tín trong lĩnh vực Xây dựng Xanh.",
+          "​ Mở đơn: 06/04/2026 - 15/05/2026 ​ 🏆 GIẢI THƯỞNG ​ Giải Nhất: 20.000.000 VNĐ & License IESVE"
+        ]
+      },
+      "evidenceHash": "7de79f0130d8dfde480f53e868eea00509627e49371dac4eaf02ba7c4210d4ce",
+      "lastSuccessfulAt": "2026-12-02T19:29:28Z"
+    },
+    {
+      "url": "https://saca.com.vn/vn/hiep-hoi-saca-bao-tro-truyen-thong-cuoc-thi-uah-iae-2026-kien-tao-ban-sac-do-thi-tu-nep-song-cong-dong.html",
+      "title": "UAH IAE — Interior, Architecture & Engineering",
+      "kind": "catalog",
+      "contestIds": [
+        "uah-iae"
+      ],
+      "checkedAt": "2026-12-02T19:29:28Z",
+      "verified": false,
+      "status": "evidence_found",
+      "finalUrl": "https://saca.com.vn/vn/hiep-hoi-saca-bao-tro-truyen-thong-cuoc-thi-uah-iae-2026-kien-tao-ban-sac-do-thi-tu-nep-song-cong-dong.html",
+      "evidence": {
+        "deadline": [],
+        "eligibility": [
+          "Hiệp hội Xây dựng và Vật liệu Xây dựng TP.HCM (SACA) là đơn vị bảo trợ truyền thông cho Cuộc thi học thuật liên ngành UAH IAE 2026 (Interior, Architecture & Engineering 2026) do Trường Đại học Kiến trúc TP.HCM tổ chức, với chủ đề “URBAN IDENTITY – Bản sắc đô thị từ nếp sống cộng đồng”. Cuộc thi dành cho sinh viên các ngành Kiến trúc, Nội thất, Xây dựng, Thiết kế đô thị, Quy hoạch và Cảnh quan trên toàn quốc, hướng đến khai thác giá trị văn hóa, lịch sử và đời sống cộng đồng trong phát triển đô thị.",
+          "Mở đăng ký: từ 10/10/2026 trên Fanpage UAH IAE – Interior, Architecture, and Engineering. Với vai trò đơn vị bảo trợ truyền thông, SACA đồng hành cùng chương trình trong việc lan tỏa cuộc thi đến cộng đồng kiến trúc – xây dựng – vật liệu xây dựng – nội thất, góp phần kết nối sinh viên với chuyên gia, doanh nghiệp và thực tiễn phát triển đô thị. Thông tin chi tiết chương trình vui lòng xem tại link: https://www.facebook.com/share/p/1DzCkoNU8z/",
+          "CHÀO MỪNG CÔNG TY CỔ PHẦN PHÂN PHỐI KHÍ THẤP ÁP DẦU KHÍ VIỆT NAM (PV GAS D) TRỞ THÀNH HỘI VIÊN HIỆP HỘI SACA THÔNG BÁO VỀ VIỆC ĐÓNG HỘI PHÍ NĂM 2027 HIỆP HỘI SACA PHÁT HÀNH BẢN TIN SỐ 51 - THÁNG 11.2026 CHỦ ĐỀ: KẾT NỐI HỢP TÁC QUỐC TẾ",
+          "NGÓI TRÁNG MEN CAO CẤP ĐỒNG TÂM – 50 NĂM BỀN SẮC, HẠNH PHÚC VẸN NGUYÊN SACA CHÍNH THỨC MỞ ĐĂNG KÝ GÓI TÀI TRỢ NĂM 2027 NIPPON PAINT ĐỒNG HÀNH CÙNG TP.HCM – BÍCH HỌA “VIỆT NAM TƯƠI ĐẸP”",
+          "NIPPON PAINT ĐỒNG HÀNH CÙNG TP.HCM – BÍCH HỌA “VIỆT NAM TƯƠI ĐẸP” SACA ĐẨY MẠNH HỢP TÁC QUỐC TẾ, MỞ RỘNG CƠ HỘI KẾT NỐI DOANH NGHIỆP NĂM 2027 GẦN 300 ĐẠI BIỂU TRONG NƯỚC VÀ QUỐC TẾ, CÙNG GẦN 20 TỔ CHỨC THƯƠNG MẠI THAM DỰ SACA – INTERNATIONAL BUSINESS NETWORKING 2026"
+        ],
+        "other": []
+      },
+      "evidenceHash": "ee7efc0e7c5eaa5926de2926c815de1b7dec1963cb8ff001681e9e980b5fbd37",
+      "lastSuccessfulAt": "2026-12-02T19:29:28Z"
+    },
+    {
+      "url": "https://archihau.edu.vn/buoi-giao-giang-de-cuoc-thi-psp03-public-spaces-for-people/",
+      "title": "AIF Competition — PSP / Public Spaces for People",
+      "kind": "catalog",
+      "contestIds": [
+        "psp"
+      ],
+      "checkedAt": "2026-12-02T19:29:28Z",
+      "verified": false,
+      "status": "evidence_found",
+      "finalUrl": "https://archihau.edu.vn/buoi-giao-giang-de-cuoc-thi-psp03-public-spaces-for-people/",
+      "evidence": {
+        "deadline": [
+          "Link nhóm Zalo hỗ trợ: https://zalo.me/g/uytqpehx1tarmtj95dln Thời hạn nộp bài: 20/08/2026 Mọi thắc mắc vui lòng liên hệ:"
+        ],
+        "eligibility": [
+          "Cuộc Thi – Giải Thưởng Ban tổ chức chính thức thông báo tới toàn thể cộng đồng sinh viên kiến trúc và các bạn trẻ đam mê sáng tạo tham gia buổi giao - giảng đề cuộc thi PSP03 - \"Không gian công cộng cho mọi người\". Và không để các bạn chờ lâu hơn nữa, chủ đề của cuộc thi năm nay sẽ khai thác đề tài “QUÁN”. Thông qua buổi giao đề sắp tới, ban tổ chức và các diễn giả sẽ trực tiếp công bố chi tiết đề thi, phân tích, giải đáp về đề tài năm nay và truyền cảm hứng để các bạn tự tin bước vào một trong những cuộc thi hot nhất mùa hè này!",
+          "Hình thức tổ chức: Trực tuyến qua Google Meet và phát trực tiếp trên Fanpage Đối tượng tham gia: Mọi sinh viên kiến trúc hoặc các ngành học khác có sự quan tâm đến cuộc thi nói riêng và chủ đề “Quán” nói chung. TẠI SAO BẠN KHÔNG THỂ BỎ LỠ BUỔI GIẢNG ĐỀ NÀY?",
+          "Link tham gia buổi trực tuyến sẽ được gửi qua email của các bạn đăng ký tham dự buổi giảng đề. Vì nền tảng giới hạn số lượng người tham gia, các bạn hãy nhanh tay đăng ký để có cơ hội lắng nghe và hỏi đáp trực tiếp với các diễn giả nhé! ĐỐI TƯỢNG DỰ THI Mọi đối tượng sinh viên kiến trúc và các ngành học khác có sự quan tâm đến thiết kế nói chung và kiến trúc nói riêng đều có thể tham gia cuộc thi.",
+          "ĐỐI TƯỢNG DỰ THI Mọi đối tượng sinh viên kiến trúc và các ngành học khác có sự quan tâm đến thiết kế nói chung và kiến trúc nói riêng đều có thể tham gia cuộc thi. Thí sinh có thể tham gia cuộc thi với tư cách cá nhân hoặc nhóm (không quá 03 thành viên)",
+          "Tuyển dụng THÔNG BÁO: Đăng ký tham gia Cuộc thi tìm kiếm tài năng ca hát sinh viên Khoa Kiến trúc KIẾN VOICE - MÙA 2 Hoạt động Khoa",
+          "Xem nhiều CUỘC THI V-ACARA 2026 – VÒNG LOẠI VIỆT NAM CUỘC THI THIẾT KẾ KIẾN TRÚC DÀNH CHO SINH VIÊN CHÂU Á LẦN THỨ 15 (ACARA) 22/10/2026 Cuộc Thi – Giải Thưởng",
+          "Thông báo khoa KH-DHKT-CT&CTSV Số 81 Về việc tổ chức đối thoại giữa lãnh đạo Nhà trường với sinh viên hệ chính quy năm học 2025 - 2026 06/03/2026 Thông Báo",
+          "06/03/2026 Thông Báo QĐ-ĐHKT Số 87 Về việc cho phép sinh viên thôi học 04/03/2026 Thông Báo Khoa",
+          "04/03/2026 Thông Báo Khoa QĐ-ĐHKT Số 83 Về việc giao đồ á n tốt nghiệp đợt 1 bổ sung cho sinh viên khóa 2021 Khoa Kiến trúc cùng khóa trước 04/03/2026 Thông Báo",
+          "04/03/2026 Thông Báo QĐ-ĐHKT Số 65 Về việc cho phép sinh viên chuyển lớp 04/03/2026 Thông Báo",
+          "04/03/2026 Thông Báo QĐ-ĐHKT Số 56 Về việc giao đồ án tốt nghiệp đợt 1 cho sinh viên khóa 2021 Khoa Kiến trúc cùng khóa trước 04/03/2026 Thông Báo"
+        ],
+        "other": [
+          "Đăng ngày 26/6/2026 Cuộc Thi – Giải Thưởng Ban tổ chức chính thức thông báo tới toàn thể cộng đồng sinh viên kiến trúc và các bạn trẻ đam mê sáng tạo tham gia buổi giao - giảng đề cuộc thi PSP03 - \"Không gian công cộng cho mọi người\".",
+          "CUỘC THI \"THIẾT KẾ CÔNG TRÌNH VÀ GIẢI PHÁP THÍCH ỨNG, PHÒNG, CHỐNG THIÊN TAI TẠI VIỆT NAM\" Cuộc Thi – Giải Thưởng Xem nhiều",
+          "CUỘC THI V-ACARA 2026 – VÒNG LOẠI VIỆT NAM CUỘC THI THIẾT KẾ KIẾN TRÚC DÀNH CHO SINH VIÊN CHÂU Á LẦN THỨ 15 (ACARA) 22/10/2026 Cuộc Thi – Giải Thưởng BỘ XÂY DỰNG THÚC ĐẨY ĐỔI MỚI SÁNG TẠO, HIỆN THỰC HOÁ MỤC TIÊU CHUYỂN ĐỔI SỐ VÀ NÂNG CAO CHẤT LƯỢNG TẠP CHÍ KHOA HỌC THEO CHUẨN QUỐC TẾ TRONG NĂM HỌC 2026 - 2027",
+          "Cuộc thi thiết kế kiến trúc TOTO 2026: “Sự chuyển dịch tỷ lệ - Scalar Inversion” 13/09/2026 Cuộc Thi – Giải Thưởng LỄ PHÁT ĐỘNG CUỘC THI JC WORKSHOP MÙA 5: \"RE:LIVE THE CITY – TÁI SINH ĐÔ THỊ\"",
+          "LỄ PHÁT ĐỘNG CUỘC THI JC WORKSHOP MÙA 5: \"RE:LIVE THE CITY – TÁI SINH ĐÔ THỊ\" 13/09/2026 Cuộc Thi – Giải Thưởng Hoạt động khoa"
+        ]
+      },
+      "evidenceHash": "b2fa95f030091b20a5a50d5bfd59a7274135444e9d3f724be8e424712638ccf8",
+      "lastSuccessfulAt": "2026-12-02T19:29:28Z"
+    },
+    {
+      "url": "https://www.designplus.vn/tin-tuc/413",
+      "title": "TOTO Architect Talk / Design Competition",
+      "kind": "catalog",
+      "contestIds": [
+        "toto"
+      ],
+      "checkedAt": "2026-12-02T19:29:28Z",
+      "verified": false,
+      "status": "evidence_found",
+      "finalUrl": "https://www.designplus.vn/tin-tuc/413",
+      "evidence": {
+        "deadline": [],
+        "eligibility": [
+          "Trong triết lý của Ryue Nishizawa, ranh giới truyền thống giữa căn phòng và cảnh quan, ngôi nhà và đô thị, nội thất và ngoại thất, cá nhân và tập thể luôn ở trạng thái linh hoạt, thẩm thấu và đảo chiều. Thí sinh được yêu cầu không dừng lại ở việc phóng to hay thu nhỏ vật thể về mặt kích thước vật lý, mà phải trích xuất logic vận hành, hành vi và xã hội của một tỷ lệ này để tái thiết lập tại một tỷ lệ hoàn toàn mới. Điểm xuất phát gợi ý: Một chi tiết nội thất, khoảng sân trong, căn phòng, nếp nhà, con ngõ cho đến một điều kiện không gian đặc thù trong đô thị. THÔNG TIN CẦN LƯU Ý CHO THÍ SINH",
+          "THÔNG TIN CẦN LƯU Ý CHO THÍ SINH 1. Điều kiện dự thi Thành phần: Công dân Việt Nam hoặc người nước ngoài đang sinh sống tại Việt Nam, dưới dạng cá nhân hoặc nhóm (tối đa 03 thành viên).",
+          "Thể lệ Top 10 Awards 2026–2027: Những quy tắc cần nắm rõ Bước sang mùa giải thứ 9 với thông điệp \"Bản sắc – Trí tuệ – Nhân văn\", Top 10 Awards 2026–2027 do KIENVIET MEDIA tổ chức tiếp tục hoàn thiện khung quy chế chuyên môn chặt chẽ từ điều kiện dự thi, chuẩn hóa hồ sơ đến tính minh bạch về quyền sở hữu trí tuệ. Dưới đây là những thông tin trọng tâm trong thể lệ chính thức dành cho các kiến trúc sư, nhà thiết kế và văn phòng thực hành. Trước"
+        ],
+        "other": [
+          "Trải qua 07 mùa giải gắn liền với tư duy của 07 kiến trúc sư đỉnh cao đến từ Nhật Bản, Cuộc thi Thiết kế Kiến trúc TOTO do Công ty TNHH TOTO Việt Nam phối hợp tổ chức cùng TOTO Gallery·MA, dưới sự bảo trợ chuyên môn của Hội Kiến trúc sư Việt Nam (VAA), đã trở thành bệ phóng uy tín cho nhiều thế hệ kiến trúc sư trẻ. Tiếp nối sứ mệnh ươm mầm sáng tạo, mùa giải 2026 mang đến một góc nhìn hoàn toàn mới, lấy cảm hứng từ triết lý thực hành của KTS. Ryue Nishizawa — Chủ nhân giải thưởng Pritzker 2010, đồng sáng lập SANAA và nhà sáng lập Office of Ryue Nishizawa. ĐỀ BÀI CHÍNH THỨC: “SỰ CHUYỂN DỊCH TỶ LỆ — SCALAR INVERSION”",
+          "Số lượng: Mỗi cá nhân/nhóm nộp tối đa 01 bài dự thi. Chi phí: Hoàn toàn miễn phí. 2. Yêu cầu hồ sơ bài dự thi",
+          "Cố vấn chuyên môn: KTS. Trung Mai (Founder Ad hoc Practice / Hà Nội Ad hoc). CƠ CẤU GIẢI THƯỞNG & ĐẶC QUYỀN TOP 10 Tổng giá trị giải thưởng lên đến 100.000.000 VNĐ, cùng các đặc quyền danh giá:",
+          "CƠ CẤU GIẢI THƯỞNG & ĐẶC QUYỀN TOP 10 Tổng giá trị giải thưởng lên đến 100.000.000 VNĐ, cùng các đặc quyền danh giá: 01 Giải Đặc Biệt (Do trực tiếp KTS. Ryue Nishizawa tuyển chọn): 30.000.000 VNĐ."
+        ]
+      },
+      "evidenceHash": "79a501ac8f3291e55df071ae68820a74017768b5ad325b303d1d76056021b760",
+      "lastSuccessfulAt": "2026-12-02T19:29:28Z"
+    },
+    {
+      "url": "https://www.inspireli.com/en/",
+      "title": "Inspireli Awards",
+      "kind": "catalog",
+      "contestIds": [
+        "inspireli"
+      ],
+      "checkedAt": "2026-12-02T19:29:28Z",
+      "verified": false,
+      "status": "source_error",
+      "error": "HTTP 403",
+      "lastSuccessfulAt": null,
+      "evidence": {},
+      "evidenceHash": null,
+      "staleEvidence": true
+    },
+    {
+      "url": "https://www.inspireli.com/en/awards/rules",
+      "title": "Inspireli Awards",
+      "kind": "catalog",
+      "contestIds": [
+        "inspireli"
+      ],
+      "checkedAt": "2026-12-02T19:29:28Z",
+      "verified": false,
+      "status": "source_error",
+      "error": "HTTP 403",
+      "lastSuccessfulAt": null,
+      "evidence": {},
+      "evidenceHash": null,
+      "staleEvidence": true
+    },
+    {
+      "url": "https://timberunlimited.co.nz/get-involved/timber-design-awards/2026-tda-finalists",
+      "title": "NZ Timber Design Awards — Student Design",
+      "kind": "catalog",
+      "contestIds": [
+        "timber"
+      ],
+      "checkedAt": "2026-12-02T19:29:28Z",
+      "verified": false,
+      "status": "source_error",
+      "error": "HTTP 404",
+      "lastSuccessfulAt": null,
+      "evidence": {},
+      "evidenceHash": null,
+      "staleEvidence": true
+    },
+    {
+      "url": "https://cms.timberunlimited.co.nz/assets/TDA-2026-Awards-Info-Pack-FIN-V2-9-Feb.pdf",
+      "title": "NZ Timber Design Awards — Student Design",
+      "kind": "catalog",
+      "contestIds": [
+        "timber"
+      ],
+      "checkedAt": "2026-12-02T19:29:28Z",
+      "verified": false,
+      "status": "source_error",
+      "error": "ValueError",
+      "lastSuccessfulAt": null,
+      "evidence": {},
+      "evidenceHash": null,
+      "staleEvidence": true
+    },
+    {
+      "url": "https://architectureprize.com/prize-2/",
+      "title": "Architecture MasterPrize — Student Architecture Award",
+      "kind": "catalog",
+      "contestIds": [
+        "amp"
+      ],
+      "checkedAt": "2026-12-02T19:29:28Z",
+      "verified": false,
+      "status": "evidence_found",
+      "finalUrl": "https://architectureprize.com/prize-2/",
+      "evidence": {
+        "deadline": [
+          "The 2026 Winners Announced Early Entry Deadline (-30%): February 28, 2027 Regular Entry Deadline (-20%): June 30, 2027",
+          "Early Entry Deadline (-30%): February 28, 2027 Regular Entry Deadline (-20%): June 30, 2027 Final Deadline: August 31, 2027",
+          "Regular Entry Deadline (-20%): June 30, 2027 Final Deadline: August 31, 2027 Register here",
+          "Entries that are submitted into multiple categories enjoy an extra -30% discount on additional categories — to benefit from this discount, select multiple categories when creating the entry. It has to be the exact same project (same text, same images) entered in different categories. Early Entry Deadline (-30%): February 28, 2027 Regular Entry Deadline (-20%): June 30, 2027",
+          "Regular Entry Deadline (-20%): June 30, 2027 Final Deadline: August 31, 2027 Professional submission fee: 375€ ($450).",
+          "What are the deadlines and discounts? For all programs, the deadlines and discounts are the following: Early Entry Deadline (-30%): February 28, 2027",
+          "For all programs, the deadlines and discounts are the following: Early Entry Deadline (-30%): February 28, 2027 Regular Entry Deadline (-20%): June 30, 2027",
+          "Regular Entry Deadline (-20%): June 30, 2027 Final Deadline: August 31, 2027 When are the winners announced?",
+          "If the entry is entered into multiple categories, there is a 30% discount for additional categories. For all programs , the deadlines and discounts are the following: Early Entry Deadline (-30%): February 28, 2027",
+          "For all programs , the deadlines and discounts are the following: Early Entry Deadline (-30%): February 28, 2027 Regular Entry Deadline (-20%): June 30, 2027",
+          "Regular Entry Deadline (-20%): June 30, 2027 Final Deadline: August 31, 2027 Do I get a discount for entering more than one category / entry?"
+        ],
+        "eligibility": [
+          "Landscape Architecture Entries can be submitted as conceptual designs, in progress, or as completed projects. The only restriction is that entries must be conceptualized or built in the last 5 years. Submissions can be made as a Professional or as a Student. Winners are chosen based on a single project – not for a body of work.",
+          "Please see the submission requirements and the most frequently asked questions here. Eligibility The architectural awards program is open to anyone aged 18+ residing anywhere in the world. Professional entries will be judged against other professionals and student entries against other students.",
+          "Eligibility The architectural awards program is open to anyone aged 18+ residing anywhere in the world. Professional entries will be judged against other professionals and student entries against other students. Please note that there are no further fees for winner services.",
+          "Professional submission fee: 375€ ($450). Student and academic entry fee: 76€ ($80). Frequently Asked Questions",
+          "The Conceptual categories are specific for projects using Conceptual architecture (a form of architecture that utilizes conceptualism, characterized by an introduction of ideas or concepts from outside of architecture often as a means of expanding the discipline of architecture.) Can I enter a project I worked on during my studies as a student even if I am not a student anymore? If it’s a project you worked on during your studies, you can enter it as a student even if now you are a professional. So create a Student profile.",
+          "Can I enter a project I worked on during my studies as a student even if I am not a student anymore? If it’s a project you worked on during your studies, you can enter it as a student even if now you are a professional. So create a Student profile. If in the future, you wish to enter projects that you worked on as a professional, you will have to create another profile, as a professional.",
+          "Professional regular fee is 375€ ($450) per entry. Student fees are 76€ ($80) per entry. Product Design of the Year program",
+          "Professional regular fee is 252€ ($300) per entry. Student fees are 76€ ($80) per entry. Firm of the Year program",
+          "Architectural Photography of The Year program Professional entries are 42€ ($50), and non-professional / student entries are 21€ ($25). If the entry is entered into multiple categories, there is a 30% discount for additional categories."
+        ],
+        "other": [
+          "AMP Awards: Ignite Your Architectural Design Award Journey The Architecture MasterPrize – Architectural Design Award",
+          "– Architectural Design Award The Architecture MasterPrize (AMP) aims to become one of the most respected architectural awards and set a new benchmark for the architectural and design professions globally. At its best, architecture and design is about embracing technology to set the imagination free. It’s about innovating, pushing boundaries, and utilizing technologies and materials to realize the near impossible. It is about creating built forms, structures and spaces that can send our spirits soaring, reaffirm our humanity, and ultimately touch our very souls.",
+          "The AMP celebrates the very best in design excellence and innovation from the worlds of Architectural, Interior, and Landscape Design. The awards program is dedicated to showcasing and promoting exceptional talent, and the value of the art and science of architecture in enriching our lives. The Architecture MasterPrize stands: To advance the appreciation of quality architectural design around the world,",
+          "To showcase the world-class talent and visionaries in these fields. A jury of esteemed architects, industry professionals and academics will consider entries in 41 categories across the disciplines of architecture, interior design and landscape design. The MasterPrize is honoring and awarding the talents of those who push boundaries and set new standards, who turn the ordinary into the truly extraordinary and inspire others, today and for generations to come. If you have an exceptional project you would like the world to know about, the AMP is the platform to showcase your work.",
+          "Winner Benefits The Architects of the Year have their work showcased to a worldwide audience, receive the MasterPrize trophy, and enjoy extensive publicity through out a year in addition to the following benefits: inclusion in the press campaign directed to hundreds of thousands of design professionals, press, and potential clients worldwide,",
+          "Submission Details The Architecture MasterPrize is awarded for single projects. You can submit your projects into 41 categories falling under three main disciplines:",
+          "Professional submission fee: 375€ ($450). Student and academic entry fee: 76€ ($80). Frequently Asked Questions",
+          "Why enter? The Architecture MasterPrize (AMP) is dedicated to celebrating and sharing excellence in architecture, interior design, landscape design, architectural photography and architectural product design from across the globe. AMP provides opportunities to make connections with the architecture community and future clients as well as giving your firm and projects global media exposure. Can I submit a project / photograph that has won an award, or has been entered in a previous edition of the AMP, or in another award program?",
+          "Category(ies) (required) Once you create your entry for the Architecture MasterPrize, you will have a text box allowing you to use 600 characters to do a description of your project (public – this text will be used on the winner’s page, and in the winners book). There is a second box in case you want to add some information for the jury. On the next page, you will be able to upload up to 10 images of your project, and one PDF. Please note that PDF documents will not be viewable by the public; this is only for jurying purposes.",
+          "Once you have completed the online submission form and filled in the details of your entry, you will be directed to the upload page where you can upload your photos. Entrants of Architecture MasterPrize (AMP) will have the option to submit their photographs in addition to their architecture/design work submission. The option will be available once your architecture and design projects have been submitted. Can I enter even if I am not an architect?",
+          "After you log into your account, you will see all the details of your submission in History > Completed. If you click on your entry ID, you will preview your entry. If you didn’t receive a confirmation email within 24 hours, please check your spam folder or email us at team@architectureprize.com if you cannot find it. Will I be able to edit my entry after paying?",
+          "Can I cancel my submission and get a refund? You can withdraw your entry within 48 hours of submission. Please email team@architectureprize.com for assistance and additional information. Please be informed that when you request a full refund, your original transaction fee is credited back to you minus a processing fee. Do I have to be based in the US to participate?"
+        ]
+      },
+      "evidenceHash": "44bef4587574c5720da8beaf1346782ced8b166898e1508a877b7fe9f655b288",
+      "lastSuccessfulAt": "2026-12-02T19:29:28Z"
+    },
+    {
+      "url": "https://architectureprize.com/student-architecture-award/",
+      "title": "Architecture MasterPrize — Student Architecture Award",
+      "kind": "catalog",
+      "contestIds": [
+        "amp"
+      ],
+      "checkedAt": "2026-12-02T19:29:28Z",
+      "verified": false,
+      "status": "evidence_found",
+      "finalUrl": "https://architectureprize.com/student-architecture-award/",
+      "evidence": {
+        "deadline": [
+          "Student entries cost 76€ ($80) per entry. Early Entry Deadline (-30%): February 28, 2027 Regular Entry Deadline (-20%): June 30, 2027",
+          "Early Entry Deadline (-30%): February 28, 2027 Regular Entry Deadline (-20%): June 30, 2027 Final Deadline: August 31, 2027",
+          "Regular Entry Deadline (-20%): June 30, 2027 Final Deadline: August 31, 2027 Enter the Student Architecture Award"
+        ],
+        "eligibility": [
+          "Student Architecture Award - Architecture MasterPrize Student Architecture Award Program",
+          "Student Architecture Award - Architecture MasterPrize Student Architecture Award Program Architecture is all around us, rooting us to our past and sowing the seeds for our future. Just like we admire great historical monuments, we also look forward and envision what the landscape of tomorrow will be like. And this is why AMP places such importance on discovering and promoting new generations of architects, those who will build on the foundation of the masters and forge new paths of innovation and development.",
+          "The MasterPrize Student Architecture Award is an international annual program to celebrate higher education students and recent graduates who have proven their dedication to the fields of architecture, interior, landscape and urban design.",
+          "The awards program is showcasing and promoting exceptional emerging talent and celebrating those who are pushing boundaries, utilizing new, exciting technologies and materials, and developing our future environments in ways that will enrich our lives. The MasterPrize Student Architecture Award is dedicated to: Advance the appreciation of quality academic architectural ideas and projects around the world,",
+          "Celebrate emerging talents in architecture, interior design and landscape design, Promote and provide publicity to architecture students. If you have an exceptional project you would like the world to know about, the AMP is the platform to showcase your work.",
+          "The 2026 Winners Announced Enter the Student Architecture Award Winner Benefits",
+          "online Winner Seal Submission Details of Student Architecture Award Program You can submit your projects into 41 categories falling under three main disciplines:",
+          "Please see the submission requirements and the most frequently asked questions here. Eligibility The awards program is open to anyone aged 18+ residing anywhere in the world. Student entries are judged against other students.",
+          "Eligibility The awards program is open to anyone aged 18+ residing anywhere in the world. Student entries are judged against other students. Submission Deadline and Fees for Student Architecture Award",
+          "The awards program is open to anyone aged 18+ residing anywhere in the world. Student entries are judged against other students. Submission Deadline and Fees for Student Architecture Award Student entries cost 76€ ($80) per entry.",
+          "Submission Deadline and Fees for Student Architecture Award Student entries cost 76€ ($80) per entry. Early Entry Deadline (-30%): February 28, 2027",
+          "Final Deadline: August 31, 2027 Enter the Student Architecture Award Please refer to the Information & Frequently Asked Questions page for more details."
+        ],
+        "other": [
+          "Student Architecture Award - Architecture MasterPrize Student Architecture Award Program",
+          "The MasterPrize Student Architecture Award is an international annual program to celebrate higher education students and recent graduates who have proven their dedication to the fields of architecture, interior, landscape and urban design.",
+          "The awards program is showcasing and promoting exceptional emerging talent and celebrating those who are pushing boundaries, utilizing new, exciting technologies and materials, and developing our future environments in ways that will enrich our lives. The MasterPrize Student Architecture Award is dedicated to: Advance the appreciation of quality academic architectural ideas and projects around the world,",
+          "Cookies are small data files stored on your hard drive or in device memory that help us to improve your experience on the Architecture MasterPrize (formerly AAP) website. The cookie-related information is not used to identify you personally. Cookies are only to understand our website and communication performance with minimal information collected. We will not follow and record your activity once you leave our website. We may also collect information using web analytics services. These services, such as Google Analytics help us understand how to improve visitor experience on the website.",
+          "Opting Out of Cookies. You can opt out of cookies in the settings of this pop-up. Most web browsers are set to accept cookies by default. If you would like, you can usually choose to set your browser to remove or reject browser cookies or to prompt you before accepting such a cookie. Please note that, if you choose to remove or reject browser cookies, this could affect the availability or functionality of AAP Architecture Prize (AAP) website."
+        ]
+      },
+      "evidenceHash": "fd9e7cda27c8cb1d322ea5a21373ffa5db01505c0f69770c7db8dd4b77c5ae02",
+      "lastSuccessfulAt": "2026-12-02T19:29:28Z"
+    },
+    {
+      "url": "https://aiac-edu.com/en-us/home/",
+      "title": "AIAC — International Architecture Workshop",
+      "kind": "catalog",
+      "contestIds": [
+        "aiac"
+      ],
+      "checkedAt": "2026-12-02T19:29:28Z",
+      "verified": false,
+      "status": "evidence_found",
+      "finalUrl": "https://aiac-edu.com/en-us/home/",
+      "evidence": {
+        "deadline": [
+          "The student competition that defends a sober and committed approach to architecture, built architecture, rooted in the talent of materials and techniques, the genius in the matter. The deadline for submission extended until September 15, 2026. Follow the news of the competition"
+        ],
+        "eligibility": [
+          "COMPETITION AIAC 2026 The student competition that defends a sober and committed approach to architecture, built architecture, rooted in the talent of materials and techniques, the genius in the matter. The deadline for submission extended until September 15, 2026.",
+          "Winning projects Since 1999, many students have won an award! The competition has already mobilized more than 1,000 students for 25 years, coming from more than fifteen different countries, in Asia, Europe, America, Oceania… and we receive every year high-quality projects. Discover the winners of previous years.",
+          "Since 1999, many students have won an award! The competition has already mobilized more than 1,000 students for 25 years, coming from more than fifteen different countries, in Asia, Europe, America, Oceania… and we receive every year high-quality projects. Discover the winners of previous years. See the projects",
+          "They talk about the competition and the winners … “ The Culture Sector and AIAC are organizing the 13rd International Workshop for Built Architecture Award Ceremony. This prize rewards the work of students from Asia and Europe on the architectural restructuration of a district of Tokyo. Candidates hail from the Universities of Beijing, Harbin, Seoul, Jinju, Tokyo, Venice and Paris… ” Read more"
+        ],
+        "other": [
+          "They talk about the competition and the winners … “ The Culture Sector and AIAC are organizing the 13rd International Workshop for Built Architecture Award Ceremony. This prize rewards the work of students from Asia and Europe on the architectural restructuration of a district of Tokyo. Candidates hail from the Universities of Beijing, Harbin, Seoul, Jinju, Tokyo, Venice and Paris… ” Read more"
+        ]
+      },
+      "evidenceHash": "c5716e9d2b4418c093d40d213981df5c2b441a7386b76e9eb60797c439cf1c21",
+      "lastSuccessfulAt": "2026-12-02T19:29:28Z"
+    },
+    {
+      "url": "https://www.tostemasia.com/TADA/vn/index",
+      "title": "TOSTEM Asia Design Award — NEXTGEN",
+      "kind": "catalog",
+      "contestIds": [
+        "tada"
+      ],
+      "checkedAt": "2026-12-02T19:29:28Z",
+      "verified": false,
+      "status": "evidence_found",
+      "finalUrl": "https://www.tostemasia.com/TADA/vn/index",
+      "evidence": {
+        "deadline": [
+          "Dưới định hướng \"GẮN KẾT KHÔNG GIAN SỐNG\" , chúng tôi chào đón những thiết kế nhà ở thể hiện được cách các \"khoảng mở\" phản hồi lại bối cảnh thực tế và tạo nên biểu cảm kiến trúc cho phong cách sống của chúng ta. Thời hạn nộp bài Ngày 10 tháng 9 năm 2026"
+        ],
+        "eligibility": [
+          "Thời hạn nộp bài Ngày 10 tháng 9 năm 2026 CÁC HẠNG MỤC DỰ THI",
+          "Sự Cộng hưởng Bối cảnh (Contextual Resonance): Một cuộc đối thoại liên tục và bền vững với khí hậu, cộng đồng và cảnh quan địa phương. Điều kiện Tham gia Dự án phải là công trình nhà ở đã hoàn thiện, được xây dựng trong khoảng thời gian từ 2022 - 2026.",
+          "Sự Cộng hưởng Bối cảnh (Contextual Resonance): Một cuộc đối thoại liên tục và bền vững với khí hậu, cộng đồng và cảnh quan địa phương. Điều kiện Tham gia Dự án phải có thời gian hoàn thành dự kiến không muộn hơn năm 2027.",
+          "Điều kiện Tham gia Dự án phải có thời gian hoàn thành dự kiến không muộn hơn năm 2027. Phải có sử dụng các sản phẩm của TOSTEM.",
+          "**Giải thưởng cao nhất - \"Công trình nhà ở kiến trúc của năm\" - sẽ được xét chọn độc quyền từ các dự án đạt giải cao nhất của mỗi quốc gia tham dự. Giải thưởng được trao cho sinh viên và các kiến trúc sư trẻ với những đề xuất thiết kế nhà ở thể hiện được tính nguyên bản, ý tưởng mạch lạc và tiềm năng thiết kế trong tương lai. 2 Giải duy nhất",
+          "2 Giải duy nhất Giải thưởng NEXTGEN tôn vinh những tài năng trẻ - bao gồm sinh viên, cử nhân mới tốt nghiệp và các chuyên gia trẻ - thông qua các đồ án nhà ở mang tính ý niệm, thể hiện tầm nhìn đột phá trong thiết kế kiến trúc và khả năng làm chủ tinh tế về chất lượng không gian. Những Triết lý Cốt lõi",
+          "Tính Khả Thi & Am Hiểu Vật Liệu: Sử dụng thông minh các đặc tính vật liệu (kính, khung, phụ kiện) để đảm bảo tính khả thi về kỹ thuật theo các tiêu chuẩn chuyên nghiệp. Điều Kiện Tham Dự Sinh viên, người mới tốt nghiệp và các chuyên gia trẻ (dưới 30 tuổi).",
+          "Điều Kiện Tham Dự Sinh viên, người mới tốt nghiệp và các chuyên gia trẻ (dưới 30 tuổi). Cá nhân hoặc nhóm (tối đa 2 thành viên). Tất cả thành viên tham gia phải đáp ứng đầy đủ các tiêu chuẩn về đối tượng dự thi.",
+          "Sinh viên, người mới tốt nghiệp và các chuyên gia trẻ (dưới 30 tuổi). Cá nhân hoặc nhóm (tối đa 2 thành viên). Tất cả thành viên tham gia phải đáp ứng đầy đủ các tiêu chuẩn về đối tượng dự thi. Yêu Cầu Thiết Kế",
+          "miễn phí toàn bộ chi phí, 4 ngày 3 đêm Thời gian: 30 tháng 11 - 3 tháng 12, năm 2026 Lịch trình",
+          "28 tháng 4 năm 2026 Ngày bắt đầu",
+          "10 tháng 9 năm 2026 Hạn chót đăng ký"
+        ],
+        "other": [
+          "Đối thoại giữa Khoảng mở và Không gian Giải thưởng Thiết kế TOSTEM Asia Design Award lần thứ 4 mời gọi các kiến trúc sư từ Ấn Độ, Indonesia, Thái Lan, Philippines và Việt Nam cùng khám phá tầm ảnh hưởng của mối quan hệ giữa khoảng mở và không gian trong việc định hình kiến trúc nhà ở. Dưới chủ đề của năm nay, \"khoảng mở\" không chỉ đơn thuần được xem là một yếu tố công năng, mà còn là một giao diện kiến trúc kết nối giữa không gian sống bên trong và môi trường xung quanh. Cửa đi và cửa sổ làm được nhiều hơn là việc tạo lối ra vào; chúng đóng khung ánh sáng, dẫn dắt luồng khí, kiến tạo bầu không khí và định nghĩa cách chúng ta trải nghiệm không gian.",
+          "TADA 2026 VINH DANH CÁC THIẾT KẾ NHÀ Ở QUA 3 HẠNG MỤC ĐỘC ĐÁO Giải thưởng được trao cho các dự án nhà ở hoàn thành xuất sắc, thể hiện sự ưu tú trong thiết kế kiến trúc và chất lượng không gian. 4 Giải duy nhất",
+          "4 Giải duy nhất Giải thưởng này vinh danh các dự án nhà ở đã hoàn thiện xuất sắc, thể hiện sự ưu việt trong thiết kế kiến trúc và khả năng làm chủ tinh tế về chất lượng không gian. Những Triết lý Cốt lõi",
+          "*Ban tổ chức (TADA) có quyền chuyển dự án sang hạng mục phù hợp hơn nếu cần thiết. **Giải thưởng cao nhất - \"Công trình nhà ở kiến trúc của năm\" - sẽ được xét chọn độc quyền từ các dự án đạt giải cao nhất của mỗi quốc gia tham dự. Giải thưởng dành cho các dự án nhà ở xuất sắc đang trong giai đoạn ý tưởng, thể hiện được tầm nhìn kiến trúc, sự mạch lạc trong khái niệm và thiết kế vượt trội.",
+          "**Giải thưởng cao nhất - \"Công trình nhà ở kiến trúc của năm\" - sẽ được xét chọn độc quyền từ các dự án đạt giải cao nhất của mỗi quốc gia tham dự. Giải thưởng dành cho các dự án nhà ở xuất sắc đang trong giai đoạn ý tưởng, thể hiện được tầm nhìn kiến trúc, sự mạch lạc trong khái niệm và thiết kế vượt trội. 4 Giải duy nhất",
+          "4 Giải duy nhất Giải thưởng này tôn vinh những dự án nhà ở đang được triển khai, thể hiện tầm nhìn xuất sắc trong thiết kế kiến trúc cùng năng lực kiến tạo không gian mang tính tiên phong và viễn kiến. Những Triết lý Cốt lõi",
+          "*Ban tổ chức (TADA) có quyền chuyển dự án sang hạng mục phù hợp hơn nếu cần thiết. **Giải thưởng cao nhất - \"Công trình nhà ở kiến trúc của năm\" - sẽ được xét chọn độc quyền từ các dự án đạt giải cao nhất của mỗi quốc gia tham dự. Giải thưởng được trao cho sinh viên và các kiến trúc sư trẻ với những đề xuất thiết kế nhà ở thể hiện được tính nguyên bản, ý tưởng mạch lạc và tiềm năng thiết kế trong tương lai.",
+          "**Giải thưởng cao nhất - \"Công trình nhà ở kiến trúc của năm\" - sẽ được xét chọn độc quyền từ các dự án đạt giải cao nhất của mỗi quốc gia tham dự. Giải thưởng được trao cho sinh viên và các kiến trúc sư trẻ với những đề xuất thiết kế nhà ở thể hiện được tính nguyên bản, ý tưởng mạch lạc và tiềm năng thiết kế trong tương lai. 2 Giải duy nhất",
+          "2 Giải duy nhất Giải thưởng NEXTGEN tôn vinh những tài năng trẻ - bao gồm sinh viên, cử nhân mới tốt nghiệp và các chuyên gia trẻ - thông qua các đồ án nhà ở mang tính ý niệm, thể hiện tầm nhìn đột phá trong thiết kế kiến trúc và khả năng làm chủ tinh tế về chất lượng không gian. Những Triết lý Cốt lõi",
+          "*TADA có quyền chuyển dự án sang hạng mục phù hợp hơn nếu cần thiết. **Giải thưởng NEXTGEN được lựa chọn độc quyền từ tất cả các thí sinh tranh tài trong hạng mục cụ thể này. GIẢI THƯỞNG",
+          "**Giải thưởng NEXTGEN được lựa chọn độc quyền từ tất cả các thí sinh tranh tài trong hạng mục cụ thể này. GIẢI THƯỞNG 10",
+          "Tokyo, Nhật Bản miễn phí toàn bộ chi phí, 4 ngày 3 đêm Thời gian: 30 tháng 11 - 3 tháng 12, năm 2026"
+        ]
+      },
+      "evidenceHash": "a73feb6bd5e3adea288c90d4e73c0c51ec5c18114c72745fd1b71d08c8acc24c",
+      "lastSuccessfulAt": "2026-12-02T19:29:28Z"
+    },
+    {
+      "url": "https://tostemasia.com/TADA/en/entry-information",
+      "title": "TOSTEM Asia Design Award — NEXTGEN",
+      "kind": "catalog",
+      "contestIds": [
+        "tada",
+        "tada-pro"
+      ],
+      "checkedAt": "2026-12-02T19:29:28Z",
+      "verified": false,
+      "status": "evidence_found",
+      "finalUrl": "https://tostemasia.com/TADA/en/entry-information",
+      "evidence": {
+        "deadline": [],
+        "eligibility": [
+          "Completed Projects Eligibility Project must be completed residential projects built between 2022 - 2026.",
+          "Future Projects Eligibility Projects must have an expected completion date no later than 2027.",
+          "Dialogues between Opening and Space Eligibility Students, recent graduates, and young professionals (under 30 years old).",
+          "Eligibility Students, recent graduates, and young professionals (under 30 years old). Individuals or teams (maximum 2 members). All participants must meet the eligibility criteria",
+          "Students, recent graduates, and young professionals (under 30 years old). Individuals or teams (maximum 2 members). All participants must meet the eligibility criteria Design Requirements"
+        ],
+        "other": []
+      },
+      "evidenceHash": "43d751859029e6b635d98dfb57be75918fff638b399d17cf87dadcf066ad6f48",
+      "lastSuccessfulAt": "2026-12-02T19:29:28Z"
+    },
+    {
+      "url": "https://www.hutech.edu.vn/khoaktxd/hoat-dong-sinh-vien/14636608-hutech-mo-dang-ky-cuoc-thi-sang-tao-kien-truc-xay-dung-xanh-lan-thu-i-den-ngay-1312",
+      "title": "Sáng tạo Kiến trúc – Xây dựng xanh HUTECH 2026",
+      "kind": "catalog",
+      "contestIds": [
+        "hutech-green-2026"
+      ],
+      "checkedAt": "2026-12-02T19:29:28Z",
+      "verified": false,
+      "status": "evidence_found",
+      "finalUrl": "https://www.hutech.edu.vn/khoaktxd/hoat-dong-sinh-vien/14636608-hutech-mo-dang-ky-cuoc-thi-sang-tao-kien-truc-xay-dung-xanh-lan-thu-i-den-ngay-1312",
+      "evidence": {
+        "deadline": [
+          "HUTECH mở đăng ký Cuộc thi “Sáng tạo Kiến trúc - Xây dựng xanh” lần thứ I đến ngày 13/12 - KHOA KIẾN TRÚC - XÂY DỰNG Danh mục",
+          "Liên Hệ HUTECH mở đăng ký Cuộc thi “Sáng tạo Kiến trúc - Xây dựng xanh” lần thứ I đến ngày 13/12 13/11/2026",
+          "13/11/2026 Những ý tưởng kiến trúc độc đáo, mô hình kết cấu sáng tạo hay giải pháp sử dụng vật liệu thân thiện môi trường sẽ có dịp tranh tài tại Cuộc thi “Sáng tạo Kiến trúc - Xây dựng xanh” lần thứ I do Trường Đại học Công nghệ TP.HCM (HUTECH) tổ chức, nhận đăng ký từ nay đến hết ngày 13/12/2026. Mang chủ đề “Khơi nguồn sáng tạo - Kiến tạo tương lai xanh”, cuộc thi do Khoa Kiến trúc - Xây dựng phối hợp cùng Đoàn Thanh niên HUTECH tổ chức, dành cho học sinh THPT và sinh viên các trường đại học, cao đẳng yêu thích kiến trúc, thiết kế nội thất, xây dựng và môi trường.",
+          "Cuộc thi gồm 02 bảng dành cho học sinh THPT và sinh viên, với 06 nội dung tranh tài: Thiết kế nhanh “Ý tưởng kiến trúc, xây dựng xanh”; Sáng tạo mô hình nhà ở - hạ tầng xanh; Ý tưởng xanh trong vật liệu xây dựng, kiến trúc; Vẽ mỹ thuật; Mô hình kết cấu chịu tải và Nhiếp ảnh nghệ thuật. Cuộc thi nhận đăng ký từ nay đến hết ngày 13/12/2026 Các nội dung thi kết hợp yêu cầu kỹ thuật và sáng tạo nghệ thuật, với những thử thách về thiết kế kiến trúc, chế tạo mô hình, kiểm tra kết cấu chịu tải, hội họa và nhiếp ảnh. Tùy nội dung, thí sinh có thể đăng ký cá nhân hoặc theo đội 03-04 thành viên.",
+          "- Quyền lợi: Sinh viên HUTECH đạt giải được cộng điểm thành phần môn học theo quy định; học sinh THPT tham gia nhận giấy chứng nhận từ Ban Tổ chức. - Hạn đăng ký: Hết ngày 13/12/2026. - Đăng ký trực tuyến: Thí sinh truy cập TẠI ĐÂY hoặc quét mã QR trên poster."
+        ],
+        "eligibility": [
+          "liệu Sinh Viên Thông Báo",
+          "Mang chủ đề “Khơi nguồn sáng tạo - Kiến tạo tương lai xanh”, cuộc thi do Khoa Kiến trúc - Xây dựng phối hợp cùng Đoàn Thanh niên HUTECH tổ chức, dành cho học sinh THPT và sinh viên các trường đại học, cao đẳng yêu thích kiến trúc, thiết kế nội thất, xây dựng và môi trường.",
+          "Cuộc thi gồm 02 bảng dành cho học sinh THPT và sinh viên, với 06 nội dung tranh tài: Thiết kế nhanh “Ý tưởng kiến trúc, xây dựng xanh”; Sáng tạo mô hình nhà ở - hạ tầng xanh; Ý tưởng xanh trong vật liệu xây dựng, kiến trúc; Vẽ mỹ thuật; Mô hình kết cấu chịu tải và Nhiếp ảnh nghệ thuật.",
+          "THÔNG TIN CUỘC THI “SÁNG TẠO KIẾN TRÚC - XÂY DỰNG XANH” LẦN THỨ I - Đối tượng: Học sinh THPT, sinh viên các trường đại học, cao đẳng. - Hình thức: Đăng ký cá nhân hoặc theo đội 03-04 thành viên, tùy nội dung thi.",
+          "- Giải thưởng: Hiện kim, kỷ niệm chương và giấy khen; giải Nhất trị giá 600.000-1.800.000 đồng tùy nội dung. - Quyền lợi: Sinh viên HUTECH đạt giải được cộng điểm thành phần môn học theo quy định; học sinh THPT tham gia nhận giấy chứng nhận từ Ban Tổ chức. - Hạn đăng ký: Hết ngày 13/12/2026.",
+          "Các tin khác Sinh viên Thiết kế nội thất mở rộng kiến thức vật liệu tại showroom VICOSTONE và An Cường Quan sát bề mặt, đối chiếu đặc tính kỹ thuật và phân tích khả năng ứng dụng trong từng không gian là những trải nghiệm sinh viên ngành Thiết kế nội...",
+          "Sinh viên Thiết kế nội thất mở rộng kiến thức vật liệu tại showroom VICOSTONE và An Cường Quan sát bề mặt, đối chiếu đặc tính kỹ thuật và phân tích khả năng ứng dụng trong từng không gian là những trải nghiệm sinh viên ngành Thiết kế nội... Dấu ấn Giải Khuyến khích Kiến trúc xanh sinh viên 2026 và thành tích Thủ khoa toàn khóa Nội thất",
+          "Quan sát bề mặt, đối chiếu đặc tính kỹ thuật và phân tích khả năng ứng dụng trong từng không gian là những trải nghiệm sinh viên ngành Thiết kế nội... Dấu ấn Giải Khuyến khích Kiến trúc xanh sinh viên 2026 và thành tích Thủ khoa toàn khóa Nội thất [Video] Người thầy trong kỷ nguyên mới: Lắng nghe, dẫn dắt và trao quyền",
+          "Từ những lớp học với bảng đen, phấn trắng đến giảng đường hiện đại hôm nay, phương thức dạy và học tại HUTECH đã có nhiều đổi thay. Song, sứ mệnh... Sinh viên Khoa Kiến trúc - Xây dựng gửi lời tri ân thầy cô qua từng tấm thiệp handmade Những lời cảm ơn dành cho thầy cô được sinh viên Khoa Kiến trúc - Xây dựng Trường Đại học Công nghệ TP.HCM (HUTECH) gửi gắm bằng màu sắc, đường nét...",
+          "Sinh viên Khoa Kiến trúc - Xây dựng gửi lời tri ân thầy cô qua từng tấm thiệp handmade Những lời cảm ơn dành cho thầy cô được sinh viên Khoa Kiến trúc - Xây dựng Trường Đại học Công nghệ TP.HCM (HUTECH) gửi gắm bằng màu sắc, đường nét... DẤU ẤN CÁC THẾ HỆ KIẾN TRÚC - XÂY DỰNG HUTECH TẠI HAI CÔNG TRÌNH TRỌNG ĐIỂM CỦA TP.HCM",
+          "DẤU ẤN CÁC THẾ HỆ KIẾN TRÚC - XÂY DỰNG HUTECH TẠI HAI CÔNG TRÌNH TRỌNG ĐIỂM CỦA TP.HCM SINH VIÊN KHOA KIẾN TRÚC - XÂY DỰNG HUTECH SÁNG TẠO QUA TRIỂN LÃM SẢN PHẨM CHIẾU SÁNG VÀ THIẾT KẾ NỘI THẤT Xem tất cả",
+          "PGS.TS. Hà Minh Tuấn chia sẻ mô hình đào tạo kỹ thuật gắn AI và phát triển bền vững tại hội thảo TVET ở Bắc Kinh Sinh viên Thiết kế nội thất mở rộng kiến thức vật liệu tại showroom VICOSTONE và An Cường Dấu ấn Giải Khuyến khích Kiến trúc xanh sinh viên 2026 và thành tích Thủ khoa toàn khóa Nội thất"
+        ],
+        "other": [
+          "trường học tập Giải thưởng Tập",
+          "- Hình thức: Đăng ký cá nhân hoặc theo đội 03-04 thành viên, tùy nội dung thi. - Giải thưởng: Hiện kim, kỷ niệm chương và giấy khen; giải Nhất trị giá 600.000-1.800.000 đồng tùy nội dung. - Quyền lợi: Sinh viên HUTECH đạt giải được cộng điểm thành phần môn học theo quy định; học sinh THPT tham gia nhận giấy chứng nhận từ Ban Tổ chức."
+        ]
+      },
+      "evidenceHash": "1786c3d2164806dc420cd80218f1c0824cadeeff8b2d993c4d459b4dff864d92",
+      "lastSuccessfulAt": "2026-12-02T19:29:28Z"
+    },
+    {
+      "url": "https://archihau.edu.vn/floating-architecture-design-2026-cuoc-thi-hoc-thuat-chuyen-nganh-dau-tien-ve-kien-truc-noi-tai-viet-nam/",
+      "title": "Floating Architecture & Design 2026",
+      "kind": "catalog",
+      "contestIds": [
+        "fad-floating-2026"
+      ],
+      "checkedAt": "2026-12-02T19:29:28Z",
+      "verified": false,
+      "status": "evidence_found",
+      "finalUrl": "https://archihau.edu.vn/floating-architecture-design-2026-cuoc-thi-hoc-thuat-chuyen-nganh-dau-tien-ve-kien-truc-noi-tai-viet-nam/",
+      "evidence": {
+        "deadline": [
+          "Cuộc Thi – Giải Thưởng “Build the Future on Water” – Kiến tạo tương lai trên mặt nước. Lần đầu tiên tại Việt Nam, một cuộc thi học thuật chuyên ngành dành riêng cho lĩnh vực Kiến trúc nổi, Du thuyền, Nội thất và các không gian trên mặt nước được tổ chức, mở ra một hướng đi nghề nghiệp hoàn toàn mới cho sinh viên các ngành Kiến trúc, Xây dựng, Nội thất và Thiết kế công nghiệp. Hạn nộp bài: 15/12/2026. 1. Giới thiệu cuộc thi",
+          "• Trải nghiệm tham quan nhà máy + trải nghiệm và ăn tối trên du thuyền 5 sao (trị giá 50 triệu đồng). 8. Hạn nộp bài 15/12/2026",
+          "• Fanpage: www.facebook.com/share/1DbHJvynbV/?mibextid=wwXIfr • Hạn nộp bài: 15/12/2026 Bài viết liên quan"
+        ],
+        "eligibility": [
+          "Cuộc Thi – Giải Thưởng “Build the Future on Water” – Kiến tạo tương lai trên mặt nước. Lần đầu tiên tại Việt Nam, một cuộc thi học thuật chuyên ngành dành riêng cho lĩnh vực Kiến trúc nổi, Du thuyền, Nội thất và các không gian trên mặt nước được tổ chức, mở ra một hướng đi nghề nghiệp hoàn toàn mới cho sinh viên các ngành Kiến trúc, Xây dựng, Nội thất và Thiết kế công nghiệp. Hạn nộp bài: 15/12/2026. 1. Giới thiệu cuộc thi",
+          "FLOATING ARCHITECTURE & DESIGN 2026 (FAD 2026) là cuộc thi học thuật chuyên ngành đầu tiên tại Việt Nam tập trung vào Kiến trúc nổi, Du thuyền, Nội thất và các không gian trên mặt nước. FAD 2026 hướng tới việc kết nối Nhà trường – Doanh nghiệp – Sinh viên, tạo nên một môi trường học tập gắn với thực tiễn, nơi những ý tưởng sáng tạo được tiếp cận với các dự án và nhu cầu thực tế của ngành. Các đơn vị đồng hành",
+          "• Trường Đại học Mỹ thuật Công nghiệp Cuộc thi mở cho sinh viên các khoa Kiến trúc, Xây dựng, Nội thất và Thiết kế công nghiệp. 2. Mô hình: Kết nối Nhà trường – Doanh nghiệp – Sinh viên",
+          "Cuộc thi mở cho sinh viên các khoa Kiến trúc, Xây dựng, Nội thất và Thiết kế công nghiệp. 2. Mô hình: Kết nối Nhà trường – Doanh nghiệp – Sinh viên • Nhà trường: Đưa một lĩnh vực mới vào môi trường học thuật, gắn chương trình đào tạo với nhu cầu thực tế của ngành.",
+          "• Nhà trường: Đưa một lĩnh vực mới vào môi trường học thuật, gắn chương trình đào tạo với nhu cầu thực tế của ngành. • Doanh nghiệp: Mang kiến thức thực tế, vật liệu, công nghệ và những bài toán đang làm nghề đến gần hơn với sinh viên. • Sinh viên: Tiếp cận dự án thật, công trình thật, công nghệ thật và mở ra một hướng đi nghề nghiệp mới.",
+          "• Doanh nghiệp: Mang kiến thức thực tế, vật liệu, công nghệ và những bài toán đang làm nghề đến gần hơn với sinh viên. • Sinh viên: Tiếp cận dự án thật, công trình thật, công nghệ thật và mở ra một hướng đi nghề nghiệp mới. Một môi trường học tập gắn với thực tiễn — nơi ý tưởng sáng tạo gặp nhu cầu thật của ngành.",
+          "Sân chơi học thuật hàng đầu Việt Nam về Kiến trúc trên mặt nước. “Trở thành sân chơi học thuật hàng đầu Việt Nam về Kiến trúc nổi, Du thuyền, Nội thất và các công trình trên mặt nước; góp phần kết nối Nhà trường – Doanh nghiệp – Sinh viên để hình thành thế hệ nhân lực mới cho ngành công nghiệp hàng hải, du lịch và kiến trúc tương lai.” • Lĩnh vực trọng tâm: Kiến trúc nổi · Du thuyền · Nội thất · Công trình trên mặt nước.",
+          "• Lĩnh vực trọng tâm: Kiến trúc nổi · Du thuyền · Nội thất · Công trình trên mặt nước. • Ba bên cùng đồng hành: Nhà trường · Doanh nghiệp · Sinh viên. FAD 2026 hướng tới việc hình thành thế hệ nhân lực mới cho ngành công nghiệp hàng hải, du lịch và kiến trúc tương lai của Việt Nam.",
+          "• Từ bản vẽ đến thực tiễn: Mang những ý tưởng trên bản vẽ đến gần hơn với thực tiễn. • Tiếp cận nghề thật: Tạo cơ hội để sinh viên tiếp cận doanh nghiệp, công trình thật, công nghệ thật và những bài toán thực tế của ngành. • Cộng đồng người trẻ: Xây dựng một cộng đồng những người trẻ dám nghĩ khác, dám làm điều mới và sẵn sàng kiến tạo tương lai trên mặt nước.",
+          "Để làm được điều đó, chúng ta cần một thế hệ nhân lực mới – những người không chỉ biết thiết kế những gì đã tồn tại, mà dám đặt câu hỏi về những gì chưa tồn tại. Đó là lý do FAD ra đời. Floating Architecture & Design – FAD được xây dựng với mong muốn mở ra một không gian học thuật mới, nơi Nhà trường – Doanh nghiệp – Sinh viên cùng gặp gỡ và khám phá một lĩnh vực còn rất nhiều tiềm năng. FAD mang đến cho sinh viên:",
+          "Floating Architecture & Design – FAD được xây dựng với mong muốn mở ra một không gian học thuật mới, nơi Nhà trường – Doanh nghiệp – Sinh viên cùng gặp gỡ và khám phá một lĩnh vực còn rất nhiều tiềm năng. FAD mang đến cho sinh viên: • Kiến thức từ thực tế ngành và những người đang trực tiếp làm nghề.",
+          "Tổng quan ba đề thi • Đề 01 – Kiến trúc & Quy hoạch: Thiết kế công trình nổi phục vụ du lịch, nghỉ dưỡng trên mặt nước, kết hợp hài hòa giữa kiến trúc, cảnh quan và môi trường tự nhiên. Đối tượng: ĐH Kiến trúc Hà Nội, ĐH Xây dựng Hà Nội. • Đề 02 – Thiết kế tạo dáng công nghiệp: Bộ bàn ghế thư giãn (Relax Set) cho không gian trên du thuyền — thẩm mỹ, công năng, thoải mái và thích ứng với môi trường biển. Đối tượng: ĐH Mỹ thuật Công nghiệp, ĐH Xây dựng Hà Nội."
+        ],
+        "other": [
+          "Đăng ngày 9/9/2026 Cuộc Thi – Giải Thưởng “Build the Future on Water” – Kiến tạo tương lai trên mặt nước. Lần đầu tiên tại Việt Nam, một cuộc thi học thuật chuyên ngành dành riêng cho lĩnh vực Kiến trúc nổi, Du thuyền, Nội thất và các không gian trên mặt nước được tổ chức, mở ra một hướng đi nghề nghiệp hoàn toàn mới cho sinh viên các ngành Kiến trúc, Xây dựng, Nội thất và Thiết kế công nghiệp. Hạn nộp bài: 15/12/2026.",
+          "• 10% – Trình bày & kỹ năng thể hiện 7. Giải thưởng Không chỉ là giải thưởng, mà là một khởi đầu nghề nghiệp.",
+          "7. Giải thưởng Không chỉ là giải thưởng, mà là một khởi đầu nghề nghiệp. Trải nghiệm nhà máy · Đêm chung kết trên du thuyền · Cơ hội làm việc & thực tập có lương",
+          "Trải nghiệm nhà máy · Đêm chung kết trên du thuyền · Cơ hội làm việc & thực tập có lương Giải thưởng cá nhân Mỗi đề thi: 01 Giải Nhất · 02 Giải Nhì · 02 Giải Ba",
+          "• Đặc biệt: 01 Giải mang tên thương hiệu của Nhà tài trợ Kim Cương. Giải thưởng tập thể Dành cho trường có nhiều bài dự thi nhất.",
+          "CUỘC THI \"THIẾT KẾ CÔNG TRÌNH VÀ GIẢI PHÁP THÍCH ỨNG, PHÒNG, CHỐNG THIÊN TAI TẠI VIỆT NAM\" Cuộc Thi – Giải Thưởng Xem nhiều",
+          "CUỘC THI V-ACARA 2026 – VÒNG LOẠI VIỆT NAM CUỘC THI THIẾT KẾ KIẾN TRÚC DÀNH CHO SINH VIÊN CHÂU Á LẦN THỨ 15 (ACARA) 22/10/2026 Cuộc Thi – Giải Thưởng BỘ XÂY DỰNG THÚC ĐẨY ĐỔI MỚI SÁNG TẠO, HIỆN THỰC HOÁ MỤC TIÊU CHUYỂN ĐỔI SỐ VÀ NÂNG CAO CHẤT LƯỢNG TẠP CHÍ KHOA HỌC THEO CHUẨN QUỐC TẾ TRONG NĂM HỌC 2026 - 2027",
+          "Cuộc thi thiết kế kiến trúc TOTO 2026: “Sự chuyển dịch tỷ lệ - Scalar Inversion” 13/09/2026 Cuộc Thi – Giải Thưởng LỄ PHÁT ĐỘNG CUỘC THI JC WORKSHOP MÙA 5: \"RE:LIVE THE CITY – TÁI SINH ĐÔ THỊ\"",
+          "LỄ PHÁT ĐỘNG CUỘC THI JC WORKSHOP MÙA 5: \"RE:LIVE THE CITY – TÁI SINH ĐÔ THỊ\" 13/09/2026 Cuộc Thi – Giải Thưởng Hoạt động khoa"
+        ]
+      },
+      "evidenceHash": "9121f65fc65a279ca6ce449e42fd96974bf97cfa4b13692bcaaa7f6e3ca4e07f",
+      "lastSuccessfulAt": "2026-12-02T19:29:28Z"
+    },
+    {
+      "url": "https://www.tapchikientruc.com.vn/tin-tuc/thong-bao-so-1-giai-thuong-loa-thanh-2026-keu-goi-cac-truong-dao-tao-nganh-xay-dung-kien-truc-gui-do-an-tham-du.html",
+      "title": "Giải thưởng Loa Thành — Đồ án tốt nghiệp",
+      "kind": "catalog",
+      "contestIds": [
+        "loa-thanh"
+      ],
+      "checkedAt": "2026-12-02T19:29:28Z",
+      "verified": false,
+      "status": "evidence_found",
+      "finalUrl": "https://www.tapchikientruc.com.vn/tin-tuc/thong-bao-so-1-giai-thuong-loa-thanh-2026-keu-goi-cac-truong-dao-tao-nganh-xay-dung-kien-truc-gui-do-an-tham-du.html",
+      "evidence": {
+        "deadline": [
+          "II. Thời gian Thời hạn nộp đồ án dự thi: Từ ngày 01/08/2026 đến hết ngày 31/08/2026 . III. Mức kinh phí"
+        ],
+        "eligibility": [
+          "Hội đồng Giải thưởng Loa Thành vừa ban hành Thông báo số 01, chính thức phát động Giải thưởng Loa Thành lần thứ 38 năm 2026, đồng thời kêu gọi các cơ sở đào tạo thuộc khối ngành Xây dựng – Kiến trúc trên cả nước tích cực tuyển chọn những đồ án tốt nghiệp xuất sắc tham dự Giải thưởng. Tạp chí Kiến trúc trân trọng gửi tới quý trường nội dung Thông báo và các thông tin liên quan để triển khai, lựa chọn hồ sơ tham gia theo quy định.",
+          "Giải thưởng Loa Thành dành cho các đồ án tốt nghiệp đại học xuất sắc ngành Xây dựng – Kiến trúc được tiến hành hằng năm do Tổng hội Xây dựng Việt Nam và Hội Kiến trúc sư Việt Nam đồng tổ chức, Bộ Xây dựng và Trung ương Đoàn TNCS Hồ Chí Minh đồng bảo trợ. Năm 2026 Giải thưởng Loa Thành được tổ chức theo Quy chế sửa đổi số 96/2026/HĐGTLT ban hành ngày 28/4/2026, cụ thể như sau:",
+          "Giải thưởng Loa Thành dành cho các đồ án tốt nghiệp đại học xuất sắc ngành Xây dựng – Kiến trúc được tiến hành hằng năm do Tổng hội Xây dựng Việt Nam và Hội Kiến trúc sư Việt Nam đồng tổ chức, Bộ Xây dựng và Trung ương Đoàn TNCS Hồ Chí Minh đồng bảo trợ. Năm 2026 Giải thưởng Loa Thành được tổ chức theo Quy chế sửa đổi số 96/2026/HĐGTLT ban hành ngày 28/4/2026, cụ thể như sau: I. Đối tượng dự thi Là các đồ án tốt nghiệp xuất sắc của sinh viên hoặc nhóm sinh viên các chuyên ngành theo quy định do các cơ sở đào tạo đại học tuyển chọn dự thi đạt các tiêu chí:",
+          "I. Đối tượng dự thi Là các đồ án tốt nghiệp xuất sắc của sinh viên hoặc nhóm sinh viên các chuyên ngành theo quy định do các cơ sở đào tạo đại học tuyển chọn dự thi đạt các tiêu chí: Sinh viên có kết quả học tập trung bình toàn khoá từ 7,0 điểm trở lên (thang 10) hoặc 2,5 điểm (thang 4);",
+          "Là các đồ án tốt nghiệp xuất sắc của sinh viên hoặc nhóm sinh viên các chuyên ngành theo quy định do các cơ sở đào tạo đại học tuyển chọn dự thi đạt các tiêu chí: Sinh viên có kết quả học tập trung bình toàn khoá từ 7,0 điểm trở lên (thang 10) hoặc 2,5 điểm (thang 4); Có điểm bảo vệ đồ án tốt nghiệp từ 8,0 trở lên;",
+          "Có điểm bảo vệ đồ án tốt nghiệp từ 8,0 trở lên; Đồ án do một sinh viên hoặc một nhóm sinh viên nhưng không quá 03 người thực hiện. II. Thời gian",
+          "Các bản nhận xét của thầy chấm và thầy phản biện. Kết quả chấm của Hội đồng xét ĐATN xuất sắc cấp trường. 01 ảnh màu chân dung 4×6 (ảnh chụp trong vòng 6 tháng) của sinh viên dán vào bản trích ngang theo mẫu đính kèm và bản photo căn cước công dân. A. Quy cách nộp bài của khối Kỹ thuật & Công nghệ xây dựng:",
+          "Hồ sơ copy trên USB gửi cùng bản giấy hoặc gửi bằng file nén bằng link download google drive (có chia sẻ quyền truy cập) đến địa chỉ hòm thư [email protected] . Nội dung đồ án tốt nghiệp (theo định dạng PDF chất lượng cao – mỗi đồ án là một folder riêng) gồm: Tên folder từng đồ án ghi rõ số thứ tự của sinh viên trong danh sách đăng ký của trường và họ tên sinh viên. Ví dụ: 01- Nguyễn Văn A (01 là số thứ tự trong danh sách của trường). 2. Hồ sơ đăng ký:",
+          "Tại Ngân hàng: Ngân hàng Thương mại Cổ phần Đầu tư và Phát triển Việt Nam (BIDV), Chi nhánh Hà Nội. (Ghi rõ tên trường hoặc tên sinh viên – nộp phí GT Loa Thành) Mọi thông tin phản hồi xin liên hệ: Số điện thoại: 0392220590 (Mrs. Thuần) hoặc 0975283576 (Mr. Phú)",
+          "a. Hồ sơ bản cứng: Hồ sơ đóng quyển khổ A3 ngang khuyết danh, bao gồm các bản vẽ và thuyết minh (không quá 50 trang), trên hồ sơ bản vẽ và thuyết minh chỉ ghi tên đồ án, không ghi tên trường, tên sinh viên và giáo viên hướng dẫn. Phong bì tài liệu A4: bên ngoài ghi tên trường và số thứ tự theo danh sách của trường, tên sinh viên và tên đồ án, bên trong đựng hồ sơ mục IV.",
+          "Hồ sơ đóng quyển khổ A3 ngang khuyết danh, bao gồm các bản vẽ và thuyết minh (không quá 50 trang), trên hồ sơ bản vẽ và thuyết minh chỉ ghi tên đồ án, không ghi tên trường, tên sinh viên và giáo viên hướng dẫn. Phong bì tài liệu A4: bên ngoài ghi tên trường và số thứ tự theo danh sách của trường, tên sinh viên và tên đồ án, bên trong đựng hồ sơ mục IV. b. Hồ sơ bản mềm:",
+          "Hồ sơ copy trên USB gửi cùng bản giấy hoặc gửi bằng file nén bằng link download google drive (có chia sẻ quyền truy cập) đến địa chỉ hòm thư [email protected] Nội dung đồ án tốt nghiệp (theo định dạng PDF – mỗi đồ án là một folder riêng ghi số thứ tự và tên sinh viên theo danh sách của trường) gồm: 01 folder tổng hợp các bản vẽ khổ ngang định dạng PDF (để trình chiếu) tổng dung lượng không quá 50Mb;"
+        ],
+        "other": [
+          "Thông báo số 1 Giải thưởng Loa Thành 2026 kêu gọi các trường đào tạo ngành Xây dựng - Kiến trúc gửi đồ án tham dự - Tạp chí Kiến Trúc Thông báo số 1 Giải thưởng Loa Thành 2026 kêu gọi các trường đào tạo ngành Xây dựng - Kiến trúc gửi đồ án tham dự - Tạp chí Kiến Trúc",
+          "Thông báo số 1 Giải thưởng Loa Thành 2026 kêu gọi các trường đào tạo ngành Xây dựng - Kiến trúc gửi đồ án tham dự - Tạp chí Kiến Trúc Thông báo số 1 Giải thưởng Loa Thành 2026 kêu gọi các trường đào tạo ngành Xây dựng - Kiến trúc gửi đồ án tham dự - Tạp chí Kiến Trúc Skip to content",
+          "Hội đồng Giải thưởng Loa Thành vừa ban hành Thông báo số 01, chính thức phát động Giải thưởng Loa Thành lần thứ 38 năm 2026, đồng thời kêu gọi các cơ sở đào tạo thuộc khối ngành Xây dựng – Kiến trúc trên cả nước tích cực tuyển chọn những đồ án tốt nghiệp xuất sắc tham dự Giải thưởng. Tạp chí Kiến trúc trân trọng gửi tới quý trường nội dung Thông báo và các thông tin liên quan để triển khai, lựa chọn hồ sơ tham gia theo quy định.",
+          "Giải thưởng Loa Thành dành cho các đồ án tốt nghiệp đại học xuất sắc ngành Xây dựng – Kiến trúc được tiến hành hằng năm do Tổng hội Xây dựng Việt Nam và Hội Kiến trúc sư Việt Nam đồng tổ chức, Bộ Xây dựng và Trung ương Đoàn TNCS Hồ Chí Minh đồng bảo trợ. Năm 2026 Giải thưởng Loa Thành được tổ chức theo Quy chế sửa đổi số 96/2026/HĐGTLT ban hành ngày 28/4/2026, cụ thể như sau:",
+          "IV. Hồ sơ đăng ký Hồ sơ dự thi gồm: Công văn có đóng dấu của Nhà trường đề nghị được tham gia cuộc thi kèm theo Danh sách các đồ án và thí sinh, điểm đồ án tốt nghiệp, điểm trung bình toàn khóa đã được xét chọn đúng tiêu chí tại Hội đồng cơ sở (vui lòng gửi kèm danh sách file .doc hoặc excel) và thông tin liên hệ của các cá nhân/phòng ban chịu trách nhiệm về Giải thưởng Loa Thành của đơn vị mình. Đồ án tốt nghiệp (gồm: thuyết minh, phụ lục tính toán và các bản vẽ theo quy định cụ thể về đồ án tốt nghiệp của từng ngành/chuyên ngành).",
+          "3. Địa chỉ nhận hồ sơ: Bản cứng: Cơ quan Thường trực Giải thưởng là Văn phòng Tổng hội Xây dựng Việt Nam, địa chỉ: Tầng 2 Tòa B Vina2, Khu đô thị mới Kim Văn – Kim Lũ, phường Đại Kim, thành phố Hà Nội, điện thoại: 0243.831.4733. Bản mềm: Gửi đến địa chỉ hòm thư: [email protected] .",
+          "1. Tiêu chí chọn đồ án dự thi chuyên ngành Kiến trúc – Quy hoạch: Cùng với các tiêu chí chung của giải thưởng Loa Thành là: tính tổng hợp kiến thức, tính khoa học, tính thực tiễn và thể hiện đẹp, Hội Kiến trúc sư VN đề nghị các trường xét chọn đồ án chuyên ngành Kiến trúc – Quy hoạch (bao gồm cả Thiết kế đô thị, Kiến trúc cảnh quan, Kiến trúc nội thất) chú trọng những tiêu chí sau: Nội dung đồ án mang tính xã hội và nhân văn, giải quyết được những vấn đề thiết thực.",
+          "Mạch sống cộng sinh trong cấu trúc đô thị Hà Nội đầu thế kỷ 20 Công bố Hội đồng giám khảo giải thưởng Top 10 Awards 2026-2027 Xem thêm",
+          "02/12/2026 Công bố Hội đồng giám khảo giải thưởng Top 10 Awards 2026-2027 01/12/2026",
+          "01/12/2026 Vừa qua, Ban tổ chức Giải thưởng Top 10 Awards 2026-2027 đã công bố Hội đồng Giám khảo gồm các… Sinh viên Việt Nam giành giải thưởng kiến trúc quốc tế Golden Trezzini Awards 2026",
+          "Vừa qua, Ban tổ chức Giải thưởng Top 10 Awards 2026-2027 đã công bố Hội đồng Giám khảo gồm các… Sinh viên Việt Nam giành giải thưởng kiến trúc quốc tế Golden Trezzini Awards 2026 30/11/2026"
+        ]
+      },
+      "evidenceHash": "30131dca51b5f97c5ff5b6615a1b21fdf10390f16740dd9534896c3790ec6f60",
+      "lastSuccessfulAt": "2026-12-02T19:29:28Z"
+    },
+    {
+      "url": "https://www.uah.edu.vn/hai-sinh-vien-viet-nam-duy-nhat-gianh-giai-tai-arcasia-2026-uah-giu-chuoi-thanh-tich-quoc-te",
+      "title": "ARCASIA Student's Architectural Design Competition",
+      "kind": "catalog",
+      "contestIds": [
+        "arcasia-sdc"
+      ],
+      "checkedAt": "2026-12-02T19:29:28Z",
+      "verified": false,
+      "status": "evidence_found",
+      "finalUrl": "https://www.uah.edu.vn/hai-sinh-vien-viet-nam-duy-nhat-gianh-giai-tai-arcasia-2026-uah-giu-chuoi-thanh-tich-quoc-te",
+      "evidence": {
+        "deadline": [],
+        "eligibility": [
+          "Hai sinh viên Việt Nam duy nhất giành giải tại ARCASIA 2026: UAH “giữ chuỗi” thành tích quốc tế Đại học",
+          "Đại học Hai sinh viên Việt Nam duy nhất giành giải tại ARCASIA 2026: UAH “giữ chuỗi” thành tích quốc tế Ngày 15/09/2026",
+          "Một đồ án tìm cách giữ phù sa để tạo đất, một đồ án tìm cách hồi sinh những điểm trường đã bỏ trống. Hai câu chuyện gắn với hai vùng đất và những vấn đề rất khác nhau, nhưng cùng cho thấy cách sinh viên UAH khai thác giá trị bản địa để hình thành những ý tưởng kiến trúc có sức thuyết phục. Tại Cuộc thi Thiết kế Kiến trúc Sinh viên ARCASIA 2026, Nguyễn Gia Huy và Lê Võ Hồng Phúc, sinh viên Khoa Kiến trúc, Trường Đại học Kiến trúc Thành phố Hồ Chí Minh (UAH), lần lượt giành Giải Bạc và Giải Đồng. Đây là hai đồ án duy nhất của sinh viên Việt Nam được trao giải tại cuộc thi năm nay, tiếp tục nối dài thành tích của sinh viên UAH tại sân chơi kiến trúc sinh viên khu vực châu Á.",
+          "ARCASIA 2026 diễn ra trong khuôn khổ Diễn đàn Kiến trúc sư châu Á lần thứ 23 tại Jaipur, Ấn Độ. Các đồ án Việt Nam tham dự được tuyển chọn từ vòng quốc gia do Hội Kiến trúc sư Việt Nam thực hiện trước khi bước vào vòng thi khu vực cùng các dự án đến từ nhiều quốc gia thành viên ARCASIA. Sinh viên UAH tại Diễn đàn Kiến trúc sư châu Á lần thứ 23 và Cuộc thi Thiết kế Kiến trúc Sinh viên ARCASIA 2026 tại Ấn Độ Panel đồ án The Alluvial Trap của Nguyễn Gia Huy (trái) và Đồ án Roofs Matching của Lê Võ Hồng Phúc (phải)",
+          "Điểm gặp nhau giữa hai đồ án đoạt giải của sinh viên UAH nằm ở cách các bạn tìm kiếm đề bài từ chính những gì đã tồn tại trong đời sống, thay vì bắt đầu bằng một hình thức kiến trúc có sẵn.",
+          "Nguyễn Gia Huy với đồ án The Alluvial Trap, giành Giải Bạc tại ARCASIA Student’s Architectural Design Competition 2026",
+          "Cách tiếp cận ấy cũng xuất hiện ở một địa hình hoàn toàn khác trong Roofs Matching của Lê Võ Hồng Phúc (lớp KT21/A2). Trong một chuyến tình nguyện năm 2024, Phúc nhìn thấy những điểm trường nhỏ ở vùng Tây Nguyên bị bỏ trống. Hình ảnh ấy khiến bạn nhớ đến những ngôi trường mình từng học. Những ngôi trường khiến Phúc trăn trở liệu những công trình đã hoàn thành nhiệm vụ giáo dục ban đầu có thể tiếp tục mang một giá trị mới hay không. Từ đó, Phúc phát triển ý tưởng chuyển đổi các điểm trường bỏ trống thành trung tâm sinh hoạt văn hóa cộng đồng cho đồng bào dân tộc thiểu số tại Tây Nguyên. “Em rất trân trọng và biết ơn vì mình có cơ hội được đi học và được tiếp cận giáo dục. Khi nhìn thấy các tr",
+          "Lê Võ Hồng Phúc với đồ án Roofs Matching, giành Giải Đồng tại ARCASIA Student’s Architectural Design Competition 2026",
+          "Hai đồ án vì thế cùng đi từ một thứ đã tồn tại: một phương thức ứng xử với tự nhiên ở miền Tây, một không gian giáo dục ở Tây Nguyên. Nhưng không hề dừng lại ở việc bảo tồn hay tái hiện, các sinh viên đặt vấn đề về cách những giá trị ấy có thể tiếp tục vận hành trong hiện tại. Đó cũng là điểm tạo nên sự khác biệt theo TS.KTS. Đặng Thanh Hưng, giảng viên khoa Kiến trúc UAH, cũng là giảng viên hướng dẫn đồ án. Theo thầy, ở vòng thi ARCASIA, các đồ án đã được tuyển chọn từ cấp quốc gia nên chất lượng chung rất cao, nhiều bài khai thác những câu chuyện bản địa. Với Huy và Phúc, khác biệt nằm ở cách mỗi em xây dựng câu chuyện thiết kế từ một bối cảnh cụ thể và truyền tải được câu chuyện ấy đến ba",
+          "Phúc lại nhìn hành trình của mình qua một cách khác. Bạn cho rằng mỗi cuộc thi là một trải nghiệm giúp bạn tích lũy thêm kỹ năng, từng bước hoàn thiện cách làm nghề. Giải Đồng tại ARCASIA 2026 vì thế không tách rời những nỗ lực trước đó, cũng như sự hỗ trợ của nhiều người trong quá trình thực hiện Roofs Matching. Từ những góp ý ở vòng tuyển chọn trong nước, giảng viên hướng dẫn, bạn bè, các anh chị khóa trên, sinh viên khóa dưới đến gia đình, Phúc cho rằng thành quả lần này là kết quả của một hành trình có sự góp sức của nhiều người. “Em cảm thấy mình không thể đi đến ngày hôm nay, nếu thiếu những người “Quý nhân” này đồng hành và hỗ trợ”, Phúc nói.",
+          "Theo TS.KTS. Đặng Thanh Hưng, sự hiện diện ngày càng rõ của sinh viên UAH tại các cuộc thi và sự kiện chuyên ngành quốc tế cũng phản ánh những cơ hội để người học tiếp xúc, kết nối và kiểm chứng năng lực trong những bối cảnh rộng hơn. “Những năm trở lại đây, sinh viên Việt Nam và cụ thể là sinh viên của trường UAH có nhiều cơ hội được tiếp xúc, kết nối và vươn xa hơn ra khu vực và thế giới thông qua các cuộc thi, sự kiện chuyên ngành mang tầm quốc tế”, thầy Hưng chia sẻ.",
+          "Những thành tích nối dài cũng là biểu hiện của tinh thần học thuật vẫn luôn được hình thành và nuôi dưỡng trong sinh viên UAH. Từ những câu chuyện rất cụ thể của Việt Nam, sinh viên UAH đang từng bước khẳng định dấu ấn trong giới chuyên môn, khẳng định nền tảng từ học tập, nghiên cứu và tinh thần không ngừng học hỏi."
+        ],
+        "other": [
+          "Khi đưa một ý tưởng gắn với bối cảnh Việt Nam ra một cuộc thi quốc tế, cách trình bày để người nghe hiểu đúng câu chuyện cũng quan trọng như bản thân ý tưởng. Với Huy, đó là kỹ năng được tích lũy qua nhiều lần tham gia các cuộc thi trước ARCASIA 2026, từ FuturArc Prize, Prize - Architecture & Culture Award, AYDA Awards đến vòng quốc tế AYDA 2024 tại Tokyo. Huy tâm sự: “Qua những lần đó, em học được cách làm rõ ý tưởng và trình bày sao cho ban giám khảo ở một bối cảnh khác vẫn hiểu được điều mình muốn nói”."
+        ]
+      },
+      "evidenceHash": "d58cc938e0539ff98a298670a93305fd6d2bf2f5d6407678c97dd673312bb187",
+      "lastSuccessfulAt": "2026-12-02T19:29:28Z"
+    },
+    {
+      "url": "https://www.tamayouz-award.com/",
+      "title": "Tamayouz — International Graduation Projects Award",
+      "kind": "catalog",
+      "contestIds": [
+        "tamayouz-graduation"
+      ],
+      "checkedAt": "2026-12-02T19:29:28Z",
+      "verified": false,
+      "status": "evidence_found",
+      "finalUrl": "https://tamayouz-award.com/",
+      "evidence": {
+        "deadline": [],
+        "eligibility": [
+          "Open Students of Architecture, Urban Design, Urban Planning, and Landscape Design worldwide are invited to register and submit their Graduation Projects with enthusiasm and anticipation. Register Here"
+        ],
+        "other": [
+          "REGISTER HERE Rifat Chadirji Prize for Architecture 2026",
+          "CLOSED The Rifat Chadirji Prize for Architecture is a biennial competition promoting worldwide innovation by generating design ideas to address the Arab world’s most urgent social and urban challenges. REGISTER HERE",
+          "Register Here Dia Al-azzawi Prize for Public art 2025 - 2026",
+          "OPEN Dia al-Azzawi Prize for Public Art is part of the Tamayouz Award’s programme of championing and celebrating the built and urban environment worldwide. Send a nomination",
+          "Open Also called the Mohamed Makiya Prize for Architecture, awarded to individuals or organisations contributing directly or indirectly to advancing architecture in the Middle East. Send a Nomination",
+          "Nipun Prabhakar 3rd prize winner, Tamayouz International Graduation Projects, 2016"
+        ]
+      },
+      "evidenceHash": "48f1b0268da9fca12b537e49ef7e5a7cdad0596cfab25ebb0a4fa7b3f6b7864e",
+      "lastSuccessfulAt": "2026-12-02T19:29:28Z"
+    },
+    {
+      "url": "https://architecturecompetitions.com/oakmoonpavilion/archd",
+      "title": "The Oak Moon Pavilion 2027 — Buildner",
+      "kind": "catalog",
+      "contestIds": [
+        "buildner-oak-moon-2027"
+      ],
+      "checkedAt": "2026-12-02T19:29:28Z",
+      "verified": false,
+      "status": "evidence_found",
+      "finalUrl": "https://architecturecompetitions.com/oakmoonpavilion/archd",
+      "evidence": {
+        "deadline": [
+          "Send reminders Closing date for registration 28 January 2027",
+          "28 January 2027 Competition Q&A deadline 2 February 2027",
+          "No new questions will be answered after this deadline. Closing date for project submission 1 March 2027",
+          "20 April 2027 Competition Q&A deadline 2 February 2027"
+        ],
+        "eligibility": [
+          "1,000 € Buildner Student Award 1,000 €",
+          "3rd place 5,000 € Student award 5,000 € 1",
+          "Be among the winners 1st, 2nd or 3rd Prize, or a special award such as the Student or Sustainability Award, depending on the competition. 3",
+          "Architect / Enthusiast / Company Student I will pay in",
+          "+4.5% VAT STUDENT REGISTRATION REQUIREMENTS Contact us to receive special student rates for group registrations (discount applies for 3+ registrations from one university/school) and to receive further information and support for getting your students involved in architecture competitions. Send us request from your university email address along with basic information about yourself and your university/school. Please note that only recognized university staff can apply for the reduced student rate.",
+          "STUDENT REGISTRATION REQUIREMENTS Contact us to receive special student rates for group registrations (discount applies for 3+ registrations from one university/school) and to receive further information and support for getting your students involved in architecture competitions. Send us request from your university email address along with basic information about yourself and your university/school. Please note that only recognized university staff can apply for the reduced student rate. X",
+          "You can add/remove/edit team member information as often as you want in the upload panel, up until the submission deadline. Learn more here - https://architecturecompetitions.com/how-to-add-team-members-after-april-2023 Is one project eligible to win both prizes? One for being in the top 3 and one for the Student award? Yes. If the jury panel selects a Student award's submission for the top 3, it will automatically be awarded both prizes.",
+          "Is one project eligible to win both prizes? One for being in the top 3 and one for the Student award? Yes. If the jury panel selects a Student award's submission for the top 3, it will automatically be awarded both prizes. Is one project eligible to win both prizes? One for being in the top 3 and one for the Sustainability award?",
+          "Yes. If the jury panel selects a Student award's submission for the top 3, it will automatically be awarded both prizes. Is one project eligible to win both prizes? One for being in the top 3 and one for the Sustainability award? Yes. If the jury panel selects a Sustainability award's submission for the top 3, it will automatically be awarded both prizes.",
+          "I enter competitions because I like testing myself with design challenges that are different from the ones I usually encounter in Monterrey. What drew me to this brief was the idea of designing housing beneath an active viaduct in New York. Amid the traffic and the pace of the city, could I create a place where people could find some quiet, spend time with their neighbors, and feel part of a community? I wanted to explore that question through UNDERCOMMON. I was also motivated by the chance to take part in an international competition and see how others approached the same challenge. STUDENT AWARD Competition Underbridge #2"
+        ],
+        "other": [
+          "Brief Prizes Jury",
+          "Download brief Prizes Prize fund",
+          "Prizes Prize fund 8,000 €",
+          "Be among the winners 1st, 2nd or 3rd Prize, or a special award such as the Student or Sustainability Award, depending on the competition. 3",
+          "4 Share 50,000 € prize fund The jury awards the Buildner Medal among invited projects only.",
+          "No new questions will be answered after this deadline. Registration fees I'm",
+          "140 € This registration provides a complete set of prizes, including certificates of achievement, monetary rewards, and potential construction benefits. 120 €",
+          "120 € This registration provides a complete set of prizes, including certificates of achievement, monetary rewards, and potential construction benefits. Register now",
+          "You can add/remove/edit team member information as often as you want in the upload panel, up until the submission deadline. Learn more here - https://architecturecompetitions.com/how-to-add-team-members-after-april-2023 Is one project eligible to win both prizes? One for being in the top 3 and one for the Student award? Yes. If the jury panel selects a Student award's submission for the top 3, it will automatically be awarded both prizes.",
+          "Is one project eligible to win both prizes? One for being in the top 3 and one for the Student award? Yes. If the jury panel selects a Student award's submission for the top 3, it will automatically be awarded both prizes. Is one project eligible to win both prizes? One for being in the top 3 and one for the Sustainability award?",
+          "Yes. If the jury panel selects a Student award's submission for the top 3, it will automatically be awarded both prizes. Is one project eligible to win both prizes? One for being in the top 3 and one for the Sustainability award? Yes. If the jury panel selects a Sustainability award's submission for the top 3, it will automatically be awarded both prizes.",
+          "Is one project eligible to win both prizes? One for being in the top 3 and one for the Sustainability award? Yes. If the jury panel selects a Sustainability award's submission for the top 3, it will automatically be awarded both prizes. Will the licensed architect teams have priority in the evaluation process?"
+        ]
+      },
+      "evidenceHash": "a0266ca00a5d68bf5058eb55293605dc406445a7154a3ba5b59aeb9e9e7f6d38",
+      "lastSuccessfulAt": "2026-12-02T19:29:28Z"
+    },
+    {
+      "url": "https://www.archdaily.com/1100037/xignux-udem-award-alternative-energy-and-sustainable-design-competition",
+      "title": "Xignux-UDEM Award: Alternative Energy and Sustainable Design Competition 💡 💧 ♻",
+      "kind": "candidate",
+      "contestIds": [],
+      "checkedAt": "2026-12-02T19:29:28Z",
+      "verified": false,
+      "status": "evidence_found",
+      "finalUrl": "https://www.archdaily.com/1100037/xignux-udem-award-alternative-energy-and-sustainable-design-competition",
+      "evidence": {
+        "deadline": [],
+        "eligibility": [
+          "Published on July 10, 2026 The University of Monterrey and the company Xignux invite students from universities in the Monterrey metropolitan area to form multidisciplinary teams and participate in the competition. Participants must design sustainable strategies to achieve energy efficiency, water conservation, and efficient waste management for the facilities of an assigned civil society organization, aiming to minimize their environmental impact and generate savings for the institution."
+        ],
+        "other": []
+      },
+      "evidenceHash": "4f0d924cfd8657c69142f5ff2404ea2f323585693a8014e081bf283274c5e24d",
+      "lastSuccessfulAt": "2026-12-02T19:29:28Z",
+      "ai": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "url": "https://www.archdaily.com/1187829/adventure-play-student-design-challenge",
+      "title": "Adventure Play Student Design Challenge",
+      "kind": "candidate",
+      "contestIds": [],
+      "checkedAt": "2026-12-02T19:29:28Z",
+      "verified": false,
+      "status": "evidence_found",
+      "finalUrl": "https://www.archdaily.com/1187829/adventure-play-student-design-challenge",
+      "evidence": {
+        "deadline": [],
+        "eligibility": [
+          "Adventure Play Student Design Challenge | ArchDaily ArchDaily",
+          "Architecture Competitions Adventure Play Student Design Challenge London Play Design's Adventure Play Student Design Challenge 2026",
+          "Adventure Play Student Design Challenge London Play Design's Adventure Play Student Design Challenge 2026 Published on October 30, 2026",
+          "Could you design something that gives children in London high-quality play experiences? We're inviting students and recent graduates to design play opportunities that make use of free or low-cost materials and are simple enough to be built by volunteers. Winners in each category will have their designs built in an adventure playground and will be invited to be a part of the consultation and build process if they wish.",
+          "This competition was submitted by an ArchDaily user. If you'd like to submit a competition, call for submissions or other architectural 'opportunity' please use our \"Submit a Competition\" form. The views expressed in announcements submitted by ArchDaily users do not necessarily reflect the views of ArchDaily. Cite: \"Adventure Play Student Design Challenge\" 30 Oct 2026. ArchDaily . Accessed . <https://www.archdaily.com/1187829/adventure-play-student-design-challenge> ISSN 0719-8884 Top #Tags"
+        ],
+        "other": []
+      },
+      "evidenceHash": "648752010cd9cd2831496d37200925724cf72c4b4f261b15f74d16ca2662782b",
+      "lastSuccessfulAt": "2026-12-02T19:29:28Z",
+      "ai": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "url": "https://www.archdaily.com/1189610/cpdi-africa-2026-global-design-competition",
+      "title": "CPDI Africa 2026 Global Design Competition",
+      "kind": "candidate",
+      "contestIds": [],
+      "checkedAt": "2026-12-02T19:29:28Z",
+      "verified": false,
+      "status": "no_evidence",
+      "finalUrl": "https://www.archdaily.com/1189610/cpdi-africa-2026-global-design-competition",
+      "evidence": {
+        "deadline": [],
+        "eligibility": [],
+        "other": []
+      },
+      "evidenceHash": "c48fd41fcec2db0692a06628af3a2f3940d0938bce39035e1d263f21c1d435c1",
+      "lastSuccessfulAt": "2026-12-02T19:29:28Z"
+    },
+    {
+      "url": "https://www.archdaily.com/1186350/call-for-entries-open-1st-design-plus-ai-hackathon-urp-2026-transformable-multifunctional-furniture",
+      "title": "Call for Entries Open | 1st Design + AI Hackathon URP 2026: Transformable Multifunctional Furniture",
+      "kind": "candidate",
+      "contestIds": [],
+      "checkedAt": "2026-12-02T19:29:28Z",
+      "verified": false,
+      "status": "evidence_found",
+      "finalUrl": "https://www.archdaily.com/1186350/call-for-entries-open-1st-design-plus-ai-hackathon-urp-2026-transformable-multifunctional-furniture",
+      "evidence": {
+        "deadline": [],
+        "eligibility": [
+          "Call for Entries | 1st Design + AI Hackathon URP 2026: Multifunctional Transformable Furniture On Friday, October 9, 2026, the Universidad Ricardo Palma will host the 1st Design + AI Hackathon URP 2026, an intensive event where students and alumni will work in multidisciplinary teams to propose multifunctional and transformable furniture that addresses a real-world need. The event is organized by the Research Unit of the Faculty of Architecture and Urbanism and the Central Office for Alumni Tracking and Employability (OCSEE) at the Universidad Ricardo Palma. It is sponsored by the College of Architects of Peru - Lima Region."
+        ],
+        "other": []
+      },
+      "evidenceHash": "7d0b21bd677f41c9cef4ae4894cd527166f634f5ef365844c6803144f2c98f74",
+      "lastSuccessfulAt": "2026-12-02T19:29:28Z",
+      "ai": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "url": "https://www.archdaily.com/1189614/call-for-submissions-aurelia-institute-prize-in-design-for-space-urbanism",
+      "title": "Call for submissions: Aurelia Institute Prize in Design for Space Urbanism",
+      "kind": "candidate",
+      "contestIds": [],
+      "checkedAt": "2026-12-02T19:29:28Z",
+      "verified": false,
+      "status": "evidence_found",
+      "finalUrl": "https://www.archdaily.com/1189614/call-for-submissions-aurelia-institute-prize-in-design-for-space-urbanism",
+      "evidence": {
+        "deadline": [],
+        "eligibility": [],
+        "other": [
+          "Call for submissions: Aurelia Institute Prize in Design for Space Urbanism | ArchDaily ArchDaily",
+          "Architecture Competitions Call for submissions: Aurelia Institute Prize in Design for Space Urbanism Published on December 02, 2026",
+          "Published on December 02, 2026 Aurelia Institute, a nonprofit space architecture R&D firm based in Cambridge, MA, just announced our 2027 Aurelia Prize in Design for Space Urbanism. This year's challenge asks architects, designers, and engineers around the world to submit design concepts for lunar settlements, with a grand prize of $100,000. More details:",
+          "This competition was submitted by an ArchDaily user. If you'd like to submit a competition, call for submissions or other architectural 'opportunity' please use our \"Submit a Competition\" form. The views expressed in announcements submitted by ArchDaily users do not necessarily reflect the views of ArchDaily. Cite: \"Call for submissions: Aurelia Institute Prize in Design for Space Urbanism\" 02 Dec 2026. ArchDaily . Accessed . <https://www.archdaily.com/1189614/call-for-submissions-aurelia-institute-prize-in-design-for-space-urbanism> ISSN 0719-8884 Top #Tags"
+        ]
+      },
+      "evidenceHash": "c48fd41fcec2db0692a06628af3a2f3940d0938bce39035e1d263f21c1d435c1",
+      "lastSuccessfulAt": "2026-12-02T19:29:28Z",
+      "ai": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "url": "https://www.tapchikientruc.com.vn/category/cuoc-thi/ct-trong-nuoc/giai-thuong-ktqg",
+      "title": "Giải thưởng Kiến trúc Quốc Gia",
+      "kind": "candidate",
+      "contestIds": [],
+      "checkedAt": "2026-12-02T19:29:28Z",
+      "verified": false,
+      "status": "evidence_found",
+      "finalUrl": "https://www.tapchikientruc.com.vn/category/cuoc-thi/ct-trong-nuoc/giai-thuong-ktqg",
+      "evidence": {
+        "deadline": [],
+        "eligibility": [
+          "07/07/2025 Giới thiệu Giải thưởng Kiến trúc Quốc gia năm 2024 cho thấy sự phát triển của thể loại công trình… Khai thác “chất liệu bản địa” trong các công trình đạt giải thưởng kiến trúc quốc gia 2024 – 2025 – Hạng mục nội thất",
+          "04/07/2025 Khái quát về giải thưởng kiến trúc quốc gia Năm 1994, Giải thưởng Kiến trúc Quốc gia (GTKTQG) được Chính… Vinh danh 53 tác phẩm xuất sắc tại Giải thưởng Kiến trúc Quốc gia lần thứ 16",
+          "THÔNG TIN CÔNG TRÌNH Tên công trình: Bảo tàng Lịch sử Quân sự Việt Nam Tư vấn thiết kế: Công… Đồ án QHC thành phố Phú Quốc, tỉnh Kiên Giang đến năm 2040: Giải Bạc Giải thưởng Kiến trúc Quốc Gia 2024 – 2025 10/04/2025",
+          "10/04/2025 THÔNG TIN CÔNG TRÌNH Tên công trình: Đồ án QHC thành phố Phú Quốc, tỉnh Kiên Giang đến năm 2040… Bảo tồn và phát triển du lịch bền vững khu vực làng chài xã Nhơn Lý: Giải Bạc Giải thưởng Kiến trúc Quốc Gia 2024 – 2025"
+        ],
+        "other": [
+          "Giải thưởng Kiến trúc Quốc Gia - Tạp chí Kiến Trúc Giải thưởng Kiến trúc Quốc Gia - Tạp chí Kiến Trúc",
+          "Giải thưởng Kiến trúc Quốc Gia - Tạp chí Kiến Trúc Giải thưởng Kiến trúc Quốc Gia - Tạp chí Kiến Trúc Skip to content",
+          "Tạp chí Kiến trúc số 06 – 2026 Giải thưởng Kiến trúc Quốc Gia Phát động Giải thưởng Kiến trúc Quốc gia 2026–2027: Thúc đẩy sáng tạo, hướng tới phát triển bền vững",
+          "Giải thưởng Kiến trúc Quốc Gia Phát động Giải thưởng Kiến trúc Quốc gia 2026–2027: Thúc đẩy sáng tạo, hướng tới phát triển bền vững 22/10/2026",
+          "22/10/2026 Hội đồng Giải thưởng Kiến trúc Quốc gia vừa công bố Thông báo số 1 về Giải thưởng Kiến trúc… Chờ đón những đồ án xuất sắc nhất Giải thưởng Loa Thành 2025 sắp được công bố",
+          "Hội đồng Giải thưởng Kiến trúc Quốc gia vừa công bố Thông báo số 1 về Giải thưởng Kiến trúc… Chờ đón những đồ án xuất sắc nhất Giải thưởng Loa Thành 2025 sắp được công bố 08/10/2025",
+          "Hôm nay, ngày 08/10/2025, tại Trụ sở Hội KTS Việt Nam (40 Tăng Bạt Hổ, Hà Nội) đã diễn ra… Tôn vinh sáng tạo kiến trúc Việt Nam – Giải thưởng kiến trúc quốc gia lần thứ 16 (2024-2025) 08/07/2025",
+          "08/07/2025 Giải thưởng Kiến trúc Quốc gia (GTKTQG) lần thứ 16 (2024-2025) đã vinh danh 53 tác phẩm xuất sắc, đánh… Giải thưởng kiến trúc quốc gia 2024 – Hạng mục Kiến trúc Cảnh quan",
+          "Giải thưởng Kiến trúc Quốc gia (GTKTQG) lần thứ 16 (2024-2025) đã vinh danh 53 tác phẩm xuất sắc, đánh… Giải thưởng kiến trúc quốc gia 2024 – Hạng mục Kiến trúc Cảnh quan 07/07/2025",
+          "07/07/2025 Giới thiệu Giải thưởng Kiến trúc Quốc gia năm 2024 cho thấy sự phát triển của thể loại công trình… Khai thác “chất liệu bản địa” trong các công trình đạt giải thưởng kiến trúc quốc gia 2024 – 2025 – Hạng mục nội thất",
+          "Giới thiệu Giải thưởng Kiến trúc Quốc gia năm 2024 cho thấy sự phát triển của thể loại công trình… Khai thác “chất liệu bản địa” trong các công trình đạt giải thưởng kiến trúc quốc gia 2024 – 2025 – Hạng mục nội thất 04/07/2025",
+          "04/07/2025 Đánh giá chung Giải thưởng Kiến trúc Quốc gia (GTKTQG) là giải thưởng danh giá nhất trao cho các công… Xu hướng kiến trúc hiện đại dân tộc qua các kỳ giải thưởng kiến trúc quốc gia"
+        ]
+      },
+      "evidenceHash": "33819ced0cd8a763233e3fa9b53ce1369953685c0ac4aef2e59cf243fcbad76c",
+      "lastSuccessfulAt": "2026-12-02T19:29:28Z",
+      "ai": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "url": "https://kkientruc.duytan.edu.vn/cac-cuoc-thi-kien-truc-thiet-ke/chuong-trinh-cuoc-thi-cap-quoc-gia-thiet-ke-sofa-2026-y-tuong-hom-nay-san-pham-ngay-maint0gt",
+      "title": "CHƯƠNG TRÌNH CUỘC THI CẤP QUỐC GIA - THIẾT KẾ SOFA 2026 “Ý TƯỞNG HÔM NAY, SẢN PHẨM NGÀY MAI”",
+      "kind": "candidate",
+      "contestIds": [],
+      "checkedAt": "2026-12-02T19:29:28Z",
+      "verified": false,
+      "status": "evidence_found",
+      "finalUrl": "https://kkientruc.duytan.edu.vn/cac-cuoc-thi-kien-truc-thiet-ke/chuong-trinh-cuoc-thi-cap-quoc-gia-thiet-ke-sofa-2026-y-tuong-hom-nay-san-pham-ngay-maint0gt",
+      "evidence": {
+        "deadline": [],
+        "eligibility": [
+          "CHƯƠNG TRÌNH CUỘC THI CẤP QUỐC GIA - THIẾT KẾ SOFA 2026 “Ý TƯỞNG HÔM NAY, SẢN PHẨM NGÀY MAI” Chương trình là sân chơi sáng tạo dành cho sinh viên các ngành thiết kế và những bạn trẻ có niềm đam mê với lĩnh vực nội thất. Đây là cơ hội để người tham gia phát huy năng lực sáng tạo, thể hiện tư duy",
+          "1. ĐƠN VỊ TỔ CHỨC: Công ty TNHH Happy Furniture (Việt Nam) và liên minh Furniture (Jaydee, Oucanyon) 2. ĐỐI TƯỢNG THAM GIA: Sinh viên đang theo học các ngành: - Thiết kế nội thất. - Thiết kế công nghiệp. - Mỹ thuật ứng dụng. - Các ngành đào tạo có liên quan đến thiết kế và sáng tạo sản phẩm.",
+          "2. ĐỐI TƯỢNG THAM GIA: Sinh viên đang theo học các ngành: - Thiết kế nội thất. - Thiết kế công nghiệp. - Mỹ thuật ứng dụng. - Các ngành đào tạo có liên quan đến thiết kế và sáng tạo sản phẩm. 3. HẠNG MỤC DỰ THI:",
+          "Tin khác: Giải thưởng European Product Design Award công bố kết quả năm 2026 Cuộc thi “Sáng tạo Kiến trúc - Xây dựng xanh” lần thứ I do Trường Đại học Công nghệ TP.HCM (HUTECH) tổ chức, phạm vi toàn Quốc"
+        ],
+        "other": [
+          "- Hình thức nộp bài: Nộp bài tại địa điểm tiếp nhận do Ban Tổ chức quy định. 6. CƠ CẤU GIẢI THƯỞNG Chương trình dự kiến trao 10 giải thưởng dành cho những phương án thiết kế xuất sắc, bao gồm:",
+          "6. CƠ CẤU GIẢI THƯỞNG Chương trình dự kiến trao 10 giải thưởng dành cho những phương án thiết kế xuất sắc, bao gồm: - 01 Giải Nhất : 3.000.000 đ",
+          "Tin khác: Giải thưởng European Product Design Award công bố kết quả năm 2026 Cuộc thi “Sáng tạo Kiến trúc - Xây dựng xanh” lần thứ I do Trường Đại học Công nghệ TP.HCM (HUTECH) tổ chức, phạm vi toàn Quốc",
+          "Cuộc thi “Sáng tạo Kiến trúc - Xây dựng xanh” lần thứ I do Trường Đại học Công nghệ TP.HCM (HUTECH) tổ chức, phạm vi toàn Quốc Giải thưởng Thiết kế Nội thất Trịnh Hữu Ngọc 2026 chính thức nhận hồ sơ đăng ký và đề cử Mời thi tuyển phương án kiến trúc Mở rộng, cải tạo nút giao thông khu vực ngã 5 Đống Đa – Hoa Lư thành phố Quy Nhơn"
+        ]
+      },
+      "evidenceHash": "90df5803acfb48a0c03ddffd7c50b86eff0ccb169219ff63eb2aaa1ac07ace5e",
+      "lastSuccessfulAt": "2026-12-02T19:29:28Z",
+      "ai": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "url": "https://kkientruc.duytan.edu.vn/cac-cuoc-thi-kien-truc-thiet-ke/giai-thuong-thiet-ke-noi-that-trinh-huu-ngoc-2026-chinh-thuc-nhan-ho-so-dang-ky-va-de-cuh18p0",
+      "title": "Giải thưởng Thiết kế Nội thất Trịnh Hữu Ngọc 2026 chính thức nhận hồ sơ đăng ký và đề cử",
+      "kind": "candidate",
+      "contestIds": [],
+      "checkedAt": "2026-12-02T19:29:28Z",
+      "verified": false,
+      "status": "evidence_found",
+      "finalUrl": "https://kkientruc.duytan.edu.vn/cac-cuoc-thi-kien-truc-thiet-ke/giai-thuong-thiet-ke-noi-that-trinh-huu-ngoc-2026-chinh-thuc-nhan-ho-so-dang-ky-va-de-cuh18p0",
+      "evidence": {
+        "deadline": [],
+        "eligibility": [
+          "CHƯƠNG TRÌNH CUỘC THI CẤP QUỐC GIA - THIẾT KẾ SOFA 2026 “Ý TƯỞNG HÔM NAY, SẢN PHẨM NGÀY MAI” Giải thưởng European Product Design Award công bố kết quả năm 2026 Cuộc thi “Sáng tạo Kiến trúc - Xây dựng xanh” lần thứ I do Trường Đại học Công nghệ TP.HCM (HUTECH) tổ chức, phạm vi toàn Quốc"
+        ],
+        "other": [
+          "Giải thưởng Thiết kế Nội thất Trịnh Hữu Ngọc 2026 chính thức nhận hồ sơ đăng ký và đề cử - Khoa Kiến Trúc - Đại học Duy Tân Khoa Kiến Trúc",
+          "Đại học Duy Tân Giải thưởng Thiết kế Nội thất Trịnh Hữu Ngọc 2026 chính thức nhận hồ sơ đăng ký và đề cử Giải thưởng hướng đến việc tôn vinh những thành tựu nghề nghiệp, dấu ấn sáng tạo và các giá trị chuyên môn được tạo dựng trong thực tiễn do Hội Nội thất Việt Nam và Trường Đại học Mỹ thuật Công nghiệp tổ chức. Đây cũng là cơ hội để những gương mặt, tác phẩm và sản phẩm xứng đáng được giới thiệu rộng rãi hơn tới cộng đồng chuyên môn và công chúng.",
+          "Giải thưởng hướng đến việc tôn vinh những thành tựu nghề nghiệp, dấu ấn sáng tạo và các giá trị chuyên môn được tạo dựng trong thực tiễn do Hội Nội thất Việt Nam và Trường Đại học Mỹ thuật Công nghiệp tổ chức. Đây cũng là cơ hội để những gương mặt, tác phẩm và sản phẩm xứng đáng được giới thiệu rộng rãi hơn tới cộng đồng chuyên môn và công chúng.",
+          "Trong lĩnh vực thiết kế nội thất, giá trị của một tác phẩm không chỉ thể hiện ở hình thức mà còn được tạo nên từ tư duy thiết kế, năng lực chuyên môn, sự am hiểu vật liệu, tính công năng, chất lượng thực hiện và trách nhiệm đối với người sử dụng. Trên tinh thần đó, Giải thưởng Thiết kế Nội thất Trịnh Hữu Ngọc hướng đến việc ghi nhận cả thành quả sáng tạo lẫn những giá trị chuyên môn và nghề nghiệp làm nên thành quả ấy.",
+          "Mang tên Nhà giáo – Họa sĩ Trịnh Hữu Ngọc, Giải thưởng đồng thời thể hiện định hướng trân trọng những giá trị nghề nghiệp đã được bồi đắp qua thời gian, khuyến khích tinh thần sáng tạo và góp phần thúc đẩy sự phát triển của các thế hệ làm nghề tiếp theo.",
+          "Mang tên Nhà giáo – Họa sĩ Trịnh Hữu Ngọc, Giải thưởng đồng thời thể hiện định hướng trân trọng những giá trị nghề nghiệp đã được bồi đắp qua thời gian, khuyến khích tinh thần sáng tạo và góp phần thúc đẩy sự phát triển của các thế hệ làm nghề tiếp theo. Giải thưởng được tổ chức với triết lý “Tôn vinh sáng tạo – Kiến tạo giá trị – Phụng sự cộng đồng”, cùng hệ giá trị xuyên suốt gồm: điêu luyện, sáng tạo, chuyên nghiệp, nhân văn, bền vững, bản sắc và hội nhập. Mùa giải năm nay gồm ba hạng mục:",
+          "Giải thưởng Thiết kế Nội thất Trịnh Hữu Ngọc 2026 do Hội Nội thất Việt Nam và Trường Đại học Mỹ thuật Công nghiệp tổ chức, với sự tham gia của KTS. Hoàng Thúc Hào, đại diện Công ty Cổ phần Kiến trúc Xây dựng Quốc tế 1+1>2, và nhà văn Trịnh Lữ, đại diện gia đình Nhà giáo – Họa sĩ Trịnh Hữu Ngọc.",
+          "Trường Đại học Mỹ thuật Công nghiệp là nơi Nhà giáo – Họa sĩ Trịnh Hữu Ngọc từng giảng dạy và gắn bó với công tác đào tạo. Sự tham gia của Nhà trường tạo nên mối liên hệ giữa những giá trị nghề nghiệp mà ông để lại với hoạt động đào tạo và sự phát triển của các thế hệ thiết kế nội thất hôm nay. Giải thưởng không chỉ hướng đến những cá nhân, tác phẩm đã được biết đến rộng rãi mà còn mở ra cơ hội cho những người đang làm nghề, nghiên cứu, phát triển sản phẩm hoặc ở những bước đầu tiên của con đường chuyên môn. Thông qua hoạt động đăng ký và đề cử, cộng đồng có thể giới thiệu những đóng góp thiết thực, những sáng tạo có giá trị và các gương mặt tiềm năng của ngành. Thông tin đăng ký và đề cử",
+          "CHƯƠNG TRÌNH CUỘC THI CẤP QUỐC GIA - THIẾT KẾ SOFA 2026 “Ý TƯỞNG HÔM NAY, SẢN PHẨM NGÀY MAI” Giải thưởng European Product Design Award công bố kết quả năm 2026 Cuộc thi “Sáng tạo Kiến trúc - Xây dựng xanh” lần thứ I do Trường Đại học Công nghệ TP.HCM (HUTECH) tổ chức, phạm vi toàn Quốc"
+        ]
+      },
+      "evidenceHash": "17ddf7c9d2286401ee459953f40464ea500c697d84468876666b4b233082c88f",
+      "lastSuccessfulAt": "2026-12-02T19:29:28Z",
+      "ai": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "url": "https://kkientruc.duytan.edu.vn/cac-cuoc-thi-kien-truc-thiet-ke/thong-bao-gia-han-cuoc-thi-thiet-ke-khong-gian-sang-tao-2026-ha-noi---danh-thuc-khong-gian-do-thi8femi",
+      "title": "Thông báo gia hạn Cuộc thi Thiết kế Không gian sáng tạo 2026: “Hà Nội – Đánh thức không gian đô thị”",
+      "kind": "candidate",
+      "contestIds": [],
+      "checkedAt": "2026-12-02T19:29:28Z",
+      "verified": false,
+      "status": "evidence_found",
+      "finalUrl": "https://kkientruc.duytan.edu.vn/cac-cuoc-thi-kien-truc-thiet-ke/thong-bao-gia-han-cuoc-thi-thiet-ke-khong-gian-sang-tao-2026-ha-noi---danh-thuc-khong-gian-do-thi8femi",
+      "evidence": {
+        "deadline": [],
+        "eligibility": [
+          "Sau thời gian phát động, cuộc thi đã nhận được sự quan tâm của đông đảo kiến trúc sư, nhà thiết kế, sinh viên và cộng đồng sáng tạo trên cả nước. Ban Tổ chức cũng nhận được nhiều đề nghị về việc gia hạn thời gian để các cá nhân, nhóm dự thi có thêm thời gian nghiên cứu, phát triển ý tưởng và hoàn thiện phương án.",
+          "CHƯƠNG TRÌNH CUỘC THI CẤP QUỐC GIA - THIẾT KẾ SOFA 2026 “Ý TƯỞNG HÔM NAY, SẢN PHẨM NGÀY MAI” Giải thưởng European Product Design Award công bố kết quả năm 2026 Cuộc thi “Sáng tạo Kiến trúc - Xây dựng xanh” lần thứ I do Trường Đại học Công nghệ TP.HCM (HUTECH) tổ chức, phạm vi toàn Quốc"
+        ],
+        "other": [
+          "CHƯƠNG TRÌNH CUỘC THI CẤP QUỐC GIA - THIẾT KẾ SOFA 2026 “Ý TƯỞNG HÔM NAY, SẢN PHẨM NGÀY MAI” Giải thưởng European Product Design Award công bố kết quả năm 2026 Cuộc thi “Sáng tạo Kiến trúc - Xây dựng xanh” lần thứ I do Trường Đại học Công nghệ TP.HCM (HUTECH) tổ chức, phạm vi toàn Quốc",
+          "Cuộc thi “Sáng tạo Kiến trúc - Xây dựng xanh” lần thứ I do Trường Đại học Công nghệ TP.HCM (HUTECH) tổ chức, phạm vi toàn Quốc Giải thưởng Thiết kế Nội thất Trịnh Hữu Ngọc 2026 chính thức nhận hồ sơ đăng ký và đề cử Mời thi tuyển phương án kiến trúc Mở rộng, cải tạo nút giao thông khu vực ngã 5 Đống Đa – Hoa Lư thành phố Quy Nhơn"
+        ]
+      },
+      "evidenceHash": "0ef1731f440d41c31284759cc9364a3c0f88d9111897475f54f609c1098bea71",
+      "lastSuccessfulAt": "2026-12-02T19:29:28Z",
+      "ai": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "url": "https://www.tapchikientruc.com.vn/cuoc-thi/quy-hoach-phan-khu-ty-le-1-2000-phan-khu-13-hoanh-bo-quang-ninh-giai-ba-giai-thuong-loa-thanh-2026.html",
+      "title": "Quy hoạch phân khu tỷ lệ 1/2000 Phân khu 13 – Hoành Bồ, Quảng Ninh – Giải Ba Giải thưởng Loa Thành 2026",
+      "kind": "candidate",
+      "contestIds": [],
+      "checkedAt": "2026-12-02T19:29:28Z",
+      "verified": false,
+      "status": "evidence_found",
+      "finalUrl": "https://www.tapchikientruc.com.vn/cuoc-thi/quy-hoach-phan-khu-ty-le-1-2000-phan-khu-13-hoanh-bo-quang-ninh-giai-ba-giai-thuong-loa-thanh-2026.html",
+      "evidence": {
+        "deadline": [],
+        "eligibility": [],
+        "other": [
+          "Quy hoạch phân khu tỷ lệ 1/2000 Phân khu 13 - Hoành Bồ, Quảng Ninh - Giải Ba Giải thưởng Loa Thành 2026 - Tạp chí Kiến Trúc Quy hoạch phân khu tỷ lệ 1/2000 Phân khu 13 - Hoành Bồ, Quảng Ninh - Giải Ba Giải thưởng Loa Thành 2026 - Tạp chí Kiến Trúc",
+          "Quy hoạch phân khu tỷ lệ 1/2000 Phân khu 13 - Hoành Bồ, Quảng Ninh - Giải Ba Giải thưởng Loa Thành 2026 - Tạp chí Kiến Trúc Quy hoạch phân khu tỷ lệ 1/2000 Phân khu 13 - Hoành Bồ, Quảng Ninh - Giải Ba Giải thưởng Loa Thành 2026 - Tạp chí Kiến Trúc Skip to content",
+          "Tên đồ án: Quy hoạch phân khu tỷ lệ 1/2000 Phân khu 13 – Hoành Bồ, Quảng Ninh Giải thưởng: Giải Ba Giải thưởng Loa Thành 2026 SVTH: Ngô Việt Dũng, Bùi Thành Đạt, Bùi Tiến Cường",
+          "Mạch sống cộng sinh trong cấu trúc đô thị Hà Nội đầu thế kỷ 20 Công bố Hội đồng giám khảo giải thưởng Top 10 Awards 2026-2027 Xem thêm",
+          "Xem thêm Công bố Hội đồng giám khảo giải thưởng Top 10 Awards 2026-2027 01/12/2026",
+          "01/12/2026 Quy hoạch phân khu tỷ lệ 1/2000 Phân khu 13 – Hoành Bồ, Quảng Ninh – Giải Ba Giải thưởng Loa Thành 2026 20/11/2026",
+          "20/11/2026 Trung tâm công cộng thôn Lao Chải, Y Tý, Lào Cai – Giải Ba Giải thưởng Loa Thành 2026 20/11/2026",
+          "20/11/2026 Tên đồ án: Trung tâm công cộng thôn Lao Chải, Y Tý, Lào Cai Giải thưởng: Giải Ba Giải thưởng… Tổ hợp tang lễ, đài hỏa táng và nghĩa trang Thành phố Hải Phòng – Giải Ba Giải thưởng Loa Thành 2026",
+          "Tên đồ án: Trung tâm công cộng thôn Lao Chải, Y Tý, Lào Cai Giải thưởng: Giải Ba Giải thưởng… Tổ hợp tang lễ, đài hỏa táng và nghĩa trang Thành phố Hải Phòng – Giải Ba Giải thưởng Loa Thành 2026 20/11/2026",
+          "20/11/2026 Tên đồ án: Tổ hợp tang lễ, đài hỏa táng và nghĩa trang Thành phố Hải Phòng Giải thưởng: Giải… Bảo tàng Lịch sử than Quảng Ninh – Giải Ba Giải thưởng Loa Thành 2026",
+          "Tên đồ án: Tổ hợp tang lễ, đài hỏa táng và nghĩa trang Thành phố Hải Phòng Giải thưởng: Giải… Bảo tàng Lịch sử than Quảng Ninh – Giải Ba Giải thưởng Loa Thành 2026 20/11/2026",
+          "20/11/2026 Tên đồ án: Bảo tàng Lịch sử than Quảng Ninh Giải thưởng: Giải Ba Giải thưởng Loa Thành 2026 SVTH:… Trung tâm trải nghiệm văn hóa biển đảo Lý Sơn – Giải Ba Giải thưởng Loa Thành 2026"
+        ]
+      },
+      "evidenceHash": "c48fd41fcec2db0692a06628af3a2f3940d0938bce39035e1d263f21c1d435c1",
+      "lastSuccessfulAt": "2026-12-02T19:29:28Z"
+    },
+    {
+      "url": "https://www.tapchikientruc.com.vn/cuoc-thi/quy-hoach-va-thiet-ke-kien-truc-canh-quan-vung-dia-di-san-bo-bien-ganh-da-dia-khong-gian-tu-lang-da-phu-hanh-den-mui-nuoc-giao-tai-xa-tuy-an-dong-tinh-dak-lak-giai-ba-giai-thuong-loa-thanh-2026.html",
+      "title": "Quy hoạch và thiết kế kiến trúc cảnh quan vùng địa di sản bờ biển Gành Đá Đĩa – Không gian từ Làng đá Phú Hạnh đến Mũi Nước Giao tại Xã Tuy An Đông, Tỉnh Đắk Lắk – Giải Ba Giải thưởng Loa Th",
+      "kind": "candidate",
+      "contestIds": [],
+      "checkedAt": "2026-12-02T19:29:28Z",
+      "verified": false,
+      "status": "evidence_found",
+      "finalUrl": "https://www.tapchikientruc.com.vn/cuoc-thi/quy-hoach-va-thiet-ke-kien-truc-canh-quan-vung-dia-di-san-bo-bien-ganh-da-dia-khong-gian-tu-lang-da-phu-hanh-den-mui-nuoc-giao-tai-xa-tuy-an-dong-tinh-dak-lak-giai-ba-giai-thuong-loa-thanh-2026.html",
+      "evidence": {
+        "deadline": [],
+        "eligibility": [],
+        "other": [
+          "Quy hoạch và thiết kế kiến trúc cảnh quan vùng địa di sản bờ biển Gành Đá Đĩa - Không gian từ Làng đá Phú Hạnh đến Mũi Nước Giao tại Xã Tuy An Đông, Tỉnh Đắk Lắk - Giải Ba Giải thưởng Loa Thành 2026 - Tạp chí Kiến Trúc Quy hoạch và thiết kế kiến trúc cảnh quan vùng địa di sản bờ biển Gành Đá Đĩa - Không gian từ Làng đá Phú Hạnh đến Mũi Nước Giao tại Xã Tuy An Đông, Tỉnh Đắk Lắk - Giải Ba Giải thưởng Loa Thành 2026 - Tạp chí Kiến Trúc",
+          "Quy hoạch và thiết kế kiến trúc cảnh quan vùng địa di sản bờ biển Gành Đá Đĩa - Không gian từ Làng đá Phú Hạnh đến Mũi Nước Giao tại Xã Tuy An Đông, Tỉnh Đắk Lắk - Giải Ba Giải thưởng Loa Thành 2026 - Tạp chí Kiến Trúc Quy hoạch và thiết kế kiến trúc cảnh quan vùng địa di sản bờ biển Gành Đá Đĩa - Không gian từ Làng đá Phú Hạnh đến Mũi Nước Giao tại Xã Tuy An Đông, Tỉnh Đắk Lắk - Giải Ba Giải thưởng Loa Thành 2026 - Tạp chí Kiến Trúc Skip to content",
+          "Tên đồ án: Quy hoạch và thiết kế kiến trúc cảnh quan vùng địa di sản bờ biển Gành Đá Đĩa – Không gian từ Làng đá Phú Hạnh đến Mũi Nước Giao tại Xã Tuy An Đông, Tỉnh Đắk Lắk Giải thưởng: Giải Ba Giải thưởng Loa Thành 2026 SVTH: Phan Đức Tri",
+          "Mạch sống cộng sinh trong cấu trúc đô thị Hà Nội đầu thế kỷ 20 Công bố Hội đồng giám khảo giải thưởng Top 10 Awards 2026-2027 Xem thêm",
+          "Xem thêm Công bố Hội đồng giám khảo giải thưởng Top 10 Awards 2026-2027 01/12/2026",
+          "01/12/2026 Quy hoạch phân khu tỷ lệ 1/2000 Phân khu 13 – Hoành Bồ, Quảng Ninh – Giải Ba Giải thưởng Loa Thành 2026 20/11/2026",
+          "20/11/2026 Trung tâm công cộng thôn Lao Chải, Y Tý, Lào Cai – Giải Ba Giải thưởng Loa Thành 2026 20/11/2026",
+          "20/11/2026 Tên đồ án: Trung tâm công cộng thôn Lao Chải, Y Tý, Lào Cai Giải thưởng: Giải Ba Giải thưởng… Tổ hợp tang lễ, đài hỏa táng và nghĩa trang Thành phố Hải Phòng – Giải Ba Giải thưởng Loa Thành 2026",
+          "Tên đồ án: Trung tâm công cộng thôn Lao Chải, Y Tý, Lào Cai Giải thưởng: Giải Ba Giải thưởng… Tổ hợp tang lễ, đài hỏa táng và nghĩa trang Thành phố Hải Phòng – Giải Ba Giải thưởng Loa Thành 2026 20/11/2026",
+          "20/11/2026 Tên đồ án: Tổ hợp tang lễ, đài hỏa táng và nghĩa trang Thành phố Hải Phòng Giải thưởng: Giải… Bảo tàng Lịch sử than Quảng Ninh – Giải Ba Giải thưởng Loa Thành 2026",
+          "Tên đồ án: Tổ hợp tang lễ, đài hỏa táng và nghĩa trang Thành phố Hải Phòng Giải thưởng: Giải… Bảo tàng Lịch sử than Quảng Ninh – Giải Ba Giải thưởng Loa Thành 2026 20/11/2026",
+          "20/11/2026 Tên đồ án: Bảo tàng Lịch sử than Quảng Ninh Giải thưởng: Giải Ba Giải thưởng Loa Thành 2026 SVTH:… Trung tâm trải nghiệm văn hóa biển đảo Lý Sơn – Giải Ba Giải thưởng Loa Thành 2026"
+        ]
+      },
+      "evidenceHash": "c48fd41fcec2db0692a06628af3a2f3940d0938bce39035e1d263f21c1d435c1",
+      "lastSuccessfulAt": "2026-12-02T19:29:28Z"
+    },
+    {
+      "url": "https://www.tapchikientruc.com.vn/cuoc-thi/quy-hoach-canh-quan-he-thong-diem-tuyen-trai-nghiem-du-lich-sinh-thai-vinh-ta-dung-vuon-quoc-gia-ta-dung-xa-ta-dung-tinh-lam-dong-giai-ba-giai-thuong-loa-thanh-2026.html",
+      "title": "Quy hoạch cảnh quan hệ thống điểm, tuyến trải nghiệm du lịch sinh thái Vịnh Tà Đùng (Vườn Quốc gia Tà Đùng, xã Tà Đùng, Tỉnh Lâm Đồng) – Giải Ba Giải thưởng Loa Thành 2026",
+      "kind": "candidate",
+      "contestIds": [],
+      "checkedAt": "2026-12-02T19:29:28Z",
+      "verified": false,
+      "status": "evidence_found",
+      "finalUrl": "https://www.tapchikientruc.com.vn/cuoc-thi/quy-hoach-canh-quan-he-thong-diem-tuyen-trai-nghiem-du-lich-sinh-thai-vinh-ta-dung-vuon-quoc-gia-ta-dung-xa-ta-dung-tinh-lam-dong-giai-ba-giai-thuong-loa-thanh-2026.html",
+      "evidence": {
+        "deadline": [],
+        "eligibility": [],
+        "other": [
+          "Quy hoạch cảnh quan hệ thống điểm, tuyến trải nghiệm du lịch sinh thái Vịnh Tà Đùng (Vườn Quốc gia Tà Đùng, xã Tà Đùng, Tỉnh Lâm Đồng) - Giải Ba Giải thưởng Loa Thành 2026 - Tạp chí Kiến Trúc Quy hoạch cảnh quan hệ thống điểm, tuyến trải nghiệm du lịch sinh thái Vịnh Tà Đùng (Vườn Quốc gia Tà Đùng, xã Tà Đùng, Tỉnh Lâm Đồng) - Giải Ba Giải thưởng Loa Thành 2026 - Tạp chí Kiến Trúc",
+          "Quy hoạch cảnh quan hệ thống điểm, tuyến trải nghiệm du lịch sinh thái Vịnh Tà Đùng (Vườn Quốc gia Tà Đùng, xã Tà Đùng, Tỉnh Lâm Đồng) - Giải Ba Giải thưởng Loa Thành 2026 - Tạp chí Kiến Trúc Quy hoạch cảnh quan hệ thống điểm, tuyến trải nghiệm du lịch sinh thái Vịnh Tà Đùng (Vườn Quốc gia Tà Đùng, xã Tà Đùng, Tỉnh Lâm Đồng) - Giải Ba Giải thưởng Loa Thành 2026 - Tạp chí Kiến Trúc Skip to content",
+          "Tên đồ án: Quy hoạch cảnh quan hệ thống điểm, tuyến trải nghiệm du lịch sinh thái Vịnh Tà Đùng (Vườn Quốc gia Tà Đùng, xã Tà Đùng, Tỉnh Lâm Đồng) Giải thưởng: Giải Ba Giải thưởng Loa Thành 2026 SVTH: Nguyễn Dương Thùy Dương",
+          "Mạch sống cộng sinh trong cấu trúc đô thị Hà Nội đầu thế kỷ 20 Công bố Hội đồng giám khảo giải thưởng Top 10 Awards 2026-2027 Xem thêm",
+          "Xem thêm Công bố Hội đồng giám khảo giải thưởng Top 10 Awards 2026-2027 01/12/2026",
+          "01/12/2026 Quy hoạch phân khu tỷ lệ 1/2000 Phân khu 13 – Hoành Bồ, Quảng Ninh – Giải Ba Giải thưởng Loa Thành 2026 20/11/2026",
+          "20/11/2026 Trung tâm công cộng thôn Lao Chải, Y Tý, Lào Cai – Giải Ba Giải thưởng Loa Thành 2026 20/11/2026",
+          "20/11/2026 Tên đồ án: Trung tâm công cộng thôn Lao Chải, Y Tý, Lào Cai Giải thưởng: Giải Ba Giải thưởng… Tổ hợp tang lễ, đài hỏa táng và nghĩa trang Thành phố Hải Phòng – Giải Ba Giải thưởng Loa Thành 2026",
+          "Tên đồ án: Trung tâm công cộng thôn Lao Chải, Y Tý, Lào Cai Giải thưởng: Giải Ba Giải thưởng… Tổ hợp tang lễ, đài hỏa táng và nghĩa trang Thành phố Hải Phòng – Giải Ba Giải thưởng Loa Thành 2026 20/11/2026",
+          "20/11/2026 Tên đồ án: Tổ hợp tang lễ, đài hỏa táng và nghĩa trang Thành phố Hải Phòng Giải thưởng: Giải… Bảo tàng Lịch sử than Quảng Ninh – Giải Ba Giải thưởng Loa Thành 2026",
+          "Tên đồ án: Tổ hợp tang lễ, đài hỏa táng và nghĩa trang Thành phố Hải Phòng Giải thưởng: Giải… Bảo tàng Lịch sử than Quảng Ninh – Giải Ba Giải thưởng Loa Thành 2026 20/11/2026",
+          "20/11/2026 Tên đồ án: Bảo tàng Lịch sử than Quảng Ninh Giải thưởng: Giải Ba Giải thưởng Loa Thành 2026 SVTH:… Trung tâm trải nghiệm văn hóa biển đảo Lý Sơn – Giải Ba Giải thưởng Loa Thành 2026"
+        ]
+      },
+      "evidenceHash": "c48fd41fcec2db0692a06628af3a2f3940d0938bce39035e1d263f21c1d435c1",
+      "lastSuccessfulAt": "2026-12-02T19:29:28Z"
+    },
+    {
+      "url": "https://archihau.edu.vn/thong-bao-dang-ky-tham-gia-cuoc-thi-tim-kiem-tai-nang-ca-hat-sinh-vien-khoa-kien-truc-kien-voice-mua-2",
+      "title": "Hoạt động Khoa THÔNG BÁO: Đăng ký tham gia Cuộc thi tìm kiếm tài năng ca hát sinh viên Khoa Kiến trúc KIẾN VOICE - MÙA 2",
+      "kind": "candidate",
+      "contestIds": [],
+      "checkedAt": "2026-12-02T19:29:28Z",
+      "verified": false,
+      "status": "evidence_found",
+      "finalUrl": "https://archihau.edu.vn/thong-bao-dang-ky-tham-gia-cuoc-thi-tim-kiem-tai-nang-ca-hat-sinh-vien-khoa-kien-truc-kien-voice-mua-2/",
+      "evidence": {
+        "deadline": [],
+        "eligibility": [
+          "THÔNG BÁO: Đăng ký tham gia Cuộc thi tìm kiếm tài năng ca hát sinh viên Khoa Kiến trúc KIẾN VOICE - MÙA 2 Khoa Kiến Trúc THÔNG BÁO: Đăng ký tham gia Cuộc thi tìm kiếm tài năng ca hát sinh viên Khoa Kiến trúc KIẾN VOICE - MÙA 2",
+          "THÔNG BÁO: Đăng ký tham gia Cuộc thi tìm kiếm tài năng ca hát sinh viên Khoa Kiến trúc KIẾN VOICE - MÙA 2 Khoa Kiến Trúc THÔNG BÁO: Đăng ký tham gia Cuộc thi tìm kiếm tài năng ca hát sinh viên Khoa Kiến trúc KIẾN VOICE - MÙA 2 Đăng ngày 31/10/2026",
+          "Hoạt động Khoa Nhằm tạo sân chơi âm nhạc, tăng cường giao lưu giữa sinh viên các xưởng và sinh viên các Khoa khác nhằm phát hiện những giọng hát có năng khiếu, Khoa Kiến trúc dự kiến tổ chức Cuộc thi tìm kiếm tài năng ca hát sinh viên “Kiến Voice - mùa 2” . Ban tổ chức thông báo nội dung đăng ký và tổ chức cuộc thi như sau:",
+          "Ban tổ chức thông báo nội dung đăng ký và tổ chức cuộc thi như sau: 1. Đối tượng và yêu cầu tham gia · Đối tượng: Sinh viên Khoa Kiến trúc (đăng ký theo đơn vị xưởng) và sinh viên các Khoa khác trong trường (đăng ký theo đơn vị liên chi khoa).",
+          "1. Đối tượng và yêu cầu tham gia · Đối tượng: Sinh viên Khoa Kiến trúc (đăng ký theo đơn vị xưởng) và sinh viên các Khoa khác trong trường (đăng ký theo đơn vị liên chi khoa). · Số lượng và hình thức: Mỗi xưởng/khoa đăng ký tối đa 03 tiết mục ; bắt buộc có 01 tiết mục đồng ca/tốp ca và 01–02 tiết mục khác (đơn ca, song ca, tam ca) .",
+          "Đại diện xưởng/khoa gửi danh sách tiết mục qua đường link tại đây Thông tin gồm: tên xưởng/khoa, người phụ trách và số điện thoại; tên, tác giả, thể loại tiết mục; danh sách sinh viên tham gia, thời lượng dự kiến, nhạc đệm và yêu cầu kỹ thuật . 4. Cơ cấu giải thưởng",
+          "5. Trách nhiệm triển khai của các xưởng Các thầy, cô trong xưởng/khoa phụ trách phổ biến thông báo, tổ chức sơ khảo, lựa chọn và hướng dẫn luyện tập; cử một đầu mối tổng hợp danh sách, phối hợp với Ban tổ chức. Ban cán sự và Ban Chấp hành Chi đoàn các lớp hỗ trợ sinh viên tham gia và cổ vũ. Rất mong nhận được sự hưởng ứng và tham gia của các xưởng/khoa để cùng tạo nên một chương trình âm nhạc thành công!",
+          "Tuyển dụng THÔNG BÁO: Đăng ký tham gia Cuộc thi tìm kiếm tài năng ca hát sinh viên Khoa Kiến trúc KIẾN VOICE - MÙA 2 Hoạt động Khoa",
+          "Xem nhiều CUỘC THI V-ACARA 2026 – VÒNG LOẠI VIỆT NAM CUỘC THI THIẾT KẾ KIẾN TRÚC DÀNH CHO SINH VIÊN CHÂU Á LẦN THỨ 15 (ACARA) 22/10/2026 Cuộc Thi – Giải Thưởng",
+          "Thông báo khoa KH-DHKT-CT&CTSV Số 81 Về việc tổ chức đối thoại giữa lãnh đạo Nhà trường với sinh viên hệ chính quy năm học 2025 - 2026 06/03/2026 Thông Báo",
+          "06/03/2026 Thông Báo QĐ-ĐHKT Số 87 Về việc cho phép sinh viên thôi học 04/03/2026 Thông Báo Khoa",
+          "04/03/2026 Thông Báo Khoa QĐ-ĐHKT Số 83 Về việc giao đồ á n tốt nghiệp đợt 1 bổ sung cho sinh viên khóa 2021 Khoa Kiến trúc cùng khóa trước 04/03/2026 Thông Báo"
+        ],
+        "other": [
+          "Thông tin gồm: tên xưởng/khoa, người phụ trách và số điện thoại; tên, tác giả, thể loại tiết mục; danh sách sinh viên tham gia, thời lượng dự kiến, nhạc đệm và yêu cầu kỹ thuật . 4. Cơ cấu giải thưởng Giải đồng ca: Nhất (3 triệu đồng), Nhì (2 triệu đồng), Ba (1,5 triệu đồng) và Khuyến khích (1 triệu đồng).",
+          "CUỘC THI \"THIẾT KẾ CÔNG TRÌNH VÀ GIẢI PHÁP THÍCH ỨNG, PHÒNG, CHỐNG THIÊN TAI TẠI VIỆT NAM\" Cuộc Thi – Giải Thưởng Xem nhiều",
+          "CUỘC THI V-ACARA 2026 – VÒNG LOẠI VIỆT NAM CUỘC THI THIẾT KẾ KIẾN TRÚC DÀNH CHO SINH VIÊN CHÂU Á LẦN THỨ 15 (ACARA) 22/10/2026 Cuộc Thi – Giải Thưởng BỘ XÂY DỰNG THÚC ĐẨY ĐỔI MỚI SÁNG TẠO, HIỆN THỰC HOÁ MỤC TIÊU CHUYỂN ĐỔI SỐ VÀ NÂNG CAO CHẤT LƯỢNG TẠP CHÍ KHOA HỌC THEO CHUẨN QUỐC TẾ TRONG NĂM HỌC 2026 - 2027",
+          "Cuộc thi thiết kế kiến trúc TOTO 2026: “Sự chuyển dịch tỷ lệ - Scalar Inversion” 13/09/2026 Cuộc Thi – Giải Thưởng LỄ PHÁT ĐỘNG CUỘC THI JC WORKSHOP MÙA 5: \"RE:LIVE THE CITY – TÁI SINH ĐÔ THỊ\"",
+          "LỄ PHÁT ĐỘNG CUỘC THI JC WORKSHOP MÙA 5: \"RE:LIVE THE CITY – TÁI SINH ĐÔ THỊ\" 13/09/2026 Cuộc Thi – Giải Thưởng Hoạt động khoa"
+        ]
+      },
+      "evidenceHash": "88ba95fe7c087ecef9872efa0cff535dcb63a419255fbbd0937b25e5067d93d0",
+      "lastSuccessfulAt": "2026-12-02T19:29:28Z"
+    },
+    {
+      "url": "https://archihau.edu.vn/cuoc-thi-thiet-ke-cong-trinh-va-giai-phap-thich-ung-phong-chong-thien-tai-tai-viet-nam",
+      "title": "Cuộc Thi – Giải Thưởng CUỘC THI \"THIẾT KẾ CÔNG TRÌNH VÀ GIẢI PHÁP THÍCH ỨNG, PHÒNG, CHỐNG THIÊN TAI TẠI VIỆT NAM\"",
+      "kind": "candidate",
+      "contestIds": [],
+      "checkedAt": "2026-12-02T19:29:28Z",
+      "verified": false,
+      "status": "evidence_found",
+      "finalUrl": "https://archihau.edu.vn/cuoc-thi-thiet-ke-cong-trinh-va-giai-phap-thich-ung-phong-chong-thien-tai-tai-viet-nam/",
+      "evidence": {
+        "deadline": [
+          "Số điện thoại liên hệ: 0243 825 3648/0243 936 0755 - Thời hạn: tiếp nhận hồ sơ dự thi đến hết ngày 31/10/2026 **Trong đó, các hồ sơ nộp trước ngày 11/10/2026 có thể được Ban Tổ chức ưu tiên xem xét giới thiệu, trưng bày tại sự kiện của Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam (dự kiến tổ chức ngày 17/10/2026)."
+        ],
+        "eligibility": [
+          "Vừa qua, dưới sự chỉ đạo, hướng dẫn của Ban Thường trực Ủy ban Trung ương MTTQ Việt Nam, Hội Kiến trúc sư Việt Nam phối hợp cùng Ban Công tác xã hội - Cơ quan Ủy ban Trung ương MTTQ Việt Nam và các cơ quan liên quan tổ chức Lễ phát động Cuộc thi \"Thiết kế công trình và giải pháp thích ứng, phòng, chống thiên tai tại Việt Nam\" Đối tượng dự thi : 02 nhóm đối tượng: - Nhóm chuyên nghiệp",
+          "+ Các tổ chức tư vấn thiết kế, viện nghiên cứu, trường đại học có chuyên ngành kiến trúc, xây dựng, quy hoạch. - Nhóm không chuyên: Học sinh, sinh viên; cộng đồng dân cư, cá nhân có ý tưởng sáng tạo về mô hình thích ứng, phòng chống thiên tai (không yêu cầu chứng chỉ hành nghề); người Việt Nam ở nước ngoài. Nội dung dự thi : tập trung vào 04 nhóm sản phẩm chính:",
+          "Tuyển dụng THÔNG BÁO: Đăng ký tham gia Cuộc thi tìm kiếm tài năng ca hát sinh viên Khoa Kiến trúc KIẾN VOICE - MÙA 2 Hoạt động Khoa",
+          "Xem nhiều CUỘC THI V-ACARA 2026 – VÒNG LOẠI VIỆT NAM CUỘC THI THIẾT KẾ KIẾN TRÚC DÀNH CHO SINH VIÊN CHÂU Á LẦN THỨ 15 (ACARA) 22/10/2026 Cuộc Thi – Giải Thưởng",
+          "Thông báo khoa KH-DHKT-CT&CTSV Số 81 Về việc tổ chức đối thoại giữa lãnh đạo Nhà trường với sinh viên hệ chính quy năm học 2025 - 2026 06/03/2026 Thông Báo",
+          "06/03/2026 Thông Báo QĐ-ĐHKT Số 87 Về việc cho phép sinh viên thôi học 04/03/2026 Thông Báo Khoa",
+          "04/03/2026 Thông Báo Khoa QĐ-ĐHKT Số 83 Về việc giao đồ á n tốt nghiệp đợt 1 bổ sung cho sinh viên khóa 2021 Khoa Kiến trúc cùng khóa trước 04/03/2026 Thông Báo",
+          "04/03/2026 Thông Báo QĐ-ĐHKT Số 65 Về việc cho phép sinh viên chuyển lớp 04/03/2026 Thông Báo",
+          "04/03/2026 Thông Báo QĐ-ĐHKT Số 56 Về việc giao đồ án tốt nghiệp đợt 1 cho sinh viên khóa 2021 Khoa Kiến trúc cùng khóa trước 04/03/2026 Thông Báo"
+        ],
+        "other": [
+          "Đăng ngày 22/10/2026 Cuộc Thi – Giải Thưởng Vừa qua, dưới sự chỉ đạo, hướng dẫn của Ban Thường trực Ủy ban Trung ương MTTQ Việt Nam, Hội Kiến trúc sư Việt Nam phối hợp cùng Ban Công tác xã hội - Cơ quan Ủy ban Trung ương MTTQ Việt Nam và các cơ quan liên quan tổ chức Lễ phát động Cuộc thi \"Thiết kế công trình và giải pháp thích ứng, phòng, chống thiên tai tại Việt Nam\"",
+          "CUỘC THI \"THIẾT KẾ CÔNG TRÌNH VÀ GIẢI PHÁP THÍCH ỨNG, PHÒNG, CHỐNG THIÊN TAI TẠI VIỆT NAM\" Cuộc Thi – Giải Thưởng Xem nhiều",
+          "CUỘC THI V-ACARA 2026 – VÒNG LOẠI VIỆT NAM CUỘC THI THIẾT KẾ KIẾN TRÚC DÀNH CHO SINH VIÊN CHÂU Á LẦN THỨ 15 (ACARA) 22/10/2026 Cuộc Thi – Giải Thưởng BỘ XÂY DỰNG THÚC ĐẨY ĐỔI MỚI SÁNG TẠO, HIỆN THỰC HOÁ MỤC TIÊU CHUYỂN ĐỔI SỐ VÀ NÂNG CAO CHẤT LƯỢNG TẠP CHÍ KHOA HỌC THEO CHUẨN QUỐC TẾ TRONG NĂM HỌC 2026 - 2027",
+          "Cuộc thi thiết kế kiến trúc TOTO 2026: “Sự chuyển dịch tỷ lệ - Scalar Inversion” 13/09/2026 Cuộc Thi – Giải Thưởng LỄ PHÁT ĐỘNG CUỘC THI JC WORKSHOP MÙA 5: \"RE:LIVE THE CITY – TÁI SINH ĐÔ THỊ\"",
+          "LỄ PHÁT ĐỘNG CUỘC THI JC WORKSHOP MÙA 5: \"RE:LIVE THE CITY – TÁI SINH ĐÔ THỊ\" 13/09/2026 Cuộc Thi – Giải Thưởng Hoạt động khoa"
+        ]
+      },
+      "evidenceHash": "3db685b585f8277649660dd66c9be9c470ddc39b586f8c2e93cc3d0a827dcf2e",
+      "lastSuccessfulAt": "2026-12-02T19:29:28Z"
+    },
+    {
+      "url": "https://archihau.edu.vn/cuoc-thi-v-acara-2026-vong-loai-viet-nam-cuoc-thi-thiet-ke-kien-truc-danh-cho-sinh-vien-chau-a-lan-thu-15-acara",
+      "title": "CUỘC THI V-ACARA 2026 – VÒNG LOẠI VIỆT NAM CUỘC THI THIẾT KẾ KIẾN TRÚC DÀNH CHO SINH VIÊN CHÂU Á LẦN THỨ 15 (ACARA) Cuộc Thi – Giải Thưởng",
+      "kind": "candidate",
+      "contestIds": [],
+      "checkedAt": "2026-12-02T19:29:28Z",
+      "verified": false,
+      "status": "evidence_found",
+      "finalUrl": "https://archihau.edu.vn/cuoc-thi-v-acara-2026-vong-loai-viet-nam-cuoc-thi-thiet-ke-kien-truc-danh-cho-sinh-vien-chau-a-lan-thu-15-acara/",
+      "evidence": {
+        "deadline": [
+          "2. Lịch trình và hình thức dự thi Vòng 1 – Vòng sơ tuyển: hạn nộp ngày 26/10/2026 Trình bày tự do chủ đề đồ án và ý tưởng thiết kế bằng văn bản, bản vẽ, ảnh chụp mô hình… trong tối đa 04 trang khổ A3, bố cục ngang .",
+          "Được TOTO tài trợ vé máy bay đến quốc gia đăng cai. Lưu ý: Thời hạn nộp bài vòng sơ tuyển là ngày 26/10/2026 . Sinh viên có nguyện vọng tham gia cần khẩn trương chuẩn bị và gửi bài đúng hạn. Đây là cơ hội quý để sinh viên giới thiệu năng lực thiết kế, giao lưu và cọ xát với bạn bè kiến trúc trong khu vực. Khoa Kiến trúc khuyến khích các bạn sinh viên đủ điều kiện tích cực đăng ký tham gia, hướng tới mục tiêu trở thành đại diện của Việt Nam tại ACARA."
+        ],
+        "eligibility": [
+          "CUỘC THI V-ACARA 2026 – VÒNG LOẠI VIỆT NAM CUỘC THI THIẾT KẾ KIẾN TRÚC DÀNH CHO SINH VIÊN CHÂU Á LẦN THỨ 15 (ACARA) Khoa Kiến Trúc CUỘC THI V-ACARA 2026 – VÒNG LOẠI VIỆT NAM CUỘC THI THIẾT KẾ KIẾN TRÚC DÀNH CHO SINH VIÊN CHÂU Á LẦN THỨ 15 (ACARA)",
+          "CUỘC THI V-ACARA 2026 – VÒNG LOẠI VIỆT NAM CUỘC THI THIẾT KẾ KIẾN TRÚC DÀNH CHO SINH VIÊN CHÂU Á LẦN THỨ 15 (ACARA) Khoa Kiến Trúc CUỘC THI V-ACARA 2026 – VÒNG LOẠI VIỆT NAM CUỘC THI THIẾT KẾ KIẾN TRÚC DÀNH CHO SINH VIÊN CHÂU Á LẦN THỨ 15 (ACARA) Đăng ngày 22/10/2026",
+          "Cuộc Thi – Giải Thưởng Khoa Kiến trúc trân trọng thông báo tới toàn thể sinh viên về Cuộc thi V-ACARA , vòng loại Việt Nam của Cuộc thi Thiết kế Kiến trúc dành cho Sinh viên Châu Á lần thứ 15 (Asian Contest of Architectural Rookie’s Award – ACARA). Cuộc thi do Hiệp hội Kiến trúc Châu Á (AUA Association) tổ chức, với sự tài trợ của TOTO. Giới thiệu chung",
+          "Giới thiệu chung ACARA là cuộc thi quốc tế thường niên, được tổ chức luân phiên tại các quốc gia châu Á. Cuộc thi nhằm tìm kiếm những tác phẩm xuất sắc của sinh viên kiến trúc trong khu vực và góp phần thúc đẩy giáo dục kiến trúc châu Á. Các nước tham gia gồm Campuchia, Trung Quốc, Ấn Độ, Indonesia, Nhật Bản, Philippines, Singapore, Hàn Quốc, Thái Lan, Đài Loan và Việt Nam. Chỉ những sinh viên vượt qua vòng tuyển chọn cấp quốc gia mới được tham dự ACARA. V-ACARA là vòng tuyển chọn dành cho sinh viên Việt Nam. Chủ đề: Đô thị xốp, Kiến trúc xốp: Ranh giới như một trạng thái động (Porous City, Porous Architecture: Threshold as a Dynamic State)",
+          "Chủ đề: Đô thị xốp, Kiến trúc xốp: Ranh giới như một trạng thái động (Porous City, Porous Architecture: Threshold as a Dynamic State) 1. Đối tượng và điều kiện dự thi Sinh viên đang theo học ngành Kiến trúc tại các trường đại học ở Việt Nam.",
+          "1. Đối tượng và điều kiện dự thi Sinh viên đang theo học ngành Kiến trúc tại các trường đại học ở Việt Nam. Không áp dụng đối với sinh viên đang học năm cuối (năm học cao nhất) tính đến tháng 12/2026.",
+          "Sinh viên đang theo học ngành Kiến trúc tại các trường đại học ở Việt Nam. Không áp dụng đối với sinh viên đang học năm cuối (năm học cao nhất) tính đến tháng 12/2026. Tác phẩm phải là đồ án/bài tập được giao tại trường đại học. Sinh viên có thể sử dụng đồ án của năm học này, hoặc bản nâng cấp, chỉnh sửa từ đồ án các năm học trước.",
+          "Không áp dụng đối với sinh viên đang học năm cuối (năm học cao nhất) tính đến tháng 12/2026. Tác phẩm phải là đồ án/bài tập được giao tại trường đại học. Sinh viên có thể sử dụng đồ án của năm học này, hoặc bản nâng cấp, chỉnh sửa từ đồ án các năm học trước. Tác phẩm phải là bản gốc, chưa từng công bố và chưa từng nộp cho bất kỳ cuộc thi hay cuộc bình chọn nào khác.",
+          "Địa điểm: TOTO Information Center Hồ Chí Minh, số 1A Phạm Ngọc Thạch, phường Sài Gòn, TP. Hồ Chí Minh. Sinh viên các trường ngoài TP. Hồ Chí Minh sẽ thuyết trình theo hình thức trực tuyến. 3. Quyền lợi dành cho đại diện Việt Nam",
+          "Được TOTO tài trợ vé máy bay đến quốc gia đăng cai. Lưu ý: Thời hạn nộp bài vòng sơ tuyển là ngày 26/10/2026 . Sinh viên có nguyện vọng tham gia cần khẩn trương chuẩn bị và gửi bài đúng hạn. Đây là cơ hội quý để sinh viên giới thiệu năng lực thiết kế, giao lưu và cọ xát với bạn bè kiến trúc trong khu vực. Khoa Kiến trúc khuyến khích các bạn sinh viên đủ điều kiện tích cực đăng ký tham gia, hướng tới mục tiêu trở thành đại diện của Việt Nam tại ACARA.",
+          "Lưu ý: Thời hạn nộp bài vòng sơ tuyển là ngày 26/10/2026 . Sinh viên có nguyện vọng tham gia cần khẩn trương chuẩn bị và gửi bài đúng hạn. Đây là cơ hội quý để sinh viên giới thiệu năng lực thiết kế, giao lưu và cọ xát với bạn bè kiến trúc trong khu vực. Khoa Kiến trúc khuyến khích các bạn sinh viên đủ điều kiện tích cực đăng ký tham gia, hướng tới mục tiêu trở thành đại diện của Việt Nam tại ACARA. Thông tin chi tiết vui lòng xem tại thông báo chính thức của Ban Tổ chức trên trang AUA Association, hoặc liên hệ qua email info@aua.world .",
+          "Tuyển dụng THÔNG BÁO: Đăng ký tham gia Cuộc thi tìm kiếm tài năng ca hát sinh viên Khoa Kiến trúc KIẾN VOICE - MÙA 2 Hoạt động Khoa"
+        ],
+        "other": [
+          "Đăng ngày 22/10/2026 Cuộc Thi – Giải Thưởng Khoa Kiến trúc trân trọng thông báo tới toàn thể sinh viên về Cuộc thi V-ACARA , vòng loại Việt Nam của Cuộc thi Thiết kế Kiến trúc dành cho Sinh viên Châu Á lần thứ 15 (Asian Contest of Architectural Rookie’s Award – ACARA). Cuộc thi do Hiệp hội Kiến trúc Châu Á (AUA Association) tổ chức, với sự tài trợ của TOTO.",
+          "CUỘC THI \"THIẾT KẾ CÔNG TRÌNH VÀ GIẢI PHÁP THÍCH ỨNG, PHÒNG, CHỐNG THIÊN TAI TẠI VIỆT NAM\" Cuộc Thi – Giải Thưởng Xem nhiều",
+          "CUỘC THI V-ACARA 2026 – VÒNG LOẠI VIỆT NAM CUỘC THI THIẾT KẾ KIẾN TRÚC DÀNH CHO SINH VIÊN CHÂU Á LẦN THỨ 15 (ACARA) 22/10/2026 Cuộc Thi – Giải Thưởng BỘ XÂY DỰNG THÚC ĐẨY ĐỔI MỚI SÁNG TẠO, HIỆN THỰC HOÁ MỤC TIÊU CHUYỂN ĐỔI SỐ VÀ NÂNG CAO CHẤT LƯỢNG TẠP CHÍ KHOA HỌC THEO CHUẨN QUỐC TẾ TRONG NĂM HỌC 2026 - 2027",
+          "Cuộc thi thiết kế kiến trúc TOTO 2026: “Sự chuyển dịch tỷ lệ - Scalar Inversion” 13/09/2026 Cuộc Thi – Giải Thưởng LỄ PHÁT ĐỘNG CUỘC THI JC WORKSHOP MÙA 5: \"RE:LIVE THE CITY – TÁI SINH ĐÔ THỊ\"",
+          "LỄ PHÁT ĐỘNG CUỘC THI JC WORKSHOP MÙA 5: \"RE:LIVE THE CITY – TÁI SINH ĐÔ THỊ\" 13/09/2026 Cuộc Thi – Giải Thưởng Hoạt động khoa"
+        ]
+      },
+      "evidenceHash": "605e355b82a35bcbe2974b9100ee79847c36d2f353ec153428721281e2837a3b",
+      "lastSuccessfulAt": "2026-12-02T19:29:28Z"
+    },
+    {
+      "url": "https://archihau.edu.vn/buoi-giang-de-cuoc-thi-thiet-ke-kien-truc-toto-2026-va-cuoc-tro-chuyen-nhung-cai-con-con-o-cung-nhau",
+      "title": "BUỔI GIẢNG ĐỀ CUỘC THI THIẾT KẾ KIẾN TRÚC TOTO 2026 VÀ CUỘC TRÒ CHUYỆN \"NHỮNG CÁI CON CON Ở CÙNG NHAU\" Tọa Đàm – Hội Thảo",
+      "kind": "candidate",
+      "contestIds": [],
+      "checkedAt": "2026-12-02T19:29:28Z",
+      "verified": false,
+      "status": "evidence_found",
+      "finalUrl": "https://archihau.edu.vn/buoi-giang-de-cuoc-thi-thiet-ke-kien-truc-toto-2026-va-cuoc-tro-chuyen-nhung-cai-con-con-o-cung-nhau/",
+      "evidence": {
+        "deadline": [],
+        "eligibility": [
+          "Sự kiện do TOTO Việt Nam và TOTO Gallery·MA phối hợp tổ chức, dưới sự bảo trợ của Hội Kiến trúc sư Việt Nam . Buổi tọa đàm đã thu hút sự quan tâm và tham dự đông đảo của các giảng viên cùng các bạn sinh viên yêu kiến trúc trong không khí học thuật vô cùng sôi nổi .",
+          "Sự kiện do TOTO Việt Nam và TOTO Gallery·MA phối hợp tổ chức, dưới sự bảo trợ của Hội Kiến trúc sư Việt Nam . Buổi tọa đàm đã thu hút sự quan tâm và tham dự đông đảo của các giảng viên cùng các bạn sinh viên yêu kiến trúc trong không khí học thuật vô cùng sôi nổi . Tại buổi trò chuyện, các diễn giả khách mời đã đem đến những góc nhìn sâu sắc và thú vị, giúp sinh viên mở rộng tư duy thiết kế. Người tham dự đã có cơ hội giao lưu, lắng nghe những chia sẻ tâm huyết từ: ThS. KTS. Nguyễn Hà – Sáng lập arb architects; Đồng sáng lập MM Lab.",
+          "Buổi tọa đàm không chỉ là cơ hội để các bạn sinh viên hiểu rõ hơn về tinh thần của đề bài \"Sự chuyển dịch của tỷ lệ\", mà còn mở ra những hướng đi mới mẻ, làm hành trang quý báu cho quá trình lên ý tưởng tham gia cuộc thi.",
+          "Buổi tọa đàm không chỉ là cơ hội để các bạn sinh viên hiểu rõ hơn về tinh thần của đề bài \"Sự chuyển dịch của tỷ lệ\", mà còn mở ra những hướng đi mới mẻ, làm hành trang quý báu cho quá trình lên ý tưởng tham gia cuộc thi. Để tìm hiểu thêm thông tin chi tiết và thể lệ tham gia Cuộc thi Thiết kế Kiến trúc TOTO 2026, các bạn sinh viên vui lòng truy cập đường link: https://archihau.edu.vn/cuoc-thi-thiet-ke-kien-truc-toto-2026-su-chuyen-dich-ty-le-scalar-inversion/ Bài viết liên quan",
+          "Tuyển dụng THÔNG BÁO: Đăng ký tham gia Cuộc thi tìm kiếm tài năng ca hát sinh viên Khoa Kiến trúc KIẾN VOICE - MÙA 2 Hoạt động Khoa",
+          "Xem nhiều CUỘC THI V-ACARA 2026 – VÒNG LOẠI VIỆT NAM CUỘC THI THIẾT KẾ KIẾN TRÚC DÀNH CHO SINH VIÊN CHÂU Á LẦN THỨ 15 (ACARA) 22/10/2026 Cuộc Thi – Giải Thưởng",
+          "Thông báo khoa KH-DHKT-CT&CTSV Số 81 Về việc tổ chức đối thoại giữa lãnh đạo Nhà trường với sinh viên hệ chính quy năm học 2025 - 2026 06/03/2026 Thông Báo",
+          "06/03/2026 Thông Báo QĐ-ĐHKT Số 87 Về việc cho phép sinh viên thôi học 04/03/2026 Thông Báo Khoa",
+          "04/03/2026 Thông Báo Khoa QĐ-ĐHKT Số 83 Về việc giao đồ á n tốt nghiệp đợt 1 bổ sung cho sinh viên khóa 2021 Khoa Kiến trúc cùng khóa trước 04/03/2026 Thông Báo",
+          "04/03/2026 Thông Báo QĐ-ĐHKT Số 65 Về việc cho phép sinh viên chuyển lớp 04/03/2026 Thông Báo",
+          "04/03/2026 Thông Báo QĐ-ĐHKT Số 56 Về việc giao đồ án tốt nghiệp đợt 1 cho sinh viên khóa 2021 Khoa Kiến trúc cùng khóa trước 04/03/2026 Thông Báo"
+        ],
+        "other": [
+          "CUỘC THI \"THIẾT KẾ CÔNG TRÌNH VÀ GIẢI PHÁP THÍCH ỨNG, PHÒNG, CHỐNG THIÊN TAI TẠI VIỆT NAM\" Cuộc Thi – Giải Thưởng Xem nhiều",
+          "CUỘC THI V-ACARA 2026 – VÒNG LOẠI VIỆT NAM CUỘC THI THIẾT KẾ KIẾN TRÚC DÀNH CHO SINH VIÊN CHÂU Á LẦN THỨ 15 (ACARA) 22/10/2026 Cuộc Thi – Giải Thưởng BỘ XÂY DỰNG THÚC ĐẨY ĐỔI MỚI SÁNG TẠO, HIỆN THỰC HOÁ MỤC TIÊU CHUYỂN ĐỔI SỐ VÀ NÂNG CAO CHẤT LƯỢNG TẠP CHÍ KHOA HỌC THEO CHUẨN QUỐC TẾ TRONG NĂM HỌC 2026 - 2027",
+          "Cuộc thi thiết kế kiến trúc TOTO 2026: “Sự chuyển dịch tỷ lệ - Scalar Inversion” 13/09/2026 Cuộc Thi – Giải Thưởng LỄ PHÁT ĐỘNG CUỘC THI JC WORKSHOP MÙA 5: \"RE:LIVE THE CITY – TÁI SINH ĐÔ THỊ\"",
+          "LỄ PHÁT ĐỘNG CUỘC THI JC WORKSHOP MÙA 5: \"RE:LIVE THE CITY – TÁI SINH ĐÔ THỊ\" 13/09/2026 Cuộc Thi – Giải Thưởng Hoạt động khoa"
+        ]
+      },
+      "evidenceHash": "e8edde3a62eaae2427d157c0188eedae0734367ab2694414c88ecae78e19f7db",
+      "lastSuccessfulAt": "2026-12-02T19:29:28Z"
+    }
+  ],
   "changes": []
 }
