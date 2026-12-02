@@ -1,8 +1,6 @@
 name: ARCH Competition Radar
 
 on:
-  push:
-    branches: [main]
   schedule:
     - cron: "33 14 * * *"
   workflow_dispatch:
@@ -26,7 +24,6 @@ jobs:
       - name: Find updates on public competition sources
         run: python3 scripts/scan.py
       - name: Commit discovery snapshots
-        if: github.event_name != 'push'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
