@@ -36,3 +36,19 @@ Dữ liệu hiện có **25 nguồn/hạng mục** (gồm 2 workshop bị ẩn k
 GitHub Pages là hosting tĩnh. Bộ quét chỉ tạo đầu mối cần kiểm chứng, không thể tự xác nhận thể lệ, hạn nộp hoặc năm học. Muốn đưa mùa mới vào Calendar phải cập nhật `catalog.json` từ trang BTC sau khi xác minh. Không có tài khoản, backend, AI cố vấn hoặc cơ chế tự nộp bài.
 
 Mã nguồn v0.2 cũ được lưu trong lịch sử Git; thay đổi giao diện không xóa `localStorage` cũ.
+
+
+## Mốc xanh lá dự kiến theo mùa trước
+- Mốc **xanh lá** chỉ là tham khảo từ ngày lịch sử, không phải lịch BTC công bố cho năm mới. Giao diện dùng nhãn **DỰ KIẾN · MÙA CŨ**.
+- Một số nguồn công bố ngày chính xác của mùa 2026: ASDA 04/01/2026; AYDA 01/12/2026; INSPIRELI 30/06/2026 (ngày gia hạn); ARCASIA 10/06/2026 (hạn nộp đến hội thành viên, Việt Nam có thể khác); Tamayouz Graduation 16/08/2026. Lịch dự kiến 2027 đối chiếu ngày/tháng từ đó và không mặc định giờ chốt.
+- Các cuộc thi còn lại có khoảng tháng tham khảo trong tệp gốc **CÁC CUỘC THI KIẾN TRÚC DÀNH CHO SINH VIÊN.docx**: tạo **dải xanh theo tháng** trên Calendar, tuyệt đối không tự chọn một ngày làm hạn nộp.
+- Màu đỏ/xanh biển/xám **vẫn dùng cho điều kiện tham gia** ở các mốc chính thức và thẻ thông tin; màu xanh lá chỉ thể hiện **độ chắc chắn của lịch**.
+- Không tạo mốc dự kiến cho workshop không được chọn, cuộc thi đã chấm dứt hoặc thiếu cả dữ liệu tháng lẫn ngày lịch sử.
+- Khi có thông báo mùa mới đã xác minh, các mốc xanh tương ứng phải được thay bằng mốc chính thức.
+
+Nguồn tham chiếu lịch sử:
+- [American Standard công bố ASDA 2026](https://www.americanstandard.com.vn/press-room/american-standard-design-award-2026-calling-apac-design-students-to-reimagine-the-bathroom)
+- [AYDA Việt Nam 2026](https://ayda.com.vn/thiet-ke-kien-truc/)
+- [INSPIRELI](https://www.inspireli.com/en/)
+- [ARCASIA 2026 theo JIA](https://jia-intl.org/2026-4-23/)
+- [Tamayouz Graduation Projects](https://tamayouz-award.com/architecture-graduation-projects-award/)
