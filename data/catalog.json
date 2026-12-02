@@ -593,6 +593,47 @@
       ],
       "origin": "danh-muc-nguon-dtu",
       "notes": "Lưu ý 28/01 là hạn đăng ký, 01/03 là hạn nộp dự án. Giờ nộp 23:59 London GMT tương ứng 06:59 sáng 02/03/2027 ở Việt Nam. Có phí đăng ký và phải kiểm tra thể lệ trước khi tham gia."
+    },
+    {
+      "id": "cao-bang-public-toilet-2026",
+      "name": "Thi tuyển thiết kế Nhà vệ sinh công cộng phục vụ du lịch Cao Bằng",
+      "edition": "2026–2027",
+      "type": "Competition",
+      "region": "Việt Nam · Cao Bằng",
+      "theme": "Nhà vệ sinh công cộng · Du lịch · Kiến trúc bản địa · Hạ tầng bền vững",
+      "verified": true,
+      "eligibilityClass": "needs_review",
+      "eligibilityBasis": "Thông báo phát động nhắc đến cơ sở đào tạo và khuyến khích sinh viên tham gia, nhưng chưa kiểm tra được thể lệ chi tiết về tư cách cá nhân/đơn vị và yêu cầu chuyên môn đối với sinh viên năm 3.",
+      "eligibilitySource": "https://caobangtourism.com.vn/vi/tin-tuc/phat-dong-thi-tuyen-phuong-an-kien-truc-nha-ve-sinh-cong-cong-phuc-vu-du-lich-cao-bang-277",
+      "source": "https://baocaobang.vn/phat-dong-thi-tuyen-phuong-an-kien-truc-nha-ve-sinh-cong-cong-phuc-vu-du-lich-cao-bang-3193866.html",
+      "verificationUrl": "https://caobangtourism.com.vn/vi/tin-tuc/phat-dong-thi-tuyen-phuong-an-kien-truc-nha-ve-sinh-cong-cong-phuc-vu-du-lich-cao-bang-277",
+      "deadline": {
+        "kind": "submission",
+        "date": "2026-11-09",
+        "time": "17:00",
+        "timezone": "Asia/Ho_Chi_Minh (UTC+7)",
+        "isoUtc": "2026-11-09T10:00:00Z"
+      },
+      "milestones": [
+        {
+          "date": "2026-11-03",
+          "kind": "questions",
+          "label": "Hạn gửi câu hỏi làm rõ thể lệ / nhiệm vụ thiết kế"
+        }
+      ],
+      "milestoneMonths": [
+        {
+          "month": "2027-01",
+          "kind": "judging",
+          "label": "DỰ KIẾN chấm thi, lựa chọn phương án — KHÔNG PHẢI hạn nộp hồ sơ",
+          "confirmedDate": false
+        }
+      ],
+      "watchMonths": [],
+      "fee": "Chưa xác minh",
+      "verifiedAt": "2026-12-03",
+      "origin": "bao-cao-bang-2026",
+      "notes": "Thông báo phát động ngày 29/10/2026: hạn gửi câu hỏi 03/11/2026; hạn nộp phương án trước 17:00 ngày 09/11/2026; dự kiến chấm thi trong THÁNG 01/2027. Chưa tìm thấy thông báo chính thức gia hạn đến tháng 01/2027. Không được đặt ngày 01/2027 thành hạn nộp."
     }
   ],
   "provisionalPolicy": "Các cuộc thi chưa có lịch mới: màu xanh lá, thông tin dự kiến dựa trên mốc 2026 hoặc khoảng tháng trong tài liệu lịch sử; không thể coi là thời hạn chính thức. Không đặt ngày tùy ý."
