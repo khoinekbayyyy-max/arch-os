@@ -65,6 +65,30 @@ test('Calendar shows separate confirmed and tentative entries',async()=>{
   assert.match(element('app').innerHTML,/cal-chip red/);
   assert.match(element('app').innerHTML,/ArchDaily/);
 });
+test('Cao Bang contest has November deadline, January is judging only',async()=>{
+  await ready;
+  const record=catalog.items.find(x=>x.id==='cao-bang-public-toilet-2026');
+  assert.ok(record,'Contest needs to be in the curated catalog');
+  assert.equal(record.deadline.isoUtc,'2026-11-09T10:00:00Z');
+  assert.equal(record.eligibilityClass,'needs_review');
+  assert.deepEqual(JSON.parse(JSON.stringify(record.milestoneMonths)),[
+    {month:'2027-01',kind:'judging',label:'DỰ KIẾN chấm thi, lựa chọn phương án — KHÔNG PHẢI hạn nộp hồ sơ',confirmedDate:false}
+  ]);
+  const q=sandbox.__qa;
+  q.state.calendarOnlyYear3=false;
+  q.state.view='calendar';
+  q.state.month='2027-01';
+  q.calendarView();
+  const html=element('app').innerHTML;
+  assert.match(html,/milestone-month-panel/);
+  assert.match(html,/Nhà vệ sinh công cộng phục vụ du lịch Cao Bằng/);
+  assert.match(html,/KHÔNG PHẢI HẠN NỘP/i);
+  assert.doesNotMatch(html,/cal-chip gray[^>]*>[^<]*Nhà vệ sinh công cộng/);
+  q.state.calendarOnlyYear3=true;
+  q.calendarView();
+  assert.doesNotMatch(element('app').innerHTML,/milestone-month-panel/);
+  q.state.calendarOnlyYear3=false;
+});
 test('Vietnam timezone moves CET deadlines to next day',async()=>{
   await ready;const q=sandbox.__qa;
   assert.equal(q.vietnamDay('2027-01-31T22:59:00Z'),'2027-02-01');
