@@ -63,7 +63,7 @@ Nguồn tham chiếu lịch sử:
 - Hiện trạng thái nguồn quét, số nguồn lỗi và ngày quét. Quét quá 48 giờ sẽ cảnh báo. Khi GitHub Pages không tải được dữ liệu, trang có thể mở **bản lưu trên thiết bị** với cảnh báo không còn cập nhật.
 
 ### Chất lượng nguồn và vận hành
-- 13 nguồn được khai báo trong `scripts/scan.py`, gồm nguồn quốc tế và trường kiến trúc/đơn vị tổ chức tại Việt Nam.
+- 14 nguồn được khai báo trong `scripts/scan.py`, gồm nguồn quốc tế và trường kiến trúc/đơn vị tổ chức tại Việt Nam.
 - Hệ thống lấy *candidate links*, không đọc và xác nhận mọi thể lệ tự động. Candidate được lọc theo tên/thể loại, URL HTTPS đúng miền, hạn chế bài cũ, giám khảo và tin người thắng; sau đó hiển thị với trạng thái **CHƯA XÁC MINH**.
 - Trang chặn bot (403), lỗi 404, lịch theo khu vực khác nhau hoặc thông tin mâu thuẫn **không bị chuyển thành deadline chắc chắn**.
 - Workflow `.github/workflows/competition-radar.yml` chạy hằng ngày và có thể kích hoạt thủ công. Nó chạy kiểm tra dữ liệu + JavaScript trước khi quét, ghi lại tình trạng nguồn và xuất bản Pages. GitHub có thể chạy trễ hoặc vô hiệu lịch định kỳ nếu repo công khai không hoạt động 60 ngày.
@@ -73,3 +73,10 @@ Nguồn tham chiếu lịch sử:
 
 ### Quy tắc duyệt dữ liệu
 Một lịch chính thức chỉ xuất hiện nếu có link nguồn, mùa cụ thể, ngày, phân loại hạn (đăng ký/nộp/ưu đãi), trạng thái `verified: true` và ngày rà soát `verifiedAt`. Mốc giờ không rõ phải có `precision: date_only`. Không suy diễn giờ chốt. Điều kiện năm 3 phải gắn hạng mục cụ thể, quốc gia/đơn vị đào tạo nếu có, và nguồn đối chiếu.
+
+
+## Nguồn mới: Khoa Kiến trúc – Đại học Duy Tân (03/12/2026)
+- Chuyên mục theo dõi: https://kkientruc.duytan.edu.vn/cac-cuoc-thi-kien-truc-thiet-ke
+- `scripts/scan.py` chỉ lấy các bài viết nằm bên trong chuyên mục này, bỏ tin vinh danh / kết quả, và không đánh đồng bài giới thiệu với BTC.
+- Thông báo **The Oak Moon Pavilion 2027** đã được kiểm chứng lại với trang trực tiếp của Buildner, đưa vào danh mục chính: đăng ký 28/01/2027, nộp 01/03/2027 lúc 23:59 London (06:59 02/03 giờ Việt Nam), đối tượng mở rộng cho sinh viên. Có phí đăng ký.
+- Các bài mới khác trên nguồn Duy Tân nằm trong hàng chờ rà soát, **không tự gán deadline hoặc điều kiện năm 3**.
