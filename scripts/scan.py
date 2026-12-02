@@ -10,6 +10,7 @@ import re
 import sys
 import urllib.parse
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
 from html.parser import HTMLParser
 from pathlib import Path
@@ -140,15 +141,32 @@ def main():
         if item["url"] not in stored:
             stored[item["url"]] = item
     checks, failures, seen, new = [], [], set(), 0
-    for name, source, host, source_kind in SOURCES:
+    def inspect_source(record):
+        name, source, host, source_kind = record
         try:
             parser = Anchors()
             parser.feed(request(source))
-            accepted_here = 0
+            accepted_links = []
             for title, href in parser.links:
                 url = normalize(href, source, host)
-                if not url or not accepted(title, url, current_year):
-                    continue
+                if url and accepted(title, url, current_year):
+                    accepted_links.append((title, url))
+            return record, accepted_links, None
+        except Exception as error:
+            return record, [], str(error)[:160]
+
+    # Network isolation: one dead or bot-blocked site cannot stall every source.
+    with ThreadPoolExecutor(max_workers=6) as executor:
+        futures = [executor.submit(inspect_source, record) for record in SOURCES]
+        for future in as_completed(futures):
+            record, links, failure = future.result()
+            name, source, host, source_kind = record
+            if failure:
+                failures.append({"source": name, "url": source, "reason": failure})
+                checks.append({"source": name, "url": source, "status": "error", "message": failure})
+                continue
+            accepted_here = 0
+            for title, url in links:
                 seen.add(url)
                 if url in stored:
                     stored[url]["lastSeenAt"] = now
@@ -164,10 +182,8 @@ def main():
                 accepted_here += 1
                 new += 1
             checks.append({"source": name, "url": source, "status": "ok", "candidatesAdded": accepted_here})
-        except Exception as ex:
-            message = str(ex)[:160]
-            failures.append({"source": name, "url": source, "reason": message})
-            checks.append({"source": name, "url": source, "status": "error", "message": message})
+    checks.sort(key=lambda x: x["source"])
+    failures.sort(key=lambda x: x["source"])
     # Known contests and already-covered campaigns must not appear as 'new'.
     # Keep the original curated catalog separate; discovery cannot modify it.
     catalog = load("catalog.json", {"items": []})
