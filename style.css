@@ -104,3 +104,13 @@
 .milestone-month-entry a{font:10px var(--mono)}
 .stage-note{background:#f0f1ed;padding:8px 10px;margin:4px 0 13px!important}
 @media(max-width:650px){.milestone-month-entry{flex-direction:column;gap:7px}}
+
+
+/* Official Facebook organizers may need manual review, not fake automated sync. */
+.manual-sources{padding-top:30px;margin-top:22px;border-top:1px solid var(--line)}
+.manual-sources-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;margin-top:18px}
+.manual-source-item{background:rgba(247,249,244,.76);border:1px solid var(--line);border-left:4px solid #687989;padding:18px;display:flex;flex-direction:column;gap:10px}
+.manual-source-item strong{display:block;font-size:15px;line-height:1.4}
+.manual-source-item p{margin:7px 0;color:var(--dim)}
+.manual-source-item a{font:11px/1.5 var(--mono);color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+@media(max-width:700px){.manual-sources-list{grid-template-columns:1fr}.manual-source-item{padding:14px}}
