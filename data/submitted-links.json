@@ -5,16 +5,18 @@
   "items": [
     {
       "id": "facebook-share-1Mn76F1TEM",
-      "title": "Bài Facebook do người dùng gửi — chưa đọc được nội dung",
+      "title": "Thông báo thi tuyển Nhà vệ sinh công cộng phục vụ du lịch Cao Bằng",
       "url": "https://www.facebook.com/share/p/1Mn76F1TEM/",
       "submittedAt": "2026-12-03",
       "sourceType": "social_post",
-      "status": "needs_source_content",
+      "status": "content_supplied_reviewed",
       "verified": false,
-      "contestName": null,
-      "deadline": null,
-      "eligibilityClass": "needs_review",
-      "notes": "Facebook share link was not accessible to web browser and Exa; no inference about content, contest, organizer or date. Await screenshot or pasted text."
+      "contestName": "Thi tuyển phương án kiến trúc Nhà vệ sinh công cộng phục vụ du lịch Cao Bằng",
+      "deadline": "2027-01-31",
+      "eligibilityClass": "year3_eligible",
+      "notes": "Người dùng đã sao chép toàn bộ nội dung bài đăng, ghi hạn 17:00 31/01/2027, bảng riêng cho sinh viên. Lịch công khai Báo Cao Bằng 29/10/2026 còn ghi 09/11/2026. Mốc mới đã được đưa lên Calendar kèm cảnh báo cần xác minh lại với BTC; không được đưa vào .ics chính thức.",
+      "contestId": "cao-bang-public-toilet-2026",
+      "reportedAt": "2026-12-03"
     }
   ]
 }
