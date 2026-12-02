@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-02T18:15:12Z",
-  "sourcesChecked": 14,
-  "ok": 12,
+  "checkedAt": "2026-12-02T18:25:11Z",
+  "sourcesChecked": 16,
+  "ok": 14,
   "errors": [
     {
       "source": "INSPIRELI",
@@ -73,13 +73,25 @@
       "source": "Khoa Kiến trúc DTU",
       "url": "https://kkientruc.duytan.edu.vn/cac-cuoc-thi-kien-truc-thiet-ke",
       "status": "ok",
-      "candidatesAdded": 0
+      "candidatesAdded": 1
+    },
+    {
+      "source": "Khoa Kiến trúc HAU · Công bố cuộc thi",
+      "url": "https://archihau.edu.vn/",
+      "status": "ok",
+      "candidatesAdded": 4
     },
     {
       "source": "Tạp chí Kiến trúc VN",
       "url": "https://www.tapchikientruc.com.vn/",
       "status": "ok",
       "candidatesAdded": 0
+    },
+    {
+      "source": "Tạp chí Kiến trúc · Cuộc thi trong nước",
+      "url": "https://www.tapchikientruc.com.vn/category/cuoc-thi/ct-trong-nuoc",
+      "status": "ok",
+      "candidatesAdded": 3
     },
     {
       "source": "iF Student Award",
@@ -100,8 +112,8 @@
       "candidatesAdded": 0
     }
   ],
-  "newCandidates": 1,
-  "candidatesInFeed": 9,
+  "newCandidates": 9,
+  "candidatesInFeed": 16,
   "mode": "discovery_only",
   "health": "partial"
 }
