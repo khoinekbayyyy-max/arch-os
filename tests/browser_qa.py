@@ -28,10 +28,15 @@ try:
             assert page.evaluate("document.querySelector('#search')===window.qaSearch"), 'search was replaced'
             search.fill('cao bang')
             assert page.locator('.contest').count()>=1
+            if width<=780:
+                page.locator('#mobileFilters > summary').click()
             page.locator('#regionFilter').select_option('vn')
             page.locator('#audienceFilter').select_option('year3_eligible')
             assert page.locator('.contest').count()>=1
-            page.locator('.contest-name').first.click()
+            target=page.locator('.contest-name[data-detail="cao-bang-public-toilet-2026"]')
+            assert target.count()==1, page.locator('.contest-name').all_inner_texts()
+            assert page.locator('.contest-name').first.get_attribute('data-detail')=='cao-bang-public-toilet-2026',page.locator('.contest-name').all_inner_texts()
+            target.click()
             page.locator('#contestDialog[open]').wait_for()
             assert 'Cao Bằng' in page.locator('#detailTitle').inner_text() or 'Cao Bang' in page.locator('#detailTitle').inner_text()
             assert 'CHỜ BTC' in page.locator('#detailContent').inner_text()

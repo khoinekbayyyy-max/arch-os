@@ -214,7 +214,7 @@ test('Search normalizes Vietnamese diacritics and combines independent filters',
   await ready;const q=sandbox.__qa,s=q.state;
   s.filter='all';s.region='vn';s.audience='year3_eligible';s.query='cao bang';
   const found=q.filteredCatalog();
-  assert.ok(found.some(x=>x.id==='cao-bang-public-toilet-2026'));
+  assert.equal(found[0].id,'cao-bang-public-toilet-2026');
   assert.ok(found.every(x=>x.eligibilityClass==='year3_eligible'&&x.region.startsWith('Việt Nam')));
   assert.equal(q.normalizeSearch('Đồ Án Kiến Trúc'),'do an kien truc');
   s.filter='all';s.region='all';s.audience='all';s.query='';

@@ -17,6 +17,7 @@
       return (state.region==='all'||state.region===regionGroup(x))&&(state.audience==='all'||state.audience===(x.eligibilityClass==='year3_eligible'||x.eligibilityClass==='not_year3'?x.eligibilityClass:'unknown'))&&(!q||q.split(/\s+/).every(function(term){return normalizeSearch([x.name,x.theme,x.region,x.eligibilityBasis,x.type].join(' ')).includes(term)}))
     }).sort(function(a,b){
       function rank(x){return validDeadline(x)&&current(x)?0:reportedDeadline(x)&&current(x)?1:!hasDatedDeadline(x)?2:3}
+      if(q){function relevance(x){return normalizeSearch(x.name).includes(q)?0:normalizeSearch(x.region).includes(q)?1:normalizeSearch([x.name,x.theme,x.region,x.eligibilityBasis,x.type].join(' ')).includes(q)?2:3}var relevanceDiff=relevance(a)-relevance(b);if(relevanceDiff)return relevanceDiff;}
       var d=rank(a)-rank(b);if(d)return d;
       if(hasDatedDeadline(a)&&hasDatedDeadline(b))return deadline(a)-deadline(b);
       return a.name.localeCompare(b.name,'vi');
@@ -115,7 +116,7 @@
       '<p class="row-meta">'+e(x.region||'')+' · '+e(x.type||'Cuộc thi')+'</p>'+
       '<span class="status '+tone+'">'+eligibilityLabel(x)+'</span>'+
       (x.dateConflict?'<span class="conflict-label">Cần kiểm tra hạn</span>':'')+'</div>'+
-      '<div class="contest-deadline"><span class="deadline-kind">'+e(hasDatedDeadline(x)?deadlineKind(x):'Theo dõi mùa')+'</span><strong class="date-value '+d.tone+'">'+e(d.date)+'</strong><span class="date-status '+d.tone+'">'+e(d.label)+'</span>'+(days?'<span class="days-left">'+e(days)+'</span>':'')+'</div>'+
+      '<div class="contest-deadline"><span class="deadline-kind">'+e(hasDatedDeadline(x)?deadlineKind(x):'Theo dõi mùa')+'</span><strong class="date-value '+d.tone+'">'+e(d.date)+'</strong><span class="date-meta"><span class="date-status '+d.tone+'">'+e(d.label)+'</span>'+(days?'<span class="days-left"> · '+e(days)+'</span>':'')+'</span></div>'+
       '<div class="row-actions">'+bookmark(x)+'<button type="button" class="detail-arrow" data-detail="'+e(x.id)+'" aria-label="Chi tiết '+e(x.name)+'">›</button></div></article>';
   }
   function watcherRow(x){return '<div class="source-row '+eligibilityClass(x)+'"><div><span class="status '+eligibilityClass(x)+'">'+eligibilityLabel(x)+'</span><strong>'+e(x.name)+'</strong><small>'+e(x.region||'')+' · '+(x.archived?'ĐÃ NGỪNG CHU KỲ':'CHƯA XÁC MINH DEADLINE MÙA MỚI')+'</small></div><a href="'+e(link(x.source))+'" target="_blank" rel="noopener noreferrer">Xem nguồn ↗</a></div>'}
@@ -221,20 +222,21 @@
   function renderRadar(){
     var show=filteredCatalog(),all=activeCatalog();
     var tabs=[['all','Tất cả'],['official','Có hạn chính thức'],['reported','Theo bài đăng · chờ BTC'],['tentative','Chưa có lịch mới'],['saved','Đã lưu']];
-    var upcomingRows=upcoming().filter(function(x){return validDeadline(x)&&!x.archived&&!x.hiddenFromCompetitions}).slice(0,5).map(function(x){return '<button type="button" class="upcoming-row" data-detail="'+e(x.id)+'"><span class="upcoming-date">'+e(dateText(dateInVietnam(x)))+'</span><span><strong>'+e(x.name)+'</strong><small>'+e(daysLabel(x)||deadlineKind(x))+'</small></span></button>'}).join('');
+    var upcomingRows=upcoming().filter(function(x){return validDeadline(x)&&!x.archived&&!x.hiddenFromCompetitions}).slice(0,3).map(function(x){return '<button type="button" class="upcoming-row" data-detail="'+e(x.id)+'"><span class="upcoming-date">'+e(dateText(dateInVietnam(x)))+'</span><span><strong>'+e(x.name)+'</strong><small>'+e(daysLabel(x)||deadlineKind(x))+'</small></span></button>'}).join('');
     app.innerHTML='<div class="radar-layout">'+
       '<section class="glass-panel competition-panel" aria-label="Danh sách cuộc thi"><div class="workspace-header"><div><h1 class="section-heading">Cuộc thi</h1><span class="count-text" id="resultCount" role="status">'+show.length+' / '+all.length+' cuộc thi</span></div><button type="button" class="secondary-action" id="refresh">Làm mới</button></div>'+
       '<div class="search-row"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><input id="search" class="search" aria-label="Tìm cuộc thi" placeholder="Tìm cuộc thi, chủ đề..." value="'+e(state.query)+'"></div>'+
       '<div id="contestResults">'+resultsMarkup(show)+'</div><p class="small panel-note">Điều kiện theo thể lệ đã ghi nhận. Mốc dự kiến cần kiểm tra lại.</p></section>'+
       '<aside class="radar-sidebar" aria-label="Bộ lọc và lịch sắp tới">'+
       '<section class="glass-panel filter-panel"><div class="filter-heading"><h2 class="section-heading">Bộ lọc</h2><button type="button" id="resetFilters" class="text-button">Đặt lại</button></div>'+
-      '<div class="filter-fields"><label for="audienceFilter">Đối tượng</label><select id="audienceFilter">'+selectOptions([['all','Tất cả'],['year3_eligible','Phù hợp năm 3'],['not_year3','Không phù hợp năm 3'],['unknown','Chờ xác minh']],state.audience)+'</select>'+
+      '<details class="filter-disclosure" id="mobileFilters" open><summary>Bộ lọc nâng cao</summary><div class="filter-fields"><label for="audienceFilter">Đối tượng</label><select id="audienceFilter">'+selectOptions([['all','Tất cả'],['year3_eligible','Phù hợp năm 3'],['not_year3','Không phù hợp năm 3'],['unknown','Chờ xác minh']],state.audience)+'</select>'+
       '<label for="statusFilter">Thời hạn</label><select id="statusFilter">'+selectOptions(tabs,state.filter)+'</select>'+
-      '<label for="regionFilter">Khu vực</label><select id="regionFilter">'+selectOptions([['all','Tất cả khu vực'],['vn','Việt Nam'],['asia','Châu Á'],['international','Quốc tế']],state.region)+'</select></div></section>'+
+      '<label for="regionFilter">Khu vực</label><select id="regionFilter">'+selectOptions([['all','Tất cả khu vực'],['vn','Việt Nam'],['asia','Châu Á'],['international','Quốc tế']],state.region)+'</select></div></details></section>'+
       '<section class="glass-panel saved-panel"><button type="button" class="saved-card '+(state.filter==='saved'?'active':'')+'" data-filter="saved" id="showSaved" aria-pressed="'+(state.filter==='saved')+'"><span>Đã lưu</span><span id="savedCount">'+state.saved.length+' mục</span><span aria-hidden="true">›</span></button></section>'+
       '<section class="glass-panel upcoming-panel"><h2 class="section-heading">Hạn sắp tới</h2><p class="small">Chỉ mốc đã xác minh</p>'+(upcomingRows||'<p class="small">Chưa có hạn tương lai đã xác minh.</p>')+'</section>'+
       '<section class="glass-panel health-panel"><h2 class="section-heading">Tình trạng Radar</h2>'+statusPanel()+'<button type="button" class="text-button queue-link" id="openSources">Xem nguồn tin ›</button></section>'+
       '</aside></div>';
+    var mobileFilters=document.getElementById('mobileFilters');if(typeof window.matchMedia==='function'&&window.matchMedia('(max-width: 780px)').matches)mobileFilters.open=false;
     var input=document.getElementById('search'),composing=false;
     input.addEventListener('compositionstart',function(){composing=true});
     input.addEventListener('compositionend',function(ev){composing=false;state.query=ev.target.value;updateResults()});
