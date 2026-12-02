@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-02T18:07:15Z",
+  "checkedAt": "2026-12-02T18:08:22Z",
   "sourcesChecked": 13,
   "ok": 11,
   "errors": [
@@ -31,19 +31,19 @@
       "source": "ArchDaily Competitions",
       "url": "https://www.archdaily.com/architecture-competitions",
       "status": "ok",
-      "candidatesAdded": 1
+      "candidatesAdded": 0
     },
     {
       "source": "ArchDaily Student Competitions",
       "url": "https://www.archdaily.com/student-competitions",
       "status": "ok",
-      "candidatesAdded": 1
+      "candidatesAdded": 0
     },
     {
       "source": "Architecture MasterPrize",
       "url": "https://architectureprize.com/",
       "status": "ok",
-      "candidatesAdded": 1
+      "candidatesAdded": 0
     },
     {
       "source": "Buildner",
@@ -73,7 +73,7 @@
       "source": "Tạp chí Kiến trúc VN",
       "url": "https://www.tapchikientruc.com.vn/",
       "status": "ok",
-      "candidatesAdded": 2
+      "candidatesAdded": 0
     },
     {
       "source": "iF Student Award",
@@ -85,17 +85,17 @@
       "source": "ĐH Kiến trúc Hà Nội",
       "url": "https://hau.edu.vn/",
       "status": "ok",
-      "candidatesAdded": 4
+      "candidatesAdded": 0
     },
     {
       "source": "ĐH Kiến trúc TP.HCM",
       "url": "https://uah.edu.vn/",
       "status": "ok",
-      "candidatesAdded": 1
+      "candidatesAdded": 0
     }
   ],
-  "newCandidates": 10,
-  "candidatesInFeed": 18,
+  "newCandidates": 0,
+  "candidatesInFeed": 6,
   "mode": "discovery_only",
   "health": "partial"
 }
