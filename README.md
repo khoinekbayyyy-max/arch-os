@@ -1,6 +1,6 @@
-# ARCH OS — Competition Radar & Deadline Calendar
+# ARCH Competition — Competition Radar & Deadline Calendar
 
-Bản đơn giản hóa của ARCH OS: chỉ có **Cuộc thi** và **Lịch hạn nộp**.
+ARCH Competition tập trung vào: chỉ có **Cuộc thi** và **Lịch hạn nộp**.
 
 **Website:** https://khoinekbayyyy-max.github.io/arch-os/
 
