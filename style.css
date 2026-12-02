@@ -378,3 +378,12 @@ body::before{background-image:linear-gradient(90deg,#d7ddcc 0%,rgba(215,221,204,
 
 /* Keep filters and saved items above the list on narrow screens. */
 @media(max-width:780px){.radar-layout{display:grid;grid-template-columns:minmax(0,1fr);align-items:start}.radar-sidebar{display:contents}.radar-layout .filter-panel{grid-column:1/-1;order:0}.radar-layout .saved-panel{grid-column:1/-1;order:1;padding:8px 16px}.radar-layout .competition-panel{grid-column:1/-1;order:2}.radar-layout .upcoming-panel{grid-column:1/-1;order:3}.radar-layout .health-panel{grid-column:1/-1;order:4}.radar-layout .filter-panel .toolbar{grid-template-columns:repeat(2,minmax(0,1fr))}.radar-layout .filter-panel .pill{min-height:44px;font-size:14px}}
+
+/* Full-bleed 1672 × 941 landscape, WebP at original pixel dimensions. */
+body::before{
+  background-image:url("./assets/landscape-full-1672.webp");
+  background-size:cover;
+  background-position:center center;
+  background-repeat:no-repeat;
+}
+@media(max-width:780px){body::before{background-size:cover;background-position:50% center}}
