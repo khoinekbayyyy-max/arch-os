@@ -1,31 +1,38 @@
-# ARCH Competition — Competition Radar & Deadline Calendar
+# ARCH Competition — Competition Radar & Calendar
 
-ARCH Competition tập trung vào: chỉ có **Cuộc thi** và **Lịch hạn nộp**.
+Website: https://khoinekbayyyy-max.github.io/arch-os/
 
-**Website:** https://khoinekbayyyy-max.github.io/arch-os/
+## Đối tượng
+Theo dõi cơ hội cho **sinh viên kiến trúc năm 3 đang học tại Việt Nam**.
+Không đánh đồng hạng mục sinh viên với chương trình chuyên nghiệp của cùng một giải thưởng.
 
-## Nguồn dữ liệu
-- `data/catalog.json` gồm 17 đầu mối ban đầu, cộng thêm mùa giải 2027 được xác minh từ nguồn chính thức.
-- Chỉ các bản ghi có `verified: true` và `deadline.isoUtc` được đưa lên Calendar.
-- Múi giờ của ban tổ chức được lưu riêng; lịch hiển thị theo `Asia/Ho_Chi_Minh`.
-- `data/discoveries.json` là **liên kết tiềm năng**, không phải bằng chứng cuộc thi đang mở.
-- `data/status.json` thể hiện kiểm tra nguồn nào thành công hoặc thất bại.
+## Quy tắc màu
+- **Đỏ** (`year3_eligible`): thể lệ/hạng mục gần nhất được xác minh có thể cho phép sinh viên năm 3 tham gia. Không có nghĩa mùa mới đã mở.
+- **Xanh biển** (`not_year3`): giới hạn đồ án tốt nghiệp, sinh viên đang học ở quốc gia khác hoặc yêu cầu công trình chuyên nghiệp.
+- **Xám** (`needs_review`): chưa đủ chứng cứ để kết luận. Không tự ép sang màu đỏ hoặc xanh.
+- Mục đã kết thúc hẳn (ví dụ Holcim Foundation Awards sau vòng cuối năm 2025) được đánh dấu lịch sử, không gắn mốc năm sau.
 
-## Tự động cập nhật
-GitHub Actions: `.github/workflows/competition-radar.yml`
-- Chạy theo lịch mỗi ngày lúc **21:33 giờ Việt Nam** (14:33 UTC) và có thể chạy thủ công.
-- `scripts/scan.py` đọc trang công bố từ các đơn vị và nguồn tin được chọn, ghi nhận liên kết mới.
-- Không tự suy luận hạn đăng ký, phí hoặc điều kiện từ bài cũ.
-- Để công bố **mùa thi mới xác minh** và đưa vào lịch, cập nhật `data/catalog.json` bằng dữ liệu chính thức sau bước kiểm chứng.
+## Hai lớp thời gian
+1. **Ngày trên ô Calendar:** cần có `verified: true`, `deadline.date`, và URL nguồn. Nếu có giờ/múi giờ, dùng `deadline.isoUtc` để đổi đúng sang giờ Việt Nam.
+2. **Mùa theo dõi:** `watchMonths` dùng lịch sử từ danh mục cuộc thi để nhắc kiểm tra tháng, **không phải lịch công bố của năm hiện tại**.
 
-**Lưu ý quan trọng:** GitHub Pages là hosting tĩnh. Các thay đổi do bộ quét ghi lại không đồng nghĩa dữ liệu được thẩm định; định kỳ cần review để chuyển liên kết tiềm năng thành mục đã xác minh. GitHub Actions `schedule` có thể chạy trễ, bị ngừng khi repo public lâu không hoạt động, hoặc bị website nguồn chặn.
+Dữ liệu hiện có **25 nguồn/hạng mục** (gồm 2 workshop bị ẩn khỏi lịch cuộc thi), trong đó bốn mùa giải có mốc ngày xác minh và AMP có hai mốc nộp sớm thông báo bổ sung. FAD 2026 có nguồn đăng hạn 15/12/2026 và một nguồn khác nêu 29/12/2026; chưa đưa thành hạn chắc chắn.
 
-## Giao diện
-- `index.html` + `style.css` + `app.js` (không cần Node.js)
-- Không có AI Advisor, portfolio, roadmap, account, backend hay auto-scrape chạy từ trình duyệt.
-- Bản prototype cũ vẫn còn trong **lịch sử Git commit**, không bị xóa vĩnh viễn.
-- Dữ liệu `localStorage` cũ (`archos_v2`) không bị xóa bởi bản giao diện mới.
+## Phân loại tiêu biểu
+- ASDA: thể lệ ASDA 2026 cho sinh viên kiến trúc/nội thất từ năm 2 trở lên.
+- TADA NEXTGEN: có hạng mục cho sinh viên, nhưng Architectural Home of the Year không tương đương NEXTGEN.
+- NZ Timber Design Awards Student Design: sinh viên năm 3 tại New Zealand được tham gia, **sinh viên tại Việt Nam không đáp ứng điều kiện trường học**.
+- Loa Thành và Tamayouz Graduation Projects: cần đồ án tốt nghiệp.
+- Holcim Foundation Awards: BTC thông báo chương trình Awards kết thúc chu kỳ cuối năm 2025, **không tự dự đoán có mùa 2028**.
 
-## Kiểm chứng nguồn chính thức
-- ArchDaily Student Project Awards 2027: https://www.archdaily.com/campus/awards/2027/terms-conditions
-- iF DESIGN STUDENT AWARD 2027: https://ifdesign.com/en/if-design-student-award and https://ifdesign.com/en/if-design-student-award-faqs
+## Hệ thống nguồn
+- `data/catalog.json`: danh mục kèm `eligibilityClass`, `eligibilityBasis`, `eligibilitySource`, `watchMonths`.
+- `data/discoveries.json`: liên kết tiềm năng mới do bộ quét phát hiện, **chưa tự động xác minh**.
+- `data/status.json`: trạng thái quét.
+- `scripts/scan.py`: trình quét các nguồn công khai.
+- `.github/workflows/competition-radar.yml`: GitHub Actions theo lịch **21:33 giờ Việt Nam**, có thể trễ theo chính sách GitHub.
+
+## Giới hạn
+GitHub Pages là hosting tĩnh. Bộ quét chỉ tạo đầu mối cần kiểm chứng, không thể tự xác nhận thể lệ, hạn nộp hoặc năm học. Muốn đưa mùa mới vào Calendar phải cập nhật `catalog.json` từ trang BTC sau khi xác minh. Không có tài khoản, backend, AI cố vấn hoặc cơ chế tự nộp bài.
+
+Mã nguồn v0.2 cũ được lưu trong lịch sử Git; thay đổi giao diện không xóa `localStorage` cũ.
