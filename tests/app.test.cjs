@@ -35,19 +35,18 @@ const sandbox={document,fetch:fakeFetch,window:{scrollTo(){}},URL,Date,Intl,Blob
 sandbox.globalThis=sandbox;
 vm.runInNewContext(qaSource,sandbox,{filename:'app.js'});
 const ready=new Promise(resolve=>setImmediate(async()=>{for(let i=0;i<30;i++)await Promise.resolve();resolve()}));
-test('Unreadable user-submitted Facebook post is shown as pending only',async()=>{
+test('Reviewed Facebook submission is reconciled with Cao Bang and not pending',async()=>{
   await ready;
   const item=submitted.items.find(x=>x.id==='facebook-share-1Mn76F1TEM');
   assert.ok(item);
   assert.equal(item.verified,false);
-  assert.equal(item.deadline,null);
-  assert.ok(!catalog.items.some(x=>x.source===item.url));
-  const q=sandbox.__qa;
-  q.state.view='radar';q.state.filter='all';q.renderRadar();
-  assert.match(element('app').innerHTML,/Bài đăng đang chờ kiểm tra/);
-  assert.match(element('app').innerHTML,/1Mn76F1TEM/);
-  q.state.view='calendar';q.calendarView();
-  assert.doesNotMatch(element('app').innerHTML,/1Mn76F1TEM/);
+  assert.equal(item.status,'content_supplied_reviewed');
+  assert.equal(item.deadline,'2027-01-31');
+  assert.equal(item.contestId,'cao-bang-public-toilet-2026');
+  assert.ok(catalog.items.some(x=>x.id===item.contestId));
+  const q=sandbox.__qa;q.state.view='radar';q.state.filter='all';q.renderRadar();
+  assert.match(element('app').innerHTML,/THEO BÀI ĐĂNG MỚI/);
+  assert.doesNotMatch(element('app').innerHTML,/Bài đăng đang chờ kiểm tra/);
 });
 test('Radar loads complete catalog, not only dated rows',async()=>{
   await ready;
@@ -82,28 +81,33 @@ test('Calendar shows separate confirmed and tentative entries',async()=>{
   assert.match(element('app').innerHTML,/cal-chip red/);
   assert.match(element('app').innerHTML,/ArchDaily/);
 });
-test('Cao Bang contest has November deadline, January is judging only',async()=>{
+test('Cao Bang follows updated January post, not stale November announcement',async()=>{
   await ready;
   const record=catalog.items.find(x=>x.id==='cao-bang-public-toilet-2026');
-  assert.ok(record,'Contest needs to be in the curated catalog');
-  assert.equal(record.deadline.isoUtc,'2026-11-09T10:00:00Z');
-  assert.equal(record.eligibilityClass,'needs_review');
-  assert.deepEqual(JSON.parse(JSON.stringify(record.milestoneMonths)),[
-    {month:'2027-01',kind:'judging',label:'DỰ KIẾN chấm thi, lựa chọn phương án — KHÔNG PHẢI hạn nộp hồ sơ',confirmedDate:false}
-  ]);
+  assert.ok(record);
+  assert.equal(record.deadline.isoUtc,'2027-01-31T10:00:00Z');
+  assert.equal(record.deadline.date,'2027-01-31');
+  assert.equal(record.verified,false);
+  assert.equal(record.deadlineReported,true);
+  assert.equal(record.eligibilityClass,'year3_eligible');
+  assert.equal(record.supersededAnnouncement.deadline.date,'2026-11-09');
+  assert.ok(record.milestoneMonths.some(x=>x.month==='2027-02'&&x.kind==='judging'));
+  assert.ok(record.milestoneMonths.some(x=>x.month==='2027-03'&&x.kind==='award'));
   const q=sandbox.__qa;
-  q.state.calendarOnlyYear3=false;
-  q.state.view='calendar';
-  q.state.month='2027-01';
-  q.calendarView();
-  const html=element('app').innerHTML;
-  assert.match(html,/milestone-month-panel/);
-  assert.match(html,/Nhà vệ sinh công cộng phục vụ du lịch Cao Bằng/);
-  assert.match(html,/KHÔNG PHẢI HẠN NỘP/i);
-  assert.doesNotMatch(html,/cal-chip gray[^>]*>[^<]*Nhà vệ sinh công cộng/);
   q.state.calendarOnlyYear3=true;
-  q.calendarView();
-  assert.doesNotMatch(element('app').innerHTML,/milestone-month-panel/);
+  q.state.view='calendar';
+  q.state.month='2027-01';q.calendarView();
+  const jan=element('app').innerHTML;
+  assert.match(jan,/cal-chip red/);
+  assert.match(jan,/BÀI ĐĂNG · CHỜ BTC XÁC NHẬN/);
+  assert.match(jan,/31\/01\/2027/);
+  assert.doesNotMatch(jan,/DỰ KIẾN chấm thi, lựa chọn phương án/);
+  q.state.month='2027-02';q.calendarView();
+  const feb=element('app').innerHTML;
+  assert.match(feb,/milestone-month-panel/);
+  assert.match(feb,/15\/02 đến 28\/02\/2027/);
+  q.state.month='2027-03';q.calendarView();
+  assert.match(element('app').innerHTML,/triển lãm và trao giải/);
   q.state.calendarOnlyYear3=false;
 });
 test('AIF Facebook appears as manual channel and 2027 green date remains unconfirmed',async()=>{
