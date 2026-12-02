@@ -28,6 +28,10 @@ class Quality(unittest.TestCase):
         self.assertEqual(article, "https://kkientruc.duytan.edu.vn" + path)
         self.assertTrue(scan.accepted("THE OAK MOON PAVILION 2027 – CUỘC THI THIẾT KẾ KIẾN TRÚC QUỐC TẾ DÀNH CHO SINH VIÊN",article,2026))
         self.assertFalse(scan.accepted("Sinh viên DTU giành giải nhất cuộc thi kiến trúc",article,2026))
+    def test_dtu_hanoi_extension_is_same_competition(self):
+        a=scan.group_key({"title":"Thông báo gia hạn Cuộc thi Thiết kế Không gian sáng tạo 2026: Hà Nội – Đánh thức không gian đô thị","url":"a"})
+        b=scan.group_key({"title":"Cuộc thi Thiết kế Không gian sáng tạo 2026 với chủ đề Hà Nội – Đánh thức không gian đô thị","url":"b"})
+        self.assertEqual(a,b)
     def test_dtu_duplicate_disaster_stories_grouped(self):
         one=scan.group_key({"title":"THÔNG TIN VỀ CUỘC THI THIẾT KẾ CÔNG TRÌNH VÀ GIẢI PHÁP PHÒNG CHỐNG THIÊN TAI","url":"a"})
         two=scan.group_key({"title":"Cuộc thi thiết kế công trình và giải pháp thích ứng, phòng, chống thiên tai tại Việt Nam","url":"b"})
