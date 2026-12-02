@@ -80,3 +80,13 @@ Một lịch chính thức chỉ xuất hiện nếu có link nguồn, mùa cụ
 - `scripts/scan.py` chỉ lấy các bài viết nằm bên trong chuyên mục này, bỏ tin vinh danh / kết quả, và không đánh đồng bài giới thiệu với BTC.
 - Thông báo **The Oak Moon Pavilion 2027** đã được kiểm chứng lại với trang trực tiếp của Buildner, đưa vào danh mục chính: đăng ký 28/01/2027, nộp 01/03/2027 lúc 23:59 London (06:59 02/03 giờ Việt Nam), đối tượng mở rộng cho sinh viên. Có phí đăng ký.
 - Các bài mới khác trên nguồn Duy Tân nằm trong hàng chờ rà soát, **không tự gán deadline hoặc điều kiện năm 3**.
+
+
+## Cao Bằng — Nhà vệ sinh công cộng phục vụ du lịch (cập nhật 03/12/2026)
+- Cuộc thi do Sở Xây dựng và Hội Kiến trúc sư tỉnh Cao Bằng phát động ngày 29/10/2026.
+- Báo Cao Bằng công bố **hạn nộp phương án trước 17:00 ngày 09/11/2026** (giờ Việt Nam), gửi câu hỏi trước ngày 03/11/2026.
+- **Tháng 01/2027 là tháng dự kiến chấm thi, KHÔNG PHẢI hạn nộp hồ sơ.** Giao diện Calendar hiển thị một panel thông tin theo **tháng**; không tạo mốc deadline bất kỳ trong tháng 1.
+- Thông tin công bố nhắc sinh viên được khuyến khích tham gia; **quy định pháp lý/tư cách dành riêng cho sinh viên năm 3 chưa được đối chiếu với toàn bộ thể lệ**, nên `eligibilityClass: needs_review` (xám), không tô đỏ sai.
+- Nguồn: https://baocaobang.vn/phat-dong-thi-tuyen-phuong-an-kien-truc-nha-ve-sinh-cong-cong-phuc-vu-du-lich-cao-bang-3193866.html
+- Nguồn đăng tải liên quan của tỉnh: https://caobangtourism.com.vn/vi/tin-tuc/phat-dong-thi-tuyen-phuong-an-kien-truc-nha-ve-sinh-cong-cong-phuc-vu-du-lich-cao-bang-277
+- Bộ quét đã bổ sung chuyên mục Cuộc thi Trong nước của Tạp chí Kiến trúc để tìm những cuộc thi tương tự.
