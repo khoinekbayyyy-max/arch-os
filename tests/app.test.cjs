@@ -18,7 +18,7 @@ const element=id=>{
   });
   return el.get(id);
 };
-const nav=['radar','calendar'].map(view=>({dataset:{view},classList:{toggle(){}},setAttribute(){},addEventListener(name,fn){handlers.set('nav:'+view,fn)}}));
+const nav=['radar','calendar','sources'].map(view=>({dataset:{view},classList:{toggle(){}},setAttribute(){},addEventListener(name,fn){handlers.set('nav:'+view,fn)}}));
 const document={
   getElementById:element,
   querySelectorAll(s){return s==='.nav-tab'?nav:[]},
@@ -33,7 +33,7 @@ const fakeFetch=async path=>({ok:true,json:async()=>{
   return {checkedAt:'2026-12-02T17:33:11Z',sourcesChecked:13,ok:7,errors:[{source:'Test'}]};
 }});
 const storage={getItem:k=>memory.get(k)||null,setItem:(k,v)=>memory.set(k,v)};
-const qaSource=source.replace(/\}\(\)\);\s*$/, 'globalThis.__qa={state,renderRadar,calendarView,eventEntries,vietnamDay,eligibilityClass,validDeadline,saveContest};}());');
+const qaSource=source.replace(/\}\(\)\);\s*$/, 'globalThis.__qa={state,renderRadar,renderSources,calendarView,eventEntries,vietnamDay,eligibilityClass,validDeadline,saveContest,filteredCatalog,normalizeSearch,daysLabel};}());');
 assert.notEqual(qaSource,source,'QA hooks injected for tests');
 const sandbox={document,fetch:fakeFetch,window:{scrollTo(){}},URL,Date,Intl,Blob,localStorage:storage,console,globalThis:null};
 sandbox.globalThis=sandbox;
@@ -55,6 +55,7 @@ test('Reviewed Facebook submission is reconciled with Cao Bang and not pending',
 test('Facebook Source Radar shows real pages and separates results from new candidates',async()=>{
   await ready;
   const q=sandbox.__qa;q.state.view='radar';q.state.filter='all';q.renderRadar();
+  q.state.view='sources';q.renderSources();
   const h=element('app').innerHTML;
   assert.match(h,/FACEBOOK SOURCE RADAR/);
   assert.match(h,/Architectural Innovation Fund/);
@@ -164,6 +165,7 @@ test('AIF Facebook appears as manual channel and 2027 green date remains unconfi
   assert.equal(p.eligibilityClass,'year3_eligible');
   const q=sandbox.__qa;
   q.state.view='radar';q.state.filter='all';q.renderRadar();
+  q.state.view='sources';q.renderSources();
   const radar=element('app').innerHTML;
   assert.match(radar,/Cuộc thi từ Facebook/);
   assert.match(radar,/https:\/\/www.facebook.com\/ArchitecturalInnovationFund/);
@@ -200,10 +202,25 @@ test('Radar layout has separate list, filter, saved, upcoming and source panels'
   await ready;
   const q=sandbox.__qa;q.state.view='radar';q.state.filter='all';q.renderRadar();
   const h=element('app').innerHTML;
-  for(const c of ['competition-panel','filter-panel','saved-panel','upcoming-panel','health-panel','source-queue','contest-summary','contest-deadline'])assert.ok(h.includes(c),c);
+  for(const c of ['competition-panel','filter-panel','saved-panel','upcoming-panel','health-panel','contest-summary','contest-deadline'])assert.ok(h.includes(c),c);
   assert.equal((h.match(/id="search"/g)||[]).length,1);
   assert.match(h,/data-filter="saved"/);
   assert.match(h,/Chỉ mốc đã xác minh/);
   q.state.view='calendar';q.calendarView();
   assert.match(element('app').innerHTML,/calendar-shell/);
+});
+
+test('Search normalizes Vietnamese diacritics and combines independent filters',async()=>{
+  await ready;const q=sandbox.__qa,s=q.state;
+  s.filter='all';s.region='vn';s.audience='year3_eligible';s.query='cao bang';
+  const found=q.filteredCatalog();
+  assert.ok(found.some(x=>x.id==='cao-bang-public-toilet-2026'));
+  assert.ok(found.every(x=>x.eligibilityClass==='year3_eligible'&&x.region.startsWith('Việt Nam')));
+  assert.equal(q.normalizeSearch('Đồ Án Kiến Trúc'),'do an kien truc');
+  s.filter='all';s.region='all';s.audience='all';s.query='';
+});
+test('Unverified deadlines never get a countdown',async()=>{
+  await ready;const q=sandbox.__qa;
+  assert.equal(q.daysLabel(catalog.items.find(x=>x.id==='cao-bang-public-toilet-2026')),'');
+  assert.equal(q.daysLabel(catalog.items.find(x=>x.id==='asda')),'');
 });

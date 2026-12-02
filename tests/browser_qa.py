@@ -1,0 +1,69 @@
+"""Real Chromium interaction and layout QA using repository data, no external calls."""
+from pathlib import Path
+import json, subprocess, time, os
+from playwright.sync_api import sync_playwright
+
+ROOT=Path(__file__).resolve().parents[1]
+out=ROOT/'qa-artifacts'
+out.mkdir(exist_ok=True)
+server=subprocess.Popen(['python3','-m','http.server','8765','--bind','127.0.0.1'],cwd=ROOT,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
+try:
+    time.sleep(1)
+    with sync_playwright() as p:
+        browser=p.chromium.launch(channel='chrome',headless=True,args=['--no-sandbox'])
+        for width,height in [(1440,900),(390,844),(375,812)]:
+            page=browser.new_page(viewport={'width':width,'height':height},locale='vi-VN')
+            errors=[]
+            page.on('pageerror',lambda exc:errors.append(str(exc)))
+            page.goto('http://127.0.0.1:8765/',wait_until='networkidle')
+            page.locator('.contest').first.wait_for()
+            assert page.evaluate('document.documentElement.scrollWidth <= innerWidth+1'), f'Radar overflow {width}'
+            assert page.locator('.competition-panel').is_visible()
+            assert page.locator('.filter-panel').is_visible()
+            assert page.evaluate("getComputedStyle(document.body,'::before').backgroundImage.includes('landscape-full-1672.webp')")
+            assert page.evaluate("async()=>{const img=new Image();img.src='assets/landscape-full-1672.webp';await img.decode();return img.naturalWidth===1672&&img.naturalHeight===941}")
+            page.screenshot(path=out/f'{width}-radar.png')
+            search=page.locator('#search')
+            search.evaluate("(e)=>{window.qaSearch=e;e.dispatchEvent(new CompositionEvent('compositionstart',{bubbles:true}));e.value='kiến';e.dispatchEvent(new InputEvent('input',{bubbles:true,isComposing:true}));e.dispatchEvent(new CompositionEvent('compositionend',{bubbles:true,data:'kiến'}));}")
+            assert page.evaluate("document.querySelector('#search')===window.qaSearch"), 'search was replaced'
+            search.fill('cao bang')
+            assert page.locator('.contest').count()>=1
+            page.locator('#regionFilter').select_option('vn')
+            page.locator('#audienceFilter').select_option('year3_eligible')
+            assert page.locator('.contest').count()>=1
+            page.locator('.contest-name').first.click()
+            page.locator('#contestDialog[open]').wait_for()
+            assert 'Cao Bằng' in page.locator('#detailTitle').inner_text() or 'Cao Bang' in page.locator('#detailTitle').inner_text()
+            assert 'CHỜ BTC' in page.locator('#detailContent').inner_text()
+            page.screenshot(path=out/f'{width}-detail.png')
+            page.locator('#detailContent .bookmark').click()
+            assert page.locator('#detailContent .bookmark').get_attribute('aria-pressed')=='true'
+            page.keyboard.press('Escape')
+            assert not page.locator('#contestDialog').is_visible()
+            page.locator('#showSaved').click()
+            assert page.locator('.contest').count()==1
+            page.reload(wait_until='networkidle')
+            page.locator('#showSaved').click()
+            assert page.locator('.contest').count()==1
+            page.locator('#backgroundToggle').click()
+            assert page.locator('body').evaluate("(e)=>e.classList.contains('focus-mode')")
+            page.locator('#backgroundToggle').click()
+            page.locator('[data-view=calendar]').click()
+            page.locator('#jumpYear').select_option('2027')
+            page.locator('#jumpMonth').select_option('02')
+            assert 'Tháng 02 / 2027' in page.locator('.monthtitle').inner_text()
+            assert page.locator('.cal-chip').count()>0
+            assert page.evaluate('document.documentElement.scrollWidth <= innerWidth+1'), f'Calendar overflow {width}'
+            page.screenshot(path=out/f'{width}-calendar.png')
+            page.locator('[data-view=sources]').click()
+            assert page.locator('#source-queue').is_visible()
+            assert page.get_by_text('FACEBOOK SOURCE RADAR',exact=False).count()>0
+            assert page.evaluate('document.documentElement.scrollWidth <= innerWidth+1'), f'Sources overflow {width}'
+            page.screenshot(path=out/f'{width}-sources.png')
+            assert not errors,errors
+            print(f'PASS {width}x{height}: background, IME, search, filters, detail, save/reload, focus, calendar, sources, no overflow/errors')
+            page.close()
+        browser.close()
+finally:
+    server.terminate()
+    server.wait()

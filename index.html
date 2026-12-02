@@ -6,17 +6,19 @@
 <meta name="theme-color" content="#dce3d2">
 <meta name="description" content="ARCH Competition — Cuộc thi kiến trúc cho sinh viên năm 3, lịch chính thức và lịch dự kiến có phân biệt rõ ràng.">
 <title>ARCH Competition — Cuộc thi kiến trúc & Lịch hạn nộp</title>
-<link rel="stylesheet" href="./style.css?v=arch-v32-full-landscape-20261203">
+<link rel="stylesheet" href="./style.css?v=arch-v33-workspace-1">
 </head>
 <body>
 <div class="page">
   <header class="site-header">
-    <a class="brand" href="./" aria-label="ARCH Competition">ARCH<span> / </span>Competition</a>
+    <a class="brand" href="./" aria-label="ARCH Competition">ARCH<span class="brand-divider"> / </span>Competition</a>
     <div class="header-label">COMPETITION INTELLIGENCE <span> / </span> ARCHITECTURE</div>
     <nav class="topnav" aria-label="Điều hướng chính">
       <button class="nav-tab active" type="button" data-view="radar">Cuộc thi</button>
-      <button class="nav-tab" type="button" data-view="calendar">Lịch hạn nộp</button>
+      <button class="nav-tab" type="button" data-view="calendar">Lịch</button>
+      <button class="nav-tab" type="button" data-view="sources">Nguồn tin</button>
     </nav>
+    <button type="button" id="backgroundToggle" class="focus-toggle" aria-pressed="false">Tập trung</button>
   </header>
   <section class="hero">
     <div class="meta-row"><span class="point"></span><span>ARCH Competition / RESEARCH DESK</span><span id="todayText">VIETNAM</span></div>
@@ -24,11 +26,12 @@
     <p id="heroDescription">Theo dõi các cuộc thi kiến trúc có nguồn rõ ràng, xem thời hạn được xác minh và lưu lịch nộp bài theo giờ Việt Nam.</p>
     <div id="metrics" class="metrics" aria-live="polite"></div>
   </section>
-  <main id="app" class="workspace" aria-live="polite">
+  <main id="app" class="workspace">
     <div class="loading">Đang tải dữ liệu cuộc thi...</div>
   </main>
-  <footer class="footer"><span>ARCH Competition · CUỘC THI KIẾN TRÚC & LỊCH HẠN NỘP</span><span>Mốc chính thức có nguồn · Màu xanh lá chỉ là dự kiến</span><a href="https://github.com/khoinekbayyyy-max/arch-os" target="_blank" rel="noopener noreferrer">SOURCE CODE ↗</a></footer>
+  <footer class="footer"><span>ARCH Competition</span><span>Mốc xanh lá là dự kiến</span><a href="https://github.com/khoinekbayyyy-max/arch-os" target="_blank" rel="noopener noreferrer">SOURCE CODE ↗</a></footer>
 </div>
-<script src="./app.js?v=arch-v31-panels-20261203" defer></script>
+<dialog id="contestDialog" class="detail-dialog" aria-labelledby="detailTitle"><form method="dialog" class="detail-close"><button aria-label="Đóng chi tiết" autofocus>×</button></form><div id="detailContent"></div></dialog>
+<script src="./app.js?v=arch-v33-workspace-1" defer></script>
 </body>
 </html>
