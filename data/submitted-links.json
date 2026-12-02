@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-03",
+  "purpose": "User-submitted posts awaiting content verification; not official contest listings",
+  "items": [
+    {
+      "id": "facebook-share-1Mn76F1TEM",
+      "title": "Bài Facebook do người dùng gửi — chưa đọc được nội dung",
+      "url": "https://www.facebook.com/share/p/1Mn76F1TEM/",
+      "submittedAt": "2026-12-03",
+      "sourceType": "social_post",
+      "status": "needs_source_content",
+      "verified": false,
+      "contestName": null,
+      "deadline": null,
+      "eligibilityClass": "needs_review",
+      "notes": "Facebook share link was not accessible to web browser and Exa; no inference about content, contest, organizer or date. Await screenshot or pasted text."
+    }
+  ]
+}
