@@ -36,6 +36,17 @@ class Quality(unittest.TestCase):
         one=scan.group_key({"title":"THÔNG TIN VỀ CUỘC THI THIẾT KẾ CÔNG TRÌNH VÀ GIẢI PHÁP PHÒNG CHỐNG THIÊN TAI","url":"a"})
         two=scan.group_key({"title":"Cuộc thi thiết kế công trình và giải pháp thích ứng, phòng, chống thiên tai tại Việt Nam","url":"b"})
         self.assertEqual(one,two)
+    def test_aif_mirrored_by_university_not_facebook_scraping(self):
+        # Facebook page is an official manual-review source; HAU mirrors announcements.
+        self.assertTrue(any(x[1]=="https://archihau.edu.vn/" and x[2]=="archihau.edu.vn" for x in scan.SOURCES))
+        self.assertFalse(any(x[2]=="facebook.com" for x in scan.SOURCES))
+    def test_aif_2026_documented_as_tentative_history(self):
+        from validate import load
+        p=next(x for x in load("data/catalog.json")["items"] if x["id"]=="psp")
+        self.assertEqual(p["historicalDeadline"]["date"],"2026-08-20")
+        self.assertFalse(p["verified"])
+        self.assertEqual(p["eligibilityClass"],"year3_eligible")
+        self.assertEqual(p["monitoringSource"],"https://www.facebook.com/ArchitecturalInnovationFund")
     def test_dtu_coverage_present(self):
         self.assertTrue(any(x[2]=="kkientruc.duytan.edu.vn" and "cac-cuoc-thi-kien-truc-thiet-ke" in x[1] for x in scan.SOURCES))
     def test_domain_restriction(self):
