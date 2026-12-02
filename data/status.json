@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-02T18:09:26Z",
-  "sourcesChecked": 13,
-  "ok": 11,
+  "checkedAt": "2026-12-02T18:12:16Z",
+  "sourcesChecked": 14,
+  "ok": 12,
   "errors": [
     {
       "source": "INSPIRELI",
@@ -70,6 +70,12 @@
       "message": "HTTP Error 403: Forbidden"
     },
     {
+      "source": "Khoa Kiến trúc DTU",
+      "url": "https://kkientruc.duytan.edu.vn/cac-cuoc-thi-kien-truc-thiet-ke",
+      "status": "ok",
+      "candidatesAdded": 5
+    },
+    {
       "source": "Tạp chí Kiến trúc VN",
       "url": "https://www.tapchikientruc.com.vn/",
       "status": "ok",
@@ -94,8 +100,8 @@
       "candidatesAdded": 0
     }
   ],
-  "newCandidates": 1,
-  "candidatesInFeed": 6,
+  "newCandidates": 6,
+  "candidatesInFeed": 11,
   "mode": "discovery_only",
   "health": "partial"
 }
