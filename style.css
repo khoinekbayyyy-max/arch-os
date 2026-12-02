@@ -65,3 +65,30 @@
 .tentative-tag{display:inline-block;border:1px solid #acd4b5;background:#f8fff9;padding:5px 8px;font:10px/1.4 var(--mono);color:var(--tentative-ink);text-decoration:none}
 .tentative-tag:hover{background:var(--tentative);color:white;border-color:var(--tentative)}
 @media(max-width:700px){.month-tentative{padding:13px 12px}.tentative-tag{font-size:9px}.tentative-head span:last-child{margin-left:0}}
+
+
+/* Operational dashboard: data quality must be visible at point of use. */
+.monitor-panel{display:flex;align-items:center;justify-content:space-between;gap:13px 22px;flex-wrap:wrap;border:1px solid var(--line);padding:15px 17px;margin:0 0 29px;background:rgba(247,247,243,.85)}
+.monitor-panel strong{display:block;font:11px var(--mono);letter-spacing:.04em;margin-bottom:7px}
+.monitor-panel span{font:11px/1.6 var(--mono);color:var(--dim)}
+.monitor-panel.alert-warning{border-left:5px solid #c48a39;background:#f8f0dc}
+.monitor-panel.alert-danger{border-left:5px solid #b34737;background:#f8e9e4}
+.monitor-panel.alert-ok{border-left:5px solid #367d59;background:#eaf3ea}
+.monitor-actions{display:flex;flex-wrap:wrap;gap:8px 17px;align-items:center}
+.monitor-actions a{font:10px var(--mono);color:var(--ink)}
+.contest-qualifier{margin-top:12px;font:10px var(--mono);letter-spacing:.03em;font-weight:500}
+.contest-qualifier.official{color:#33634d}
+.contest-qualifier.tentative{color:var(--tentative)}
+.contest-qualifier.pending{color:var(--dim)}
+.contest .time strong.tentative{color:var(--tentative)}
+.contest .time strong.pending{color:var(--dim);font-weight:400}
+.contest-actions{display:flex;align-items:center;gap:12px;justify-content:space-between;flex-wrap:wrap;margin-top:15px}
+.contest-actions a{font:10px var(--mono)}
+.dispute{color:#9e3b2a!important;font-weight:600}
+.calendar-options{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;margin:-5px 0 25px}
+.calendar-options label{display:flex;gap:9px;align-items:center;cursor:pointer;font:12px var(--sans)}
+.calendar-options input{accent-color:var(--red);width:16px;height:16px}
+.calendar-options .small{margin:0}
+.feed-candidates .updates{padding-bottom:10px}
+.feed-candidates .update{min-width:0}
+@media(max-width:700px){.contest-list{grid-template-columns:1fr}.monitor-panel{padding:12px 14px}.monitor-actions{width:100%;justify-content:space-between}.calendar-options{align-items:flex-start}.contest-actions{justify-content:flex-start}}
