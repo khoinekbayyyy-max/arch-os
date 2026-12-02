@@ -1,66 +1,182 @@
 #!/usr/bin/env python3
-"""Discover possible contests from public listing pages; do not invent deadlines."""
-import json, re, urllib.request, urllib.parse
+"""ARCH Competition source discovery.
+
+This is a conservative *lead finder*, not a verification engine. It only
+publishes candidate links and source health. It never mutates catalog.json.
+stdlib-only; designed for scheduled GitHub Actions.
+"""
+import json
+import re
+import sys
+import urllib.parse
+import urllib.request
+from datetime import datetime, timezone
 from html.parser import HTMLParser
 from pathlib import Path
-from datetime import datetime, timezone
 
-ROOT=Path(__file__).resolve().parent.parent
-SOURCES=[
- ("ArchDaily Student Competitions","https://www.archdaily.com/student-competitions","archdaily.com","editorial"),
- ("ArchDaily Architecture Competitions","https://www.archdaily.com/architecture-competitions","archdaily.com","editorial"),
- ("iF DESIGN STUDENT AWARD","https://ifdesign.com/en/if-design-student-award","ifdesign.com","official"),
- ("INSPIRELI Awards","https://www.inspireli.com/en/","inspireli.com","official"),
- ("Architecture MasterPrize","https://architectureprize.com/","architectureprize.com","official"),
- ("Holcim Foundation Awards","https://www.holcimfoundation.org/","holcimfoundation.org","official"),
- ("Buildner Competitions","https://www.buildner.com/competitions","buildner.com","official")
+ROOT = Path(__file__).resolve().parents[1]
+DATA = ROOT / "data"
+SOURCES = [
+    ("ArchDaily Student Competitions", "https://www.archdaily.com/student-competitions", "archdaily.com", "editorial"),
+    ("ArchDaily Competitions", "https://www.archdaily.com/architecture-competitions", "archdaily.com", "editorial"),
+    ("iF Student Award", "https://ifdesign.com/en/if-design-student-award", "ifdesign.com", "organizer"),
+    ("INSPIRELI", "https://www.inspireli.com/en/", "inspireli.com", "organizer"),
+    ("Architecture MasterPrize", "https://architectureprize.com/", "architectureprize.com", "organizer"),
+    ("Holcim Foundation", "https://www.holcimfoundation.org/", "holcimfoundation.org", "organizer"),
+    ("Buildner", "https://www.buildner.com/", "buildner.com", "organizer"),
 ]
-class Parser(HTMLParser):
- def __init__(self):
-  super().__init__(); self.current=None; self.words=[]; self.links=[]
- def handle_starttag(self,tag,attrs):
-  if tag=="a":self.current=dict(attrs).get("href","");self.words=[]
- def handle_data(self,data):
-  if self.current is not None:self.words.append(data)
- def handle_endtag(self,tag):
-  if tag=="a" and self.current is not None:
-   label=" ".join(" ".join(self.words).split())
-   if label:self.links.append((label[:200],self.current))
-   self.current=None
-def get(url):
- req=urllib.request.Request(url,headers={"User-Agent":"Mozilla/5.0 (compatible; ARCH-Competition-Radar/1.0)","Accept":"text/html"})
- with urllib.request.urlopen(req,timeout=18) as r:
-  if "text" not in r.headers.get("content-type","") and "html" not in r.headers.get("content-type",""):
-   raise ValueError("not an HTML page")
-  return r.read(1600000).decode("utf-8","replace")
-def load(name,default):
- p=ROOT/"data"/name
- return json.loads(p.read_text("utf-8")) if p.exists() else default
-def write(name,obj):
- (ROOT/"data"/name).write_text(json.dumps(obj,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
-def good(label,url):
- text=(label+" "+urllib.parse.urlparse(url).path.replace("-"," ")).lower()
- keywords=("competition","contest","award","architect","student","pavilion","design challenge","open call")
- return len(label)>9 and any(x in text for x in keywords) and not re.search(r"\b(201[0-9]|202[0-5])\b",text)
+NEGATIVE = re.compile(
+    r"\b(winner|winners|winning|jury|juror|judge|judges|judging|"
+    r"celebration|interview|awardee|alumni|laureate|"
+    r"award ceremony|press release|featured news|icons of|"
+    r"results|past edition|gallery|archive|firm of the year)\b", re.I)
+POSITIVE = re.compile(
+    r"\b(open call|call for (entries|submissions|projects)|"
+    r"applications open|submit your|submission|register now|"
+    r"architecture competition|architectural competition|"
+    r"design competition|student design challenge|student project awards|"
+    r"student architecture award|design award 20\d\d|"
+    r"competition 20\d\d|competitions 20\d\d)\b", re.I)
+RELEVANCE = re.compile(
+    r"\b(architect|urban|interior|design|student|pavilion|"
+    r"public space|landscape|housing|built environment|"
+    r"structure|building)\b", re.I)
+BAD_PATH = re.compile(
+    r"/(login|account|privacy|cookies?|terms|about|contact|"
+    r"newsletters?|jury|judge|winners?|archives?|"
+    r"press|media|team|career|job|faqs?|categories)/?", re.I)
+
+class Anchors(HTMLParser):
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.links = []
+        self.href = None
+        self.text = []
+        self.ignore = 0
+    def handle_starttag(self, tag, attrs):
+        if tag in ("script", "style", "noscript"):
+            self.ignore += 1
+        if tag == "a" and not self.ignore:
+            self.href = dict(attrs).get("href", "")
+            self.text = []
+    def handle_data(self, value):
+        if self.href is not None and not self.ignore:
+            self.text.append(value)
+    def handle_endtag(self, tag):
+        if tag == "a" and self.href is not None:
+            title = " ".join(" ".join(self.text).split())
+            if title:
+                self.links.append((title[:190], self.href))
+            self.href = None
+            self.text = []
+        if tag in ("script", "style", "noscript"):
+            self.ignore = max(0, self.ignore - 1)
+
+def normalize(href, base, host):
+    parsed = urllib.parse.urlparse(urllib.parse.urljoin(base, href))
+    name = (parsed.hostname or "").lower()
+    if parsed.scheme != "https" or not (name == host or name.endswith("." + host)):
+        return None
+    if not parsed.path.strip("/") or BAD_PATH.search(parsed.path):
+        return None
+    return urllib.parse.urlunparse(("https", name, parsed.path.rstrip("/"), "", "", ""))
+
+def accepted(title, url, year=2026):
+    text = (title + " " + urllib.parse.urlparse(url).path.replace("-", " ")).lower()
+    if len(title) < 18 or NEGATIVE.search(text):
+        return False
+    if BAD_PATH.search(urllib.parse.urlparse(url).path):
+        return False
+    if not (POSITIVE.search(text) and RELEVANCE.search(text)):
+        return False
+    # Reject old-year-specific articles. Leave undated campaigns for review.
+    years = [int(y) for y in re.findall(r"\b20\d\d\b", text)]
+    if years and max(years) < year:
+        return False
+    return True
+
+def request(url):
+    req = urllib.request.Request(url, headers={
+        "User-Agent": "Mozilla/5.0 (compatible; ARCH-Competition-Radar/2.0; public research)",
+        "Accept": "text/html,application/xhtml+xml",
+    })
+    with urllib.request.urlopen(req, timeout=17) as response:
+        content_type = response.headers.get("Content-Type", "").lower()
+        if "html" not in content_type and "text" not in content_type:
+            raise ValueError("Non-HTML source")
+        return response.read(1500000).decode("utf-8", "replace")
+
+def load(filename, default):
+    path = DATA / filename
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return default
+
+def dump(filename, document):
+    path = DATA / filename
+    path.write_text(json.dumps(document, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
 def main():
- now=datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00","Z")
- existing=load("discoveries.json",{"items":[]})
- saved={x["url"]:x for x in existing.get("items",[]) if x.get("url")}
- ok=0;error=[];new=0
- for name,page,domain,kind in SOURCES:
-  try:
-   h=get(page);p=Parser();p.feed(h);ok+=1; added=0
-   for label,href in p.links:
-    parsed=urllib.parse.urlparse(urllib.parse.urljoin(page,href))
-    if parsed.scheme!="https" or not (parsed.hostname==domain or (parsed.hostname or "").endswith("."+domain)):continue
-    if any(k in parsed.path.lower() for k in ("/login","/privacy","/careers","/cookie","/account")):continue
-    u=urllib.parse.urlunparse((parsed.scheme,parsed.netloc.lower(),parsed.path.rstrip("/"),"","",""))
-    if u==page.rstrip("/") or not good(label,u) or u in saved or added>=10:continue
-    saved[u]={"title":label,"url":u,"publisher":name,"sourceType":kind,"firstSeenAt":now,"verified":False}
-    added+=1;new+=1
-  except Exception as e:
-   error.append({"source":name,"reason":str(e)[:160]})
- write("discoveries.json",{"updatedAt":now,"items":sorted(saved.values(),key=lambda x:x.get("firstSeenAt",""),reverse=True)[:80]})
- write("status.json",{"checkedAt":now,"sourcesChecked":len(SOURCES),"ok":ok,"errors":error,"newCandidates":new,"mode":"discovery_only","note":"Candidate links have not been verified for deadline or eligibility."})
- print("ARCH Competition scan:",ok,"/",len(SOURCES),"sources;",new,"new candidate URLs;",len(error),"errors")
-if __name__=="__main__":main()
+    now = datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z")
+    current_year = datetime.now(timezone.utc).year
+    prior = load("discoveries.json", {"items": []})
+    stored = {}
+    # Prune stale/noisy legacy candidates; do not rewrite editorial catalog.
+    for item in prior.get("items", []):
+        if not isinstance(item, dict) or not item.get("url") or not item.get("title"):
+            continue
+        if not accepted(item["title"], item["url"], current_year):
+            continue
+        if item["url"] not in stored:
+            stored[item["url"]] = item
+    checks, failures, seen, new = [], [], set(), 0
+    for name, source, host, source_kind in SOURCES:
+        try:
+            parser = Anchors()
+            parser.feed(request(source))
+            accepted_here = 0
+            for title, href in parser.links:
+                url = normalize(href, source, host)
+                if not url or not accepted(title, url, current_year):
+                    continue
+                seen.add(url)
+                if url in stored:
+                    stored[url]["lastSeenAt"] = now
+                    continue
+                if accepted_here >= 16:
+                    continue
+                stored[url] = {
+                    "title": title, "url": url, "publisher": name,
+                    "sourceType": source_kind, "firstSeenAt": now,
+                    "lastSeenAt": now, "verified": False,
+                    "reviewStatus": "candidate", "year3Eligibility": "unknown"
+                }
+                accepted_here += 1
+                new += 1
+            checks.append({"source": name, "url": source, "status": "ok", "candidatesAdded": accepted_here})
+        except Exception as ex:
+            message = str(ex)[:160]
+            failures.append({"source": name, "url": source, "reason": message})
+            checks.append({"source": name, "url": source, "status": "error", "message": message})
+    # Freshness-first: avoid letting candidate feed accumulate unrelated links forever.
+    candidates = sorted(stored.values(), key=lambda x: x.get("lastSeenAt", x.get("firstSeenAt", "")), reverse=True)[:100]
+    good = len(checks) - len(failures)
+    dump("discoveries.json", {
+        "schemaVersion": 2,
+        "updatedAt": now,
+        "disclaimer": "Unverified links. A match is NOT evidence of an open competition, year-3 eligibility or deadline.",
+        "items": candidates,
+    })
+    dump("status.json", {
+        "checkedAt": now, "sourcesChecked": len(SOURCES),
+        "ok": good, "errors": failures, "checks": checks,
+        "newCandidates": new, "candidatesInFeed": len(candidates),
+        "mode": "discovery_only", "health": "ok" if not failures else ("partial" if good else "down"),
+    })
+    print(f"ARCH Competition: {good}/{len(SOURCES)} sources, {new} new leads, {len(candidates)} saved, {len(failures)} errors.")
+    if good == 0:
+        print("WARNING: All sources unavailable; no proof of an up-to-date radar.", file=sys.stderr)
+
+if __name__ == "__main__":
+    main()
