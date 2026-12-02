@@ -1,4 +1,4 @@
-name: ARCH OS Competition Radar
+name: ARCH Competition Radar
 
 on:
   push:
