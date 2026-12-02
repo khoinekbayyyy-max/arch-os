@@ -111,3 +111,12 @@ An existing ChatGPT automation ARCH OS Radar cuộc thi + Facebook is scheduled 
 
 
 UX note: Calendar now has two accessible month/year dropdown controls so users can jump directly to future months (e.g. 11/2027) without pressing Next repeatedly; it keeps tentative green vs official deadline provenance distinct.
+
+## Radar v2 — Evidence Intelligence (03/12/2026)
+
+- Daily GitHub Actions scans registered public pages and then reads up to 70 candidate / catalog source URLs. Each read is independent and reports a real status; PDF text is supported when pdftotext is available. Scanned/image-only PDFs and login/blocked pages require manual review.
+- Extracts verbatim snippets about deadline, eligibility, fees and prizes. Compares deadline/eligibility evidence hashes with prior successful snapshots and shows change alerts with before/after quotes. First successful scan establishes baseline. Source errors retain prior evidence marked stale, not a fresh finding.
+- Expands public sources using previously cataloged organizer domains. Existing source health and Facebook snapshots remain separate.
+- Optional AI review: set repository Actions secret OPENAI_API_KEY and repository variable ARCH_AI_MODEL to a model supporting JSON response format. No key is embedded; no calls without both settings. Maximum eight calls per run, only evidence snippets; outputs and exact quotes are unverified suggestions. This uses a paid API if enabled; no automatic enrollment.
+- The v2 evidence feed is automatically published by GitHub Actions to data/intelligence.json. It is NOT a verified calendar. The curated catalog and existing calendar are deliberately preserved. No automatic promotion of dates from regex/AI, no guaranteed Facebook access, no push notifications, and no proof of complete coverage. Review evidence with the organizer before editing catalog.json. Changes in evidence are possible changes, not confirmed extensions.
+- UI displays evidence queue, source errors, AI configuration status and change log. If the feed is missing, it explicitly shows no scan result. Existing local saves and calendar remain unchanged.

@@ -2,7 +2,7 @@
 (function () {
   'use strict';
   var app=document.getElementById('app'),metrics=document.getElementById('metrics');
-  var state={view:'radar',filter:'all',query:'',month:null,selected:null,catalog:[],discoveries:[],userSubmissions:[],socialSources:[],socialFindings:[],socialCheckedAt:null,status:null,catalogDate:null,calendarOnlyYear3:false,saved:[],cacheUsed:false,cacheSavedAt:null};
+  var state={view:'radar',filter:'all',query:'',month:null,selected:null,catalog:[],discoveries:[],userSubmissions:[],socialSources:[],socialFindings:[],socialCheckedAt:null,intelligence:null,status:null,catalogDate:null,calendarOnlyYear3:false,saved:[],cacheUsed:false,cacheSavedAt:null};
   var VIETNAM='Asia/Ho_Chi_Minh';
   try { state.saved=JSON.parse(localStorage.getItem('arch_competition_saved')||'[]');if(!Array.isArray(state.saved))state.saved=[]; } catch(_){state.saved=[];}
   function saveContest(id){var idx=state.saved.indexOf(id);if(idx>=0)state.saved.splice(idx,1);else state.saved.push(id);try{localStorage.setItem('arch_competition_saved',JSON.stringify(state.saved));}catch(_){}renderRadar()}
@@ -82,6 +82,23 @@
       ' · '+ok+'/'+total+' nguồn truy cập được</span></div>'+
       '<div class="monitor-actions"><span>'+failures+' nguồn lỗi · '+conflicts+' lịch xung đột</span>'+
       '<a href="https://github.com/khoinekbayyyy-max/arch-os/actions" target="_blank" rel="noopener noreferrer">Nhật ký quét ↗</a></div></aside>';
+  }
+  function intelligenceUI(){
+    var data=state.intelligence;
+    if(!data||!data.checkedAt)return '<section class="monitor-panel alert-warning"><div><strong>RADAR V2 · CHƯA CÓ KẾT QUẢ ĐỌC CHỨNG CỨ</strong><span>Chờ lần chạy GitHub Actions thành công.</span></div></section>';
+    var rows=Array.isArray(data.items)?data.items:[],changes=Array.isArray(data.changes)?data.changes:[];
+    var good=rows.filter(function(x){return x.status!=='source_error'}).length;
+    var pending=rows.filter(function(x){return x.kind==='candidate'||x.status==='source_error'}).sort(function(a,b){return Number(b.status==='evidence_found')-Number(a.status==='evidence_found')});
+    function evidence(x){
+      var groups=x.evidence||{};
+      return ['deadline','eligibility','other'].map(function(k){
+        var label={deadline:'Thời hạn được nhắc',eligibility:'Đối tượng được nhắc',other:'Lệ phí / giải thưởng'}[k];
+        return (groups[k]||[]).slice(0,2).map(function(q){return '<p class="small"><b>'+label+':</b> '+e(q)+'</p>'}).join('');
+      }).join('');
+    }
+    var cards=pending.slice(0,30).map(function(x){return '<article class="update"><small>'+e(x.status==='source_error'?'NGUỒN LỖI · CHỨNG CỨ CŨ NẾU CÓ':x.status==='evidence_found'?'CÓ TRÍCH ĐOẠN · CHỜ XÁC MINH':'CHƯA TÌM THẤY CHỨNG CỨ')+'</small><h3>'+e(x.title)+'</h3>'+evidence(x)+(x.ai&&x.ai.status==='reviewed_unverified'?'<p class="small">AI gợi ý (chưa xác minh): '+e(x.ai.summary)+'</p>':'')+'<a href="'+e(link(x.url))+'" target="_blank" rel="noopener noreferrer">Đối chiếu nguồn ↗</a></article>'}).join('');
+    var alerts=changes.slice(0,12).map(function(x){return '<article class="update"><small>THAY ĐỔI CẦN KIỂM TRA · '+e(vietnamTime(x.detectedAt))+'</small><h3>'+e(x.title)+'</h3><details><summary>So sánh trích đoạn trước / sau</summary><p><b>Trước</b></p>'+evidence({evidence:x.before})+'<p><b>Sau</b></p>'+evidence({evidence:x.after})+'</details><a href="'+e(link(x.url))+'" target="_blank" rel="noopener noreferrer">Kiểm tra thay đổi ↗</a></article>'}).join('');
+    return '<section class="social-radar" aria-label="Radar v2"><div class="eyebrow">RADAR 2.0 / EVIDENCE INTELLIGENCE</div><h2 class="section-heading">Rà soát thể lệ & thay đổi</h2><p class="small">Lần đọc: '+e(vietnamTime(data.checkedAt))+' · '+good+'/'+rows.length+' trang đọc được · AI: '+(data.aiConfigured?'đã cấu hình':'chưa cấu hình')+'. Trích đoạn tự động không phải hạn chính thức.</p><details class="fold" open><summary>NHẬT KÝ THAY ĐỔI · '+changes.length+'</summary>'+(alerts?'<div class="update-list">'+alerts+'</div>':'<p class="small">Chưa có thay đổi chứng cứ được ghi nhận.</p>')+'</details><details class="fold"><summary>HÀNG CHỜ ĐỌC CHỨNG CỨ · '+pending.length+'</summary>'+(cards?'<div class="update-list">'+cards+'</div>':'<p class="small">Chưa có ứng viên cần rà soát.</p>')+'</details></section>';
   }
   function candidatesUI(){
     var items=state.discoveries.filter(function(c){return c.verified===false}).slice(0,24);
@@ -174,7 +191,7 @@
       '<span class="count-text">'+show.length+' / '+all.length+' MỤC</span></div>'+
       (show.length?'<div class="contest-list">'+show.map(contestCard).join('')+'</div>':'<div class="empty">Không có cuộc thi phù hợp. Thử đổi bộ lọc hoặc từ khóa.</div>')+
       '<div class="section-divider"></div><div class="eyebrow">02 / MONITORING QUEUE</div><h2 class="section-heading">Thông báo mới cần rà soát</h2>'+
-      candidatesUI()+userSubmissionsUI()+socialRadarUI()+
+      intelligenceUI()+candidatesUI()+userSubmissionsUI()+socialRadarUI()+
       '<div class="note"><b>Nguyên tắc an toàn:</b> ngày xanh lá không phải hạn nộp thật, nguồn 403/404 không chứng minh giải bị hủy. Dữ liệu các mùa đã kiểm chứng cập nhật lần cuối '+e(dateText(state.catalogDate))+'. Các cuộc thi đã ngừng tổ chức không được đưa vào lịch.</div>';
     document.getElementById('search').addEventListener('input',function(ev){state.query=ev.target.value;var pos=ev.target.selectionStart;renderRadar();var inp=document.getElementById('search');inp.focus();inp.setSelectionRange(pos,pos)});
     document.querySelectorAll('[data-filter]').forEach(function(b){b.addEventListener('click',function(){state.filter=b.dataset.filter;renderRadar()})});
@@ -340,16 +357,17 @@
       if(!Array.isArray(catalog.items)||catalog.items.length===0)throw Error('Catalog không hợp lệ');
       state.catalog=catalog.items;
       state.catalogDate=catalog.verifiedAt||null;
-      var extra=await Promise.allSettled([fetchData('discoveries.json'),fetchData('status.json'),fetchData('submitted-links.json'),fetchData('social-sources.json'),fetchData('social-discoveries.json')]);
+      var extra=await Promise.allSettled([fetchData('discoveries.json'),fetchData('status.json'),fetchData('submitted-links.json'),fetchData('social-sources.json'),fetchData('social-discoveries.json'),fetchData('intelligence.json')]);
       state.discoveries=extra[0].status==='fulfilled'&&Array.isArray(extra[0].value.items)?extra[0].value.items:state.discoveries;
       state.status=extra[1].status==='fulfilled'?extra[1].value:state.status;
       state.userSubmissions=extra[2].status==='fulfilled'&&Array.isArray(extra[2].value.items)?extra[2].value.items:state.userSubmissions;
       state.socialSources=extra[3].status==='fulfilled'&&Array.isArray(extra[3].value.sources)?extra[3].value.sources:state.socialSources;
       state.socialFindings=extra[4].status==='fulfilled'&&Array.isArray(extra[4].value.items)?extra[4].value.items:state.socialFindings;
       state.socialCheckedAt=extra[4].status==='fulfilled'?extra[4].value.updatedAt:state.socialCheckedAt;
+      state.intelligence=extra[5].status==='fulfilled'?extra[5].value:null;
       state.cacheUsed=false;state.cacheSavedAt=new Date().toISOString();
       try{
-        localStorage.setItem('arch_competition_cache_v1',JSON.stringify({catalog:catalog,discoveries:state.discoveries,status:state.status,userSubmissions:state.userSubmissions,socialSources:state.socialSources,socialFindings:state.socialFindings,socialCheckedAt:state.socialCheckedAt,savedAt:state.cacheSavedAt}));
+        localStorage.setItem('arch_competition_cache_v1',JSON.stringify({catalog:catalog,discoveries:state.discoveries,status:state.status,userSubmissions:state.userSubmissions,socialSources:state.socialSources,socialFindings:state.socialFindings,socialCheckedAt:state.socialCheckedAt,intelligence:state.intelligence,savedAt:state.cacheSavedAt}));
       }catch(_){}
       render();
     }catch(err){
@@ -364,6 +382,7 @@
             state.socialSources=Array.isArray(cached.socialSources)?cached.socialSources:[];
             state.socialFindings=Array.isArray(cached.socialFindings)?cached.socialFindings:[];
             state.socialCheckedAt=cached.socialCheckedAt||null;
+            state.intelligence=cached.intelligence||null;
             state.cacheSavedAt=cached.savedAt||null;
           }
         }catch(_){}

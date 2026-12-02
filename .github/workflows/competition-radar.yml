@@ -5,6 +5,9 @@ on:
     branches: [main]
     paths:
       - "scripts/scan.py"
+      - "scripts/intelligence.py"
+      - "app.js"
+      - "index.html"
       - ".github/workflows/competition-radar.yml"
   schedule:
     - cron: "33 14 * * *"
@@ -22,7 +25,7 @@ concurrency:
 jobs:
   scan-and-publish:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 15
     environment: github-pages
     steps:
       - name: Checkout
@@ -35,13 +38,21 @@ jobs:
         run: node --test tests/app.test.cjs
       - name: Find updates on public competition sources
         run: python3 scripts/scan.py
+      - name: Ensure PDF text reader is available
+        run: command -v pdftotext || (sudo apt-get update && sudo apt-get install -y poppler-utils)
+        continue-on-error: true
+      - name: Read evidence and monitor changes
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          ARCH_AI_MODEL: ${{ vars.ARCH_AI_MODEL }}
+        run: python3 scripts/intelligence.py
       - name: Validate generated feed before publishing
         run: python3 scripts/validate.py
       - name: Commit discovery snapshots
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/discoveries.json data/status.json
+          git add data/discoveries.json data/status.json data/intelligence.json
           if ! git diff --cached --quiet; then
             git commit -m "chore(radar): daily source scan"
             # Only generated feeds are committed here. Prefer the current

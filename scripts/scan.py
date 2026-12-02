@@ -33,6 +33,9 @@ SOURCES = [
     ("HUTECH Kiến trúc Xây dựng", "https://www.hutech.edu.vn/khoaktxd/", "hutech.edu.vn", "university"),
     ("AYDA Việt Nam", "https://ayda.com.vn/", "ayda.com.vn", "organizer"),
     ("ASDA Việt Nam", "https://asda.americanstandard-apac.com/vn/", "americanstandard-apac.com", "organizer"),
+    ("Buildner · Architecture Competitions", "https://architecturecompetitions.com/", "architecturecompetitions.com", "organizer"),
+    ("Tamayouz Award", "https://www.tamayouz-award.com/", "tamayouz-award.com", "organizer"),
+    ("TOSTEM Asia Design Award", "https://www.tostemasia.com/TADA/vn/index", "tostemasia.com", "organizer"),
     ("Khoa Kiến trúc DTU", "https://kkientruc.duytan.edu.vn/cac-cuoc-thi-kien-truc-thiet-ke", "kkientruc.duytan.edu.vn", "university"),
 ]
 NEGATIVE = re.compile(
