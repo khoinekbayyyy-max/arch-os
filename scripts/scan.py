@@ -26,6 +26,7 @@ SOURCES = [
     ("Holcim Foundation", "https://www.holcimfoundation.org/", "holcimfoundation.org", "organizer"),
     ("Buildner", "https://www.buildner.com/", "buildner.com", "organizer"),
     ("Tạp chí Kiến trúc VN", "https://www.tapchikientruc.com.vn/", "tapchikientruc.com.vn", "editorial"),
+    ("Tạp chí Kiến trúc · Cuộc thi trong nước", "https://www.tapchikientruc.com.vn/category/cuoc-thi/ct-trong-nuoc", "tapchikientruc.com.vn", "editorial"),
     ("ĐH Kiến trúc TP.HCM", "https://uah.edu.vn/", "uah.edu.vn", "university"),
     ("ĐH Kiến trúc Hà Nội", "https://hau.edu.vn/", "hau.edu.vn", "university"),
     ("HUTECH Kiến trúc Xây dựng", "https://www.hutech.edu.vn/khoaktxd/", "hutech.edu.vn", "university"),
