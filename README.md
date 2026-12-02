@@ -90,3 +90,11 @@ Một lịch chính thức chỉ xuất hiện nếu có link nguồn, mùa cụ
 - Nguồn: https://baocaobang.vn/phat-dong-thi-tuyen-phuong-an-kien-truc-nha-ve-sinh-cong-cong-phuc-vu-du-lich-cao-bang-3193866.html
 - Nguồn đăng tải liên quan của tỉnh: https://caobangtourism.com.vn/vi/tin-tuc/phat-dong-thi-tuyen-phuong-an-kien-truc-nha-ve-sinh-cong-cong-phuc-vu-du-lich-cao-bang-277
 - Bộ quét đã bổ sung chuyên mục Cuộc thi Trong nước của Tạp chí Kiến trúc để tìm những cuộc thi tương tự.
+
+
+## Quỹ AIF — Facebook Architectural Innovation Fund (03/12/2026)
+- Kênh ban tổ chức: https://www.facebook.com/ArchitecturalInnovationFund
+- **Facebook không có nguồn bài đăng công khai ổn định cho trình quét không được cấp quyền API**. Không báo sai rằng Radar đã quét trực tiếp fanpage. Trang web có liên kết để kiểm tra thủ công, còn bộ quét theo dõi kênh đại học công khai như https://archihau.edu.vn/ và nguồn báo chí.
+- Cuộc thi **AIF Competition PSP03 — QUÁN (2026)** đã được kiểm tra với thông báo của Khoa Kiến trúc HAU https://archihau.edu.vn/buoi-giao-giang-de-cuoc-thi-psp03-public-spaces-for-people/: sinh viên kiến trúc tham gia cá nhân hoặc nhóm tối đa 3 người, hạn nộp 20/08/2026, ngày chấm chọn 29/08/2026.
+- Chỉ đặt **20/08/2027 bằng màu xanh lá, nhãn DỰ KIẾN**, suy theo lịch sử; không có lịch công bố chính thức cho PSP 2027.
+- Thông tin từ Facebook hoặc từ trường chỉ được gắn thành deadline chính thức sau khi đối chiếu đúng mùa, ngày và thể lệ; có thể bổ sung phương thức Facebook Graph API nếu được cấp quyền phù hợp.
