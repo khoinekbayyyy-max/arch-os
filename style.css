@@ -114,3 +114,7 @@
 .manual-source-item p{margin:7px 0;color:var(--dim)}
 .manual-source-item a{font:11px/1.5 var(--mono);color:var(--ink);text-decoration:underline;text-underline-offset:3px}
 @media(max-width:700px){.manual-sources-list{grid-template-columns:1fr}.manual-source-item{padding:14px}}
+
+.user-submissions{padding-top:27px;margin-top:24px;border-top:1px solid var(--line)}
+.user-submissions .update{border-left:4px solid #858b92}
+.user-submissions .update a{font:11px var(--mono)}
