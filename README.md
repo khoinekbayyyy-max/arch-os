@@ -98,3 +98,8 @@ Một lịch chính thức chỉ xuất hiện nếu có link nguồn, mùa cụ
 - Cuộc thi **AIF Competition PSP03 — QUÁN (2026)** đã được kiểm tra với thông báo của Khoa Kiến trúc HAU https://archihau.edu.vn/buoi-giao-giang-de-cuoc-thi-psp03-public-spaces-for-people/: sinh viên kiến trúc tham gia cá nhân hoặc nhóm tối đa 3 người, hạn nộp 20/08/2026, ngày chấm chọn 29/08/2026.
 - Chỉ đặt **20/08/2027 bằng màu xanh lá, nhãn DỰ KIẾN**, suy theo lịch sử; không có lịch công bố chính thức cho PSP 2027.
 - Thông tin từ Facebook hoặc từ trường chỉ được gắn thành deadline chính thức sau khi đối chiếu đúng mùa, ngày và thể lệ; có thể bổ sung phương thức Facebook Graph API nếu được cấp quyền phù hợp.
+
+## Bài Facebook do người dùng cung cấp ngày 03/12/2026
+- https://www.facebook.com/share/p/1Mn76F1TEM/
+- Công cụ đọc trang Facebook và bộ tìm kiếm thay thế đều không truy xuất được nội dung bài đăng. Không có đủ bằng chứng xác nhận tên cuộc thi, người tổ chức, ngày nộp hay tư cách sinh viên năm 3.
+- Link được lưu trong `data/submitted-links.json`, hiển thị ở Radar dưới **Bài đăng đang chờ kiểm tra**; không đồng bộ vào danh mục hoặc Calendar trước khi có ảnh chụp/nội dung bài đăng.
