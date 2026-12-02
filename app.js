@@ -278,7 +278,7 @@
       '<div class="calendar-layout"><section class="calendar-panel"><div class="monthhead"><h2 class="monthtitle">Tháng '+pad(m+1)+' / '+year+'</h2>'+
       '<div><button id="prev" class="monthbtn" aria-label="Tháng trước">←</button> <button id="current" class="monthbtn">Tháng này</button> <button id="next" class="monthbtn" aria-label="Tháng sau">→</button></div></div>'+
       monthOnlyMilestones(year,m+1)+tentativeStrip(year,m+1)+'<div class="cal-grid">'+days+'</div><div class="note">Mốc xanh lá là ngày hoặc khoảng tháng tham khảo theo mùa trước, chưa phải lịch chính thức. Mốc đỏ/xanh dương/xám trên ngày có thể là hạn chính thức hoặc mốc bài đăng còn cần xác minh (xem nhãn chi tiết).</div></section>'+
-      '<aside class="calendar-side"><div class="eyebrow">VERIFIED DATES</div><h2 class="section-heading">'+e(title)+'</h2>'+
+      '<aside class="calendar-side"><div class="eyebrow">DEADLINE SOURCES · VERIFIED / REPORTED</div><h2 class="section-heading">'+e(title)+'</h2>'+
       (items||'<div class="empty">Không có deadline tương lai đã được xác minh.</div>')+
       '<p class="small" style="margin-top:18px">* Màu đỏ dựa trên quy định hạng mục đã kiểm tra, có thể thay đổi ở mùa mới. Trước khi đăng ký luôn xem thể lệ gốc.</p></aside></div>'+
       '<div class="section-divider" id="season-watch"></div><div class="eyebrow">FOLLOW BY SEASON / NOT A DEADLINE</div><h2 class="section-heading">Các cuộc thi theo dõi tháng '+pad(m+1)+'</h2>'+
