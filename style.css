@@ -157,7 +157,7 @@
 :root {
   --paper:#eef0e6; --ink:#202721; --dim:#4c554c; --line:#b8c0b3;
   --line2:#d0d6ca; --white:#fcfcf7; --red:#8e3028;
-  --sans:"Be Vietnam Pro",Arial,"Noto Sans",system-ui,sans-serif;
+  --sans:Arial,"Segoe UI","Helvetica Neue","Noto Sans",sans-serif;
   --mono:var(--sans); --serif:var(--sans);
   --glass:rgba(251,251,244,.88); --glass-solid:#f8f9f2;
   --glass-border:rgba(255,255,255,.85); --glass-shadow:0 8px 28px rgba(27,43,27,.09);
@@ -270,3 +270,18 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;bac
 body,button,input,select,textarea{font-family:var(--sans)}
 .brand,.section-heading,.monthtitle,.contest h3{letter-spacing:-.015em;line-height:1.4}
 .status,.contest-qualifier,.tag,.cal-chip,.metric span,.nav-tab{line-height:1.5}
+
+/* Vietnamese-safe typography. No remote webfont dependency, no per-glyph Futura mixing. */
+:root {
+  --sans:Arial,"Segoe UI","Helvetica Neue","Noto Sans",sans-serif;
+  --mono:var(--sans);
+  --serif:var(--sans);
+}
+html{font-family:var(--sans);-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body,button,input,select,textarea{font-family:var(--sans)}
+body{line-height:1.65}
+h1,h2,h3,.brand,.section-heading,.monthtitle,.contest h3,.metric strong{letter-spacing:normal;line-height:1.45}
+.status,.contest-qualifier,.tag,.cal-chip,.metric span,.nav-tab,.day-number,.cal-dow,.pill,.secondary-action,.monthbtn,.fold summary{line-height:1.55;letter-spacing:normal}
+.contest h3,.section-heading,.monthtitle,.cal-chip,.status{overflow-wrap:anywhere;word-break:normal}
+.cal-chip{overflow:visible}
+@media(max-width:700px){.cal-chip{font-size:11px;line-height:1.55}.cal-day{min-height:83px}.nav-tab{font-size:14px}}
