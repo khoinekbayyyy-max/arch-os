@@ -1,0 +1,33 @@
+name: ARCH Competition · Live Source Smoke Test
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/scan.py"
+      - ".github/workflows/live-source-test.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  public-source-check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run public-source discovery without publishing
+        run: python3 scripts/scan.py
+      - name: Validate generated leads
+        run: python3 scripts/validate.py
+      - name: Display operational report
+        run: |
+          python3 - <<'PY'
+          import json
+          x=json.load(open("data/status.json"))
+          print("Source health:",x.get("health"),x.get("ok"),"/",x.get("sourcesChecked"))
+          for e in x.get("errors",[]):
+              print("BLOCKED:",e.get("source"),e.get("reason","")[:70])
+          print("Candidates:",x.get("candidatesInFeed"))
+          PY
