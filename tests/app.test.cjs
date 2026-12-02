@@ -195,3 +195,15 @@ test('Year-3 calendar view excludes graduation-only entries',async()=>{
   assert.doesNotMatch(html,/Tamayouz — International Graduation/);
   q.state.calendarOnlyYear3=false;
 });
+
+test('Radar layout has separate list, filter, saved, upcoming and source panels',async()=>{
+  await ready;
+  const q=sandbox.__qa;q.state.view='radar';q.state.filter='all';q.renderRadar();
+  const h=element('app').innerHTML;
+  for(const c of ['competition-panel','filter-panel','saved-panel','upcoming-panel','health-panel','source-queue','contest-summary','contest-deadline'])assert.ok(h.includes(c),c);
+  assert.equal((h.match(/id="search"/g)||[]).length,1);
+  assert.match(h,/data-filter="saved"/);
+  assert.match(h,/Chỉ mốc đã xác minh/);
+  q.state.view='calendar';q.calendarView();
+  assert.match(element('app').innerHTML,/calendar-shell/);
+});

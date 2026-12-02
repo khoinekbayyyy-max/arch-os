@@ -285,3 +285,93 @@ h1,h2,h3,.brand,.section-heading,.monthtitle,.contest h3,.metric strong{letter-s
 .contest h3,.section-heading,.monthtitle,.cal-chip,.status{overflow-wrap:anywhere;word-break:normal}
 .cal-chip{overflow:visible}
 @media(max-width:700px){.cal-chip{font-size:11px;line-height:1.55}.cal-day{min-height:83px}.nav-tab{font-size:14px}}
+
+
+/* v3.1 — independently floating panels, compact horizontal competition rows.
+   Background is portrait artwork: preserve its aspect ratio and avoid desktop cover magnification. */
+:root{--glass:rgba(249,250,242,.87);--glass-solid:#f6f7ef;--glass-border:rgba(255,255,255,.93);--glass-shadow:0 5px 24px rgba(39,50,35,.11);--panel-radius:15px}
+html{background:#d7ddcc}
+body{background:#d7ddcc}
+body::before{background-image:linear-gradient(90deg,#d7ddcc 0%,rgba(215,221,204,.3) 30%,rgba(215,221,204,.3) 70%,#d7ddcc 100%),url("./assets/landscape-background.webp");background-size:100% 100%,auto clamp(620px,100vh,960px);background-position:center,center top;background-repeat:no-repeat;opacity:1}
+.page{max-width:1460px;padding:26px 34px 32px}
+.site-header{position:relative;border-radius:var(--panel-radius);min-height:64px;padding:10px 23px}
+.hero{display:none}
+.workspace{background:transparent!important;border:0!important;box-shadow:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;padding:0;margin-top:clamp(36px,8vh,105px);overflow:visible}
+.glass-panel{min-width:0;background:var(--glass-solid);border:1px solid var(--glass-border);border-radius:var(--panel-radius);box-shadow:var(--glass-shadow);padding:22px}
+@supports ((backdrop-filter:blur(12px)) or (-webkit-backdrop-filter:blur(12px))){.glass-panel{background:var(--glass);backdrop-filter:blur(14px) saturate(105%);-webkit-backdrop-filter:blur(14px) saturate(105%)}}
+.radar-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,340px);gap:18px;align-items:start}
+.radar-sidebar{display:grid;gap:14px;min-width:0}
+.radar-sidebar .glass-panel{padding:19px}
+.competition-panel{padding:22px 24px}
+.competition-panel .workspace-header{margin:0 0 14px;align-items:center}
+.competition-panel .section-heading{font-size:30px;margin:0 0 3px}
+.radar-sidebar .section-heading{font-size:21px;margin:0 0 10px}
+.search-row{margin-bottom:12px;display:flex}
+.search-row .search{width:100%;flex:1;border-color:#c2cabe;background:rgba(255,255,255,.59)}
+.competition-panel .contest-list{display:flex;flex-direction:column;border:0;border-radius:0;background:transparent;overflow:visible}
+.competition-panel .contest,.competition-panel .contest:nth-child(odd){display:grid;grid-template-columns:minmax(0,1fr) minmax(155px,29%);gap:16px;align-items:start;border:0;border-top:1px solid #c8cfc1;padding:18px 0;background:transparent;min-height:0}
+.competition-panel .contest:hover{background:rgba(255,255,255,.23)}
+.contest-summary,.contest-deadline{min-width:0}
+.contest-summary .contest-head{display:block}
+.contest-summary h3{font-size:19px;line-height:1.45;margin:7px 0 3px;overflow-wrap:anywhere}
+.contest-summary .contest-qualifier{font-size:12px;line-height:1.55;margin-top:6px}
+.contest-summary p{margin:3px 0;color:var(--dim);font-size:14px;line-height:1.6}
+.contest-summary .tags{margin:5px 0;gap:4px}
+.contest-detail{font-size:13px;margin-top:8px;color:var(--dim)}
+.contest-detail summary{cursor:pointer;min-height:34px;padding:6px 0}
+.contest-deadline .contest-bottom{display:block;border:0;padding:0;margin:0}
+.contest-deadline .time{margin:2px 0 8px}
+.contest-deadline .time span{font-size:13px;color:var(--dim)}
+.contest-deadline .time strong{font-size:16px;line-height:1.55;display:inline-block;margin-top:3px}
+.contest-deadline .button-link{display:inline-flex;align-items:center;min-height:36px}
+.contest-deadline .contest-actions{margin-top:5px;justify-content:start}
+.contest-deadline .secondary-action{min-height:44px;padding:7px 10px}
+.contest-deadline .contest-actions a{font-size:13px}
+.filter-panel .toolbar{display:grid;grid-template-columns:1fr;gap:5px;margin:0}
+.filter-panel .pill{text-align:left;white-space:normal;border:0;background:transparent;border-radius:7px;min-height:44px;padding:8px 11px}
+.filter-panel .pill.active,.filter-panel .pill:hover{background:#dce4d4;color:#222d23;border:0}
+.saved-panel .saved-card{width:100%;border:0;background:transparent;display:flex;justify-content:space-between;gap:8px;align-items:center;font:600 19px/1.5 var(--sans);padding:3px 0;min-height:44px;text-align:left}
+.saved-panel .saved-card span:last-child{font:14px/1.5 var(--sans);color:var(--dim)}
+.saved-panel .saved-card.active{color:#8e3028}
+.upcoming-row{display:grid;grid-template-columns:90px minmax(0,1fr);gap:11px;border-top:1px solid #cbd1c4;padding:12px 0;text-decoration:none}
+.upcoming-row strong{display:block;font:600 14px/1.5 var(--sans)}
+.upcoming-row small{display:block;color:var(--dim);font:12px/1.55 var(--sans);margin-top:3px}
+.upcoming-date{font:600 14px/1.5 var(--sans);font-variant-numeric:tabular-nums}
+.health-panel .monitor-panel{margin:0 0 10px;display:block;padding:10px;box-shadow:none}
+.health-panel .monitor-actions{margin-top:9px}
+.queue-link{font-size:14px;display:inline-block;padding:8px 0}
+.panel-note{margin:14px 0 0}
+.source-queue{margin-top:18px;scroll-margin-top:18px}
+.calendar-shell{padding:24px}
+.calendar-shell .calendar-panel,.calendar-shell .calendar-side{background:rgba(255,255,255,.36);border:1px solid var(--line2);border-radius:12px;padding:18px}
+.calendar-shell .calendar-side{align-self:start}
+.footer{margin-top:18px}
+@media(min-width:1100px){.competition-panel{max-height:none}}
+@media(max-width:1000px){.radar-layout{grid-template-columns:minmax(0,1fr) 270px}.competition-panel{padding:18px}.radar-sidebar .glass-panel{padding:16px}.competition-panel .contest{grid-template-columns:minmax(0,1fr) 145px}}
+@media(max-width:780px){
+ .page{padding:12px 12px 24px}.workspace{margin-top:30px}
+ .radar-layout{grid-template-columns:1fr;gap:12px}
+ .radar-sidebar{grid-template-columns:1fr 1fr;gap:12px}
+ .filter-panel{grid-column:1/-1;order:-1}
+ .filter-panel .toolbar{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .competition-panel{order:1}.radar-sidebar{order:0}
+ .saved-panel{grid-column:1/-1}
+ .upcoming-panel,.health-panel{grid-column:1/-1}
+ .competition-panel .contest{grid-template-columns:minmax(0,1fr) minmax(120px,33%);gap:12px}
+ .calendar-shell{padding:13px}
+ .calendar-shell .calendar-panel,.calendar-shell .calendar-side{padding:10px}
+}
+@media(max-width:480px){
+ .radar-layout{display:flex;flex-direction:column}
+ .competition-panel,.radar-sidebar{width:100%}
+ .competition-panel{order:0}.radar-sidebar{order:1;display:grid;grid-template-columns:1fr}
+ .competition-panel .section-heading{font-size:23px}
+ .competition-panel .contest,.competition-panel .contest:nth-child(odd){grid-template-columns:1fr;padding:14px 0;gap:8px}
+ .contest-deadline{border-top:1px solid var(--line2);padding-top:8px}
+ .contest-deadline .contest-bottom{display:flex;gap:12px;align-items:center;justify-content:space-between}
+ .contest-deadline .contest-actions{margin:0}
+ .contest-summary h3{font-size:18px}
+ .source-queue,.glass-panel{padding:14px}
+ .calendar-shell .cal-chip{font-size:10px}
+}
+@media(prefers-contrast:more){.glass-panel{background:#fff;backdrop-filter:none;-webkit-backdrop-filter:none}}
