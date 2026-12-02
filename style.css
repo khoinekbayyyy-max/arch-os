@@ -141,3 +141,10 @@
 .social-review-row strong{flex:1;min-width:170px;font:12px/1.5 var(--sans)}
 @media(max-width:900px){.social-source-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.social-source-grid,.social-post-list{grid-template-columns:1fr}}
+
+/* Jump directly to a future deadline month instead of dozens of next-clicks. */
+.month-controls{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.month-jump-label{font:10px var(--mono);color:var(--dim);white-space:nowrap}
+.month-jump{background:var(--paper);border:1px solid var(--line);padding:7px 8px;color:var(--ink);font:12px var(--mono);max-width:155px;min-height:34px}
+.month-jump:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+@media(max-width:700px){.monthhead{align-items:flex-start;flex-direction:column}.month-controls{width:100%}.month-jump-label{display:none}}

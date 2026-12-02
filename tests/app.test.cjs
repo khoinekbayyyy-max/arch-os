@@ -128,6 +128,18 @@ test('Cao Bang follows updated January post, not stale November announcement',as
   assert.match(element('app').innerHTML,/triển lãm và trao giải/);
   q.state.calendarOnlyYear3=false;
 });
+test('Calendar month picker jumps directly to November 2027',async()=>{
+  await ready;
+  const q=sandbox.__qa;
+  q.state.view='calendar';q.state.month='2027-01';q.calendarView();
+  assert.equal(typeof element('jumpMonth').onchange,'function');
+  element('jumpMonth').onchange({target:{value:'2027-11'}});
+  assert.equal(q.state.month,'2027-11');
+  const h=element('app').innerHTML;
+  assert.match(h,/Tháng 11 \/ 2027/);
+  assert.match(h,/Bamboo Expo/);
+  assert.match(h,/cal-chip tentative/);
+});
 test('Bamboo 2026 deadline has passed and 2027 is tentative',async()=>{
   await ready;
   const b=catalog.items.find(x=>x.id==='bamboo');

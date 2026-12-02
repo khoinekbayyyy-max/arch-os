@@ -308,7 +308,7 @@
       '<div class="note">Mốc từ bài đăng truyền thông chưa đối chiếu được văn bản cập nhật của BTC sẽ hiển thị theo điều kiện năm học, kèm cảnh báo riêng. Không xuất các mốc này vào lịch .ics chính thức.</div>'+
       '<div class="calendar-options"><label><input id="onlyYear3" type="checkbox" '+(state.calendarOnlyYear3?'checked':'')+'> Chỉ cuộc thi phù hợp năm 3</label><button type="button" class="secondary-action" id="exportICS">↓ Tải lịch chính thức (.ics)</button><span class="small">Chỉ xuất các mốc có giờ xác minh</span></div>'+
       '<div class="calendar-layout"><section class="calendar-panel"><div class="monthhead"><h2 class="monthtitle">Tháng '+pad(m+1)+' / '+year+'</h2>'+
-      '<div><button id="prev" class="monthbtn" aria-label="Tháng trước">←</button> <button id="current" class="monthbtn">Tháng này</button> <button id="next" class="monthbtn" aria-label="Tháng sau">→</button></div></div>'+
+      '<div class="month-controls"><label class="month-jump-label" for="jumpMonth">Chọn tháng</label><input id="jumpMonth" class="month-jump" type="month" aria-label="Chọn tháng và năm" min="2026-01" max="2031-12" value="'+e(month)+'"><button id="prev" class="monthbtn" aria-label="Tháng trước">←</button> <button id="current" class="monthbtn">Tháng này</button> <button id="next" class="monthbtn" aria-label="Tháng sau">→</button></div></div>'+
       monthOnlyMilestones(year,m+1)+tentativeStrip(year,m+1)+'<div class="cal-grid">'+days+'</div><div class="note">Mốc xanh lá là ngày hoặc khoảng tháng tham khảo theo mùa trước, chưa phải lịch chính thức. Mốc đỏ/xanh dương/xám trên ngày có thể là hạn chính thức hoặc mốc bài đăng còn cần xác minh (xem nhãn chi tiết).</div></section>'+
       '<aside class="calendar-side"><div class="eyebrow">DEADLINE SOURCES · VERIFIED / REPORTED</div><h2 class="section-heading">'+e(title)+'</h2>'+
       (items||'<div class="empty">Không có deadline tương lai đã được xác minh.</div>')+
@@ -319,6 +319,7 @@
       '<details class="fold" id="otherWatchers" open><summary>TẤT CẢ CUỘC THI KHÁC CHƯA CÓ NGÀY / '+others.length+'</summary><div class="watch-grid">'+others.map(watchCard).join('')+'</div></details>';
     document.getElementById('onlyYear3').onchange=function(ev){state.calendarOnlyYear3=ev.target.checked;state.selected=null;calendarView()};
     document.getElementById('exportICS').onclick=exportICS;
+    document.getElementById('jumpMonth').onchange=function(ev){var v=ev.target.value;if(/^20\d{2}-(0[1-9]|1[0-2])$/.test(v)){state.month=v;state.selected=null;calendarView()}};
     document.getElementById('prev').onclick=function(){state.month=addMonth(month,-1);state.selected=null;calendarView()};
     document.getElementById('next').onclick=function(){state.month=addMonth(month,1);state.selected=null;calendarView()};
     document.getElementById('current').onclick=function(){state.month=null;state.selected=null;calendarView()};
