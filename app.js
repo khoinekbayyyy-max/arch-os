@@ -11,40 +11,48 @@
   function vietnamDay(utc){if(!utc)return '';var d=new Date(utc);if(isNaN(d))return '';var f=new Intl.DateTimeFormat('en-GB',{timeZone:VIETNAM,year:'numeric',month:'2-digit',day:'2-digit'});var p={};f.formatToParts(d).forEach(function(v){p[v.type]=v.value});return p.year+'-'+p.month+'-'+p.day}
   function vietnamTime(utc){if(!utc)return 'Chưa công bố';var d=new Date(utc);return isNaN(d)?'Chưa công bố':new Intl.DateTimeFormat('vi-VN',{timeZone:VIETNAM,day:'2-digit',month:'2-digit',year:'numeric',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).format(d)}
   function dateText(day){if(!day)return 'Chưa công bố';var a=day.split('-');return a[2]+'/'+a[1]+'/'+a[0]}
-  function deadline(x){return x.deadline&&x.deadline.isoUtc?new Date(x.deadline.isoUtc):null}
-  function validDeadline(x){var d=deadline(x);return x.verified===true&&d&&!isNaN(d.getTime())}
-  function current(x){var d=deadline(x);return validDeadline(x)&&d.getTime()>Date.now()}
+  function deadline(x){return x.deadline&&x.deadline.isoUtc?new Date(x.deadline.isoUtc):x.deadline&&x.deadline.date?new Date(x.deadline.date+'T12:00:00Z'):null}
+  function validDeadline(x){var d=deadline(x);return x.verified===true&&x.deadline&&/^\d{4}-\d{2}-\d{2}$/.test(x.deadline.date||'')&&d&&!isNaN(d.getTime())}
+  function current(x){if(!validDeadline(x))return false;return x.deadline.isoUtc?new Date(x.deadline.isoUtc).getTime()>Date.now():x.deadline.date>=nowVN()}
   function byDeadline(a,b){return deadline(a)-deadline(b)}
   function verified(){return state.catalog.filter(validDeadline).sort(byDeadline)}
   function upcoming(){return verified().filter(current)}
   function remaining(x){var d=deadline(x);if(!d)return '';var days=Math.ceil((d.getTime()-Date.now())/86400000);return days>0?'Còn khoảng '+days+' ngày':'Đã qua hạn'}
+  function eligibilityClass(x){return x.eligibilityClass==='year3_eligible'?'red':x.eligibilityClass==='not_year3'?'blue':'gray'}
+  function eligibilityLabel(x){return x.eligibilityClass==='year3_eligible'?'PHÙ HỢP NĂM 3':x.eligibilityClass==='not_year3'?'KHÔNG DÀNH CHO NĂM 3':'CHỜ XÁC MINH'}
+  function dateInVietnam(x){return x.deadline&&x.deadline.isoUtc?vietnamDay(x.deadline.isoUtc):(x.deadline&&x.deadline.date)||''}
+  function deadlineDisplay(x){return x.deadline&&x.deadline.isoUtc?vietnamTime(x.deadline.isoUtc):x.deadline&&x.deadline.date?dateText(x.deadline.date)+' · chưa rõ giờ':'Chưa công bố'}
+  function deadlineKind(x){return x.deadline&&x.deadline.kind==='registration'?'Hạn đăng ký':'Hạn nộp bài'}
+  function monthText(x){return (x.watchMonths||[]).length?(x.watchMonths||[]).map(function(n){return pad(n)}).join(', ') : 'Chưa rõ thời điểm'}
+
   function openSource(item){return '<a class="button-link" href="'+e(link(item.source))+'" target="_blank" rel="noopener noreferrer">Nguồn chính thức ↗</a>'}
   function tag(text){return '<span class="tag">'+e(text)+'</span>'}
   function renderMeta(){
-    var count=upcoming().length;var watch=state.catalog.filter(function(x){return !x.verified&&!x.hiddenFromCompetitions}).length;
-    var candidates=state.discoveries.length;
-    metrics.innerHTML='<div class="metric"><strong>'+count+'</strong><span>Deadline còn hiệu lực*</span></div>'+
-      '<div class="metric"><strong>'+watch+'</strong><span>Nguồn cần theo dõi</span></div>'+
-      '<div class="metric"><strong>'+candidates+'</strong><span>Liên kết đang thẩm định</span></div>';
+    var count=upcoming().length;
+    var red=state.catalog.filter(function(x){return x.eligibilityClass==='year3_eligible'&&!x.hiddenFromCompetitions}).length;
+    var blue=state.catalog.filter(function(x){return x.eligibilityClass==='not_year3'&&!x.hiddenFromCompetitions}).length;
+    metrics.innerHTML='<div class="metric"><strong>'+count+'</strong><span>Mốc thời hạn còn hiệu lực</span></div>'+
+      '<div class="metric"><strong>'+red+'</strong><span>Phù hợp sinh viên năm 3*</span></div>'+
+      '<div class="metric"><strong>'+blue+'</strong><span>Đồ án tốt nghiệp / Không đủ điều kiện</span></div>';
     document.getElementById('todayText').textContent='VIETNAM / '+dateText(nowVN());
     document.getElementById('heroTitle').innerHTML=state.view==='radar'?'Competition<br><em>Radar.</em>':'Opportunity<br><em>Calendar.</em>';
     document.getElementById('heroDescription').textContent=state.view==='radar'?
-      'Tập trung những mùa thi đã có thông báo chính thức. Các nguồn chưa có mùa thi mới được tách riêng; không gán deadline suy đoán.':
-      'Lịch hạn nộp đã xác minh, quy đổi sang giờ Việt Nam (UTC+7). Không có hạn nộp được dự đoán từ mùa trước.';
+      'Tất cả cuộc thi trong danh mục, kèm đối tượng sinh viên năm 3 tại Việt Nam. Thông tin từng mùa cần xác minh trước khi nộp.':
+      'Đỏ: có thể tham gia từ năm 3; xanh biển: không phù hợp hoặc yêu cầu đồ án tốt nghiệp; xám: còn phải xác minh. Chỉ gắn ngày khi có nguồn đáng tin cậy.';
     document.querySelectorAll('.nav-tab').forEach(function(b){var on=b.dataset.view===state.view;b.classList.toggle('active',on);b.setAttribute('aria-pressed',String(on))});
   }
   function contestCard(x,i){
-    var d=x.deadline,ct=current(x);
-    return '<article class="contest">'+
+    var ct=current(x),tone=eligibilityClass(x),d=x.deadline||{};
+    return '<article class="contest '+tone+'">'+
       '<div class="contest-head"><span class="contest-index">COMPETITION / '+pad(i+1)+'</span>'+
-      '<span class="status '+(ct?'':'pending')+'">'+(ct?'CHƯA QUA HẠN':'ĐÃ QUA HẠN')+'</span></div>'+
+      '<span class="status '+tone+'">'+eligibilityLabel(x)+'</span></div>'+
       '<h3>'+e(x.name)+'</h3><p>'+e(x.theme||'Thiết kế kiến trúc')+'</p>'+
-      '<div class="tags">'+tag(x.region||'Quốc tế')+tag(x.type||'Cuộc thi')+tag(x.fee||'Phí: cần xem nguồn')+'</div>'+
-      '<p><b>Đối tượng:</b> '+e(x.eligibility||'Xem thể lệ trên nguồn chính thức.')+'</p>'+
-      '<div class="contest-bottom"><div class="time"><span>Hạn nộp giờ Việt Nam</span><br><strong>'+e(vietnamTime(d.isoUtc))+'</strong>'+
-      '<br><span>Gốc: '+e(dateText(d.date)+' '+d.time+' '+d.timezone)+'</span></div>'+openSource(x)+'</div></article>';
+      '<div class="tags">'+tag(x.region||'Quốc tế')+tag(x.type||'Cuộc thi')+tag(x.fee||'Phí: xem thể lệ')+'</div>'+
+      '<p><b>Điều kiện:</b> '+e(x.eligibilityBasis||x.eligibility||'Chưa đủ thông tin để xác nhận năm 3.')+'</p>'+
+      '<div class="contest-bottom"><div class="time"><span>'+deadlineKind(x)+' · giờ Việt Nam</span><br><strong>'+e(deadlineDisplay(x))+'</strong>'+
+      '<br><span>'+e(ct?'Chưa tới hạn':'Mùa đã qua hoặc chưa mở')+'</span></div>'+openSource(x)+'</div></article>';
   }
-  function watcherRow(x){return '<div class="source-row"><div><strong>'+e(x.name)+'</strong><small>'+e(x.region||'')+' / CHƯA XÁC MINH MÙA MỚI</small></div><a href="'+e(link(x.source))+'" target="_blank" rel="noopener noreferrer">Xem nguồn ↗</a></div>'}
+  function watcherRow(x){return '<div class="source-row '+eligibilityClass(x)+'"><div><span class="status '+eligibilityClass(x)+'">'+eligibilityLabel(x)+'</span><strong>'+e(x.name)+'</strong><small>'+e(x.region||'')+' · '+(x.archived?'ĐÃ NGỪNG CHU KỲ':'CHƯA XÁC MINH DEADLINE MÙA MỚI')+'</small></div><a href="'+e(link(x.source))+'" target="_blank" rel="noopener noreferrer">Xem nguồn ↗</a></div>'}
   function candidatesUI(){
     var scan=state.status||{},s=scan.checkedAt?vietnamTime(scan.checkedAt):'Chưa có lần chạy tự động';
     var note=scan.sourcesChecked?('Nguồn truy xuất được: '+(scan.ok||0)+'/'+scan.sourcesChecked+'.'):'Chưa có báo cáo kiểm tra.';
@@ -61,7 +69,7 @@
     var show=verified().filter(function(x){return state.filter==='all'||current(x)});
     var q=state.query.toLocaleLowerCase('vi-VN').trim();
     if(q)show=show.filter(function(x){return (x.name+' '+x.theme+' '+x.region).toLocaleLowerCase('vi-VN').includes(q)});
-    var watch=state.catalog.filter(function(x){return !x.verified&&!x.hiddenFromCompetitions});
+    var watch=state.catalog.filter(function(x){return !validDeadline(x)&&!x.hiddenFromCompetitions});
     if(q)watch=watch.filter(function(x){return (x.name+' '+x.theme+' '+x.region).toLocaleLowerCase('vi-VN').includes(q)});
     app.innerHTML='<div class="workspace-header"><div><div class="eyebrow">01 / VERIFIED EDITIONS</div><h2 class="section-heading">Danh sách cuộc thi</h2>'+
       '<div class="small">* “Chưa qua hạn” nghĩa là chưa đến deadline đã công bố, không bảo đảm ban tổ chức chưa thay đổi thể lệ.</div></div>'+
@@ -73,40 +81,83 @@
       (show.length?'<div class="contest-list">'+show.map(contestCard).join('')+'</div>':'<div class="empty">Không có cuộc thi phù hợp với bộ lọc hiện tại.</div>')+
       '<div class="section-divider"></div><div class="eyebrow">02 / SOURCES TO WATCH</div><h2 class="section-heading">Nguồn theo dõi</h2>'+
       '<p class="small">Các cuộc thi có trong danh mục gốc nhưng chưa tìm thấy thông báo mùa hiện tại. Chỉ dẫn đến nguồn, không gắn mác “đang mở”.</p>'+
-      '<details class="fold" id="watchers"><summary>XEM '+watch.length+' NGUỒN CHỜ XÁC MINH</summary><div class="source-list">'+watch.map(watcherRow).join('')+'</div></details>'+
+      '<details class="fold" id="watchers" open><summary>XEM '+watch.length+' CUỘC THI CHƯA CÓ DEADLINE XÁC MINH</summary><div class="source-list">'+watch.map(watcherRow).join('')+'</div></details>'+
       candidatesUI()+'<div class="note">Hệ thống lấy dữ liệu từ GitHub theo các đợt rà soát nguồn. Quét web tự động chỉ phát hiện thông báo, không thể thay thế việc đọc thể lệ ban tổ chức. Dữ liệu đã xác minh có ngày kiểm tra '+e(dateText(state.catalogDate))+'.</div>';
     document.getElementById('search').addEventListener('input',function(ev){state.query=ev.target.value;var pos=ev.target.selectionStart;renderRadar();document.getElementById('search').focus();document.getElementById('search').setSelectionRange(pos,pos)});
     document.querySelectorAll('[data-filter]').forEach(function(b){b.addEventListener('click',function(){state.filter=b.dataset.filter;renderRadar()})});
     document.getElementById('refresh').addEventListener('click',load);
   }
-  function monthStart(){if(state.month)return state.month;var u=upcoming()[0];return u?vietnamDay(u.deadline.isoUtc).slice(0,7):nowVN().slice(0,7)}
+  function monthStart(){
+    if(state.month)return state.month;
+    return nowVN().slice(0,7);
+  }
   function addMonth(ym,by){var a=ym.split('-').map(Number);var d=new Date(Date.UTC(a[0],a[1]-1+by,1));return d.getUTCFullYear()+'-'+pad(d.getUTCMonth()+1)}
+  function eventEntries(){
+    var list=[];
+    verified().forEach(function(x){
+      list.push({contest:x,day:dateInVietnam(x),label:deadlineKind(x),isoUtc:x.deadline.isoUtc||null,kind:x.deadline.kind});
+      (x.milestones||[]).forEach(function(d){
+        if(d.date&&/^\d{4}-\d{2}-\d{2}$/.test(d.date))list.push({contest:x,day:d.date,label:d.label||'Mốc nộp bài',isoUtc:null,kind:d.kind});
+      });
+    });
+    return list.sort(function(a,b){return a.day.localeCompare(b.day)});
+  }
+  function eventTime(o){
+    return o.isoUtc?vietnamTime(o.isoUtc):dateText(o.day)+' · chưa công bố giờ chốt';
+  }
+  function calLegend(){
+    return '<div class="legend" aria-label="Màu phân loại cuộc thi">'+
+      '<span><i class="legend-color red"></i>Sinh viên năm 3 được tham gia*</span>'+
+      '<span><i class="legend-color blue"></i>Đồ án tốt nghiệp / không đủ điều kiện</span>'+
+      '<span><i class="legend-color gray"></i>Chưa rõ điều kiện</span></div>';
+  }
+  function watchCard(x){
+    return '<article class="watch-card '+eligibilityClass(x)+'">'+
+      '<div class="watch-head"><span class="status '+eligibilityClass(x)+'">'+eligibilityLabel(x)+'</span>'+
+      '<span class="watch-period">'+(x.archived?'Đã kết thúc chương trình':'Theo dõi tháng '+e(monthText(x)))+'</span></div>'+
+      '<strong>'+e(x.name)+'</strong>'+
+      '<p>'+e(x.eligibilityBasis||x.notes||'Cần kiểm tra thể lệ mùa tiếp theo.')+'</p>'+
+      (x.dateConflict?'<p class="dispute">⚠ Hai mốc từ nguồn khác nhau: '+x.dateConflict.map(dateText).join(' và ')+'. Cần xác minh lại.</p>':'')+
+      '<a href="'+e(link(x.eligibilitySource||x.source))+'" target="_blank" rel="noopener noreferrer">Đối chiếu nguồn ↗</a></article>';
+  }
   function calendarView(){
     var month=monthStart(),a=month.split('-').map(Number),year=a[0],m=a[1]-1,first=(new Date(Date.UTC(year,m,1)).getUTCDay()+6)%7;
-    var total=new Date(Date.UTC(year,m+1,0)).getUTCDate(),weeks=Math.ceil((first+total)/7),index={};
-    verified().forEach(function(x){var k=vietnamDay(x.deadline.isoUtc);(index[k]||(index[k]=[])).push(x)});
+    var total=new Date(Date.UTC(year,m+1,0)).getUTCDate(),weeks=Math.ceil((first+total)/7),allEvents=eventEntries(),index={};
+    allEvents.forEach(function(o){(index[o.day]||(index[o.day]=[])).push(o)});
     var days=['T2','T3','T4','T5','T6','T7','CN'].map(function(x){return '<div class="cal-dow">'+x+'</div>'}).join('');
     for(var i=0;i<weeks*7;i++){
       var n=i-first+1,inside=n>0&&n<=total,day=year+'-'+pad(m+1)+'-'+pad(n),entries=inside?(index[day]||[]):[];
       var selected=entries.length&&state.selected===day;
       days+='<button type="button" '+(!inside?'disabled ':'')+'class="cal-day '+(!inside?'muted ':'')+(entries.length?'has ':'')+(selected?'selected ':'')+(day===nowVN()?'today':'')+'" data-day="'+(inside?day:'')+'">'+
         (inside?'<span class="day-number">'+n+'</span>':'')+
-        entries.slice(0,2).map(function(c){return '<span class="cal-chip">'+e(c.name.length>23?c.name.slice(0,23)+'…':c.name)+'</span>'}).join('')+
+        entries.slice(0,3).map(function(o){return '<span class="cal-chip '+eligibilityClass(o.contest)+'" title="'+e(o.label+' - '+o.contest.name)+'">'+e(o.contest.name.length>23?o.contest.name.slice(0,23)+'…':o.contest.name)+'</span>'}).join('')+
+        (entries.length>3?'<span class="more-chip">+'+(entries.length-3)+'</span>':'')+
         '</button>';
     }
-    var upcomingList=verified().filter(function(x){return x.deadline.isoUtc>=new Date(Date.now()-86400000).toISOString()});
+    var upcomingList=allEvents.filter(function(x){return x.day>=nowVN()});
     var selection=state.selected?(index[state.selected]||[]):[];
-    var details=(selection.length?selection:upcomingList).slice(0,7);
-    var title=selection.length?'Hạn nộp ngày '+dateText(state.selected):'Deadline sắp tới';
-    var items=details.map(function(c){return '<div class="deadline-item"><small>'+e(c.region)+' · '+e(c.deadline.timezone)+'</small>'+
-      '<strong>'+e(c.name)+'</strong><small>Giờ Việt Nam: '+e(vietnamTime(c.deadline.isoUtc))+'</small><br><a href="'+e(link(c.source))+'" target="_blank" rel="noopener noreferrer">Xem thể lệ chính thức ↗</a></div>'}).join('');
-    app.innerHTML='<div class="workspace-header"><div><div class="eyebrow">02 / VERIFIED DEADLINES</div><h2 class="section-heading">Lịch nộp bài</h2></div></div>'+
+    var details=(selection.length?selection:upcomingList).slice(0,12);
+    var title=selection.length?'Ngày '+dateText(state.selected):'Các mốc sắp tới';
+    var items=details.map(function(o){var c=o.contest;return '<div class="deadline-item '+eligibilityClass(c)+'"><span class="status '+eligibilityClass(c)+'">'+eligibilityLabel(c)+'</span><small>'+e(o.label)+' · '+e(c.region||'')+'</small>'+
+      '<strong>'+e(c.name)+'</strong><small>'+e(eventTime(o))+'</small><br><a href="'+e(link(c.source))+'" target="_blank" rel="noopener noreferrer">Xem thông báo ↗</a></div>'}).join('');
+    // Months from the reference document are hints only, never deadlines.
+    var watchers=state.catalog.filter(function(x){return !validDeadline(x)&&!x.hiddenFromCompetitions});
+    var thisMonth=watchers.filter(function(x){return (x.watchMonths||[]).includes(m+1)});
+    var others=watchers.filter(function(x){return !(x.watchMonths||[]).includes(m+1)});
+    var stats={red:0,blue:0,gray:0};
+    watchers.forEach(function(x){stats[eligibilityClass(x)]++});
+    app.innerHTML='<div class="workspace-header"><div><div class="eyebrow">02 / COMPETITION CALENDAR</div><h2 class="section-heading">Lịch cuộc thi & mùa theo dõi</h2><div class="small">Ngày trên ô lịch phải có nguồn; cuộc thi chưa công bố ngày vẫn có trong danh sách phía dưới.</div></div></div>'+
+      calLegend()+
       '<div class="calendar-layout"><section class="calendar-panel"><div class="monthhead"><h2 class="monthtitle">Tháng '+pad(m+1)+' / '+year+'</h2>'+
-      '<div><button id="prev" class="monthbtn" aria-label="Tháng trước">←</button> <button id="current" class="monthbtn">Gần nhất</button> <button id="next" class="monthbtn" aria-label="Tháng sau">→</button></div></div>'+
-      '<div class="cal-grid">'+days+'</div><div class="note">Mốc trên lịch đã quy đổi về giờ Việt Nam (UTC+7). Ví dụ deadline 23:59 CET ở châu Âu sẽ sang sáng ngày hôm sau tại Việt Nam.</div></section>'+
-      '<aside class="calendar-side"><div class="eyebrow">DEADLINE INDEX</div><h2 class="section-heading">'+e(title)+'</h2>'+
-      (items||'<div class="empty">Chưa có deadline xác minh trong thời gian này.</div>')+
-      '<p class="small" style="margin-top:18px">Luôn bấm vào nguồn chính thức trước khi nộp hồ sơ; hạn và điều kiện có thể được ban tổ chức điều chỉnh.</p></aside></div>';
+      '<div><button id="prev" class="monthbtn" aria-label="Tháng trước">←</button> <button id="current" class="monthbtn">Tháng này</button> <button id="next" class="monthbtn" aria-label="Tháng sau">→</button></div></div>'+
+      '<div class="cal-grid">'+days+'</div><div class="note">Những ô màu là mốc do nguồn công bố. Mốc không có giờ chỉ hiển thị ngày, không tự đặt thành 23:59. Mốc theo CET đã quy đổi sang giờ Việt Nam.</div></section>'+
+      '<aside class="calendar-side"><div class="eyebrow">VERIFIED DATES</div><h2 class="section-heading">'+e(title)+'</h2>'+
+      (items||'<div class="empty">Không có deadline tương lai đã được xác minh.</div>')+
+      '<p class="small" style="margin-top:18px">* Màu đỏ dựa trên quy định hạng mục đã kiểm tra, có thể thay đổi ở mùa mới. Trước khi đăng ký luôn xem thể lệ gốc.</p></aside></div>'+
+      '<div class="section-divider"></div><div class="eyebrow">FOLLOW BY SEASON / NOT A DEADLINE</div><h2 class="section-heading">Các cuộc thi theo dõi tháng '+pad(m+1)+'</h2>'+
+      '<div class="note">Mùa dự kiến chỉ là <b>tháng tham khảo từ các mùa trước</b> trong tài liệu bạn cung cấp. Không có nghĩa cuộc thi đã mở đăng ký vào tháng này.</div>'+
+      (thisMonth.length?'<div class="watch-grid">'+thisMonth.map(watchCard).join('')+'</div>':'<div class="empty">Chưa có nguồn theo dõi đặc trưng cho tháng này.</div>')+
+      '<details class="fold" id="otherWatchers" open><summary>TẤT CẢ CUỘC THI KHÁC CHƯA CÓ NGÀY / '+others.length+'</summary><div class="watch-grid">'+others.map(watchCard).join('')+'</div></details>';
     document.getElementById('prev').onclick=function(){state.month=addMonth(month,-1);state.selected=null;calendarView()};
     document.getElementById('next').onclick=function(){state.month=addMonth(month,1);state.selected=null;calendarView()};
     document.getElementById('current').onclick=function(){state.month=null;state.selected=null;calendarView()};
