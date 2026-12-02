@@ -51,6 +51,7 @@ test('Unreadable user-submitted Facebook post is shown as pending only',async()=
 });
 test('Radar loads complete catalog, not only dated rows',async()=>{
   await ready;
+  sandbox.__qa.state.view='radar';sandbox.__qa.state.filter='all';sandbox.__qa.renderRadar();
   assert.equal(sandbox.__qa.state.catalog.length,catalog.items.length);
   assert.ok(catalog.items.length>=20,'Expected a useful multi-season competition catalog');
   const html=element('app').innerHTML;
