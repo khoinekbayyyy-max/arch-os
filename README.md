@@ -82,15 +82,15 @@ Một lịch chính thức chỉ xuất hiện nếu có link nguồn, mùa cụ
 - Các bài mới khác trên nguồn Duy Tân nằm trong hàng chờ rà soát, **không tự gán deadline hoặc điều kiện năm 3**.
 
 
-## Cao Bằng — Nhà vệ sinh công cộng phục vụ du lịch (cập nhật 03/12/2026)
-- Cuộc thi do Sở Xây dựng và Hội Kiến trúc sư tỉnh Cao Bằng phát động ngày 29/10/2026.
-- Báo Cao Bằng công bố **hạn nộp phương án trước 17:00 ngày 09/11/2026** (giờ Việt Nam), gửi câu hỏi trước ngày 03/11/2026.
-- **Tháng 01/2027 là tháng dự kiến chấm thi, KHÔNG PHẢI hạn nộp hồ sơ.** Giao diện Calendar hiển thị một panel thông tin theo **tháng**; không tạo mốc deadline bất kỳ trong tháng 1.
-- Thông tin công bố nhắc sinh viên được khuyến khích tham gia; **quy định pháp lý/tư cách dành riêng cho sinh viên năm 3 chưa được đối chiếu với toàn bộ thể lệ**, nên `eligibilityClass: needs_review` (xám), không tô đỏ sai.
-- Nguồn: https://baocaobang.vn/phat-dong-thi-tuyen-phuong-an-kien-truc-nha-ve-sinh-cong-cong-phuc-vu-du-lich-cao-bang-3193866.html
-- Nguồn đăng tải liên quan của tỉnh: https://caobangtourism.com.vn/vi/tin-tuc/phat-dong-thi-tuyen-phuong-an-kien-truc-nha-ve-sinh-cong-cong-phuc-vu-du-lich-cao-bang-277
-- Bộ quét đã bổ sung chuyên mục Cuộc thi Trong nước của Tạp chí Kiến trúc để tìm những cuộc thi tương tự.
-
+## Cao Bằng — Nhà vệ sinh công cộng phục vụ du lịch (đối chiếu 03/12/2026)
+- **Thông tin mới do người dùng sao chép từ bài truyền thông Facebook:** hạn tiếp nhận hồ sơ **17:00 ngày 31/01/2027 (Asia/Ho_Chi_Minh)**, có bảng thi riêng cho sinh viên; cá nhân, nhóm hoặc đơn vị tư vấn đều được nêu là có thể tham gia; miễn phí.
+- Bảng sinh viên: giải Nhất **20 triệu đồng**; 02 giải Nhì **10 triệu/giải**; 03 giải Ba **5 triệu/giải**; 05 giải Khuyến khích **3 triệu/giải**. Tổng quỹ giải thưởng toàn cuộc thi theo bài đăng **280 triệu đồng**.
+- Hồ sơ theo bài đăng: 03 pano A1; 01 thuyết minh A4 kèm khái toán; PDF/JPG; phong bì mã tác giả 6 ký tự.
+- **15–28/02/2027**: chấm giải; **tháng 03/2027**: dự kiến triển lãm, trao giải. Không chuyển các giai đoạn này thành deadline.
+- Bài đăng do người dùng cung cấp: https://www.facebook.com/share/p/1Mn76F1TEM/ ; chưa mở được nội dung trực tiếp hoặc tìm thấy tài liệu cập nhật từ BTC để đối chiếu. Cổng Sở Xây dựng được bài viết dẫn: https://soxaydung.caobang.gov.vn
+- **Xung đột:** Báo Cao Bằng ngày 29/10/2026 ghi hạn **09/11/2026** và chấm tháng 01/2027. Nguồn: https://baocaobang.vn/phat-dong-thi-tuyen-phuong-an-kien-truc-nha-ve-sinh-cong-cong-phuc-vu-du-lich-cao-bang-3193866.html
+- Vì thông tin mới hiện chỉ dựa trên bản chép bài Facebook, record lưu `verified:false`, `deadlineReported:true`, `eligibilityClass:year3_eligible`. **Màu đỏ phân loại năm 3**, nhưng badge bắt buộc ghi **"BÀI ĐĂNG · CHỜ BTC XÁC NHẬN"**. Không xuất ngày này vào tệp `.ics` chỉ dành cho lịch đã xác minh độc lập.
+- Hạn cũ, nguồn cũ và thay đổi lịch được giữ trong `supersededAnnouncement` và `changeLog` để truy vết. Khi có văn bản cập nhật chính thức, xác minh lại và chuyển `verified:true`.
 
 ## Quỹ AIF — Facebook Architectural Innovation Fund (03/12/2026)
 - Kênh ban tổ chức: https://www.facebook.com/ArchitecturalInnovationFund
@@ -100,6 +100,4 @@ Một lịch chính thức chỉ xuất hiện nếu có link nguồn, mùa cụ
 - Thông tin từ Facebook hoặc từ trường chỉ được gắn thành deadline chính thức sau khi đối chiếu đúng mùa, ngày và thể lệ; có thể bổ sung phương thức Facebook Graph API nếu được cấp quyền phù hợp.
 
 ## Bài Facebook do người dùng cung cấp ngày 03/12/2026
-- https://www.facebook.com/share/p/1Mn76F1TEM/
-- Công cụ đọc trang Facebook và bộ tìm kiếm thay thế đều không truy xuất được nội dung bài đăng. Không có đủ bằng chứng xác nhận tên cuộc thi, người tổ chức, ngày nộp hay tư cách sinh viên năm 3.
-- Link được lưu trong `data/submitted-links.json`, hiển thị ở Radar dưới **Bài đăng đang chờ kiểm tra**; không đồng bộ vào danh mục hoặc Calendar trước khi có ảnh chụp/nội dung bài đăng.
+- https://www.facebook.com/share/p/1Mn76F1TEM/ — người dùng đã cung cấp nội dung bài đăng trong chat. Bài được đánh dấu đã đọc trong `data/submitted-links.json` và liên kết với cuộc thi Cao Bằng. Deadline mới hiển thị trên Calendar kèm nhãn **chờ BTC xác nhận** như giải thích ở trên.
