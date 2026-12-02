@@ -138,6 +138,8 @@ def known_campaign(title, url, catalog):
     # Suppress announcement mirrors for existing, already-reviewed editions.
     if "hutech" in text and "sáng tạo" in text and "kiến trúc" in text:
         return any(x.get("id") == "hutech-green-2026" and x.get("verified") for x in catalog)
+    if "oak moon pavilion" in text:
+        return any(x.get("id") == "buildner-oak-moon-2027" and x.get("verified") for x in catalog)
     if "archdaily student project awards" in text:
         entry = next((x for x in catalog if x.get("id") == "archdaily-2027"), None)
         if entry and (str(entry.get("edition", "2027")) in text or not re.search(r"20\d\d", text)):
