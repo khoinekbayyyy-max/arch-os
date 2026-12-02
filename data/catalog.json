@@ -235,21 +235,32 @@
     },
     {
       "id": "psp",
-      "name": "PSP — Public Spaces for People",
+      "name": "AIF Competition — PSP / Public Spaces for People",
       "type": "Competition",
       "region": "Việt Nam",
-      "theme": "Không gian công cộng",
+      "theme": "PSP03: QUÁN · Không gian công cộng · Kiến trúc đô thị",
       "verified": false,
       "source": "https://www.facebook.com/ArchitecturalInnovationFund",
       "origin": "danh-muc-goc",
       "eligibilityClass": "year3_eligible",
-      "eligibilityBasis": "PSP03 2026 chào đón sinh viên kiến trúc và ngành khác quan tâm, không yêu cầu đồ án tốt nghiệp.",
+      "eligibilityBasis": "Thể lệ PSP03 2026 cho phép mọi sinh viên kiến trúc hoặc ngành quan tâm tham gia, cá nhân hoặc nhóm không quá 3 người; không yêu cầu đồ án tốt nghiệp. Phải xem thể lệ từng mùa khi đăng ký.",
       "eligibilitySource": "https://archihau.edu.vn/buoi-giao-giang-de-cuoc-thi-psp03-public-spaces-for-people/",
       "watchMonths": [
         6,
         7,
         8
-      ]
+      ],
+      "historicalDeadline": {
+        "date": "2026-08-20",
+        "kind": "submission",
+        "source": "https://archihau.edu.vn/buoi-giao-giang-de-cuoc-thi-psp03-public-spaces-for-people/",
+        "notes": "Mùa PSP03 2026, nhận bài đến 20/08/2026 (chưa biết giờ chốt). Ngày 20/08/2027 chỉ là suy theo lịch sử, không phải thông báo mùa 2027."
+      },
+      "monitoringMethod": "facebook_manual_and_official_university_mirror",
+      "monitoringSource": "https://www.facebook.com/ArchitecturalInnovationFund",
+      "mirrorSource": "https://archihau.edu.vn/",
+      "verifiedAt": "2026-12-03",
+      "notes": "Kênh Facebook của Quỹ AIF là nguồn BTC; trang có thể chặn bot nên không cam kết tự đọc bài Facebook. Theo dõi thủ công Facebook, đồng thời quét nguồn đại học và báo chí. PSP03 2026: phát động 11/06, giảng đề 28/06, nộp bài 20/08, chấm chọn 29/08. Không có xác nhận mùa 2027."
     },
     {
       "id": "toto",
