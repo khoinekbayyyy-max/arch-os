@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-02T18:12:16Z",
+  "checkedAt": "2026-12-02T18:15:12Z",
   "sourcesChecked": 14,
   "ok": 12,
   "errors": [
@@ -73,7 +73,7 @@
       "source": "Khoa Kiến trúc DTU",
       "url": "https://kkientruc.duytan.edu.vn/cac-cuoc-thi-kien-truc-thiet-ke",
       "status": "ok",
-      "candidatesAdded": 5
+      "candidatesAdded": 0
     },
     {
       "source": "Tạp chí Kiến trúc VN",
@@ -100,8 +100,8 @@
       "candidatesAdded": 0
     }
   ],
-  "newCandidates": 6,
-  "candidatesInFeed": 11,
+  "newCandidates": 1,
+  "candidatesInFeed": 9,
   "mode": "discovery_only",
   "health": "partial"
 }
