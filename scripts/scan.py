@@ -150,6 +150,8 @@ def known_campaign(title, url, catalog):
 
 def group_key(item):
     text = (item.get("title") or "").casefold()
+    if "không gian sáng tạo 2026" in text and "hà nội" in text:
+        return "hanoi-creative-space-2026"
     if "thiết kế công trình" in text and "thiên tai" in text:
         return "vn-disaster-adaptation-architecture"
     if "xignux" in text and "udem" in text:
