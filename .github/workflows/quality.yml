@@ -1,0 +1,32 @@
+name: ARCH Competition · Quality Gate
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate manual review metadata and JSON
+        run: python3 scripts/validate.py
+      - name: Test catalog and discovery filters
+        run: python3 -m unittest discover -s tests -v
+      - name: Check browser script syntax
+        run: node --check app.js
+      - name: Confirm frontend references required assets
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          page=Path("index.html").read_text(encoding="utf-8")
+          assert "style.css?v=" in page and "app.js?v=" in page
+          assert Path("data/catalog.json").exists()
+          assert Path("data/discoveries.json").exists()
+          print("PASS: referenced static assets exist")
+          PY
