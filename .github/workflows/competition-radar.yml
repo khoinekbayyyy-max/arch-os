@@ -21,8 +21,16 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+      - name: Check manually curated competition metadata
+        run: python3 scripts/validate.py
+      - name: Test filters before scanning
+        run: python3 -m unittest discover -s tests -v
+      - name: Browser behavior smoke test
+        run: node --test tests/app.test.cjs
       - name: Find updates on public competition sources
         run: python3 scripts/scan.py
+      - name: Validate generated feed before publishing
+        run: python3 scripts/validate.py
       - name: Commit discovery snapshots
         run: |
           git config user.name "github-actions[bot]"
@@ -30,7 +38,8 @@ jobs:
           git add data/discoveries.json data/status.json
           if ! git diff --cached --quiet; then
             git commit -m "chore(radar): daily source scan"
-            git push
+            git pull --rebase origin main
+            git push origin HEAD:main
           fi
       - name: Configure Pages
         uses: actions/configure-pages@v5
