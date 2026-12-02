@@ -1,0 +1,234 @@
+{
+  "schemaVersion": 1,
+  "verifiedAt": "2026-12-03",
+  "disclaimer": "Chỉ bản ghi verified=true có thời hạn được xác minh; nhóm còn lại là đầu mối theo dõi, không có mùa mở được xác nhận.",
+  "items": [
+    {
+      "id": "archdaily-2027",
+      "name": "ArchDaily Student Project Awards 2027",
+      "edition": "2027",
+      "type": "Award",
+      "region": "Quốc tế",
+      "theme": "Kiến trúc · Không gian đô thị",
+      "verified": true,
+      "accepting": true,
+      "eligibility": "Sinh viên đại học hoặc thạc sĩ năm 1–6 ngành kiến trúc và lĩnh vực liên quan; cần thuê bao ArchDaily Campus đang hoạt động.",
+      "fee": "Không thu phí dự thi bổ sung; cần thuê bao ArchDaily Campus.",
+      "deadline": {
+        "kind": "submission",
+        "date": "2027-01-31",
+        "time": "23:59",
+        "timezone": "CET (UTC+1)",
+        "isoUtc": "2027-01-31T22:59:00Z"
+      },
+      "source": "https://www.archdaily.com/campus/awards/2027/terms-conditions",
+      "verifiedAt": "2026-12-03",
+      "notes": "Nguồn trực tiếp BTC. 01 dự án bằng tiếng Anh; không nhận dự án tạo hoàn toàn bằng AI.",
+      "origin": "ngoai-danh-muc"
+    },
+    {
+      "id": "if-student-2027",
+      "name": "iF DESIGN STUDENT AWARD 2027",
+      "edition": "2027",
+      "type": "Award",
+      "region": "Quốc tế",
+      "theme": "Thiết kế bền vững · SDGs · Không gian sống",
+      "verified": true,
+      "accepting": true,
+      "eligibility": "Sinh viên đang theo học hoặc người tốt nghiệp không quá 2 năm; tham gia quốc tế.",
+      "fee": "Miễn phí.",
+      "deadline": {
+        "kind": "submission",
+        "date": "2027-02-03",
+        "time": "23:59",
+        "timezone": "CET (UTC+1)",
+        "isoUtc": "2027-02-03T22:59:00Z"
+      },
+      "source": "https://ifdesign.com/en/if-design-student-award",
+      "verificationUrl": "https://ifdesign.com/en/if-design-student-award-faqs",
+      "verifiedAt": "2026-12-03",
+      "notes": "Hồ sơ bằng tiếng Anh, ý tưởng theo 15 mục tiêu SDG. Khác với iF Design Award dành cho chuyên nghiệp.",
+      "origin": "ngoai-danh-muc"
+    },
+    {
+      "id": "asda",
+      "name": "ASDA — American Standard Design Award",
+      "type": "Competition",
+      "region": "Châu Á",
+      "theme": "Không gian phòng tắm · Nội thất",
+      "verified": false,
+      "source": "https://asda.americanstandard-apac.com/vn/",
+      "notes": "Theo dõi thông báo mùa tiếp theo.",
+      "origin": "danh-muc-goc"
+    },
+    {
+      "id": "ayda",
+      "name": "AYDA — Asia Young Designer Awards",
+      "type": "Competition",
+      "region": "Việt Nam",
+      "theme": "Kiến trúc · Nội thất",
+      "verified": false,
+      "source": "https://ayda.com.vn/",
+      "notes": "Chưa xác nhận lịch mùa kế tiếp; không dùng hạn cũ 2026.",
+      "origin": "danh-muc-goc"
+    },
+    {
+      "id": "jc",
+      "name": "JC Workshop",
+      "type": "Workshop",
+      "region": "Việt Nam",
+      "theme": "Workshop thiết kế",
+      "verified": false,
+      "source": "https://jcworkshop.vn/",
+      "origin": "danh-muc-goc",
+      "hiddenFromCompetitions": true
+    },
+    {
+      "id": "iaute",
+      "name": "Sáng tạo Kiến trúc IAUTE",
+      "type": "Competition",
+      "region": "Việt Nam",
+      "theme": "Ý tưởng kiến trúc",
+      "verified": false,
+      "source": "https://www.facebook.com/IAUTESangtaokientruc",
+      "origin": "danh-muc-goc"
+    },
+    {
+      "id": "mass-timber-tdc",
+      "name": "Mass Timber Design Awards — TDC",
+      "type": "Competition",
+      "region": "Việt Nam",
+      "theme": "Kết cấu · Vật liệu gỗ",
+      "verified": false,
+      "source": "https://www.facebook.com/Tranduccom",
+      "origin": "danh-muc-goc"
+    },
+    {
+      "id": "insee",
+      "name": "INSEE Prize",
+      "type": "Competition",
+      "region": "Việt Nam",
+      "theme": "Kiến trúc bền vững · Cộng đồng",
+      "verified": false,
+      "source": "https://www.facebook.com/inseevietnam",
+      "origin": "danh-muc-goc"
+    },
+    {
+      "id": "netzero",
+      "name": "Net-Zero Challenge",
+      "type": "Competition",
+      "region": "Việt Nam",
+      "theme": "Phát thải ròng bằng 0",
+      "verified": false,
+      "source": "https://luma.com/0k6sfvio",
+      "origin": "danh-muc-goc"
+    },
+    {
+      "id": "uah-iae",
+      "name": "UAH IAE — Sustainable Structures",
+      "type": "Competition",
+      "region": "Việt Nam",
+      "theme": "Kiến trúc · Kết cấu",
+      "verified": false,
+      "source": "https://www.facebook.com/profile.php?id=61580634045007",
+      "origin": "danh-muc-goc"
+    },
+    {
+      "id": "psp",
+      "name": "PSP — Public Spaces for People",
+      "type": "Competition",
+      "region": "Việt Nam",
+      "theme": "Không gian công cộng",
+      "verified": false,
+      "source": "https://www.facebook.com/ArchitecturalInnovationFund",
+      "origin": "danh-muc-goc"
+    },
+    {
+      "id": "toto",
+      "name": "TOTO Architect Talk / Design Competition",
+      "type": "Competition",
+      "region": "Việt Nam",
+      "theme": "Thiết kế không gian",
+      "verified": false,
+      "source": "https://www.facebook.com/TOTOinformationcenter",
+      "notes": "Chỉ đưa vào lịch khi có thông báo chính thức về cuộc thi thiết kế.",
+      "origin": "danh-muc-goc"
+    },
+    {
+      "id": "bamboo",
+      "name": "Bamboo Expo Vietnam",
+      "type": "Competition",
+      "region": "Việt Nam",
+      "theme": "Tre · Pavilion · Thi công",
+      "verified": false,
+      "source": "https://www.facebook.com/VNbamboocompetition",
+      "origin": "danh-muc-goc"
+    },
+    {
+      "id": "inspireli",
+      "name": "Inspireli Awards",
+      "type": "Award",
+      "region": "Quốc tế",
+      "theme": "Đồ án sinh viên · Kiến trúc",
+      "verified": false,
+      "source": "https://www.inspireli.com/en/",
+      "notes": "Trang vẫn hiển thị mùa cũ; chưa xác minh mùa mới.",
+      "origin": "danh-muc-goc"
+    },
+    {
+      "id": "holcim",
+      "name": "Holcim Foundation Awards",
+      "type": "Award",
+      "region": "Quốc tế",
+      "theme": "Thiết kế bền vững",
+      "verified": false,
+      "source": "https://awards.holcimfoundation.org/faqs",
+      "notes": "Không suy đoán chu kỳ 2027/2028.",
+      "origin": "danh-muc-goc"
+    },
+    {
+      "id": "timber",
+      "name": "Timber Design Awards",
+      "type": "Award",
+      "region": "Quốc tế",
+      "theme": "Kết cấu gỗ",
+      "verified": false,
+      "source": "https://timberunlimited.co.nz/get-involved/timber-design-awards/2026-tda-finalists",
+      "notes": "Cần đối chiếu hạng mục sinh viên ở từng mùa.",
+      "origin": "danh-muc-goc"
+    },
+    {
+      "id": "amp",
+      "name": "Architecture MasterPrize (AMP)",
+      "type": "Award",
+      "region": "Quốc tế",
+      "theme": "Kiến trúc · Đô thị",
+      "verified": false,
+      "source": "https://architectureprize.com/",
+      "notes": "Hạng mục dành cho sinh viên có thể khác hạng mục chuyên nghiệp.",
+      "origin": "danh-muc-goc"
+    },
+    {
+      "id": "aiac",
+      "name": "AIAC — International Architecture Workshop",
+      "type": "Workshop",
+      "region": "Quốc tế",
+      "theme": "Học thuật · Nghiên cứu",
+      "verified": false,
+      "source": "https://aiac-edu.com/en-us/home/",
+      "origin": "danh-muc-goc",
+      "hiddenFromCompetitions": true
+    },
+    {
+      "id": "tada",
+      "name": "TADA — TOSTEM Asia Design Award",
+      "type": "Award",
+      "region": "Châu Á",
+      "theme": "Kiến trúc nhà ở",
+      "verified": false,
+      "source": "https://tostemasia.com/TADA/vn/index",
+      "notes": "Kiểm tra điều kiện đối tượng dự thi theo từng mùa.",
+      "origin": "danh-muc-goc"
+    }
+  ]
+}
