@@ -1,11 +1,13 @@
 """Real Chromium interaction and layout QA using repository data, no external calls."""
 from pathlib import Path
-import json, subprocess, time, os
+import json, subprocess, time, os, hashlib
 from playwright.sync_api import sync_playwright
 
 ROOT=Path(__file__).resolve().parents[1]
 out=ROOT/'qa-artifacts'
 out.mkdir(exist_ok=True)
+qr=(ROOT/'assets'/'donate-qr.webp').read_bytes()
+assert hashlib.sha1(b'blob '+str(len(qr)).encode()+b'\0'+qr).hexdigest()=='f5518c21a033134d8d09e36dacaee3c1ece7b7ca', 'QR bytes changed'
 server=subprocess.Popen(['python3','-m','http.server','8765','--bind','127.0.0.1'],cwd=ROOT,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
 try:
     time.sleep(1)
@@ -23,6 +25,21 @@ try:
             assert page.evaluate("getComputedStyle(document.body,'::before').backgroundImage.includes('landscape-full-1672.webp')")
             assert page.evaluate("async()=>{const img=new Image();img.src='assets/landscape-full-1672.webp';await img.decode();return img.naturalWidth===1672&&img.naturalHeight===941}")
             page.screenshot(path=out/f'{width}-radar.png')
+            assert not page.locator('#donateDialog').is_visible(), 'donate must not auto-open'
+            page.locator('#donateToggle').click()
+            page.locator('#donateDialog[open]').wait_for()
+            assert page.locator('#donateQR').evaluate("async img=>{await img.decode();return img.naturalWidth===896&&img.naturalHeight===949}")
+            assert page.locator('#donateDialog').evaluate("(e)=>e.getBoundingClientRect().width<=innerWidth && e.getBoundingClientRect().height<=innerHeight")
+            assert page.locator('.donate-download').get_attribute('download')=='ARCH-Competition-QR.webp'
+            page.screenshot(path=out/f'{width}-donate.png')
+            page.keyboard.press('Escape')
+            assert not page.locator('#donateDialog').is_visible()
+            assert page.locator('#donateToggle').evaluate("(e)=>document.activeElement===e")
+            page.locator('[data-donate-open]').click()
+            page.locator('#donateDialog[open]').wait_for()
+            page.locator('.donate-close button').click()
+            assert not page.locator('#donateDialog').is_visible()
+            page.evaluate('window.scrollTo(0,0)')
             search=page.locator('#search')
             search.evaluate("(e)=>{window.qaSearch=e;e.dispatchEvent(new CompositionEvent('compositionstart',{bubbles:true}));e.value='kiến';e.dispatchEvent(new InputEvent('input',{bubbles:true,isComposing:true}));e.dispatchEvent(new CompositionEvent('compositionend',{bubbles:true,data:'kiến'}));}")
             assert page.evaluate("document.querySelector('#search')===window.qaSearch"), 'search was replaced'

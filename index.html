@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#dce3d2">
 <meta name="description" content="ARCH Competition — Cuộc thi kiến trúc cho sinh viên năm 3, lịch chính thức và lịch dự kiến có phân biệt rõ ràng.">
 <title>ARCH Competition — Cuộc thi kiến trúc & Lịch hạn nộp</title>
-<link rel="stylesheet" href="./style.css?v=arch-v33-workspace-3">
+<link rel="stylesheet" href="./style.css?v=arch-v34-support">
 </head>
 <body>
 <div class="page">
@@ -19,6 +19,7 @@
       <button class="nav-tab" type="button" data-view="sources">Nguồn tin</button>
     </nav>
     <button type="button" id="backgroundToggle" class="focus-toggle" aria-pressed="false">Tập trung</button>
+    <button type="button" id="donateToggle" class="donate-trigger" aria-haspopup="dialog" aria-controls="donateDialog">Ủng hộ</button>
   </header>
   <section class="hero">
     <div class="meta-row"><span class="point"></span><span>ARCH Competition / RESEARCH DESK</span><span id="todayText">VIETNAM</span></div>
@@ -29,9 +30,20 @@
   <main id="app" class="workspace">
     <div class="loading">Đang tải dữ liệu cuộc thi...</div>
   </main>
-  <footer class="footer"><span>ARCH Competition</span><span>Mốc xanh lá là dự kiến</span><a href="https://github.com/khoinekbayyyy-max/arch-os" target="_blank" rel="noopener noreferrer">SOURCE CODE ↗</a></footer>
+  <footer class="footer"><span>ARCH Competition</span><span>Mốc xanh lá là dự kiến</span><button type="button" class="donate-footer" data-donate-open aria-haspopup="dialog" aria-controls="donateDialog">Ủng hộ dự án</button><a href="https://github.com/khoinekbayyyy-max/arch-os" target="_blank" rel="noopener noreferrer">SOURCE CODE ↗</a></footer>
 </div>
 <dialog id="contestDialog" class="detail-dialog" aria-labelledby="detailTitle"><form method="dialog" class="detail-close"><button aria-label="Đóng chi tiết" autofocus>×</button></form><div id="detailContent"></div></dialog>
+<dialog id="donateDialog" class="donate-dialog" aria-labelledby="donateTitle" aria-describedby="donateIntro">
+  <form method="dialog" class="donate-close"><button type="submit" aria-label="Đóng bảng ủng hộ" autofocus>×</button></form>
+  <h2 id="donateTitle">Ủng hộ dự án</h2>
+  <p id="donateIntro">ARCH Competition là công cụ miễn phí dành cho cộng đồng kiến trúc. Nếu thấy hữu ích, bạn có thể góp phần duy trì và phát triển dự án.</p>
+  <div class="donate-qr-wrap"><img id="donateQR" src="./assets/donate-qr.webp" width="896" height="949" alt="Mã VietQR nhận ủng hộ qua ngân hàng MB"></div>
+  <p class="donate-instruction">Quét QR bằng ứng dụng ngân hàng hoặc lưu ảnh để quét trên điện thoại.</p>
+  <a class="donate-download" href="./assets/donate-qr.webp" download="ARCH-Competition-QR.webp">Lưu ảnh QR</a>
+  <p class="donate-note">Số tiền tùy tâm. Hãy kiểm tra thông tin người nhận trước khi xác nhận chuyển khoản. Mọi chức năng vẫn miễn phí.</p>
+  <p class="donate-thanks">Cảm ơn bạn đã đồng hành.</p>
+</dialog>
 <script src="./app.js?v=arch-v33-workspace-3" defer></script>
+<script src="./donate.js?v=1" defer></script>
 </body>
 </html>

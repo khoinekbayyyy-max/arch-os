@@ -564,3 +564,20 @@ body.focus-mode::before{background-image:none;background-color:#e6e9e1}
  .calendar-shell .more-chip{display:none}
  .calendar-shell .calendar-side{scroll-margin-top:135px}
 }
+
+/* Voluntary support, separate from all core Radar interactions. */
+.donate-trigger,.donate-footer,.donate-download{font:500 14px/1.5 var(--sans);color:#344e36;min-height:44px;display:inline-flex;align-items:center;justify-content:center;border:1px solid #b4c2aa;border-radius:8px;background:#e7eddf;padding:8px 13px;white-space:nowrap;text-decoration:none}
+.donate-trigger:hover,.donate-footer:hover,.donate-download:hover{background:#d5e0cc;color:#243a26}
+.donate-footer{border:0;background:transparent;padding:4px 8px}
+.donate-dialog{box-sizing:border-box;width:min(430px,calc(100% - 24px));max-width:none;max-height:calc(100% - 24px);margin:auto;padding:22px 24px 20px;border:1px solid #d8dfd1;border-radius:16px;background:#f8f9f3;color:var(--ink);box-shadow:0 14px 60px #202d2633;overflow:auto;overscroll-behavior:contain;text-align:center}
+.donate-dialog::backdrop{background:rgba(22,32,24,.42)}
+.donate-close{display:flex;justify-content:flex-end;margin:0 0 2px}
+.donate-close button{width:44px;height:44px;border:1px solid var(--line2);border-radius:8px;background:transparent;color:var(--ink);font-size:26px;line-height:1}
+.donate-dialog h2{font:600 24px/1.4 var(--sans);margin:0 0 8px}
+.donate-dialog p{font:14px/1.55 var(--sans);color:var(--dim);margin:8px 0}
+.donate-qr-wrap{display:flex;justify-content:center;margin:15px 0 10px}
+.donate-qr-wrap img{display:block;width:min(100%,270px);height:auto;object-fit:contain;border:1px solid #d9e0d7;border-radius:8px}
+.donate-dialog .donate-note{font-size:12px;margin-top:12px}
+.donate-dialog .donate-thanks{font-weight:600;color:var(--ink)}
+@media(max-width:780px){.site-header .donate-trigger{font-size:12px;padding:8px 9px;min-height:44px}.donate-dialog{padding:15px 18px}.donate-qr-wrap img{width:min(100%,245px)}}
+@media(max-width:380px){.site-header .brand{font-size:17px}.site-header .focus-toggle{padding:6px}.site-header .donate-trigger{padding:6px 8px}}
