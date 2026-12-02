@@ -183,9 +183,27 @@
       (x.dateConflict?'<p class="dispute">⚠ Hai mốc từ nguồn khác nhau: '+x.dateConflict.map(dateText).join(' và ')+'. Cần xác minh lại.</p>':'')+
       '<a href="'+e(link(x.eligibilitySource||x.source))+'" target="_blank" rel="noopener noreferrer">Đối chiếu nguồn ↗</a></article>';
   }
+  function exportICS(){
+    // Time-precise official deadlines only; unknown time dates are excluded.
+    var entries=verified().filter(function(x){return x.deadline&&x.deadline.isoUtc&&current(x)});
+    var escapeICS=function(value){return String(value||'').replace(/\\/g,'\\\\').replace(/[\r\n]+/g,' ').replace(/,/g,'\\,').replace(/;/g,'\\;')};
+    var lines=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//ARCH Competition//VN student architecture calendar//VI','CALSCALE:GREGORIAN','METHOD:PUBLISH'];
+    entries.forEach(function(x){
+      var iso=x.deadline.isoUtc,dt=iso.replace(/[-:]/g,'').replace('.000','');
+      lines.push('BEGIN:VEVENT','UID:'+escapeICS(x.id)+'@arch-competition',
+        'DTSTAMP:'+new Date().toISOString().replace(/[-:]/g,'').replace(/\.\d{3}/,''),
+        'DTSTART:'+dt,'DURATION:PT1M',
+        'SUMMARY:'+escapeICS('Hạn nộp: '+x.name),
+        'DESCRIPTION:'+escapeICS('Hạn CHÍNH THỨC (mùa đã xác minh). Kiểm tra BTC trước khi nộp. '+(x.eligibilityBasis||'')),
+        'URL:'+x.source,'END:VEVENT');
+    });
+    lines.push('END:VCALENDAR');
+    var data=lines.join('\r\n')+'\r\n',url=URL.createObjectURL(new Blob([data],{type:'text/calendar;charset=utf-8'}));
+    var a=document.createElement('a');a.href=url;a.download='ARCH-Competition-deadlines.ics';document.body.append(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(url)},1000);
+  }
   function calendarView(){
     var month=monthStart(),a=month.split('-').map(Number),year=a[0],m=a[1]-1,first=(new Date(Date.UTC(year,m,1)).getUTCDay()+6)%7;
-    var total=new Date(Date.UTC(year,m+1,0)).getUTCDate(),weeks=Math.ceil((first+total)/7),allEvents=eventEntries(year),index={};
+    var total=new Date(Date.UTC(year,m+1,0)).getUTCDate(),weeks=Math.ceil((first+total)/7),allEvents=eventEntries(year).filter(function(o){return !state.calendarOnlyYear3||o.contest.eligibilityClass==='year3_eligible'}),index={};
     allEvents.forEach(function(o){(index[o.day]||(index[o.day]=[])).push(o)});
     var days=['T2','T3','T4','T5','T6','T7','CN'].map(function(x){return '<div class="cal-dow">'+x+'</div>'}).join('');
     for(var i=0;i<weeks*7;i++){
@@ -202,15 +220,16 @@
     var details=(selection.length?selection:upcomingList).slice(0,12);
     var title=selection.length?'Ngày '+dateText(state.selected):'Các mốc sắp tới';
     var items=details.map(function(o){var c=o.contest;return '<div class="deadline-item '+(o.tentative?'tentative':eligibilityClass(c))+'"><span class="status '+(o.tentative?'tentative':eligibilityClass(c))+'">'+(o.tentative?'DỰ KIẾN · MÙA TRƯỚC':eligibilityLabel(c))+'</span><small>'+e(o.label)+' · '+e(c.region||'')+'</small>'+
-      '<strong>'+e(c.name)+'</strong><small>'+e(o.tentative?('Ngày tham khảo: '+dateText(o.day)+' — CHƯA XÁC NHẬN'):eventTime(o))+'</small><br><small>Điều kiện: '+e(eligibilityLabel(c))+'</small><a href="'+e(link(o.tentative?o.source:c.source))+'" target="_blank" rel="noopener noreferrer">Xem nguồn mùa trước ↗</a></div>'}).join('');
+      '<strong>'+e(c.name)+'</strong><small>'+e(o.tentative?('Ngày tham khảo: '+dateText(o.day)+' — CHƯA XÁC NHẬN'):eventTime(o))+'</small><br><small>Điều kiện: '+e(eligibilityLabel(c))+'</small><a href="'+e(link(o.tentative?o.source:c.source))+'" target="_blank" rel="noopener noreferrer">'+(o.tentative?'Nguồn mùa trước ↗':'Thể lệ chính thức ↗')+'</a></div>'}).join('');
     // Months from the reference document are hints only, never deadlines.
-    var watchers=state.catalog.filter(function(x){return !validDeadline(x)&&!x.hiddenFromCompetitions&&!x.archived});
+    var watchers=state.catalog.filter(function(x){return !validDeadline(x)&&!x.hiddenFromCompetitions&&!x.archived&&(!state.calendarOnlyYear3||x.eligibilityClass==='year3_eligible')});
     var thisMonth=watchers.filter(function(x){return (x.watchMonths||[]).includes(m+1)});
     var others=watchers.filter(function(x){return !(x.watchMonths||[]).includes(m+1)});
     var stats={red:0,blue:0,gray:0};
     watchers.forEach(function(x){stats[eligibilityClass(x)]++});
-    app.innerHTML='<div class="workspace-header"><div><div class="eyebrow">02 / COMPETITION CALENDAR</div><h2 class="section-heading">Lịch cuộc thi & mùa theo dõi</h2><div class="small">Ngày chính thức: đỏ/xanh biển. Ngày hoặc khoảng tháng tham khảo mùa trước: xanh lá.</div></div></div>'+
+    app.innerHTML=statusPanel()+'<div class="workspace-header"><div><div class="eyebrow">02 / COMPETITION CALENDAR</div><h2 class="section-heading">Lịch cuộc thi & mùa theo dõi</h2><div class="small">Ngày chính thức: đỏ/xanh biển. Ngày hoặc khoảng tháng tham khảo mùa trước: xanh lá.</div></div></div>'+
       calLegend()+
+      '<div class="calendar-options"><label><input id="onlyYear3" type="checkbox" '+(state.calendarOnlyYear3?'checked':'')+'> Chỉ cuộc thi phù hợp năm 3</label><button type="button" class="secondary-action" id="exportICS">↓ Tải lịch chính thức (.ics)</button><span class="small">Chỉ xuất các mốc có giờ xác minh</span></div>'+
       '<div class="calendar-layout"><section class="calendar-panel"><div class="monthhead"><h2 class="monthtitle">Tháng '+pad(m+1)+' / '+year+'</h2>'+
       '<div><button id="prev" class="monthbtn" aria-label="Tháng trước">←</button> <button id="current" class="monthbtn">Tháng này</button> <button id="next" class="monthbtn" aria-label="Tháng sau">→</button></div></div>'+
       tentativeStrip(year,m+1)+'<div class="cal-grid">'+days+'</div><div class="note">Mốc xanh lá là ngày hoặc khoảng tháng tham khảo theo mùa trước, chưa phải lịch chính thức. Mốc đỏ/xanh dương/xám trên ngày là hạn đã công bố; điều kiện năm 3 xem ở nhãn của từng cuộc thi.</div></section>'+
@@ -221,6 +240,8 @@
       '<div class="note">Màu xanh lá đánh dấu khoảng tháng dự kiến theo mùa trước. Không có nghĩa cuộc thi đã mở đăng ký. Mốc chính thức sẽ thay thế mốc xanh sau khi kiểm tra lại BTC.</div>'+
       (thisMonth.length?'<div class="watch-grid">'+thisMonth.map(watchCard).join('')+'</div>':'<div class="empty">Chưa có nguồn theo dõi đặc trưng cho tháng này.</div>')+
       '<details class="fold" id="otherWatchers" open><summary>TẤT CẢ CUỘC THI KHÁC CHƯA CÓ NGÀY / '+others.length+'</summary><div class="watch-grid">'+others.map(watchCard).join('')+'</div></details>';
+    document.getElementById('onlyYear3').onchange=function(ev){state.calendarOnlyYear3=ev.target.checked;state.selected=null;calendarView()};
+    document.getElementById('exportICS').onclick=exportICS;
     document.getElementById('prev').onclick=function(){state.month=addMonth(month,-1);state.selected=null;calendarView()};
     document.getElementById('next').onclick=function(){state.month=addMonth(month,1);state.selected=null;calendarView()};
     document.getElementById('current').onclick=function(){state.month=null;state.selected=null;calendarView()};
