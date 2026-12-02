@@ -37,7 +37,10 @@ NEGATIVE = re.compile(
     r"celebration|interview|awardee|alumni|laureate|"
     r"award ceremony|press release|featured news|icons of|"
     r"results|past edition|gallery|archive|firm of the year|"
-    r"trao giải|ban giám khảo|công bố kết quả|quán quân|vinh danh)\b", re.I)
+    r"trao giải|ban giám khảo|công bố kết quả|quán quân|vinh danh|"
+    r"giành|dẫn đầu|xuất sắc|á quân|giải nhất|đạt giải|"
+    r"tổng kết|tìm hiểu lịch sử|supervision of the construction|"
+    r"the program recognizes)\b", re.I)
 POSITIVE = re.compile(
     r"\b(open call|call for (entries|submissions|projects)|"
     r"applications open|submit your|submission|register now|"
@@ -127,6 +130,23 @@ def dump(filename, document):
     path = DATA / filename
     path.write_text(json.dumps(document, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
+def known_campaign(title, catalog):
+    text = title.casefold()
+    # Suppress announcement mirrors for existing, already-reviewed editions.
+    if "archdaily student project awards" in text:
+        entry = next((x for x in catalog if x.get("id") == "archdaily-2027"), None)
+        if entry and (str(entry.get("edition", "2027")) in text or not re.search(r"20\d\d", text)):
+            return True
+    if "student architecture award" in text and "masterprize" not in text:
+        return any(x.get("id") == "amp" and x.get("verified") for x in catalog)
+    return False
+
+def group_key(item):
+    text = (item.get("title") or "").casefold()
+    if "xignux" in text and "udem" in text:
+        return "xignux-udem"
+    return item.get("url", "")
+
 def main():
     now = datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z")
     current_year = datetime.now(timezone.utc).year
@@ -168,6 +188,8 @@ def main():
             accepted_here = 0
             for title, url in links:
                 seen.add(url)
+                if known_campaign(title, load("catalog.json", {"items": []}).get("items", [])):
+                    continue
                 if url in stored:
                     stored[url]["lastSeenAt"] = now
                     continue
@@ -193,9 +215,14 @@ def main():
             for field in ("source", "eligibilitySource"):
                 if entry.get(field):
                     catalog_urls.add(entry[field].split("?")[0].rstrip("/"))
-    stored = {url: item for url, item in stored.items() if url not in catalog_urls}
+    stored = {url: item for url, item in stored.items() if url not in catalog_urls and not known_campaign(item["title"], catalog.get("items", []))}
     # Freshness-first: avoid letting candidate feed accumulate unrelated links forever.
-    candidates = sorted(stored.values(), key=lambda x: x.get("lastSeenAt", x.get("firstSeenAt", "")), reverse=True)[:100]
+    unique = {}
+    for item in sorted(stored.values(), key=lambda x: x.get("lastSeenAt", x.get("firstSeenAt", "")), reverse=True):
+        key = group_key(item)
+        if key not in unique:
+            unique[key] = item
+    candidates = list(unique.values())[:100]
     good = len(checks) - len(failures)
     dump("discoveries.json", {
         "schemaVersion": 2,
