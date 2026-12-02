@@ -260,7 +260,13 @@
       "monitoringSource": "https://www.facebook.com/ArchitecturalInnovationFund",
       "mirrorSource": "https://archihau.edu.vn/",
       "verifiedAt": "2026-12-03",
-      "notes": "Kênh Facebook của Quỹ AIF là nguồn BTC; trang có thể chặn bot nên không cam kết tự đọc bài Facebook. Theo dõi thủ công Facebook, đồng thời quét nguồn đại học và báo chí. PSP03 2026: phát động 11/06, giảng đề 28/06, nộp bài 20/08, chấm chọn 29/08. Không có xác nhận mùa 2027."
+      "notes": "Kênh Facebook của Quỹ AIF là nguồn BTC; trang có thể chặn bot nên không cam kết tự đọc bài Facebook. Theo dõi thủ công Facebook, đồng thời quét nguồn đại học và báo chí. PSP03 2026: phát động 11/06, giảng đề 28/06, nộp bài 20/08, chấm chọn 29/08. Không có xác nhận mùa 2027. Bài đăng kết quả PSP03 2026 trên Facebook AIF ghi nhận mùa 2026 đã kết thúc; điều này không xác minh lịch mùa 2027.",
+      "resultsPost2026": {
+        "observedAt": "2026-12-03",
+        "postedOn": "2026-10-25",
+        "url": "https://www.facebook.com/ArchitecturalInnovationFund/posts/pfbid02GRmLQnkomD4UbKs51Y22n5bB3mKd5iLGYixSvvVnHJWXLC23Tqe2KtR9cdYsWyRgl",
+        "status": "closed_2026"
+      }
     },
     {
       "id": "toto",
@@ -644,7 +650,7 @@
       "fee": "Miễn phí tham dự và phát hành hồ sơ (theo bài truyền thông).",
       "verifiedAt": "2026-12-03",
       "origin": "bao-cao-bang-2026",
-      "notes": "CẢNH BÁO: Bài truyền thông do người dùng sao chép ghi hạn 17:00 ngày 31/01/2027 và bảng sinh viên. Báo Cao Bằng 29/10/2026 vẫn ghi hạn 09/11/2026, lịch chấm tháng 01/2027. Chưa có tài liệu sửa đổi từ Sở Xây dựng được đối chiếu độc lập. Trên web mốc mới phải gắn nhãn bài đăng chưa xác minh, không đưa vào .ics chính thức.",
+      "notes": "CẢNH BÁO: Bài truyền thông AIF được đọc trực tiếp qua phiên Facebook đã đăng nhập và ghi hạn 17:00 ngày 31/01/2027 và bảng sinh viên. Báo Cao Bằng 29/10/2026 vẫn ghi hạn 09/11/2026, lịch chấm tháng 01/2027. Chưa có tài liệu sửa đổi từ Sở Xây dựng được đối chiếu độc lập. Trên web mốc mới phải gắn nhãn bài đăng chưa xác minh, không đưa vào .ics chính thức.",
       "deadlineReported": true,
       "deadlineVerification": "user_transcribed_facebook_communications_post_pending_organizer_crosscheck",
       "verificationStatus": "pending_official_revision_confirmation",
@@ -692,9 +698,22 @@
           "oldDeadline": "2026-11-09",
           "reportedNewDeadline": "2027-01-31",
           "postUrl": "https://www.facebook.com/share/p/1Mn76F1TEM/",
-          "confirmation": "user_supplied_text_pending_direct_official_validation"
+          "confirmation": "user_transcription_confirmed_against_accessible_facebook_post_pending_organizer_document"
         }
-      ]
+      ],
+      "facebookPostRead": {
+        "checkedAt": "2026-12-03",
+        "via": "TinyFish authenticated Facebook browser",
+        "postUrl": "https://www.facebook.com/share/p/1Mn76F1TEM/",
+        "page": "AIF — Architectural Innovation Fund",
+        "postDate": "2026-11-10",
+        "contentMatch": {
+          "submission": "2027-01-31T17:00+07:00",
+          "studentCategory": true,
+          "judging": "2027-02-15 through 2027-02-28"
+        },
+        "scope": "Confirmed Facebook post content only. Official organizer amended regulations still not independently verified."
+      }
     }
   ],
   "provisionalPolicy": "Các cuộc thi chưa có lịch mới: màu xanh lá, thông tin dự kiến dựa trên mốc 2026 hoặc khoảng tháng trong tài liệu lịch sử; không thể coi là thời hạn chính thức. Không đặt ngày tùy ý."
