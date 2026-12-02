@@ -28,7 +28,7 @@ class Parser(HTMLParser):
    if label:self.links.append((label[:200],self.current))
    self.current=None
 def get(url):
- req=urllib.request.Request(url,headers={"User-Agent":"Mozilla/5.0 (compatible; ARCH-OS-Radar/1.0)","Accept":"text/html"})
+ req=urllib.request.Request(url,headers={"User-Agent":"Mozilla/5.0 (compatible; ARCH-Competition-Radar/1.0)","Accept":"text/html"})
  with urllib.request.urlopen(req,timeout=18) as r:
   if "text" not in r.headers.get("content-type","") and "html" not in r.headers.get("content-type",""):
    raise ValueError("not an HTML page")
@@ -62,5 +62,5 @@ def main():
    error.append({"source":name,"reason":str(e)[:160]})
  write("discoveries.json",{"updatedAt":now,"items":sorted(saved.values(),key=lambda x:x.get("firstSeenAt",""),reverse=True)[:80]})
  write("status.json",{"checkedAt":now,"sourcesChecked":len(SOURCES),"ok":ok,"errors":error,"newCandidates":new,"mode":"discovery_only","note":"Candidate links have not been verified for deadline or eligibility."})
- print("ARCH OS scan:",ok,"/",len(SOURCES),"sources;",new,"new candidate URLs;",len(error),"errors")
+ print("ARCH Competition scan:",ok,"/",len(SOURCES),"sources;",new,"new candidate URLs;",len(error),"errors")
 if __name__=="__main__":main()
