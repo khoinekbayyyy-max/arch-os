@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 3,
   "verifiedAt": "2026-12-03",
   "disclaimer": "Phân loại dành cho người học kiến trúc năm 3 tại Việt Nam. Màu đỏ/xanh theo điều kiện ngành học ở hạng mục được nêu, cần kiểm tra từng mùa. Chỉ ngày verified và deadline.date mới lên ô lịch; ngày chưa chắc chắn không đặt mốc giả.",
   "items": [
@@ -81,7 +81,14 @@
         1,
         2,
         3
-      ]
+      ],
+      "historicalDeadline": {
+        "date": "2026-01-04",
+        "kind": "submission",
+        "source": "https://www.americanstandard.com.vn/press-room/american-standard-design-award-2026-calling-apac-design-students-to-reimagine-the-bathroom",
+        "notes": "Hạn nộp ASDA 2026 do thương hiệu công bố; mốc 2027 chưa xác minh."
+      },
+      "historicalDeadlineSourceYear": 2026
     },
     {
       "id": "ayda",
@@ -103,7 +110,13 @@
         9,
         10,
         11
-      ]
+      ],
+      "historicalDeadline": {
+        "date": "2026-12-01",
+        "kind": "submission",
+        "source": "https://ayda.com.vn/thiet-ke-kien-truc/",
+        "notes": "Hạn nộp AYDA 2026 23:59 giờ Việt Nam, chỉ để tham khảo mùa kế tiếp."
+      }
     },
     {
       "id": "jc",
@@ -293,7 +306,13 @@
         5,
         6,
         7
-      ]
+      ],
+      "historicalDeadline": {
+        "date": "2026-06-30",
+        "kind": "registration",
+        "source": "https://www.inspireli.com/en/",
+        "notes": "INSPIRELI đã gia hạn đăng ký mùa 2026 đến 30/06/2026; ngày 2027 chưa công bố."
+      }
     },
     {
       "id": "holcim",
@@ -500,9 +519,18 @@
       "eligibilityBasis": "Dành cho sinh viên kiến trúc; Việt Nam có sinh viên UAH đạt giải tại mùa 2026. Mỗi mùa có thể yêu cầu lựa chọn đề cử.",
       "eligibilitySource": "https://www.uah.edu.vn/hai-sinh-vien-viet-nam-duy-nhat-gianh-giai-tai-arcasia-2026-uah-giu-chuoi-thanh-tich-quoc-te",
       "source": "https://www.uah.edu.vn/hai-sinh-vien-viet-nam-duy-nhat-gianh-giai-tai-arcasia-2026-uah-giu-chuoi-thanh-tich-quoc-te",
-      "watchMonths": [],
+      "watchMonths": [
+        5,
+        6
+      ],
       "origin": "ngoai-danh-muc",
-      "notes": "Chưa xác nhận kỳ 2027 và cách tuyển chọn đại diện Việt Nam."
+      "notes": "Chưa xác nhận kỳ 2027 và cách tuyển chọn đại diện Việt Nam.",
+      "historicalDeadline": {
+        "date": "2026-06-10",
+        "kind": "submission_to_member_institute",
+        "source": "https://jia-intl.org/2026-4-23/",
+        "notes": "ARCASIA SDC 2026, hạn nộp đến hội thành viên; thời hạn tuyển chọn tại Việt Nam có thể sớm hơn."
+      }
     },
     {
       "id": "tamayouz-graduation",
@@ -515,9 +543,19 @@
       "eligibilityBasis": "Hạng mục Graduation Projects Award dành cho dự án tốt nghiệp, không phải đồ án môn học năm 3.",
       "eligibilitySource": "https://www.tamayouz-award.com/",
       "source": "https://www.tamayouz-award.com/",
-      "watchMonths": [],
+      "watchMonths": [
+        7,
+        8
+      ],
       "origin": "ngoai-danh-muc",
-      "notes": "Chưa xác nhận kỳ, hạn nộp mới."
+      "notes": "Chưa xác nhận kỳ, hạn nộp mới.",
+      "historicalDeadline": {
+        "date": "2026-08-16",
+        "kind": "submission",
+        "source": "https://tamayouz-award.com/architecture-graduation-projects-award/",
+        "notes": "Tamayouz Graduation Projects 2026, hạn nộp 16/08/2026 18:00 GMT; 2027 chưa xác minh."
+      }
     }
-  ]
+  ],
+  "provisionalPolicy": "Các cuộc thi chưa có lịch mới: màu xanh lá, thông tin dự kiến dựa trên mốc 2026 hoặc khoảng tháng trong tài liệu lịch sử; không thể coi là thời hạn chính thức. Không đặt ngày tùy ý."
 }
