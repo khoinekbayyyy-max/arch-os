@@ -5,6 +5,7 @@ const vm=require('node:vm');
 const assert=require('node:assert/strict');
 const {test}=require('node:test');
 const catalog=JSON.parse(fs.readFileSync('data/catalog.json','utf8'));
+const submitted=JSON.parse(fs.readFileSync('data/submitted-links.json','utf8'));
 const source=fs.readFileSync('app.js','utf8');
 const el=new Map(),handlers=new Map(),memory=new Map();
 const element=id=>{
@@ -24,6 +25,7 @@ const document={
 const fakeFetch=async path=>({ok:true,json:async()=>{
   if(path.includes('catalog.json'))return catalog;
   if(path.includes('discoveries.json'))return {items:[]};
+  if(path.includes('submitted-links.json'))return submitted;
   return {checkedAt:'2026-12-02T17:33:11Z',sourcesChecked:13,ok:7,errors:[{source:'Test'}]};
 }});
 const storage={getItem:k=>memory.get(k)||null,setItem:(k,v)=>memory.set(k,v)};
@@ -33,6 +35,20 @@ const sandbox={document,fetch:fakeFetch,window:{scrollTo(){}},URL,Date,Intl,Blob
 sandbox.globalThis=sandbox;
 vm.runInNewContext(qaSource,sandbox,{filename:'app.js'});
 const ready=new Promise(resolve=>setImmediate(async()=>{for(let i=0;i<30;i++)await Promise.resolve();resolve()}));
+test('Unreadable user-submitted Facebook post is shown as pending only',async()=>{
+  await ready;
+  const item=submitted.items.find(x=>x.id==='facebook-share-1Mn76F1TEM');
+  assert.ok(item);
+  assert.equal(item.verified,false);
+  assert.equal(item.deadline,null);
+  assert.ok(!catalog.items.some(x=>x.source===item.url));
+  const q=sandbox.__qa;
+  q.state.view='radar';q.state.filter='all';q.renderRadar();
+  assert.match(element('app').innerHTML,/Bài đăng đang chờ kiểm tra/);
+  assert.match(element('app').innerHTML,/1Mn76F1TEM/);
+  q.state.view='calendar';q.calendarView();
+  assert.doesNotMatch(element('app').innerHTML,/1Mn76F1TEM/);
+});
 test('Radar loads complete catalog, not only dated rows',async()=>{
   await ready;
   assert.equal(sandbox.__qa.state.catalog.length,catalog.items.length);
