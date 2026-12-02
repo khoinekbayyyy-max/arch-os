@@ -40,7 +40,7 @@ Mã nguồn v0.2 cũ được lưu trong lịch sử Git; thay đổi giao diệ
 
 ## Mốc xanh lá dự kiến theo mùa trước
 - Mốc **xanh lá** chỉ là tham khảo từ ngày lịch sử, không phải lịch BTC công bố cho năm mới. Giao diện dùng nhãn **DỰ KIẾN · MÙA CŨ**.
-- Một số nguồn công bố ngày chính xác của mùa 2026: ASDA 04/01/2026; AYDA 01/12/2026; INSPIRELI 30/06/2026 (ngày gia hạn); ARCASIA 10/06/2026 (hạn nộp đến hội thành viên, Việt Nam có thể khác); Tamayouz Graduation 16/08/2026. Lịch dự kiến 2027 đối chiếu ngày/tháng từ đó và không mặc định giờ chốt.
+- Một số nguồn công bố ngày chính xác của mùa 2026: ASDA 04/01/2026; AYDA 01/12/2026; ARCASIA 10/06/2026 (hạn nộp đến hội thành viên, Việt Nam có thể khác); Tamayouz Graduation 16/08/2026. Lịch dự kiến 2027 đối chiếu ngày/tháng từ đó và không mặc định giờ chốt.
 - Các cuộc thi còn lại có khoảng tháng tham khảo trong tệp gốc **CÁC CUỘC THI KIẾN TRÚC DÀNH CHO SINH VIÊN.docx**: tạo **dải xanh theo tháng** trên Calendar, tuyệt đối không tự chọn một ngày làm hạn nộp.
 - Màu đỏ/xanh biển/xám **vẫn dùng cho điều kiện tham gia** ở các mốc chính thức và thẻ thông tin; màu xanh lá chỉ thể hiện **độ chắc chắn của lịch**.
 - Không tạo mốc dự kiến cho workshop không được chọn, cuộc thi đã chấm dứt hoặc thiếu cả dữ liệu tháng lẫn ngày lịch sử.
@@ -49,6 +49,27 @@ Mã nguồn v0.2 cũ được lưu trong lịch sử Git; thay đổi giao diệ
 Nguồn tham chiếu lịch sử:
 - [American Standard công bố ASDA 2026](https://www.americanstandard.com.vn/press-room/american-standard-design-award-2026-calling-apac-design-students-to-reimagine-the-bathroom)
 - [AYDA Việt Nam 2026](https://ayda.com.vn/thiet-ke-kien-truc/)
-- [INSPIRELI](https://www.inspireli.com/en/)
+- [INSPIRELI — lịch gia hạn theo khu vực](https://www.inspireli.com/en/awards/photogallery?country=61) (châu Á có thời hạn muộn hơn, nên **không dự đoán ngày chính xác**)
 - [ARCASIA 2026 theo JIA](https://jia-intl.org/2026-4-23/)
 - [Tamayouz Graduation Projects](https://tamayouz-award.com/architecture-graduation-projects-award/)
+
+## Bản cải tiến sử dụng hằng ngày (v1.1)
+- Trang Radar hiện toàn bộ cuộc thi có thể theo dõi, không giấu những cuộc thi chưa có deadline sau bộ lọc «đang mở».
+- Lọc Tất cả / Phù hợp năm 3 / Có hạn chính thức / Chưa có lịch mới / Không phù hợp / Đã lưu.
+- Có thể **lưu** cuộc thi vào trình duyệt. Danh sách lưu không đồng bộ đa thiết bị; không lưu mật khẩu.
+- Calendar giữ một lớp màu cho **điều kiện** (đỏ năm 3, xanh dương không đủ điều kiện, xám chưa xác minh) và **xanh lá cho mốc lịch dự kiến từ mùa trước**. Không gắn ngày tùy tiện cho cuộc thi chỉ biết khoảng tháng.
+- Có thể chọn **chỉ xem năm 3**; cả ô ngày, dải tháng và thẻ bên dưới đều được lọc.
+- Tải tệp **.ics** chỉ chứa deadline *chính thức* có giờ/múi giờ rõ; không xuất ngày dự kiến hoặc thời điểm chưa xác nhận giờ.
+- Hiện trạng thái nguồn quét, số nguồn lỗi và ngày quét. Quét quá 48 giờ sẽ cảnh báo. Khi GitHub Pages không tải được dữ liệu, trang có thể mở **bản lưu trên thiết bị** với cảnh báo không còn cập nhật.
+
+### Chất lượng nguồn và vận hành
+- 13 nguồn được khai báo trong `scripts/scan.py`, gồm nguồn quốc tế và trường kiến trúc/đơn vị tổ chức tại Việt Nam.
+- Hệ thống lấy *candidate links*, không đọc và xác nhận mọi thể lệ tự động. Candidate được lọc theo tên/thể loại, URL HTTPS đúng miền, hạn chế bài cũ, giám khảo và tin người thắng; sau đó hiển thị với trạng thái **CHƯA XÁC MINH**.
+- Trang chặn bot (403), lỗi 404, lịch theo khu vực khác nhau hoặc thông tin mâu thuẫn **không bị chuyển thành deadline chắc chắn**.
+- Workflow `.github/workflows/competition-radar.yml` chạy hằng ngày và có thể kích hoạt thủ công. Nó chạy kiểm tra dữ liệu + JavaScript trước khi quét, ghi lại tình trạng nguồn và xuất bản Pages. GitHub có thể chạy trễ hoặc vô hiệu lịch định kỳ nếu repo công khai không hoạt động 60 ngày.
+- Workflow `.github/workflows/quality.yml` kiểm tra mọi lần thay đổi: kiểm định JSON, các quy tắc lọc và hành vi Calendar.
+- Workflow `.github/workflows/live-source-test.yml` kiểm tra truy cập thật khi thay đổi scanner, **không ghi đè dữ liệu công khai**.
+- Nếu cần hệ thống *tự duyệt và xác nhận thông báo mới* hoàn toàn không cần người duyệt, phải bổ sung dịch vụ xác minh/đối soát nguồn chuyên dụng và quy trình đảm bảo chất lượng. Không nên tự đưa ngày AI suy đoán lên lịch.
+
+### Quy tắc duyệt dữ liệu
+Một lịch chính thức chỉ xuất hiện nếu có link nguồn, mùa cụ thể, ngày, phân loại hạn (đăng ký/nộp/ưu đãi), trạng thái `verified: true` và ngày rà soát `verifiedAt`. Mốc giờ không rõ phải có `precision: date_only`. Không suy diễn giờ chốt. Điều kiện năm 3 phải gắn hạng mục cụ thể, quốc gia/đơn vị đào tạo nếu có, và nguồn đối chiếu.
