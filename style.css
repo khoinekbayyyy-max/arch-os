@@ -151,3 +151,117 @@
 
 /* Two explicit dropdowns work consistently across desktops and touch browsers. */
 .month-controls select.month-jump{min-width:70px;max-width:110px;cursor:pointer}
+
+
+/* ARCH Competition — v3 / Landscape glass. UI only; the radar data model is unchanged. */
+:root {
+  --paper:#eef0e6; --ink:#202721; --dim:#4c554c; --line:#b8c0b3;
+  --line2:#d0d6ca; --white:#fcfcf7; --red:#8e3028;
+  --sans:Futura,"Century Gothic","Avenir Next",Arial,sans-serif;
+  --mono:var(--sans); --serif:var(--sans);
+  --glass:rgba(251,251,244,.88); --glass-solid:#f8f9f2;
+  --glass-border:rgba(255,255,255,.85); --glass-shadow:0 8px 28px rgba(27,43,27,.09);
+}
+html{background:#dce3d2}
+body{font-family:var(--sans);font-size:15px;line-height:1.5;background:#dce3d2;min-height:100vh}
+body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;background-image:linear-gradient(rgba(242,245,232,.12),rgba(242,245,232,.12)),url("./assets/landscape-background.webp");background-size:cover;background-position:center 46%;background-repeat:no-repeat}
+.page{position:relative;z-index:1;max-width:1430px;padding:22px 30px 34px;margin:auto}
+.site-header,.hero,.workspace,.footer{background:var(--glass-solid);border:1px solid var(--glass-border);border-radius:16px;box-shadow:var(--glass-shadow)}
+@supports ((backdrop-filter:blur(16px)) or (-webkit-backdrop-filter:blur(16px))){
+  .site-header,.hero,.workspace,.footer{background:var(--glass);-webkit-backdrop-filter:blur(16px) saturate(105%);backdrop-filter:blur(16px) saturate(105%)}
+}
+.site-header{height:auto;min-height:68px;padding:10px 22px;gap:24px;flex-wrap:wrap}
+.brand{font-size:24px;font-weight:600;letter-spacing:-.045em;color:var(--ink)}
+.brand span{color:inherit}
+.header-label{display:none}
+.topnav{gap:5px}
+.nav-tab{font:500 15px var(--sans);color:var(--dim);border:0;border-radius:9px;padding:11px 16px;min-height:44px}
+.nav-tab.active,.nav-tab:hover{background:#dce4d4;color:#202721;border:0}
+.hero{padding:16px 22px;margin-top:16px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.hero h1,.hero #heroDescription,.hero .meta-row{display:none}
+.hero .metrics{display:flex;flex-wrap:wrap;gap:16px 28px;margin:0;width:100%}
+.metric{display:flex;align-items:baseline;gap:9px;border:0;padding:0;min-width:0}
+.metric strong{font:600 25px/1.2 var(--sans);font-variant-numeric:tabular-nums}
+.metric span{font:14px/1.35 var(--sans);text-transform:none;letter-spacing:0;margin:0;color:var(--dim)}
+.workspace{padding:26px;margin-top:16px;min-width:0;overflow-wrap:anywhere}
+.workspace-header{margin:8px 0 15px;align-items:flex-start}
+.eyebrow,.contest-index{display:none}
+.section-heading,.monthtitle{font:600 25px/1.2 var(--sans);letter-spacing:-.025em;margin:0 0 8px}
+.small,.contest p,.note,.watch-card p,.updates p,.stage-note{font:14px/1.55 var(--sans);color:var(--dim)}
+.toolbar{gap:8px;margin:18px 0 20px}
+.search,.month-jump{font:15px var(--sans);border-radius:8px;border:1px solid var(--line);background:rgba(255,255,255,.75);min-height:44px}
+.search{max-width:none;flex:1 1 100%;padding:11px 14px}
+.pill,.secondary-action,.monthbtn{font:500 14px/1.3 var(--sans);border:1px solid transparent;background:rgba(255,255,255,.5);border-radius:8px;min-height:44px;padding:10px 13px;white-space:normal}
+.pill.active,.secondary-action:hover,.monthbtn:hover{color:var(--ink);background:#dce4d4;border-color:#a4b29e}
+.pill:hover{border-color:#a4b29e}
+.count-text{font:13px var(--sans);letter-spacing:0}
+.contest-list{gap:0;grid-template-columns:repeat(2,minmax(0,1fr));border:1px solid var(--line2);border-radius:12px;overflow:hidden;background:rgba(255,255,255,.35)}
+.contest,.contest.red,.contest.blue,.contest.gray{border:0;border-bottom:1px solid var(--line2);background:transparent;min-height:0;padding:20px;gap:0}
+.contest:nth-child(odd){border-right:1px solid var(--line2)}
+.contest:hover{background:rgba(255,255,255,.55)}
+.contest-head{justify-content:flex-start}
+.status,.source-row .status,.deadline-item .status,.watch-head .status,.milestone-month-entry .status{font:500 12px/1.3 var(--sans);border-radius:5px;white-space:normal;padding:5px 8px}
+.contest-qualifier{font:500 12px/1.4 var(--sans);letter-spacing:0;margin-top:9px}
+.contest h3{font:600 20px/1.3 var(--sans);letter-spacing:-.025em;margin:9px 0 5px}
+.tags{gap:6px;margin:7px 0 8px}
+.tag{font:13px var(--sans);padding:0 8px 0 0;background:transparent;border:0}
+.contest-bottom{padding-top:10px;align-items:center}
+.time,.time strong{font:14px/1.5 var(--sans)}
+.time strong{font-weight:600;font-variant-numeric:tabular-nums}
+.button-link,.contest-actions a,.source-row a,.deadline-item a,.watch-card a,.update a,.social-source a,.social-post a,.social-review-row a,.manual-source-item a,.user-submissions .update a{font:500 14px/1.5 var(--sans);text-underline-offset:3px;white-space:normal}
+.button-link{border:0;text-decoration:underline}
+.contest-actions{margin-top:6px}
+.secondary-action[aria-pressed="true"]{background:#dce4d4;border-color:#a4b29e}
+.monitor-panel{margin-bottom:22px;padding:12px 14px;border-radius:9px;gap:8px 18px;border-left-width:1px!important}
+.monitor-panel strong{font:600 14px/1.4 var(--sans);letter-spacing:0;margin-bottom:2px}
+.monitor-panel span,.monitor-actions a{font:13px/1.5 var(--sans)}
+.monitor-panel.alert-warning{background:rgba(249,240,218,.94)}
+.monitor-panel.alert-danger{background:rgba(249,231,225,.94)}
+.monitor-panel.alert-ok{background:rgba(231,241,230,.94)}
+.section-divider{margin:30px 0 22px}
+.note,.stage-note,.month-tentative,.milestone-month-panel{border-radius:8px;padding:12px 14px;margin:14px 0;background:rgba(255,255,255,.50)}
+.month-tentative:not(.empty-strip){background:var(--tentative-bg)}
+.fold summary{font:600 14px/1.4 var(--sans);padding:14px 8px;min-height:44px}
+.update,.watch-card,.social-source,.social-post,.manual-source-item{background:rgba(255,255,255,.48);border:1px solid var(--line2);border-radius:9px;padding:16px;min-width:0}
+.update h3,.social-source strong,.social-post strong{font:600 16px/1.4 var(--sans)}
+.update small,.source-row small,.social-source small,.social-post-status,.social-review-row span,.watch-period,.deadline-item small,.month-tentative .tentative-head,.milestone-month-panel>strong,.month-jump-label{font:13px/1.45 var(--sans);letter-spacing:0}
+.social-review-row,.source-row strong,.milestone-month-entry b{font:14px/1.45 var(--sans)}
+.legend,.calendar-options label,.tentative-tag,.month-tentative p,.milestone-month-entry p{font:14px/1.5 var(--sans)}
+.calendar-layout{gap:24px}
+.calendar-panel,.calendar-side{min-width:0}
+.cal-grid{background:rgba(255,255,255,.5);border-radius:9px;overflow:hidden}
+.cal-dow,.day-number{font:13px/1.4 var(--sans)}
+.cal-day{min-height:95px}
+.cal-chip{font:12px/1.3 var(--sans);border-radius:4px}
+.calendar-side{padding-left:22px}
+.deadline-item{border-radius:6px;padding:12px}
+.deadline-item strong{font:600 16px/1.4 var(--sans)}
+.more-chip,.empty,.loading{font:13px/1.5 var(--sans)}
+.footer{padding:14px 18px;margin-top:16px;font:12px/1.5 var(--sans);text-transform:none;letter-spacing:0}
+@media(max-width:1000px){.calendar-side{padding-left:0;padding-top:20px}}
+@media(max-width:700px){
+  body::before{background-position:center center}
+  .page{padding:12px 10px 20px}
+  .site-header{padding:12px 14px;gap:8px;justify-content:space-between;border-radius:12px}
+  .brand{font-size:22px}
+  .topnav{margin-left:0;gap:4px;width:100%}
+  .nav-tab{flex:1;font-size:14px;padding:10px 9px}
+  .hero{padding:12px 14px;margin-top:10px;border-radius:12px}
+  .hero .metrics{gap:8px 18px}
+  .metric strong{font-size:21px}.metric span{font-size:12px}
+  .workspace{padding:15px 12px;margin-top:10px;border-radius:12px}
+  .section-heading,.monthtitle{font-size:23px}
+  .contest-list{grid-template-columns:1fr}
+  .contest,.contest:nth-child(odd){border-right:0;padding:15px}
+  .contest h3{font-size:19px}
+  .workspace-header{gap:10px}
+  .pill{font-size:13px;padding:9px 10px}
+  .monitor-panel{padding:10px 12px}.monitor-panel span{font-size:12px}
+  .month-controls{gap:5px}.monthbtn{padding:9px 10px}
+  .calendar-side{padding-left:0}
+  .cal-day{min-height:75px;padding:5px 3px}
+  .cal-chip{font-size:10px;padding:4px 2px;overflow-wrap:anywhere}
+  .cal-dow,.day-number{font-size:12px}
+  .footer{font-size:12px}
+}
+@media(prefers-contrast:more){.site-header,.hero,.workspace,.footer{background:#fff;backdrop-filter:none;-webkit-backdrop-filter:none}.contest-list{background:white}}
