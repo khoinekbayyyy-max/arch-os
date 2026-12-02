@@ -61,6 +61,7 @@
       '<div class="tags">'+tag(x.region||'Quốc tế')+tag(x.type||'Cuộc thi')+'</div>'+
       '<p><b>Điều kiện:</b> '+e(x.eligibilityBasis||x.eligibility||'Chưa đủ dữ liệu xác minh điều kiện năm học.')+'</p>'+
       (x.dateConflict?'<p class="dispute">⚠ Có nguồn công bố ngày khác nhau. Chưa chốt hạn nộp.</p>':'')+
+      ((x.milestoneMonths||[]).length?'<p class="stage-note">Giai đoạn tiếp theo: '+e(x.milestoneMonths.map(function(m){return m.month+" · "+m.label}).join("; "))+'</p>':'')+
       '<div class="contest-bottom"><div class="time"><span>'+e(isOfficial?deadlineKind(x):'Lịch dự kiến / chưa xác nhận')+'</span><br><strong class="'+timeTone+'">'+e(dateTextHtml)+'</strong></div>'+
       '<a class="button-link" href="'+e(link(x.source))+'" target="_blank" rel="noopener noreferrer">Nguồn ↗</a></div>'+
       '<div class="contest-actions"><button type="button" class="secondary-action" data-save="'+e(x.id)+'" aria-pressed="'+isSaved(x.id)+'">'+actionLabel+'</button>'+
@@ -164,6 +165,21 @@
         return '<a href="#season-watch" class="tentative-tag" title="'+e(x.name+' · '+eligibilityLabel(x))+'">'+e(x.name)+'</a>';
       }).join('')+'</div></div>';
   }
+  function monthOnlyMilestones(year,month){
+    var ym=String(year)+'-'+pad(month);
+    var found=[];
+    state.catalog.forEach(function(contest){
+      if(contest.hiddenFromCompetitions||contest.archived||(state.calendarOnlyYear3&&contest.eligibilityClass!=='year3_eligible'))return;
+      (contest.milestoneMonths||[]).forEach(function(m){
+        if(m.month===ym&&m.confirmedDate===false)found.push({contest:contest,m:m});
+      });
+    });
+    if(!found.length)return '';
+    return '<div class="milestone-month-panel" role="note"><strong>HOẠT ĐỘNG DỰ KIẾN TRONG THÁNG '+pad(month)+'/'+year+' — KHÔNG PHẢI DEADLINE</strong>'+
+      found.map(function(o){return '<div class="milestone-month-entry"><span class="status '+eligibilityClass(o.contest)+'">'+eligibilityLabel(o.contest)+'</span>'+
+        '<div><b>'+e(o.contest.name)+'</b><p>'+e(o.m.label)+'</p>'+
+        '<a href="'+e(link(o.contest.source))+'" target="_blank" rel="noopener noreferrer">Xem thông báo gốc ↗</a></div></div>'}).join('')+'</div>';
+  }
   function eventTime(o){
     return o.isoUtc?vietnamTime(o.isoUtc):dateText(o.day)+' · chưa công bố giờ chốt';
   }
@@ -232,7 +248,7 @@
       '<div class="calendar-options"><label><input id="onlyYear3" type="checkbox" '+(state.calendarOnlyYear3?'checked':'')+'> Chỉ cuộc thi phù hợp năm 3</label><button type="button" class="secondary-action" id="exportICS">↓ Tải lịch chính thức (.ics)</button><span class="small">Chỉ xuất các mốc có giờ xác minh</span></div>'+
       '<div class="calendar-layout"><section class="calendar-panel"><div class="monthhead"><h2 class="monthtitle">Tháng '+pad(m+1)+' / '+year+'</h2>'+
       '<div><button id="prev" class="monthbtn" aria-label="Tháng trước">←</button> <button id="current" class="monthbtn">Tháng này</button> <button id="next" class="monthbtn" aria-label="Tháng sau">→</button></div></div>'+
-      tentativeStrip(year,m+1)+'<div class="cal-grid">'+days+'</div><div class="note">Mốc xanh lá là ngày hoặc khoảng tháng tham khảo theo mùa trước, chưa phải lịch chính thức. Mốc đỏ/xanh dương/xám trên ngày là hạn đã công bố; điều kiện năm 3 xem ở nhãn của từng cuộc thi.</div></section>'+
+      monthOnlyMilestones(year,m+1)+tentativeStrip(year,m+1)+'<div class="cal-grid">'+days+'</div><div class="note">Mốc xanh lá là ngày hoặc khoảng tháng tham khảo theo mùa trước, chưa phải lịch chính thức. Mốc đỏ/xanh dương/xám trên ngày là hạn đã công bố; điều kiện năm 3 xem ở nhãn của từng cuộc thi.</div></section>'+
       '<aside class="calendar-side"><div class="eyebrow">VERIFIED DATES</div><h2 class="section-heading">'+e(title)+'</h2>'+
       (items||'<div class="empty">Không có deadline tương lai đã được xác minh.</div>')+
       '<p class="small" style="margin-top:18px">* Màu đỏ dựa trên quy định hạng mục đã kiểm tra, có thể thay đổi ở mùa mới. Trước khi đăng ký luôn xem thể lệ gốc.</p></aside></div>'+
