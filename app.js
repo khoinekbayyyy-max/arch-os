@@ -90,6 +90,20 @@
       '<div class="updates"><p>Đây là hàng chờ rà soát, <b>không phải danh sách cuộc thi đang mở</b>. Tin mới chỉ được đưa vào lịch chính thức sau khi đối chiếu thể lệ.</p>'+
       (items.length?'<div class="update-list">'+cards+'</div>':'<div class="empty">Chưa có liên kết tiềm năng mới.</div>')+'</div></details>';
   }
+  function manualOfficialSourcesUI(){
+    var entries=state.catalog.filter(function(x){return x.monitoringMethod&&x.monitoringSource&&!x.archived});
+    if(!entries.length)return '';
+    return '<section class="manual-sources" aria-label="Nguồn ban tổ chức cần kiểm tra thủ công">'+
+      '<div class="eyebrow">03 / ORGANIZER CHANNELS</div><h2 class="section-heading">Kênh ban tổ chức cần kiểm tra trực tiếp</h2>'+
+      '<p class="small">Một số fanpage không cho truy xuất bài viết tự động. Những kênh này được lưu để theo dõi, <b>không tính vào số website quét thành công</b>.</p>'+
+      '<div class="manual-sources-list">'+entries.map(function(x){
+        return '<article class="manual-source-item"><div><strong>'+e(x.name)+'</strong>'+
+        '<p class="small">Facebook của đơn vị tổ chức · kiểm tra thủ công khi có mùa hoặc thông báo gia hạn mới</p>'+
+        '<a href="'+e(link(x.monitoringSource))+'" target="_blank" rel="noopener noreferrer">Mở Facebook ban tổ chức ↗</a></div>'+
+        (x.eligibilitySource?'<a href="'+e(link(x.eligibilitySource))+'" target="_blank" rel="noopener noreferrer">Thông báo mùa trước đã đối chiếu ↗</a>':'')+
+        '</article>';
+      }).join('')+'</div></section>';
+  }
   function renderRadar(){
     var q=state.query.toLocaleLowerCase('vi-VN').trim();
     var all=state.catalog.filter(function(x){return !x.hiddenFromCompetitions&&!x.archived});
@@ -114,7 +128,7 @@
       '<span class="count-text">'+show.length+' / '+all.length+' MỤC</span></div>'+
       (show.length?'<div class="contest-list">'+show.map(contestCard).join('')+'</div>':'<div class="empty">Không có cuộc thi phù hợp. Thử đổi bộ lọc hoặc từ khóa.</div>')+
       '<div class="section-divider"></div><div class="eyebrow">02 / MONITORING QUEUE</div><h2 class="section-heading">Thông báo mới cần rà soát</h2>'+
-      candidatesUI()+
+      candidatesUI()+manualOfficialSourcesUI()+
       '<div class="note"><b>Nguyên tắc an toàn:</b> ngày xanh lá không phải hạn nộp thật, nguồn 403/404 không chứng minh giải bị hủy. Dữ liệu các mùa đã kiểm chứng cập nhật lần cuối '+e(dateText(state.catalogDate))+'. Các cuộc thi đã ngừng tổ chức không được đưa vào lịch.</div>';
     document.getElementById('search').addEventListener('input',function(ev){state.query=ev.target.value;var pos=ev.target.selectionStart;renderRadar();var inp=document.getElementById('search');inp.focus();inp.setSelectionRange(pos,pos)});
     document.querySelectorAll('[data-filter]').forEach(function(b){b.addEventListener('click',function(){state.filter=b.dataset.filter;renderRadar()})});
