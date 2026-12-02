@@ -151,7 +151,7 @@
     return list.sort(function(a,b){return a.day.localeCompare(b.day)});
   }
   function tentativeMonth(x,month){
-    return !x.archived&&!x.hiddenFromCompetitions&&!validDeadline(x)&&(x.watchMonths||[]).includes(month);
+    return !x.archived&&!x.hiddenFromCompetitions&&!validDeadline(x)&&(x.watchMonths||[]).includes(month)&&(!state.calendarOnlyYear3||x.eligibilityClass==='year3_eligible');
   }
   function tentativeStrip(year,month){
     var entries=state.catalog.filter(function(x){return tentativeMonth(x,month)});
