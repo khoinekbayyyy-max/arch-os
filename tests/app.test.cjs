@@ -35,7 +35,8 @@ vm.runInNewContext(qaSource,sandbox,{filename:'app.js'});
 const ready=new Promise(resolve=>setImmediate(async()=>{for(let i=0;i<30;i++)await Promise.resolve();resolve()}));
 test('Radar loads complete catalog, not only dated rows',async()=>{
   await ready;
-  assert.equal(sandbox.__qa.state.catalog.length,25);
+  assert.equal(sandbox.__qa.state.catalog.length,catalog.items.length);
+  assert.ok(catalog.items.length>=20,'Expected a useful multi-season competition catalog');
   const html=element('app').innerHTML;
   assert.match(html,/ASDA/);
   assert.match(html,/NZ Timber Design Awards/);
