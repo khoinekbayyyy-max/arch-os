@@ -148,3 +148,6 @@
 .month-jump{background:var(--paper);border:1px solid var(--line);padding:7px 8px;color:var(--ink);font:12px var(--mono);max-width:155px;min-height:34px}
 .month-jump:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 @media(max-width:700px){.monthhead{align-items:flex-start;flex-direction:column}.month-controls{width:100%}.month-jump-label{display:none}}
+
+/* Two explicit dropdowns work consistently across desktops and touch browsers. */
+.month-controls select.month-jump{min-width:70px;max-width:110px;cursor:pointer}

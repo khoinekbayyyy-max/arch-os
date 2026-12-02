@@ -110,4 +110,4 @@ Facebook source registry: data/social-sources.json (AIF, Vietnam Architecture Ba
 An existing ChatGPT automation ARCH OS Radar cuộc thi + Facebook is scheduled daily 21:33 Asia/Ho_Chi_Minh and tries authenticated TinyFish Facebook reading if available. It may report candidate posts and, if tools permit, write only non-verified leads to data/social-discoveries.json. It must NOT automatically publish new official dates into catalog.json. GitHub Actions scans only public webpages and does not have Facebook cookies, passwords or a signed-in browser. The website displays social snapshots and does not claim real-time synchronization.
 
 
-UX note: Calendar now has a native month/year picker so users can jump directly to future months (e.g. 11/2027) without pressing Next repeatedly; it keeps tentative green vs official deadline provenance distinct.
+UX note: Calendar now has two accessible month/year dropdown controls so users can jump directly to future months (e.g. 11/2027) without pressing Next repeatedly; it keeps tentative green vs official deadline provenance distinct.

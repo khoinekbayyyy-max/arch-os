@@ -133,7 +133,9 @@ test('Calendar month picker jumps directly to November 2027',async()=>{
   const q=sandbox.__qa;
   q.state.view='calendar';q.state.month='2027-01';q.calendarView();
   assert.equal(typeof element('jumpMonth').onchange,'function');
-  element('jumpMonth').onchange({target:{value:'2027-11'}});
+  element('jumpYear').value='2027';
+  element('jumpMonth').value='11';
+  element('jumpMonth').onchange();
   assert.equal(q.state.month,'2027-11');
   const h=element('app').innerHTML;
   assert.match(h,/Tháng 11 \/ 2027/);
