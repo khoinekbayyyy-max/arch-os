@@ -30,5 +30,7 @@ jobs:
           assert "style.css?v=" in page and "app.js?v=" in page
           assert Path("data/catalog.json").exists()
           assert Path("data/discoveries.json").exists()
+          assert Path("data/social-sources.json").exists()
+          assert Path("data/social-discoveries.json").exists()
           print("PASS: referenced static assets exist")
           PY
