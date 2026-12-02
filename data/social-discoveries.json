@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-03",
+  "mode": "reviewed_snapshot_not_live",
+  "note": "Only direct authenticated TinyFish reads; deadlines from organizer/media Facebook posts are not necessarily confirmed by official regulation. No credentials stored.",
+  "checks": [
+    {
+      "sourceId": "aif",
+      "checkedAt": "2026-12-03",
+      "status": "read_ok",
+      "summary": "Cao Bằng call for entries and PSP03 results reviewed."
+    },
+    {
+      "sourceId": "bamboo",
+      "checkedAt": "2026-12-03",
+      "status": "read_ok",
+      "summary": "2026 launch + countdown: deadline Nov 30 passed; result expected Dec 15."
+    },
+    {
+      "sourceId": "kienviet",
+      "checkedAt": "2026-12-03",
+      "status": "read_ok",
+      "summary": "Sampled recent posts; no open student architecture competition in checked sample."
+    }
+  ],
+  "items": [
+    {
+      "id": "aif-caobang-2026",
+      "sourceId": "aif",
+      "title": "Nhà vệ sinh công cộng phục vụ du lịch Cao Bằng",
+      "postUrl": "https://www.facebook.com/share/p/1Mn76F1TEM/",
+      "postedAt": "2026-11-10",
+      "kind": "call_for_entries",
+      "status": "cataloged_pending_organizer",
+      "contestId": "cao-bang-public-toilet-2026",
+      "deadline": "2027-01-31",
+      "sourceConfidence": "facebook_post_read_organizer_amendment_unconfirmed",
+      "notes": "Deadline reported 17:00 Vietnam Jan 31; old provincial report says Nov 9 2026."
+    },
+    {
+      "id": "aif-psp03-results",
+      "sourceId": "aif",
+      "title": "PSP03 – QUÁN: công bố kết quả 2026",
+      "postUrl": "https://www.facebook.com/ArchitecturalInnovationFund/posts/pfbid02GRmLQnkomD4UbKs51Y22n5bB3mKd5iLGYixSvvVnHJWXLC23Tqe2KtR9cdYsWyRgl",
+      "postedAt": "2026-10-25",
+      "kind": "results",
+      "status": "closed",
+      "contestId": "psp",
+      "deadline": null,
+      "sourceConfidence": "facebook_post_read",
+      "notes": "PSP03 2026 closed, no new call."
+    },
+    {
+      "id": "bamboo-2026-launch",
+      "sourceId": "bamboo",
+      "title": "Bamboo Expo 2026 – Lifestyle Market Pavilion",
+      "postUrl": "https://www.facebook.com/VNbamboocompetition/posts/pfbid02j5XPC7dn4oKuDAViQpeYnMdanQUBjDK83CAPDAXhQnm99HM4r28tkPH4dqD3Awasl",
+      "postedAt": "2026-10-22",
+      "kind": "call_for_entries",
+      "status": "closed_deadline_passed",
+      "contestId": "bamboo",
+      "deadline": "2026-11-30",
+      "sourceConfidence": "organizer_facebook_post_read",
+      "notes": "Deadline Nov 30 at 23:00 Vietnam; results expected Dec 15, 2026."
+    }
+  ]
+}

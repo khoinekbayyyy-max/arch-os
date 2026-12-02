@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-03",
+  "mode": "authenticated_browser_review_not_github_action",
+  "note": "Facebook is read through a ChatGPT TinyFish logged-in session when available. GitHub Actions does NOT possess Facebook login, and these checks are snapshots, not live feeds.",
+  "sources": [
+    {
+      "id": "aif",
+      "name": "AIF — Architectural Innovation Fund",
+      "url": "https://www.facebook.com/ArchitecturalInnovationFund",
+      "role": "organizer_media",
+      "priority": 1,
+      "access": "authenticated_read_tested",
+      "lastCheckedAt": "2026-12-03",
+      "notes": "Cao Bằng public toilet competition; PSP03 results 2026."
+    },
+    {
+      "id": "bamboo",
+      "name": "Vietnam Architecture Bamboo Competition",
+      "url": "https://www.facebook.com/VNbamboocompetition/",
+      "role": "organizer",
+      "priority": 1,
+      "access": "authenticated_read_tested",
+      "lastCheckedAt": "2026-12-03",
+      "notes": "Mùa 2026 đóng hạn 30/11; dự kiến công bố kết quả 15/12. Mùa 2027 chưa công bố."
+    },
+    {
+      "id": "kienviet",
+      "name": "Kiến Việt — kienviet.net",
+      "url": "https://www.facebook.com/kientrucviet/",
+      "role": "editorial",
+      "priority": 2,
+      "access": "authenticated_read_tested",
+      "lastCheckedAt": "2026-12-03",
+      "notes": "Chưa thấy cuộc thi mở trong mẫu bài đã kiểm; có workshop và tin nghề."
+    },
+    {
+      "id": "toto",
+      "name": "TOTO Information Center",
+      "url": "https://www.facebook.com/TOTOinformationcenter",
+      "role": "organizer",
+      "priority": 3,
+      "access": "indexed_only_not_tested",
+      "lastCheckedAt": null,
+      "notes": "Đã có trong danh mục gốc, chưa thử đọc bài qua TinyFish."
+    },
+    {
+      "id": "huce-club",
+      "name": "CLB Kiến trúc ĐH Xây dựng Hà Nội",
+      "url": "https://www.facebook.com/clbkientrucdhxd",
+      "role": "university_club",
+      "priority": 3,
+      "access": "indexed_only_not_tested",
+      "lastCheckedAt": null,
+      "notes": "Đã đăng thông báo Bamboo; dùng đối chiếu, không thay thế BTC."
+    }
+  ]
+}

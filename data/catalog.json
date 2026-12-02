@@ -289,22 +289,31 @@
     },
     {
       "id": "bamboo",
-      "name": "Bamboo Expo Vietnam",
+      "name": "Bamboo Expo Vietnam — International Student Pavilion",
       "type": "Competition",
       "region": "Việt Nam",
-      "theme": "Tre · Pavilion · Thi công",
+      "theme": "Lifestyle Market Pavilion · Vật liệu tre · Thị tập buôn bán",
       "verified": false,
-      "source": "https://www.facebook.com/VNbamboocompetition",
+      "source": "https://www.facebook.com/VNbamboocompetition/",
       "origin": "danh-muc-goc",
       "eligibilityClass": "year3_eligible",
-      "eligibilityBasis": "Cuộc thi dành cho sinh viên kiến trúc theo thông báo những mùa trước; kiểm tra tuyển chọn qua trường và đội nhóm.",
-      "eligibilitySource": "https://www.tapchikientruc.com.vn/tin-tuc/khoi-dong-bamboo-expo-2025-san-choi-sang-tao-danh-cho-sinh-vien-kien-truc-toan-quoc.html",
+      "eligibilityBasis": "Bài phát động Bamboo 2026 mở cho sinh viên kiến trúc/thiết kế trên toàn quốc; sinh viên năm 3 được dự thi. Phải kiểm tra lại thể lệ mùa mới.",
+      "eligibilitySource": "https://www.facebook.com/VNbamboocompetition/posts/pfbid02j5XPC7dn4oKuDAViQpeYnMdanQUBjDK83CAPDAXhQnm99HM4r28tkPH4dqD3Awasl",
       "watchMonths": [
-        9,
         10,
         11,
         12
-      ]
+      ],
+      "edition": "2026 (đã qua hạn nộp)",
+      "historicalDeadline": {
+        "date": "2026-11-30",
+        "kind": "submission",
+        "source": "https://www.facebook.com/VNbamboocompetition/posts/pfbid02j5XPC7dn4oKuDAViQpeYnMdanQUBjDK83CAPDAXhQnm99HM4r28tkPH4dqD3Awasl",
+        "notes": "Hạn nộp mùa 2026 là 23:00 30/11 (VN); mốc 30/11/2027 chỉ là suy theo mùa trước."
+      },
+      "expected2026Results": "2026-12-15",
+      "lastFacebookReadAt": "2026-12-03",
+      "notes": "Đã đọc bài phát động Facebook 22/10/2026. Đăng ký 22–30/10; hạn nộp 23:00 30/11/2026; dự kiến công bố kết quả 15/12/2026. Mùa 2027 chưa có lịch chính thức."
     },
     {
       "id": "inspireli",
