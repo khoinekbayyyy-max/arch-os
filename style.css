@@ -45,3 +45,23 @@
 .watch-card a{font:10px var(--mono);color:var(--red);line-height:1.5;overflow-wrap:anywhere}
 @media(max-width:1080px){.watch-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:650px){.watch-grid{grid-template-columns:1fr}.legend{gap:8px 13px;font-size:10px}.calendar-layout{gap:22px}.watch-card{padding:16px}.cal-chip{font-size:7px}}
+
+
+/* Provisional dates: green is about time confidence, separate from eligibility. */
+:root{--tentative:#2d865b;--tentative-ink:#19603f;--tentative-bg:#e5f3e9}
+.legend-color.green{background:var(--tentative)}
+.cal-chip.tentative{background:var(--tentative);color:#fff;outline:1px dashed #c1e2cb;outline-offset:-3px}
+.deadline-item.tentative{border-left:4px solid var(--tentative);padding-left:12px;background:rgba(224,247,229,.28)}
+.status.tentative{background:var(--tentative-bg);border:1px solid var(--tentative);color:var(--tentative-ink);font-weight:600}
+.watch-card.provisional{border-left:4px solid var(--tentative)}
+.watch-card.provisional .watch-head .status{margin-bottom:3px}
+.month-tentative{border:1px dashed var(--tentative);background:var(--tentative-bg);padding:15px 18px;margin-bottom:15px}
+.month-tentative.empty-strip{font:11px var(--mono);color:var(--dim);background:transparent;border-color:var(--line)}
+.month-tentative .tentative-head{display:flex;flex-wrap:wrap;align-items:center;gap:7px 13px;color:var(--tentative-ink);font:10px var(--mono);letter-spacing:.03em}
+.tentative-head span:last-child{margin-left:auto;color:var(--tentative-ink)}
+.tentative-symbol{display:inline-block;flex-shrink:0;width:12px;height:12px;border-radius:2px;background:var(--tentative)}
+.month-tentative p{font:11px/1.65 var(--sans);margin:9px 0;color:var(--tentative-ink)}
+.tentative-tags{display:flex;flex-wrap:wrap;gap:5px 7px}
+.tentative-tag{display:inline-block;border:1px solid #acd4b5;background:#f8fff9;padding:5px 8px;font:10px/1.4 var(--mono);color:var(--tentative-ink);text-decoration:none}
+.tentative-tag:hover{background:var(--tentative);color:white;border-color:var(--tentative)}
+@media(max-width:700px){.month-tentative{padding:13px 12px}.tentative-tag{font-size:9px}.tentative-head span:last-child{margin-left:0}}
