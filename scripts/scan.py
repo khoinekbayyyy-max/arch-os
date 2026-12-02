@@ -130,14 +130,14 @@ def dump(filename, document):
     path = DATA / filename
     path.write_text(json.dumps(document, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
-def known_campaign(title, catalog):
+def known_campaign(title, url, catalog):
     text = title.casefold()
     # Suppress announcement mirrors for existing, already-reviewed editions.
     if "archdaily student project awards" in text:
         entry = next((x for x in catalog if x.get("id") == "archdaily-2027"), None)
         if entry and (str(entry.get("edition", "2027")) in text or not re.search(r"20\d\d", text)):
             return True
-    if "student architecture award" in text and "masterprize" not in text:
+    if "student architecture award" in text and "architectureprize.com/" in url:
         return any(x.get("id") == "amp" and x.get("verified") for x in catalog)
     return False
 
@@ -160,6 +160,7 @@ def main():
             continue
         if item["url"] not in stored:
             stored[item["url"]] = item
+    catalog = load("catalog.json", {"items": []})
     checks, failures, seen, new = [], [], set(), 0
     def inspect_source(record):
         name, source, host, source_kind = record
@@ -188,7 +189,7 @@ def main():
             accepted_here = 0
             for title, url in links:
                 seen.add(url)
-                if known_campaign(title, load("catalog.json", {"items": []}).get("items", [])):
+                if known_campaign(title, url, catalog.get("items", [])):
                     continue
                 if url in stored:
                     stored[url]["lastSeenAt"] = now
@@ -208,14 +209,13 @@ def main():
     failures.sort(key=lambda x: x["source"])
     # Known contests and already-covered campaigns must not appear as 'new'.
     # Keep the original curated catalog separate; discovery cannot modify it.
-    catalog = load("catalog.json", {"items": []})
     catalog_urls = set()
     for entry in catalog.get("items", []):
         if isinstance(entry, dict):
             for field in ("source", "eligibilitySource"):
                 if entry.get(field):
                     catalog_urls.add(entry[field].split("?")[0].rstrip("/"))
-    stored = {url: item for url, item in stored.items() if url not in catalog_urls and not known_campaign(item["title"], catalog.get("items", []))}
+    stored = {url: item for url, item in stored.items() if url not in catalog_urls and not known_campaign(item["title"], url, catalog.get("items", []))}
     # Freshness-first: avoid letting candidate feed accumulate unrelated links forever.
     unique = {}
     for item in sorted(stored.values(), key=lambda x: x.get("lastSeenAt", x.get("firstSeenAt", "")), reverse=True):
