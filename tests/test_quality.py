@@ -6,6 +6,13 @@ import scan
 from validate import load, validate_catalog, validate_feeds
 
 class Quality(unittest.TestCase):
+    def test_social_sources(self):
+        from validate import validate_social
+        self.assertEqual([], validate_social())
+    def test_social_results_are_not_open_calls(self):
+        feed=load("data/social-discoveries.json")
+        self.assertEqual(next(x for x in feed["items"] if x["contestId"]=="psp")["status"],"closed")
+        self.assertEqual(next(x for x in feed["items"] if x["contestId"]=="bamboo")["status"],"closed_deadline_passed")
     def test_catalog_schema(self):
         self.assertEqual([], validate_catalog(load("data/catalog.json")))
     def test_candidate_feed(self):

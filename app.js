@@ -2,7 +2,7 @@
 (function () {
   'use strict';
   var app=document.getElementById('app'),metrics=document.getElementById('metrics');
-  var state={view:'radar',filter:'all',query:'',month:null,selected:null,catalog:[],discoveries:[],userSubmissions:[],status:null,catalogDate:null,calendarOnlyYear3:false,saved:[],cacheUsed:false,cacheSavedAt:null};
+  var state={view:'radar',filter:'all',query:'',month:null,selected:null,catalog:[],discoveries:[],userSubmissions:[],socialSources:[],socialFindings:[],socialCheckedAt:null,status:null,catalogDate:null,calendarOnlyYear3:false,saved:[],cacheUsed:false,cacheSavedAt:null};
   var VIETNAM='Asia/Ho_Chi_Minh';
   try { state.saved=JSON.parse(localStorage.getItem('arch_competition_saved')||'[]');if(!Array.isArray(state.saved))state.saved=[]; } catch(_){state.saved=[];}
   function saveContest(id){var idx=state.saved.indexOf(id);if(idx>=0)state.saved.splice(idx,1);else state.saved.push(id);try{localStorage.setItem('arch_competition_saved',JSON.stringify(state.saved));}catch(_){}renderRadar()}
@@ -106,6 +106,38 @@
         '</article>';
       }).join('')+'</div></section>';
   }
+  function socialRadarUI(){
+    var pages=state.socialSources||[],findings=state.socialFindings||[];
+    if(!pages.length)return manualOfficialSourcesUI();
+    var awaiting=findings.filter(function(x){return x.status==='needs_review'});
+    var history=findings.filter(function(x){return x.status!=='needs_review'});
+    var sourceNames={};pages.forEach(function(x){sourceNames[x.id]=x.name});
+    var sources=pages.map(function(x){
+      return '<article class="social-source"><small>'+(x.access==='authenticated_read_tested'?'ĐÃ ĐỌC THỬ QUA FACEBOOK':'CHƯA THỬ TRUY CẬP')+'</small>'+
+        '<strong>'+e(x.name)+'</strong><p class="small">'+e(x.notes||'Chưa kiểm chứng.')+'</p>'+
+        '<a href="'+e(link(x.url))+'" target="_blank" rel="noopener noreferrer">Mở fanpage ↗</a></article>';
+    }).join('');
+    var posts=awaiting.map(function(x){
+      return '<article class="social-post"><span class="social-post-status">CẦN XÁC MINH VỚI BTC</span>'+
+        '<strong>'+e(x.title)+'</strong><p class="small">'+e(sourceNames[x.sourceId]||x.sourceId)+
+        (x.postedAt?' · '+dateText(x.postedAt):'')+'</p>'+
+        (x.deadline?'<p class="small">Bài đăng nhắc tới ngày '+e(dateText(x.deadline))+' — chưa xác minh</p>':'')+
+        '<a href="'+e(link(x.postUrl))+'" target="_blank" rel="noopener noreferrer">Xem bài đăng ↗</a></article>';
+    }).join('');
+    var historyHtml=history.map(function(x){
+      var label=x.status==='closed'||x.status==='closed_deadline_passed'?'ĐÃ KẾT THÚC / QUA HẠN':'ĐÃ GHI NHẬN TRONG DANH MỤC';
+      return '<div class="social-review-row"><span>'+e(label)+'</span><strong>'+e(x.title)+'</strong>'+
+        '<a href="'+e(link(x.postUrl))+'" target="_blank" rel="noopener noreferrer">Bài gốc ↗</a></div>';
+    }).join('');
+    return '<section class="social-radar" aria-label="Nguồn Facebook đã rà soát">'+
+      '<div class="eyebrow">03 / FACEBOOK SOURCE RADAR</div><h2 class="section-heading">Cuộc thi từ Facebook</h2>'+
+      '<p class="small">Lần rà soát qua TinyFish: '+e(dateText(state.socialCheckedAt))+'. Đây là bản ghi đã kiểm tra, <b>không phải Facebook thời gian thực</b>. GitHub Actions không sở hữu phiên Facebook đăng nhập.</p>'+
+      '<div class="social-source-grid">'+sources+'</div>'+
+      '<h3 class="social-subhead">Ứng viên mới chờ xác minh · '+awaiting.length+'</h3>'+
+      (awaiting.length?'<div class="social-post-list">'+posts+'</div>':'<div class="empty">Chưa phát hiện cuộc thi mới ngoài danh mục trong những bài Facebook đã xem.</div>')+
+      (history.length?'<details class="fold social-review-history"><summary>NHẬT KÝ PHÂN LOẠI · '+history.length+' BÀI</summary><div class="social-review-list">'+historyHtml+'</div></details>':'')+
+      '<p class="small">Lời mời dự thi, gia hạn và kết quả được phân loại riêng. Ngày bài Facebook chưa thay thế thể lệ chính thức của ban tổ chức.</p></section>';
+  }
   function userSubmissionsUI(){
     var items=state.userSubmissions.filter(function(x){return x&&x.status==='needs_source_content'});
     if(!items.length)return '';
@@ -142,7 +174,7 @@
       '<span class="count-text">'+show.length+' / '+all.length+' MỤC</span></div>'+
       (show.length?'<div class="contest-list">'+show.map(contestCard).join('')+'</div>':'<div class="empty">Không có cuộc thi phù hợp. Thử đổi bộ lọc hoặc từ khóa.</div>')+
       '<div class="section-divider"></div><div class="eyebrow">02 / MONITORING QUEUE</div><h2 class="section-heading">Thông báo mới cần rà soát</h2>'+
-      candidatesUI()+userSubmissionsUI()+manualOfficialSourcesUI()+
+      candidatesUI()+userSubmissionsUI()+socialRadarUI()+
       '<div class="note"><b>Nguyên tắc an toàn:</b> ngày xanh lá không phải hạn nộp thật, nguồn 403/404 không chứng minh giải bị hủy. Dữ liệu các mùa đã kiểm chứng cập nhật lần cuối '+e(dateText(state.catalogDate))+'. Các cuộc thi đã ngừng tổ chức không được đưa vào lịch.</div>';
     document.getElementById('search').addEventListener('input',function(ev){state.query=ev.target.value;var pos=ev.target.selectionStart;renderRadar();var inp=document.getElementById('search');inp.focus();inp.setSelectionRange(pos,pos)});
     document.querySelectorAll('[data-filter]').forEach(function(b){b.addEventListener('click',function(){state.filter=b.dataset.filter;renderRadar()})});
@@ -301,13 +333,16 @@
       if(!Array.isArray(catalog.items)||catalog.items.length===0)throw Error('Catalog không hợp lệ');
       state.catalog=catalog.items;
       state.catalogDate=catalog.verifiedAt||null;
-      var extra=await Promise.allSettled([fetchData('discoveries.json'),fetchData('status.json'),fetchData('submitted-links.json')]);
+      var extra=await Promise.allSettled([fetchData('discoveries.json'),fetchData('status.json'),fetchData('submitted-links.json'),fetchData('social-sources.json'),fetchData('social-discoveries.json')]);
       state.discoveries=extra[0].status==='fulfilled'&&Array.isArray(extra[0].value.items)?extra[0].value.items:state.discoveries;
       state.status=extra[1].status==='fulfilled'?extra[1].value:state.status;
       state.userSubmissions=extra[2].status==='fulfilled'&&Array.isArray(extra[2].value.items)?extra[2].value.items:state.userSubmissions;
+      state.socialSources=extra[3].status==='fulfilled'&&Array.isArray(extra[3].value.sources)?extra[3].value.sources:state.socialSources;
+      state.socialFindings=extra[4].status==='fulfilled'&&Array.isArray(extra[4].value.items)?extra[4].value.items:state.socialFindings;
+      state.socialCheckedAt=extra[4].status==='fulfilled'?extra[4].value.updatedAt:state.socialCheckedAt;
       state.cacheUsed=false;state.cacheSavedAt=new Date().toISOString();
       try{
-        localStorage.setItem('arch_competition_cache_v1',JSON.stringify({catalog:catalog,discoveries:state.discoveries,status:state.status,userSubmissions:state.userSubmissions,savedAt:state.cacheSavedAt}));
+        localStorage.setItem('arch_competition_cache_v1',JSON.stringify({catalog:catalog,discoveries:state.discoveries,status:state.status,userSubmissions:state.userSubmissions,socialSources:state.socialSources,socialFindings:state.socialFindings,socialCheckedAt:state.socialCheckedAt,savedAt:state.cacheSavedAt}));
       }catch(_){}
       render();
     }catch(err){
@@ -319,6 +354,9 @@
             state.catalog=cached.catalog.items;state.catalogDate=cached.catalog.verifiedAt||null;
             state.discoveries=cached.discoveries||[];state.status=cached.status||null;
             state.userSubmissions=Array.isArray(cached.userSubmissions)?cached.userSubmissions:[];
+            state.socialSources=Array.isArray(cached.socialSources)?cached.socialSources:[];
+            state.socialFindings=Array.isArray(cached.socialFindings)?cached.socialFindings:[];
+            state.socialCheckedAt=cached.socialCheckedAt||null;
             state.cacheSavedAt=cached.savedAt||null;
           }
         }catch(_){}

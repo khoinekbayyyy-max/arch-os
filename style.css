@@ -123,3 +123,21 @@
 .contest-qualifier.reported{color:#9a5a16;font-weight:600}
 .contest .time strong.reported{color:var(--eligible)}
 .reported-note{display:block!important;border-left:3px solid #bc8428;background:#faf0d9;color:#775018!important;padding:7px 9px;margin:7px 0;font-weight:600;line-height:1.55}
+
+/* Reviewed Facebook sources: separate live organizer verification from source discovery. */
+.social-radar{padding-top:28px;margin-top:24px;border-top:1px solid var(--line)}
+.social-source-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:17px 0 25px}
+.social-source,.social-post{border:1px solid var(--line);padding:15px;min-width:0}
+.social-source small,.social-post-status{display:block;font:10px/1.5 var(--mono);color:var(--dim);margin-bottom:9px}
+.social-source strong,.social-post strong{display:block;font-size:14px;line-height:1.5;margin-bottom:6px}
+.social-source p{line-height:1.6;margin-bottom:12px}
+.social-source a,.social-post a,.social-review-row a{font:11px var(--mono);text-decoration:underline;text-underline-offset:3px}
+.social-subhead{font-size:16px;line-height:1.45;margin:21px 0 12px}
+.social-post-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.social-post{border-left:4px solid #b48b45}
+.social-review-list{padding:12px}
+.social-review-row{display:flex;flex-wrap:wrap;gap:9px 15px;border-bottom:1px solid var(--line);padding:12px 0;font:11px var(--mono);align-items:center}
+.social-review-row span{color:var(--dim);font-size:10px}
+.social-review-row strong{flex:1;min-width:170px;font:12px/1.5 var(--sans)}
+@media(max-width:900px){.social-source-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.social-source-grid,.social-post-list{grid-template-columns:1fr}}

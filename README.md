@@ -101,3 +101,10 @@ Một lịch chính thức chỉ xuất hiện nếu có link nguồn, mùa cụ
 
 ## Bài Facebook do người dùng cung cấp ngày 03/12/2026
 - https://www.facebook.com/share/p/1Mn76F1TEM/ — người dùng đã cung cấp nội dung bài đăng trong chat. Bài được đánh dấu đã đọc trong `data/submitted-links.json` và liên kết với cuộc thi Cao Bằng. Deadline mới hiển thị trên Calendar kèm nhãn **chờ BTC xác nhận** như giải thích ở trên.
+
+
+## Facebook Source Radar — 03/12/2026
+
+Facebook source registry: data/social-sources.json (AIF, Vietnam Architecture Bamboo Competition, KienViet, TOTO Information Center, HUCE Architecture Club). First three pages have been read directly via a user's signed-in TinyFish Facebook browser; the others are indexed only and have NOT been tested. Facebook evidence log: data/social-discoveries.json, with categories needs_review, cataloged_pending_organizer, closed and closed_deadline_passed. Reviewed AIF Cao Bang remains organizer-unconfirmed; PSP03 2026 results are closed; Bamboo Expo 2026 submissions closed 30 Nov 2026, results expected 15 Dec 2026. Bamboo Expo 2027 is NOT announced; its Nov 30 2027 green calendar marker is a historical guess only.
+
+An existing ChatGPT automation ARCH OS Radar cuộc thi + Facebook is scheduled daily 21:33 Asia/Ho_Chi_Minh and tries authenticated TinyFish Facebook reading if available. It may report candidate posts and, if tools permit, write only non-verified leads to data/social-discoveries.json. It must NOT automatically publish new official dates into catalog.json. GitHub Actions scans only public webpages and does not have Facebook cookies, passwords or a signed-in browser. The website displays social snapshots and does not claim real-time synchronization.

@@ -79,8 +79,42 @@ def validate_feeds():
             problems.append("Discovery: "+str(exc))
     return problems
 
+def validate_social():
+    problems = []
+    sources = load("data/social-sources.json")
+    feed = load("data/social-discoveries.json")
+    pages, entries = sources.get("sources", []), feed.get("items", [])
+    ids = set()
+    for p in pages:
+        try:
+            assert p["id"] not in ids, "duplicate source ID"
+            ids.add(p["id"])
+            url(p.get("url"))
+            assert p.get("name")
+            assert p.get("access") in {"authenticated_read_tested", "indexed_only_not_tested"}
+        except (AssertionError, KeyError, ValueError, TypeError) as ex:
+            problems.append("Social source: "+str(ex))
+    seen = set()
+    for item in entries:
+        try:
+            assert item["sourceId"] in ids, "unknown source"
+            url(item.get("postUrl"))
+            assert item["postUrl"] not in seen, "duplicate Facebook post"
+            seen.add(item["postUrl"])
+            assert item.get("kind") in {"call_for_entries","deadline_change","results","event"}
+            assert item.get("status") in {"needs_review","cataloged_pending_organizer","closed","closed_deadline_passed"}
+            assert item.get("verified") is not True, "Facebook post cannot auto-verify official deadline"
+            if item.get("deadline"): date(item["deadline"])
+            if item.get("postedAt"): date(item["postedAt"])
+        except (AssertionError, KeyError, ValueError, TypeError) as ex:
+            problems.append("Social item: "+str(ex))
+    for chk in feed.get("checks", []):
+        if chk.get("sourceId") not in ids:
+            problems.append("Unknown Facebook source in checks")
+    return problems
+
 if __name__ == "__main__":
-    problems = validate_catalog(load("data/catalog.json"))+validate_feeds()
+    problems = validate_catalog(load("data/catalog.json"))+validate_feeds()+validate_social()
     if problems:
         print("\n".join("ERROR: "+x for x in problems))
         raise SystemExit(1)

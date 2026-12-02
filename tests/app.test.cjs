@@ -6,6 +6,8 @@ const assert=require('node:assert/strict');
 const {test}=require('node:test');
 const catalog=JSON.parse(fs.readFileSync('data/catalog.json','utf8'));
 const submitted=JSON.parse(fs.readFileSync('data/submitted-links.json','utf8'));
+const socialSources=JSON.parse(fs.readFileSync('data/social-sources.json','utf8'));
+const socialFeed=JSON.parse(fs.readFileSync('data/social-discoveries.json','utf8'));
 const source=fs.readFileSync('app.js','utf8');
 const el=new Map(),handlers=new Map(),memory=new Map();
 const element=id=>{
@@ -26,6 +28,8 @@ const fakeFetch=async path=>({ok:true,json:async()=>{
   if(path.includes('catalog.json'))return catalog;
   if(path.includes('discoveries.json'))return {items:[]};
   if(path.includes('submitted-links.json'))return submitted;
+  if(path.includes('social-sources.json'))return socialSources;
+  if(path.includes('social-discoveries.json'))return socialFeed;
   return {checkedAt:'2026-12-02T17:33:11Z',sourcesChecked:13,ok:7,errors:[{source:'Test'}]};
 }});
 const storage={getItem:k=>memory.get(k)||null,setItem:(k,v)=>memory.set(k,v)};
@@ -47,6 +51,20 @@ test('Reviewed Facebook submission is reconciled with Cao Bang and not pending',
   const q=sandbox.__qa;q.state.view='radar';q.state.filter='all';q.renderRadar();
   assert.match(element('app').innerHTML,/THEO BÀI ĐĂNG MỚI/);
   assert.doesNotMatch(element('app').innerHTML,/Bài đăng đang chờ kiểm tra/);
+});
+test('Facebook Source Radar shows real pages and separates results from new candidates',async()=>{
+  await ready;
+  const q=sandbox.__qa;q.state.view='radar';q.state.filter='all';q.renderRadar();
+  const h=element('app').innerHTML;
+  assert.match(h,/FACEBOOK SOURCE RADAR/);
+  assert.match(h,/Architectural Innovation Fund/);
+  assert.match(h,/VNbamboocompetition/);
+  assert.match(h,/kientrucviet/);
+  assert.match(h,/Ứng viên mới chờ xác minh · 0/);
+  assert.match(h,/NHẬT KÝ PHÂN LOẠI/);
+  assert.equal(q.state.socialSources.length,socialSources.sources.length);
+  assert.ok(!socialFeed.items.some(x=>x.status==='needs_review'));
+  assert.equal(socialFeed.items.find(x=>x.contestId==='bamboo').status,'closed_deadline_passed');
 });
 test('Radar loads complete catalog, not only dated rows',async()=>{
   await ready;
@@ -108,6 +126,19 @@ test('Cao Bang follows updated January post, not stale November announcement',as
   assert.match(feb,/15\/02 đến 28\/02\/2027/);
   q.state.month='2027-03';q.calendarView();
   assert.match(element('app').innerHTML,/triển lãm và trao giải/);
+  q.state.calendarOnlyYear3=false;
+});
+test('Bamboo 2026 deadline has passed and 2027 is tentative',async()=>{
+  await ready;
+  const b=catalog.items.find(x=>x.id==='bamboo');
+  assert.equal(b.verified,false);
+  assert.equal(b.eligibilityClass,'year3_eligible');
+  assert.equal(b.historicalDeadline.date,'2026-11-30');
+  const q=sandbox.__qa;
+  q.state.view='calendar';q.state.month='2027-11';q.state.calendarOnlyYear3=true;q.calendarView();
+  const html=element('app').innerHTML;
+  assert.match(html,/Bamboo Expo/);
+  assert.match(html,/cal-chip tentative/);
   q.state.calendarOnlyYear3=false;
 });
 test('AIF Facebook appears as manual channel and 2027 green date remains unconfirmed',async()=>{
