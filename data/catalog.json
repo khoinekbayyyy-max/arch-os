@@ -1,7 +1,7 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "verifiedAt": "2026-12-03",
-  "disclaimer": "Chỉ bản ghi verified=true có thời hạn được xác minh; nhóm còn lại là đầu mối theo dõi, không có mùa mở được xác nhận.",
+  "disclaimer": "Phân loại dành cho người học kiến trúc năm 3 tại Việt Nam. Màu đỏ/xanh theo điều kiện ngành học ở hạng mục được nêu, cần kiểm tra từng mùa. Chỉ ngày verified và deadline.date mới lên ô lịch; ngày chưa chắc chắn không đặt mốc giả.",
   "items": [
     {
       "id": "archdaily-2027",
@@ -24,7 +24,14 @@
       "source": "https://www.archdaily.com/campus/awards/2027/terms-conditions",
       "verifiedAt": "2026-12-03",
       "notes": "Nguồn trực tiếp BTC. 01 dự án bằng tiếng Anh; không nhận dự án tạo hoàn toàn bằng AI.",
-      "origin": "ngoai-danh-muc"
+      "origin": "ngoai-danh-muc",
+      "eligibilityClass": "year3_eligible",
+      "eligibilityBasis": "Năm 1–6 ngành kiến trúc và các ngành thiết kế được nêu; yêu cầu thuê bao ArchDaily Campus.",
+      "eligibilitySource": "https://www.archdaily.com/campus/awards/2027/terms-conditions",
+      "watchMonths": [
+        1,
+        2
+      ]
     },
     {
       "id": "if-student-2027",
@@ -48,7 +55,14 @@
       "verificationUrl": "https://ifdesign.com/en/if-design-student-award-faqs",
       "verifiedAt": "2026-12-03",
       "notes": "Hồ sơ bằng tiếng Anh, ý tưởng theo 15 mục tiêu SDG. Khác với iF Design Award dành cho chuyên nghiệp.",
-      "origin": "ngoai-danh-muc"
+      "origin": "ngoai-danh-muc",
+      "eligibilityClass": "year3_eligible",
+      "eligibilityBasis": "Sinh viên đang theo học hoặc tốt nghiệp không quá hai năm; hiện có mùa 2027.",
+      "eligibilitySource": "https://ifdesign.com/en/if-design-student-award-faqs",
+      "watchMonths": [
+        1,
+        2
+      ]
     },
     {
       "id": "asda",
@@ -58,8 +72,16 @@
       "theme": "Không gian phòng tắm · Nội thất",
       "verified": false,
       "source": "https://asda.americanstandard-apac.com/vn/",
-      "notes": "Theo dõi thông báo mùa tiếp theo.",
-      "origin": "danh-muc-goc"
+      "notes": "Đối tượng được đối chiếu theo thể lệ đã biết; cần kiểm tra lại khi có mùa giải mới.",
+      "origin": "danh-muc-goc",
+      "eligibilityClass": "year3_eligible",
+      "eligibilityBasis": "ASDA 2026 yêu cầu sinh viên đại học kiến trúc/nội thất từ năm 2 trở lên; chưa xác nhận mùa mới.",
+      "eligibilitySource": "https://asda.americanstandard-apac.com/faq/",
+      "watchMonths": [
+        1,
+        2,
+        3
+      ]
     },
     {
       "id": "ayda",
@@ -69,8 +91,19 @@
       "theme": "Kiến trúc · Nội thất",
       "verified": false,
       "source": "https://ayda.com.vn/",
-      "notes": "Chưa xác nhận lịch mùa kế tiếp; không dùng hạn cũ 2026.",
-      "origin": "danh-muc-goc"
+      "notes": "Đối tượng được đối chiếu theo thể lệ đã biết; cần kiểm tra lại khi có mùa giải mới.",
+      "origin": "danh-muc-goc",
+      "eligibilityClass": "year3_eligible",
+      "eligibilityBasis": "Cuộc thi dành cho sinh viên kiến trúc và nội thất; mùa AYDA Việt Nam 2026 đã đóng ngày 01/12/2026.",
+      "eligibilitySource": "https://ayda.com.vn/",
+      "watchMonths": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
     },
     {
       "id": "jc",
@@ -81,7 +114,17 @@
       "verified": false,
       "source": "https://jcworkshop.vn/",
       "origin": "danh-muc-goc",
-      "hiddenFromCompetitions": true
+      "hiddenFromCompetitions": true,
+      "eligibilityClass": "needs_review",
+      "watchMonths": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "notes": "Workshop, không phải cuộc thi độc lập; không hiển thị trên lịch cuộc thi."
     },
     {
       "id": "iaute",
@@ -91,7 +134,14 @@
       "theme": "Ý tưởng kiến trúc",
       "verified": false,
       "source": "https://www.facebook.com/IAUTESangtaokientruc",
-      "origin": "danh-muc-goc"
+      "origin": "danh-muc-goc",
+      "eligibilityClass": "needs_review",
+      "eligibilityBasis": "Chưa có thể lệ mùa mới đủ rõ để kết luận điều kiện sinh viên năm 3.",
+      "watchMonths": [
+        1,
+        2,
+        3
+      ]
     },
     {
       "id": "mass-timber-tdc",
@@ -101,7 +151,16 @@
       "theme": "Kết cấu · Vật liệu gỗ",
       "verified": false,
       "source": "https://www.facebook.com/Tranduccom",
-      "origin": "danh-muc-goc"
+      "origin": "danh-muc-goc",
+      "eligibilityClass": "year3_eligible",
+      "eligibilityBasis": "Mùa 2026 có hạng mục sinh viên kiến trúc/thiết kế/quy hoạch/xây dựng; không yêu cầu đồ án tốt nghiệp.",
+      "eligibilitySource": "https://uah.edu.vn/phat-dong-cuoc-thi-mass-timber-design-awards-2026-by-tdc-ket-noi-dao-tao-voi-cong-trinh-thuc-te",
+      "watchMonths": [
+        3,
+        4,
+        5,
+        6
+      ]
     },
     {
       "id": "insee",
@@ -111,7 +170,15 @@
       "theme": "Kiến trúc bền vững · Cộng đồng",
       "verified": false,
       "source": "https://www.facebook.com/inseevietnam",
-      "origin": "danh-muc-goc"
+      "origin": "danh-muc-goc",
+      "eligibilityClass": "needs_review",
+      "eligibilityBasis": "Chưa xác nhận quy định từng khóa/năm học ở mùa mới; cần đọc thông báo năm hiện hành.",
+      "watchMonths": [
+        3,
+        4,
+        5,
+        6
+      ]
     },
     {
       "id": "netzero",
@@ -121,17 +188,37 @@
       "theme": "Phát thải ròng bằng 0",
       "verified": false,
       "source": "https://luma.com/0k6sfvio",
-      "origin": "danh-muc-goc"
+      "origin": "danh-muc-goc",
+      "eligibilityClass": "needs_review",
+      "eligibilityBasis": "Chưa tìm thấy thể lệ mùa mới và yêu cầu năm học được xác nhận.",
+      "watchMonths": [
+        3,
+        4,
+        5,
+        6
+      ]
     },
     {
       "id": "uah-iae",
-      "name": "UAH IAE — Sustainable Structures",
+      "name": "UAH IAE — Interior, Architecture & Engineering",
       "type": "Competition",
       "region": "Việt Nam",
       "theme": "Kiến trúc · Kết cấu",
       "verified": false,
       "source": "https://www.facebook.com/profile.php?id=61580634045007",
-      "origin": "danh-muc-goc"
+      "origin": "danh-muc-goc",
+      "eligibilityClass": "year3_eligible",
+      "eligibilityBasis": "Mùa 2026 công bố cho sinh viên các khối Kiến trúc, Nội thất, Xây dựng, Quy hoạch, Cảnh quan toàn quốc.",
+      "eligibilitySource": "https://saca.com.vn/vn/hiep-hoi-saca-bao-tro-truyen-thong-cuoc-thi-uah-iae-2026-kien-tao-ban-sac-do-thi-tu-nep-song-cong-dong.html",
+      "watchMonths": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "notes": "Chủ đề 2026 là Urban Identity, khác đề 2025."
     },
     {
       "id": "psp",
@@ -141,7 +228,15 @@
       "theme": "Không gian công cộng",
       "verified": false,
       "source": "https://www.facebook.com/ArchitecturalInnovationFund",
-      "origin": "danh-muc-goc"
+      "origin": "danh-muc-goc",
+      "eligibilityClass": "year3_eligible",
+      "eligibilityBasis": "PSP03 2026 chào đón sinh viên kiến trúc và ngành khác quan tâm, không yêu cầu đồ án tốt nghiệp.",
+      "eligibilitySource": "https://archihau.edu.vn/buoi-giao-giang-de-cuoc-thi-psp03-public-spaces-for-people/",
+      "watchMonths": [
+        6,
+        7,
+        8
+      ]
     },
     {
       "id": "toto",
@@ -152,7 +247,15 @@
       "verified": false,
       "source": "https://www.facebook.com/TOTOinformationcenter",
       "notes": "Chỉ đưa vào lịch khi có thông báo chính thức về cuộc thi thiết kế.",
-      "origin": "danh-muc-goc"
+      "origin": "danh-muc-goc",
+      "eligibilityClass": "year3_eligible",
+      "eligibilityBasis": "Cuộc thi TOTO Thiết kế kiến trúc 2026 mở cho cá nhân/nhóm cư trú tại Việt Nam; không giới hạn năm học.",
+      "eligibilitySource": "https://www.designplus.vn/tin-tuc/413",
+      "watchMonths": [
+        9,
+        10,
+        11
+      ]
     },
     {
       "id": "bamboo",
@@ -162,7 +265,16 @@
       "theme": "Tre · Pavilion · Thi công",
       "verified": false,
       "source": "https://www.facebook.com/VNbamboocompetition",
-      "origin": "danh-muc-goc"
+      "origin": "danh-muc-goc",
+      "eligibilityClass": "year3_eligible",
+      "eligibilityBasis": "Cuộc thi dành cho sinh viên kiến trúc theo thông báo những mùa trước; kiểm tra tuyển chọn qua trường và đội nhóm.",
+      "eligibilitySource": "https://www.tapchikientruc.com.vn/tin-tuc/khoi-dong-bamboo-expo-2025-san-choi-sang-tao-danh-cho-sinh-vien-kien-truc-toan-quoc.html",
+      "watchMonths": [
+        9,
+        10,
+        11,
+        12
+      ]
     },
     {
       "id": "inspireli",
@@ -172,8 +284,16 @@
       "theme": "Đồ án sinh viên · Kiến trúc",
       "verified": false,
       "source": "https://www.inspireli.com/en/",
-      "notes": "Trang vẫn hiển thị mùa cũ; chưa xác minh mùa mới.",
-      "origin": "danh-muc-goc"
+      "notes": "Chưa xác nhận deadline kỳ 2027; tháng theo dõi lấy từ hồ sơ lịch sử.",
+      "origin": "danh-muc-goc",
+      "eligibilityClass": "year3_eligible",
+      "eligibilityBasis": "Inspireli Awards chấp nhận sinh viên đang học kiến trúc, thiết kế đô thị, nội thất toàn cầu; dùng đồ án môn học.",
+      "eligibilitySource": "https://www.inspireli.com/ar/awards/rules",
+      "watchMonths": [
+        5,
+        6,
+        7
+      ]
     },
     {
       "id": "holcim",
@@ -183,30 +303,72 @@
       "theme": "Thiết kế bền vững",
       "verified": false,
       "source": "https://awards.holcimfoundation.org/faqs",
-      "notes": "Không suy đoán chu kỳ 2027/2028.",
-      "origin": "danh-muc-goc"
+      "notes": "Không còn căn cứ về mùa 2028 như tài liệu tham khảo cũ. Chỉ lưu để tra cứu lịch sử.",
+      "origin": "danh-muc-goc",
+      "eligibilityClass": "needs_review",
+      "eligibilityBasis": "Holcim Foundation đã thông báo chu kỳ thứ 8 năm 2025 là chu kỳ cuối của giải thưởng; không lập lịch giả cho 2028.",
+      "eligibilitySource": "https://www.holcimfoundation.org/news/2026/20-years-awards-announcement",
+      "watchMonths": [],
+      "archived": true
     },
     {
       "id": "timber",
-      "name": "Timber Design Awards",
+      "name": "NZ Timber Design Awards — Student Design",
       "type": "Award",
       "region": "Quốc tế",
       "theme": "Kết cấu gỗ",
       "verified": false,
       "source": "https://timberunlimited.co.nz/get-involved/timber-design-awards/2026-tda-finalists",
       "notes": "Cần đối chiếu hạng mục sinh viên ở từng mùa.",
-      "origin": "danh-muc-goc"
+      "origin": "danh-muc-goc",
+      "eligibilityClass": "not_year3",
+      "eligibilityBasis": "Dù chấp nhận Year 3–4, hạng mục Student Design 2026 chỉ cho sinh viên đang học tại cơ sở đào tạo New Zealand; sinh viên học ở Việt Nam không đáp ứng.",
+      "eligibilitySource": "https://cms.timberunlimited.co.nz/assets/TDA-2026-Awards-Info-Pack-FIN-V2-9-Feb.pdf",
+      "watchMonths": [
+        2,
+        3,
+        6,
+        7
+      ]
     },
     {
       "id": "amp",
-      "name": "Architecture MasterPrize (AMP)",
+      "name": "Architecture MasterPrize — Student Architecture Award",
       "type": "Award",
       "region": "Quốc tế",
       "theme": "Kiến trúc · Đô thị",
-      "verified": false,
-      "source": "https://architectureprize.com/",
-      "notes": "Hạng mục dành cho sinh viên có thể khác hạng mục chuyên nghiệp.",
-      "origin": "danh-muc-goc"
+      "verified": true,
+      "source": "https://architectureprize.com/prize-2/",
+      "notes": "Các mốc 2027 đã được đăng trên website AMP; trang không nêu giờ cụ thể. Có phí dự thi.",
+      "origin": "danh-muc-goc",
+      "eligibilityClass": "year3_eligible",
+      "eligibilityBasis": "AMP có hạng mục Student Architecture / Student profile, chấp nhận đồ án sinh viên và tác phẩm ý niệm, quốc tế.",
+      "eligibilitySource": "https://architectureprize.com/student-architecture-award/",
+      "watchMonths": [
+        2,
+        6,
+        8
+      ],
+      "edition": "2027",
+      "deadline": {
+        "kind": "submission",
+        "date": "2027-08-31",
+        "precision": "date_only",
+        "timezone": "Cần xem trang BTC để biết giờ chốt"
+      },
+      "milestones": [
+        {
+          "date": "2027-02-28",
+          "kind": "early_submission",
+          "label": "Hạn ưu đãi nộp sớm"
+        },
+        {
+          "date": "2027-06-30",
+          "kind": "regular_submission",
+          "label": "Hạn nộp tiêu chuẩn"
+        }
+      ],
+      "verifiedAt": "2026-12-03"
     },
     {
       "id": "aiac",
@@ -217,18 +379,145 @@
       "verified": false,
       "source": "https://aiac-edu.com/en-us/home/",
       "origin": "danh-muc-goc",
-      "hiddenFromCompetitions": true
+      "hiddenFromCompetitions": true,
+      "eligibilityClass": "needs_review",
+      "watchMonths": [],
+      "notes": "Chương trình atelier/workshop; chỉ đưa vào khi có vòng thi rõ ràng."
     },
     {
       "id": "tada",
-      "name": "TADA — TOSTEM Asia Design Award",
+      "name": "TOSTEM Asia Design Award — NEXTGEN",
       "type": "Award",
       "region": "Châu Á",
       "theme": "Kiến trúc nhà ở",
       "verified": false,
-      "source": "https://tostemasia.com/TADA/vn/index",
-      "notes": "Kiểm tra điều kiện đối tượng dự thi theo từng mùa.",
-      "origin": "danh-muc-goc"
+      "source": "https://www.tostemasia.com/TADA/vn/index",
+      "notes": "Phân loại theo NEXTGEN; không mặc định đủ điều kiện cho các hạng mục chuyên nghiệp khác.",
+      "origin": "danh-muc-goc",
+      "eligibilityClass": "year3_eligible",
+      "eligibilityBasis": "Hạng mục NEXTGEN năm 2026 cho sinh viên, người mới tốt nghiệp và người làm nghề dưới 30 tuổi; các hạng mục built khác nhau.",
+      "eligibilitySource": "https://tostemasia.com/TADA/en/entry-information",
+      "watchMonths": [
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "id": "hutech-green-2026",
+      "name": "Sáng tạo Kiến trúc – Xây dựng xanh HUTECH 2026",
+      "edition": "2026",
+      "type": "Competition",
+      "region": "Việt Nam",
+      "theme": "Kiến trúc xanh · Kết cấu · Mô hình",
+      "verified": true,
+      "eligibilityClass": "year3_eligible",
+      "eligibilityBasis": "Trường tổ chức công bố dành cho học sinh THPT và sinh viên các trường đại học/cao đẳng; có bảng sinh viên.",
+      "eligibilitySource": "https://www.hutech.edu.vn/khoaktxd/hoat-dong-sinh-vien/14636608-hutech-mo-dang-ky-cuoc-thi-sang-tao-kien-truc-xay-dung-xanh-lan-thu-i-den-ngay-1312",
+      "source": "https://www.hutech.edu.vn/khoaktxd/hoat-dong-sinh-vien/14636608-hutech-mo-dang-ky-cuoc-thi-sang-tao-kien-truc-xay-dung-xanh-lan-thu-i-den-ngay-1312",
+      "deadline": {
+        "kind": "registration",
+        "date": "2026-12-13",
+        "precision": "date_only",
+        "timezone": "Giờ Việt Nam, chưa công bố giờ chốt"
+      },
+      "watchMonths": [
+        11,
+        12
+      ],
+      "origin": "ngoai-danh-muc",
+      "verifiedAt": "2026-12-03",
+      "notes": "Đây là hạn ĐĂNG KÝ, không phải hạn nộp phương án kiến trúc."
+    },
+    {
+      "id": "fad-floating-2026",
+      "name": "Floating Architecture & Design 2026",
+      "edition": "2026",
+      "type": "Competition",
+      "region": "Việt Nam",
+      "theme": "Kiến trúc nổi · Nội thất công trình trên nước",
+      "verified": false,
+      "eligibilityClass": "year3_eligible",
+      "eligibilityBasis": "Cuộc thi học thuật dành cho sinh viên kiến trúc, nội thất và lĩnh vực liên quan.",
+      "eligibilitySource": "https://archihau.edu.vn/floating-architecture-design-2026-cuoc-thi-hoc-thuat-chuyen-nganh-dau-tien-ve-kien-truc-noi-tai-viet-nam/",
+      "source": "https://archihau.edu.vn/floating-architecture-design-2026-cuoc-thi-hoc-thuat-chuyen-nganh-dau-tien-ve-kien-truc-noi-tai-viet-nam/",
+      "watchMonths": [
+        12
+      ],
+      "origin": "ngoai-danh-muc",
+      "dateConflict": [
+        "2026-12-15",
+        "2026-12-29"
+      ],
+      "notes": "Trường đăng hạn 15/12/2026, nguồn tin sau đó nêu 29/12/2026. CHƯA đưa lên ô deadline cho đến khi xác nhận thay đổi."
+    },
+    {
+      "id": "loa-thanh",
+      "name": "Giải thưởng Loa Thành — Đồ án tốt nghiệp",
+      "type": "Award",
+      "region": "Việt Nam",
+      "theme": "Đồ án tốt nghiệp kiến trúc · Xây dựng",
+      "verified": false,
+      "eligibilityClass": "not_year3",
+      "eligibilityBasis": "Chỉ xét tuyển chọn đồ án tốt nghiệp xuất sắc của sinh viên; năm 3 chưa có đồ án tốt nghiệp.",
+      "eligibilitySource": "https://www.tapchikientruc.com.vn/tin-tuc/thong-bao-so-1-giai-thuong-loa-thanh-2026-keu-goi-cac-truong-dao-tao-nganh-xay-dung-kien-truc-gui-do-an-tham-du.html",
+      "source": "https://www.tapchikientruc.com.vn/tin-tuc/thong-bao-so-1-giai-thuong-loa-thanh-2026-keu-goi-cac-truong-dao-tao-nganh-xay-dung-kien-truc-gui-do-an-tham-du.html",
+      "watchMonths": [
+        8
+      ],
+      "origin": "ngoai-danh-muc",
+      "notes": "Mùa 2026 đóng 31/08/2026; tháng theo dõi không phải hạn 2027."
+    },
+    {
+      "id": "tada-pro",
+      "name": "TOSTEM Asia Design Award — Architectural Home of the Year",
+      "type": "Award",
+      "region": "Châu Á",
+      "theme": "Nhà ở đã hoàn thành · Hạng mục chuyên nghiệp",
+      "verified": false,
+      "eligibilityClass": "not_year3",
+      "eligibilityBasis": "Hạng mục Architectural Home of the Year yêu cầu công trình nhà ở thực tế hoàn thành và dành cho kiến trúc sư/đơn vị chuyên nghiệp.",
+      "eligibilitySource": "https://tostemasia.com/TADA/en/entry-information",
+      "source": "https://tostemasia.com/TADA/en/entry-information",
+      "watchMonths": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "origin": "ngoai-danh-muc",
+      "notes": "Khác TADA NEXTGEN dành cho sinh viên."
+    },
+    {
+      "id": "arcasia-sdc",
+      "name": "ARCASIA Student's Architectural Design Competition",
+      "type": "Competition",
+      "region": "Châu Á",
+      "theme": "Ý tưởng kiến trúc sinh viên châu Á",
+      "verified": false,
+      "eligibilityClass": "year3_eligible",
+      "eligibilityBasis": "Dành cho sinh viên kiến trúc; Việt Nam có sinh viên UAH đạt giải tại mùa 2026. Mỗi mùa có thể yêu cầu lựa chọn đề cử.",
+      "eligibilitySource": "https://www.uah.edu.vn/hai-sinh-vien-viet-nam-duy-nhat-gianh-giai-tai-arcasia-2026-uah-giu-chuoi-thanh-tich-quoc-te",
+      "source": "https://www.uah.edu.vn/hai-sinh-vien-viet-nam-duy-nhat-gianh-giai-tai-arcasia-2026-uah-giu-chuoi-thanh-tich-quoc-te",
+      "watchMonths": [],
+      "origin": "ngoai-danh-muc",
+      "notes": "Chưa xác nhận kỳ 2027 và cách tuyển chọn đại diện Việt Nam."
+    },
+    {
+      "id": "tamayouz-graduation",
+      "name": "Tamayouz — International Graduation Projects Award",
+      "type": "Award",
+      "region": "Quốc tế",
+      "theme": "Đồ án tốt nghiệp kiến trúc",
+      "verified": false,
+      "eligibilityClass": "not_year3",
+      "eligibilityBasis": "Hạng mục Graduation Projects Award dành cho dự án tốt nghiệp, không phải đồ án môn học năm 3.",
+      "eligibilitySource": "https://www.tamayouz-award.com/",
+      "source": "https://www.tamayouz-award.com/",
+      "watchMonths": [],
+      "origin": "ngoai-danh-muc",
+      "notes": "Chưa xác nhận kỳ, hạn nộp mới."
     }
   ]
 }
