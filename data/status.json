@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-02T17:32:30Z",
+  "checkedAt": "2026-12-02T17:33:11Z",
   "sourcesChecked": 7,
   "ok": 4,
   "errors": [
@@ -16,7 +16,7 @@
       "reason": "HTTP Error 404: Not Found"
     }
   ],
-  "newCandidates": 32,
+  "newCandidates": 18,
   "mode": "discovery_only",
   "note": "Candidate links have not been verified for deadline or eligibility."
 }
