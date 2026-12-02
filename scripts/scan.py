@@ -31,6 +31,7 @@ SOURCES = [
     ("HUTECH Kiến trúc Xây dựng", "https://www.hutech.edu.vn/khoaktxd/", "hutech.edu.vn", "university"),
     ("AYDA Việt Nam", "https://ayda.com.vn/", "ayda.com.vn", "organizer"),
     ("ASDA Việt Nam", "https://asda.americanstandard-apac.com/vn/", "americanstandard-apac.com", "organizer"),
+    ("Khoa Kiến trúc DTU", "https://kkientruc.duytan.edu.vn/cac-cuoc-thi-kien-truc-thiet-ke", "kkientruc.duytan.edu.vn", "university"),
 ]
 NEGATIVE = re.compile(
     r"\b(winner|winners|winning|jury|juror|judge|judges|judging|"
@@ -92,6 +93,8 @@ def normalize(href, base, host):
         return None
     if not parsed.path.strip("/") or BAD_PATH.search(parsed.path):
         return None
+    if host == "kkientruc.duytan.edu.vn" and not parsed.path.startswith("/cac-cuoc-thi-kien-truc-thiet-ke/"):
+        return None
     return urllib.parse.urlunparse(("https", name, parsed.path.rstrip("/"), "", "", ""))
 
 def accepted(title, url, year=2026):
@@ -133,6 +136,8 @@ def dump(filename, document):
 def known_campaign(title, url, catalog):
     text = title.casefold()
     # Suppress announcement mirrors for existing, already-reviewed editions.
+    if "hutech" in text and "sáng tạo" in text and "kiến trúc" in text:
+        return any(x.get("id") == "hutech-green-2026" and x.get("verified") for x in catalog)
     if "archdaily student project awards" in text:
         entry = next((x for x in catalog if x.get("id") == "archdaily-2027"), None)
         if entry and (str(entry.get("edition", "2027")) in text or not re.search(r"20\d\d", text)):
@@ -143,6 +148,8 @@ def known_campaign(title, url, catalog):
 
 def group_key(item):
     text = (item.get("title") or "").casefold()
+    if "thiết kế công trình" in text and "thiên tai" in text:
+        return "vn-disaster-adaptation-architecture"
     if "xignux" in text and "udem" in text:
         return "xignux-udem"
     return item.get("url", "")
