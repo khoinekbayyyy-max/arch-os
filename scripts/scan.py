@@ -29,6 +29,7 @@ SOURCES = [
     ("Tạp chí Kiến trúc · Cuộc thi trong nước", "https://www.tapchikientruc.com.vn/category/cuoc-thi/ct-trong-nuoc", "tapchikientruc.com.vn", "editorial"),
     ("ĐH Kiến trúc TP.HCM", "https://uah.edu.vn/", "uah.edu.vn", "university"),
     ("ĐH Kiến trúc Hà Nội", "https://hau.edu.vn/", "hau.edu.vn", "university"),
+    ("Khoa Kiến trúc HAU · Công bố cuộc thi", "https://archihau.edu.vn/", "archihau.edu.vn", "university"),
     ("HUTECH Kiến trúc Xây dựng", "https://www.hutech.edu.vn/khoaktxd/", "hutech.edu.vn", "university"),
     ("AYDA Việt Nam", "https://ayda.com.vn/", "ayda.com.vn", "organizer"),
     ("ASDA Việt Nam", "https://asda.americanstandard-apac.com/vn/", "americanstandard-apac.com", "organizer"),
