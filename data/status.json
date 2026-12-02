@@ -1,22 +1,101 @@
 {
-  "checkedAt": "2026-12-02T17:33:11Z",
-  "sourcesChecked": 7,
-  "ok": 4,
+  "checkedAt": "2026-12-02T18:07:15Z",
+  "sourcesChecked": 13,
+  "ok": 11,
   "errors": [
     {
-      "source": "iF DESIGN STUDENT AWARD",
+      "source": "INSPIRELI",
+      "url": "https://www.inspireli.com/en/",
       "reason": "HTTP Error 403: Forbidden"
     },
     {
-      "source": "INSPIRELI Awards",
+      "source": "iF Student Award",
+      "url": "https://ifdesign.com/en/if-design-student-award",
       "reason": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "Buildner Competitions",
-      "reason": "HTTP Error 404: Not Found"
     }
   ],
-  "newCandidates": 18,
+  "checks": [
+    {
+      "source": "ASDA Việt Nam",
+      "url": "https://asda.americanstandard-apac.com/vn/",
+      "status": "ok",
+      "candidatesAdded": 0
+    },
+    {
+      "source": "AYDA Việt Nam",
+      "url": "https://ayda.com.vn/",
+      "status": "ok",
+      "candidatesAdded": 0
+    },
+    {
+      "source": "ArchDaily Competitions",
+      "url": "https://www.archdaily.com/architecture-competitions",
+      "status": "ok",
+      "candidatesAdded": 1
+    },
+    {
+      "source": "ArchDaily Student Competitions",
+      "url": "https://www.archdaily.com/student-competitions",
+      "status": "ok",
+      "candidatesAdded": 1
+    },
+    {
+      "source": "Architecture MasterPrize",
+      "url": "https://architectureprize.com/",
+      "status": "ok",
+      "candidatesAdded": 1
+    },
+    {
+      "source": "Buildner",
+      "url": "https://www.buildner.com/",
+      "status": "ok",
+      "candidatesAdded": 0
+    },
+    {
+      "source": "HUTECH Kiến trúc Xây dựng",
+      "url": "https://www.hutech.edu.vn/khoaktxd/",
+      "status": "ok",
+      "candidatesAdded": 0
+    },
+    {
+      "source": "Holcim Foundation",
+      "url": "https://www.holcimfoundation.org/",
+      "status": "ok",
+      "candidatesAdded": 0
+    },
+    {
+      "source": "INSPIRELI",
+      "url": "https://www.inspireli.com/en/",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Tạp chí Kiến trúc VN",
+      "url": "https://www.tapchikientruc.com.vn/",
+      "status": "ok",
+      "candidatesAdded": 2
+    },
+    {
+      "source": "iF Student Award",
+      "url": "https://ifdesign.com/en/if-design-student-award",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "ĐH Kiến trúc Hà Nội",
+      "url": "https://hau.edu.vn/",
+      "status": "ok",
+      "candidatesAdded": 4
+    },
+    {
+      "source": "ĐH Kiến trúc TP.HCM",
+      "url": "https://uah.edu.vn/",
+      "status": "ok",
+      "candidatesAdded": 1
+    }
+  ],
+  "newCandidates": 10,
+  "candidatesInFeed": 18,
   "mode": "discovery_only",
-  "note": "Candidate links have not been verified for deadline or eligibility."
+  "health": "partial"
 }
