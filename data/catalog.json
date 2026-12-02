@@ -550,6 +550,49 @@
         "source": "https://tamayouz-award.com/architecture-graduation-projects-award/",
         "notes": "Tamayouz Graduation Projects 2026, hạn nộp 16/08/2026 18:00 GMT; 2027 chưa xác minh."
       }
+    },
+    {
+      "id": "buildner-oak-moon-2027",
+      "name": "The Oak Moon Pavilion 2027 — Buildner",
+      "edition": "2027",
+      "type": "Competition",
+      "region": "Quốc tế",
+      "theme": "Pavilion yoga ngoài trời · Kết cấu gỗ · Cảnh quan thiên nhiên",
+      "verified": true,
+      "eligibilityClass": "year3_eligible",
+      "eligibilityBasis": "Ban tổ chức công bố Open to all; sinh viên kiến trúc năm 3 ở Việt Nam có thể tham gia, đăng ký cá nhân hoặc nhóm (theo bài giới thiệu DTU tối đa 4 người).",
+      "eligibilitySource": "https://architecturecompetitions.com/oakmoonpavilion/archd",
+      "fee": "Có phí đăng ký; xem mức phí hiện hành trên trang BTC.",
+      "deadline": {
+        "kind": "submission",
+        "date": "2027-03-01",
+        "time": "23:59",
+        "timezone": "Europe/London (GMT, UTC+0 tháng 3)",
+        "isoUtc": "2027-03-01T23:59:00Z"
+      },
+      "milestones": [
+        {
+          "date": "2027-01-28",
+          "kind": "registration",
+          "label": "Hạn đăng ký cuối (chưa công bố giờ chốt)"
+        },
+        {
+          "date": "2027-02-02",
+          "kind": "questions",
+          "label": "Hạn gửi câu hỏi cho BTC"
+        }
+      ],
+      "source": "https://architecturecompetitions.com/oakmoonpavilion/archd",
+      "discoverySource": "https://kkientruc.duytan.edu.vn/cac-cuoc-thi-kien-truc-thiet-ke",
+      "verificationUrl": "https://architecturecompetitions.com/oakmoonpavilion/archd",
+      "verifiedAt": "2026-12-03",
+      "watchMonths": [
+        1,
+        2,
+        3
+      ],
+      "origin": "danh-muc-nguon-dtu",
+      "notes": "Lưu ý 28/01 là hạn đăng ký, 01/03 là hạn nộp dự án. Giờ nộp 23:59 London GMT tương ứng 06:59 sáng 02/03/2027 ở Việt Nam. Có phí đăng ký và phải kiểm tra thể lệ trước khi tham gia."
     }
   ],
   "provisionalPolicy": "Các cuộc thi chưa có lịch mới: màu xanh lá, thông tin dự kiến dựa trên mốc 2026 hoặc khoảng tháng trong tài liệu lịch sử; không thể coi là thời hạn chính thức. Không đặt ngày tùy ý."
