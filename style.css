@@ -506,3 +506,61 @@ body.focus-mode::before{background-image:none;background-color:#e6e9e1}
  .competition-panel .contest,.competition-panel .contest:nth-child(odd){min-height:88px}
  .date-meta{font-size:11px}
 }
+
+
+/* Review pass 3: the month grid comes first; explanatory content is progressive disclosure. */
+.calendar-shell .calendar-heading{margin:0 0 12px;align-items:center}
+.calendar-heading .section-heading{font:650 28px/1.4 var(--sans);letter-spacing:-.02em;margin:0}
+.calendar-heading .small{margin-top:2px}
+.calendar-heading .text-button{white-space:nowrap}
+.calendar-shell .calendar-options{margin:0 0 16px;gap:8px 18px;align-items:center}
+.calendar-shell .calendar-options label{margin:0;font-size:14px}
+.calendar-shell .calendar-options .secondary-action{margin-left:auto;font-size:13px}
+.calendar-shell .calendar-layout{grid-template-columns:minmax(0,1fr) minmax(240px,290px);gap:16px}
+.calendar-shell .calendar-panel,.calendar-shell .calendar-side{padding:16px}
+.calendar-shell .monthhead{margin-bottom:12px}
+.calendar-shell .monthtitle{font-size:22px}
+.calendar-shell .cal-grid{grid-template-columns:repeat(7,minmax(0,1fr));border-radius:8px}
+.calendar-shell .cal-day{display:flex;flex-direction:column;align-items:stretch;min-height:84px;padding:7px 5px;gap:3px;cursor:pointer}
+.calendar-shell .cal-day.muted{cursor:default}
+.calendar-shell .day-number{font-size:13px;line-height:1.35;align-self:flex-start}
+.calendar-shell .cal-chip{font-size:11px;line-height:1.35;margin:0;padding:4px;max-width:100%;overflow-wrap:anywhere;border-radius:4px}
+.calendar-shell .cal-chip.reported-chip{outline:2px dashed #84501d;outline-offset:-2px}
+.calendar-shell .cal-count{display:none}
+.calendar-shell .cal-hint{font-size:12px;line-height:1.55;margin:10px 0 0}
+.calendar-shell .calendar-side{scroll-margin-top:100px}
+.calendar-shell .calendar-side .section-heading{font-size:20px;margin-bottom:12px}
+.calendar-shell .calendar-side .deadline-item{padding:12px;margin-bottom:8px}
+.calendar-shell .calendar-side .deadline-item strong{font-size:15px;line-height:1.45}
+.calendar-shell .calendar-side .deadline-item small{font-size:12px;line-height:1.5}
+.calendar-shell .calendar-explainer{margin-top:18px}
+.calendar-shell .calendar-explainer>summary{padding:10px 0;color:var(--dim)}
+.calendar-shell .calendar-explainer .legend{margin:12px 0;gap:10px 16px}
+.calendar-shell .calendar-explainer .monitor-panel{margin:12px 0}
+.calendar-shell .season-context:not(:empty){margin-top:18px}
+.calendar-shell .section-divider{margin:18px 0}
+@media(max-width:1000px){.calendar-shell .calendar-layout{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:780px){
+ .calendar-shell .calendar-heading{margin-bottom:8px;gap:6px;align-items:start}
+ .calendar-heading .section-heading{font-size:23px}
+ .calendar-heading .small{font-size:12px}
+ .calendar-heading .text-button{font-size:12px;padding:4px 0}
+ .calendar-shell .calendar-options{gap:6px;justify-content:space-between;margin:0 0 10px}
+ .calendar-shell .calendar-options label{font-size:12px;line-height:1.5}
+ .calendar-shell .calendar-options .secondary-action{margin-left:0;font-size:12px;padding:7px 8px}
+ .calendar-shell .calendar-layout{gap:12px}
+ .calendar-shell .calendar-panel,.calendar-shell .calendar-side{padding:8px}
+ .calendar-shell .monthhead{gap:5px;margin:0 0 8px}
+ .calendar-shell .monthtitle{font-size:20px}
+ .calendar-shell .month-controls{gap:4px}
+ .calendar-shell .monthbtn{padding:6px 8px;font-size:12px;min-height:36px}
+ .calendar-shell .month-jump{min-height:36px;font-size:12px;padding:4px}
+ .calendar-shell .cal-dow{font-size:11px;padding:6px 0}
+ .calendar-shell .cal-day{min-height:55px;padding:5px 3px;gap:3px;display:flex;flex-direction:row;flex-wrap:wrap;align-items:center;align-content:flex-start}
+ .calendar-shell .day-number{flex-basis:100%;font-size:12px;text-align:left}
+ .calendar-shell .cal-chip{width:7px;height:7px;min-width:7px;font-size:0;padding:0;margin:0;border-radius:50%;overflow:hidden}
+ .calendar-shell .cal-chip.reported-chip{outline:1px dashed #84501d;outline-offset:1px}
+ .calendar-shell .cal-count{display:block;font-size:9px;color:var(--dim);flex-basis:100%;line-height:1.2}
+ .calendar-shell .more-chip{display:none}
+ .calendar-shell .calendar-side{scroll-margin-top:135px}
+}

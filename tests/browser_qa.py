@@ -59,7 +59,12 @@ try:
             assert 'Tháng 02 / 2027' in page.locator('.monthtitle').inner_text()
             assert page.locator('.cal-chip').count()>0
             assert page.evaluate('document.documentElement.scrollWidth <= innerWidth+1'), f'Calendar overflow {width}'
+            assert page.locator('.cal-grid').bounding_box()['y']<height*0.65, 'calendar grid below useful fold'
             page.screenshot(path=out/f'{width}-calendar.png')
+            page.locator('.cal-day.has').first.click()
+            assert 'Ngày ' in page.locator('#calendarAgenda .section-heading').inner_text()
+            page.locator('#monthAgenda').click()
+            assert 'Mốc trong tháng' in page.locator('#calendarAgenda .section-heading').inner_text()
             page.locator('[data-view=sources]').click()
             assert page.locator('#source-queue').is_visible()
             assert page.get_by_text('FACEBOOK SOURCE RADAR',exact=False).count()>0

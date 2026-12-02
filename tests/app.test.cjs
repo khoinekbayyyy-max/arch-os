@@ -224,3 +224,11 @@ test('Unverified deadlines never get a countdown',async()=>{
   assert.equal(q.daysLabel(catalog.items.find(x=>x.id==='cao-bang-public-toilet-2026')),'');
   assert.equal(q.daysLabel(catalog.items.find(x=>x.id==='asda')),'');
 });
+
+test('Calendar grid precedes explanatory content and month milestones',async()=>{
+  await ready;const q=sandbox.__qa;q.state.view='calendar';q.state.month='2027-02';q.state.selected=null;q.calendarView();
+  const h=element('app').innerHTML;
+  assert.ok(h.indexOf('class="cal-grid"')<h.indexOf('calendar-explainer'));
+  assert.ok(h.indexOf('class="cal-grid"')<h.indexOf('milestone-month-panel'));
+  assert.match(h,/aria-label="01\/02\/2027/);
+});

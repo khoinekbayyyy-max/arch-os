@@ -353,17 +353,18 @@
     var days=['T2','T3','T4','T5','T6','T7','CN'].map(function(x){return '<div class="cal-dow">'+x+'</div>'}).join('');
     for(var i=0;i<weeks*7;i++){
       var n=i-first+1,inside=n>0&&n<=total,day=year+'-'+pad(m+1)+'-'+pad(n),entries=inside?(index[day]||[]):[];
-      var selected=entries.length&&state.selected===day;
-      days+='<button type="button" '+(!inside?'disabled ':'')+'class="cal-day '+(!inside?'muted ':'')+(entries.length?'has ':'')+(selected?'selected ':'')+(day===nowVN()?'today':'')+'" data-day="'+(inside?day:'')+'">'+
+      var selected=inside&&state.selected===day;
+      var dayLabel=inside?dateText(day)+(entries.length?' · '+entries.length+' mốc: '+entries.map(function(o){return o.contest.name+' ('+(o.tentative?'dự kiến':o.reported?'chờ xác minh':o.label)+')'}).join('; '):' · không có mốc'):'';
+      days+='<button type="button" '+(!inside?'disabled ':'')+'class="cal-day '+(!inside?'muted ':'')+(entries.length?'has ':'')+(selected?'selected ':'')+(day===nowVN()?'today':'')+'" data-day="'+(inside?day:'')+'" aria-label="'+e(dayLabel)+'" aria-pressed="'+Boolean(selected)+'">'+
         (inside?'<span class="day-number">'+n+'</span>':'')+
-        entries.slice(0,3).map(function(o){return '<span class="cal-chip '+(o.tentative?'tentative':eligibilityClass(o.contest))+'" title="'+e(o.label+' - '+o.contest.name)+'">'+e(o.contest.name.length>23?o.contest.name.slice(0,23)+'…':o.contest.name)+'</span>'}).join('')+
-        (entries.length>3?'<span class="more-chip">+'+(entries.length-3)+'</span>':'')+
+        entries.slice(0,3).map(function(o){return '<span class="cal-chip '+(o.tentative?'tentative':eligibilityClass(o.contest))+(o.reported?' reported-chip':'')+'" title="'+e(o.label+' - '+o.contest.name)+'">'+e(o.contest.name.length>23?o.contest.name.slice(0,23)+'…':o.contest.name)+'</span>'}).join('')+
+        (entries.length?'<span class="cal-count">'+entries.length+' mốc</span>':'')+(entries.length>3?'<span class="more-chip">+'+(entries.length-3)+'</span>':'')+
         '</button>';
     }
     var upcomingList=allEvents.filter(function(x){return x.day.slice(0,7)===month});
     var selection=state.selected?(index[state.selected]||[]):[];
-    var details=(selection.length?selection:upcomingList).slice(0,12);
-    var title=selection.length?'Ngày '+dateText(state.selected):'Mốc trong tháng';
+    var details=state.selected?selection:upcomingList;
+    var title=state.selected?'Ngày '+dateText(state.selected):'Mốc trong tháng';
     var items=details.map(function(o){var c=o.contest;return '<div class="deadline-item '+(o.tentative?'tentative':eligibilityClass(c))+'"><span class="status '+(o.tentative?'tentative':eligibilityClass(c))+'">'+(o.tentative?'DỰ KIẾN · MÙA TRƯỚC':o.reported?'BÀI ĐĂNG · CHỜ BTC XÁC NHẬN':eligibilityLabel(c))+'</span><small>'+e(o.label)+' · '+e(c.region||'')+'</small>'+
       '<strong>'+e(c.name)+'</strong><small>'+e(o.tentative?('Ngày tham khảo: '+dateText(o.day)+' — CHƯA XÁC NHẬN'):eventTime(o))+'</small><br>'+(o.reported?'<small class="reported-note">BÀI ĐĂNG TRUYỀN THÔNG — CHƯA ĐỐI CHIẾU BTC; khác thông báo cũ</small>':'')+'<small>Điều kiện: '+e(eligibilityLabel(c))+'</small><a href="'+e(link(o.tentative?o.source:c.source))+'" target="_blank" rel="noopener noreferrer">'+(o.tentative?'Nguồn mùa trước ↗':o.reported?'Xem bài đăng mới ↗':'Thể lệ chính thức ↗')+'</a></div>'}).join('');
     // Months from the reference document are hints only, never deadlines.
@@ -372,20 +373,20 @@
     var others=watchers.filter(function(x){return !(x.watchMonths||[]).includes(m+1)});
     var stats={red:0,blue:0,gray:0};
     watchers.forEach(function(x){stats[eligibilityClass(x)]++});
-    app.innerHTML='<section class="glass-panel calendar-shell">'+statusPanel()+'<div class="workspace-header"><div><div class="eyebrow">02 / COMPETITION CALENDAR</div><h2 class="section-heading">Lịch cuộc thi & mùa theo dõi</h2><div class="small">Ngày chính thức: đỏ/xanh biển. Ngày hoặc khoảng tháng tham khảo mùa trước: xanh lá.</div></div></div>'+
-      calLegend()+
-      '<div class="note">Mốc từ bài đăng truyền thông chưa đối chiếu được văn bản cập nhật của BTC sẽ hiển thị theo điều kiện năm học, kèm cảnh báo riêng. Không xuất các mốc này vào lịch .ics chính thức.</div>'+
-      '<div class="calendar-options"><label><input id="onlyYear3" type="checkbox" '+(state.calendarOnlyYear3?'checked':'')+'> Chỉ cuộc thi phù hợp năm 3</label><button type="button" class="secondary-action" id="exportICS">↓ Tải lịch chính thức (.ics)</button><span class="small">Chỉ xuất các mốc có giờ xác minh</span></div>'+
+    app.innerHTML='<section class="glass-panel calendar-shell"><div class="workspace-header calendar-heading"><div><h1 class="section-heading">Lịch cuộc thi</h1><div class="small">Giờ Việt Nam · mốc chính thức và dự kiến</div></div><button type="button" class="text-button" id="calendarSources">Nguồn tin ↗</button></div>'+
+      '<div class="calendar-options"><label><input id="onlyYear3" type="checkbox" '+(state.calendarOnlyYear3?'checked':'')+'> Chỉ cuộc thi phù hợp năm 3</label><button type="button" class="secondary-action" id="exportICS">↓ Tải lịch chính thức (.ics)</button> </div>'+
       '<div class="calendar-layout"><section class="calendar-panel"><div class="monthhead"><h2 class="monthtitle">Tháng '+pad(m+1)+' / '+year+'</h2>'+
       '<div class="month-controls"><label class="month-jump-label" for="jumpMonth">Tháng</label><select id="jumpMonth" class="month-jump" aria-label="Chọn tháng">'+
       Array.from({length:12},function(_,i){var v=pad(i+1);return '<option value="'+v+'"'+(i===m?' selected':'')+'>'+v+'</option>'}).join('')+
       '</select><label class="month-jump-label" for="jumpYear">Năm</label><select id="jumpYear" class="month-jump" aria-label="Chọn năm">'+
-      Array.from({length:6},function(_,i){var y=2026+i;return '<option value="'+y+'"'+(year===y?' selected':'')+'>'+y+'</option>'}).join('')+
+      Array.from({length:Math.max(year,Number(nowVN().slice(0,4))+5)-Math.min(year,Number(nowVN().slice(0,4))-1)+1},function(_,i){var y=Math.min(year,Number(nowVN().slice(0,4))-1)+i;return '<option value="'+y+'"'+(year===y?' selected':'')+'>'+y+'</option>'}).join('')+
       '</select><button id="prev" class="monthbtn" aria-label="Tháng trước">←</button> <button id="current" class="monthbtn">Tháng này</button> <button id="next" class="monthbtn" aria-label="Tháng sau">→</button></div></div>'+
-      monthOnlyMilestones(year,m+1)+tentativeStrip(year,m+1)+'<div class="cal-grid">'+days+'</div><div class="note">Mốc xanh lá là ngày hoặc khoảng tháng tham khảo theo mùa trước, chưa phải lịch chính thức. Mốc đỏ/xanh dương/xám trên ngày có thể là hạn chính thức hoặc mốc bài đăng còn cần xác minh (xem nhãn chi tiết).</div></section>'+
-      '<aside class="calendar-side"><div class="eyebrow">DEADLINE SOURCES · VERIFIED / REPORTED</div><h2 class="section-heading">'+e(title)+'</h2>'+
-      (items||'<div class="empty">Không có mốc trong tháng này.</div>')+
-      '<p class="small" style="margin-top:18px">* Màu đỏ dựa trên quy định hạng mục đã kiểm tra, có thể thay đổi ở mùa mới. Trước khi đăng ký luôn xem thể lệ gốc.</p></aside></div>'+
+      '<div class="cal-grid">'+days+'</div><p class="small cal-hint">Chọn một ngày để xem chi tiết. Mốc có viền nét đứt cần đối chiếu nguồn.</p></section>'+
+      '<aside class="calendar-side" id="calendarAgenda" tabindex="-1"><div class="eyebrow">DEADLINE SOURCES · VERIFIED / REPORTED</div><h2 class="section-heading">'+e(title)+'</h2>'+
+      (items||'<div class="empty">Không có mốc '+(state.selected?'trong ngày này.':'trong tháng này.')+'</div>')+
+      (state.selected?'<button type="button" class="secondary-action" id="monthAgenda">Xem cả tháng</button>':'')+'</aside></div>'+
+      '<details class="fold calendar-explainer"><summary>Chú giải màu & xác minh thời hạn</summary>'+calLegend()+'<p class="small">Màu xanh lá là mốc dự kiến theo mùa trước. Màu đỏ/xanh dương/xám thể hiện điều kiện tham gia, không phải độ tin cậy. Mốc viền nét đứt chưa xác minh hoặc dự kiến; chỉ xuất các mốc chính thức có giờ xác minh vào lịch .ics. Luôn kiểm tra thể lệ gốc.</p>'+statusPanel()+'</details>'+
+      '<section class="season-context" aria-label="Mốc theo dõi trong tháng">'+monthOnlyMilestones(year,m+1)+tentativeStrip(year,m+1)+'</section>'+
       '<div class="section-divider" id="season-watch"></div><div class="eyebrow">FOLLOW BY SEASON / NOT A DEADLINE</div><h2 class="section-heading">Các cuộc thi theo dõi tháng '+pad(m+1)+'</h2>'+
       '<div class="note">Màu xanh lá đánh dấu khoảng tháng dự kiến theo mùa trước. Không có nghĩa cuộc thi đã mở đăng ký. Mốc chính thức sẽ thay thế mốc xanh sau khi kiểm tra lại BTC.</div>'+
       (thisMonth.length?'<div class="watch-grid">'+thisMonth.map(watchCard).join('')+'</div>':'<div class="empty">Chưa có nguồn theo dõi đặc trưng cho tháng này.</div>')+
@@ -398,7 +399,9 @@
     document.getElementById('prev').onclick=function(){state.month=addMonth(month,-1);state.selected=null;calendarView()};
     document.getElementById('next').onclick=function(){state.month=addMonth(month,1);state.selected=null;calendarView()};
     document.getElementById('current').onclick=function(){state.month=null;state.selected=null;calendarView()};
-    document.querySelectorAll('.cal-day.has').forEach(function(b){b.onclick=function(){state.selected=b.dataset.day;calendarView()}});
+    document.getElementById('calendarSources').onclick=function(){state.view='sources';render();window.scrollTo(0,0)};
+    if(state.selected)document.getElementById('monthAgenda').onclick=function(){state.selected=null;calendarView()};
+    document.querySelectorAll('.cal-day:not([disabled])').forEach(function(b){b.onclick=function(){state.selected=b.dataset.day;calendarView();if(typeof document.querySelector==='function'){var next=document.querySelector('.cal-day[data-day="'+state.selected+'"]');if(next)next.focus({preventScroll:true});}if(typeof window.matchMedia==='function'&&window.matchMedia('(max-width: 780px)').matches){var agenda=document.getElementById('calendarAgenda');if(agenda&&agenda.scrollIntoView)agenda.scrollIntoView({block:'start',behavior:'auto'});}}});
   }
   function render(){renderMeta();if(state.view==='calendar')calendarView();else if(state.view==='sources')renderSources();else renderRadar()}
   async function fetchData(p){var r=await fetch('./data/'+p+'?v='+Date.now(),{cache:'no-store'});if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}
