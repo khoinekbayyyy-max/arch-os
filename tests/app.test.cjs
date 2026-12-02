@@ -89,6 +89,26 @@ test('Cao Bang contest has November deadline, January is judging only',async()=>
   assert.doesNotMatch(element('app').innerHTML,/milestone-month-panel/);
   q.state.calendarOnlyYear3=false;
 });
+test('AIF Facebook appears as manual channel and 2027 green date remains unconfirmed',async()=>{
+  await ready;
+  const p=catalog.items.find(x=>x.id==='psp');
+  assert.ok(p);
+  assert.equal(p.historicalDeadline.date,'2026-08-20');
+  assert.equal(p.verified,false);
+  assert.equal(p.eligibilityClass,'year3_eligible');
+  const q=sandbox.__qa;
+  q.state.view='radar';q.state.filter='all';q.renderRadar();
+  const radar=element('app').innerHTML;
+  assert.match(radar,/Kênh ban tổ chức cần kiểm tra trực tiếp/);
+  assert.match(radar,/https:\/\/www.facebook.com\/ArchitecturalInnovationFund/);
+  assert.match(radar,/Thông báo mùa trước đã đối chiếu/);
+  q.state.view='calendar';q.state.month='2027-08';q.state.calendarOnlyYear3=true;q.calendarView();
+  const calendar=element('app').innerHTML;
+  assert.match(calendar,/AIF Competition/);
+  assert.match(calendar,/cal-chip tentative/);
+  assert.match(calendar,/DỰ KIẾN/);
+  q.state.calendarOnlyYear3=false;
+});
 test('Vietnam timezone moves CET deadlines to next day',async()=>{
   await ready;const q=sandbox.__qa;
   assert.equal(q.vietnamDay('2027-01-31T22:59:00Z'),'2027-02-01');
