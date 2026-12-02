@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-02T19:29:16Z",
+  "checkedAt": "2026-12-02T19:51:09Z",
   "sourcesChecked": 19,
   "ok": 17,
   "errors": [
@@ -85,7 +85,7 @@
       "source": "Khoa Kiến trúc HAU · Công bố cuộc thi",
       "url": "https://archihau.edu.vn/",
       "status": "ok",
-      "candidatesAdded": 4
+      "candidatesAdded": 0
     },
     {
       "source": "TOSTEM Asia Design Award",
@@ -130,7 +130,7 @@
       "candidatesAdded": 0
     }
   ],
-  "newCandidates": 7,
+  "newCandidates": 3,
   "candidatesInFeed": 16,
   "mode": "discovery_only",
   "health": "partial"
