@@ -607,44 +607,94 @@
     },
     {
       "id": "cao-bang-public-toilet-2026",
-      "name": "Thi tuyển thiết kế Nhà vệ sinh công cộng phục vụ du lịch Cao Bằng",
+      "name": "Thi tuyển phương án kiến trúc Nhà vệ sinh công cộng phục vụ du lịch Cao Bằng",
       "edition": "2026–2027",
       "type": "Competition",
       "region": "Việt Nam · Cao Bằng",
       "theme": "Nhà vệ sinh công cộng · Du lịch · Kiến trúc bản địa · Hạ tầng bền vững",
-      "verified": true,
-      "eligibilityClass": "needs_review",
-      "eligibilityBasis": "Thông báo phát động nhắc đến cơ sở đào tạo và khuyến khích sinh viên tham gia, nhưng chưa kiểm tra được thể lệ chi tiết về tư cách cá nhân/đơn vị và yêu cầu chuyên môn đối với sinh viên năm 3.",
-      "eligibilitySource": "https://caobangtourism.com.vn/vi/tin-tuc/phat-dong-thi-tuyen-phuong-an-kien-truc-nha-ve-sinh-cong-cong-phuc-vu-du-lich-cao-bang-277",
-      "source": "https://baocaobang.vn/phat-dong-thi-tuyen-phuong-an-kien-truc-nha-ve-sinh-cong-cong-phuc-vu-du-lich-cao-bang-3193866.html",
-      "verificationUrl": "https://caobangtourism.com.vn/vi/tin-tuc/phat-dong-thi-tuyen-phuong-an-kien-truc-nha-ve-sinh-cong-cong-phuc-vu-du-lich-cao-bang-277",
+      "verified": false,
+      "eligibilityClass": "year3_eligible",
+      "eligibilityBasis": "Bài truyền thông bạn cung cấp nêu rõ có Bảng Sinh viên, mở cho sinh viên chuyên ngành trong và ngoài nước; không giới hạn năm học. Sinh viên kiến trúc năm 3 có thể dự thi theo thông tin này. Kiểm tra thể lệ BTC trước khi nộp.",
+      "eligibilitySource": "https://www.facebook.com/share/p/1Mn76F1TEM/",
+      "source": "https://www.facebook.com/share/p/1Mn76F1TEM/",
+      "verificationUrl": "https://soxaydung.caobang.gov.vn",
       "deadline": {
         "kind": "submission",
-        "date": "2026-11-09",
+        "date": "2027-01-31",
         "time": "17:00",
         "timezone": "Asia/Ho_Chi_Minh (UTC+7)",
-        "isoUtc": "2026-11-09T10:00:00Z"
+        "isoUtc": "2027-01-31T10:00:00Z"
       },
-      "milestones": [
-        {
-          "date": "2026-11-03",
-          "kind": "questions",
-          "label": "Hạn gửi câu hỏi làm rõ thể lệ / nhiệm vụ thiết kế"
-        }
-      ],
+      "milestones": [],
       "milestoneMonths": [
         {
-          "month": "2027-01",
+          "month": "2027-02",
           "kind": "judging",
-          "label": "DỰ KIẾN chấm thi, lựa chọn phương án — KHÔNG PHẢI hạn nộp hồ sơ",
+          "label": "Chấm giải từ 15/02 đến 28/02/2027 (theo bài truyền thông) — KHÔNG PHẢI hạn nộp",
+          "confirmedDate": false
+        },
+        {
+          "month": "2027-03",
+          "kind": "award",
+          "label": "Dự kiến triển lãm và trao giải trong tháng 03/2027 — KHÔNG PHẢI hạn nộp",
           "confirmedDate": false
         }
       ],
       "watchMonths": [],
-      "fee": "Chưa xác minh",
+      "fee": "Miễn phí tham dự và phát hành hồ sơ (theo bài truyền thông).",
       "verifiedAt": "2026-12-03",
       "origin": "bao-cao-bang-2026",
-      "notes": "Thông báo phát động ngày 29/10/2026: hạn gửi câu hỏi 03/11/2026; hạn nộp phương án trước 17:00 ngày 09/11/2026; dự kiến chấm thi trong THÁNG 01/2027. Chưa tìm thấy thông báo chính thức gia hạn đến tháng 01/2027. Không được đặt ngày 01/2027 thành hạn nộp."
+      "notes": "CẢNH BÁO: Bài truyền thông do người dùng sao chép ghi hạn 17:00 ngày 31/01/2027 và bảng sinh viên. Báo Cao Bằng 29/10/2026 vẫn ghi hạn 09/11/2026, lịch chấm tháng 01/2027. Chưa có tài liệu sửa đổi từ Sở Xây dựng được đối chiếu độc lập. Trên web mốc mới phải gắn nhãn bài đăng chưa xác minh, không đưa vào .ics chính thức.",
+      "deadlineReported": true,
+      "deadlineVerification": "user_transcribed_facebook_communications_post_pending_organizer_crosscheck",
+      "verificationStatus": "pending_official_revision_confirmation",
+      "organizerWebsite": "https://soxaydung.caobang.gov.vn",
+      "comparisonSource": "https://baocaobang.vn/phat-dong-thi-tuyen-phuong-an-kien-truc-nha-ve-sinh-cong-cong-phuc-vu-du-lich-cao-bang-3193866.html",
+      "prizes": "Tổng giá trị được thông báo 280 triệu đồng. Bảng sinh viên: Nhất 20 triệu; 2 giải Nhì 10 triệu/giải; 3 giải Ba 5 triệu/giải; 5 giải Khuyến khích 3 triệu/giải.",
+      "deliverables": "03 pano A1 (phối cảnh, mặt bằng, mặt cắt, giải pháp kỹ thuật); 01 bản thuyết minh A4 kèm khái toán; PDF/JPG chất lượng cao; phong bì niêm phong thông tin tác giả, mã định danh tự chọn 6 ký tự.",
+      "designBrief": "Ba bối cảnh: điểm du lịch trọng điểm, đô thị/trung tâm, sinh thái/điểm dừng chân. Vật liệu và bản sắc địa phương; tiết kiệm nước/năng lượng; xử lý nước thải; tiếp cận người khuyết tật; chi phí và bảo trì thực tế.",
+      "submissionEmail": "phongquyhoachcb@gmail.com",
+      "submissionOffice": "Ban Tổ chức Cuộc thi – Sở Xây dựng tỉnh Cao Bằng, Tòa A, Km5 Đề Thám, P. Thục Phán, tỉnh Cao Bằng.",
+      "contact": "0972.22.11.00 (Ông Tạ Ninh Giang – Trưởng phòng Quy hoạch – Kiến trúc)",
+      "dateConflict": [
+        "2026-11-09",
+        "2027-01-31"
+      ],
+      "supersededAnnouncement": {
+        "deadline": {
+          "kind": "submission",
+          "date": "2026-11-09",
+          "time": "17:00",
+          "timezone": "Asia/Ho_Chi_Minh (UTC+7)",
+          "isoUtc": "2026-11-09T10:00:00Z"
+        },
+        "milestones": [
+          {
+            "date": "2026-11-03",
+            "kind": "questions",
+            "label": "Hạn gửi câu hỏi làm rõ thể lệ / nhiệm vụ thiết kế"
+          }
+        ],
+        "milestoneMonths": [
+          {
+            "month": "2027-01",
+            "kind": "judging",
+            "label": "DỰ KIẾN chấm thi, lựa chọn phương án — KHÔNG PHẢI hạn nộp hồ sơ",
+            "confirmedDate": false
+          }
+        ],
+        "source": "https://baocaobang.vn/phat-dong-thi-tuyen-phuong-an-kien-truc-nha-ve-sinh-cong-cong-phuc-vu-du-lich-cao-bang-3193866.html",
+        "eligibilityClass": "needs_review"
+      },
+      "changeLog": [
+        {
+          "observedAt": "2026-12-03",
+          "oldDeadline": "2026-11-09",
+          "reportedNewDeadline": "2027-01-31",
+          "postUrl": "https://www.facebook.com/share/p/1Mn76F1TEM/",
+          "confirmation": "user_supplied_text_pending_direct_official_validation"
+        }
+      ]
     }
   ],
   "provisionalPolicy": "Các cuộc thi chưa có lịch mới: màu xanh lá, thông tin dự kiến dựa trên mốc 2026 hoặc khoảng tháng trong tài liệu lịch sử; không thể coi là thời hạn chính thức. Không đặt ngày tùy ý."
