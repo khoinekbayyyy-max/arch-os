@@ -19,6 +19,10 @@ try:
             page.on('pageerror',lambda exc:errors.append(str(exc)))
             page.goto('http://127.0.0.1:8765/',wait_until='networkidle')
             page.locator('.contest').first.wait_for()
+            assert page.locator('.brand-name').inner_text()=='ARCH Competition'
+            assert page.locator('.brand-logo').evaluate("async img=>{await img.decode();return img.naturalWidth===585&&img.naturalHeight===460}")
+            assert page.locator('.brand').evaluate("(e)=>e.getBoundingClientRect().right<=innerWidth")
+
             assert page.evaluate('document.documentElement.scrollWidth <= innerWidth+1'), f'Radar overflow {width}'
             assert page.locator('.competition-panel').is_visible()
             assert page.locator('.filter-panel').is_visible()
