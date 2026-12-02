@@ -26,10 +26,10 @@ const document={
 };
 const fakeFetch=async path=>({ok:true,json:async()=>{
   if(path.includes('catalog.json'))return catalog;
+  if(path.includes('social-discoveries.json'))return socialFeed;
   if(path.includes('discoveries.json'))return {items:[]};
   if(path.includes('submitted-links.json'))return submitted;
   if(path.includes('social-sources.json'))return socialSources;
-  if(path.includes('social-discoveries.json'))return socialFeed;
   return {checkedAt:'2026-12-02T17:33:11Z',sourcesChecked:13,ok:7,errors:[{source:'Test'}]};
 }});
 const storage={getItem:k=>memory.get(k)||null,setItem:(k,v)=>memory.set(k,v)};
@@ -151,9 +151,9 @@ test('AIF Facebook appears as manual channel and 2027 green date remains unconfi
   const q=sandbox.__qa;
   q.state.view='radar';q.state.filter='all';q.renderRadar();
   const radar=element('app').innerHTML;
-  assert.match(radar,/Kênh ban tổ chức cần kiểm tra trực tiếp/);
+  assert.match(radar,/Cuộc thi từ Facebook/);
   assert.match(radar,/https:\/\/www.facebook.com\/ArchitecturalInnovationFund/);
-  assert.match(radar,/Thông báo mùa trước đã đối chiếu/);
+  assert.match(radar,/ĐÃ ĐỌC THỬ QUA FACEBOOK/);
   q.state.view='calendar';q.state.month='2027-08';q.state.calendarOnlyYear3=true;q.calendarView();
   const calendar=element('app').innerHTML;
   assert.match(calendar,/AIF Competition/);
