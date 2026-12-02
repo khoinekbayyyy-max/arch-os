@@ -1,6 +1,11 @@
 name: ARCH Competition Radar
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/scan.py"
+      - ".github/workflows/competition-radar.yml"
   schedule:
     - cron: "33 14 * * *"
   workflow_dispatch:
@@ -17,6 +22,7 @@ concurrency:
 jobs:
   scan-and-publish:
     runs-on: ubuntu-latest
+    timeout-minutes: 8
     environment: github-pages
     steps:
       - name: Checkout
