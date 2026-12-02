@@ -1,4 +1,4 @@
-/* ARCH OS — two-module static UI. Source metadata only; no invented deadlines. */
+/* ARCH Competition — two-module static UI. Source metadata only; no invented deadlines. */
 (function () {
   'use strict';
   var app=document.getElementById('app'),metrics=document.getElementById('metrics');
@@ -115,7 +115,7 @@
   function render(){renderMeta();if(state.view==='calendar')calendarView();else renderRadar()}
   async function fetchData(p){var r=await fetch('./data/'+p+'?v='+Date.now(),{cache:'no-store'});if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}
   async function load(){
-    app.innerHTML='<div class="loading">Đang đọc dữ liệu từ ARCH OS...</div>';
+    app.innerHTML='<div class="loading">Đang đọc dữ liệu từ ARCH Competition...</div>';
     try{
       var catalog=await fetchData('catalog.json');
       state.catalog=Array.isArray(catalog.items)?catalog.items:[];
