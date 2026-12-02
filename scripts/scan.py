@@ -24,23 +24,32 @@ SOURCES = [
     ("Architecture MasterPrize", "https://architectureprize.com/", "architectureprize.com", "organizer"),
     ("Holcim Foundation", "https://www.holcimfoundation.org/", "holcimfoundation.org", "organizer"),
     ("Buildner", "https://www.buildner.com/", "buildner.com", "organizer"),
+    ("Tạp chí Kiến trúc VN", "https://www.tapchikientruc.com.vn/", "tapchikientruc.com.vn", "editorial"),
+    ("ĐH Kiến trúc TP.HCM", "https://uah.edu.vn/", "uah.edu.vn", "university"),
+    ("ĐH Kiến trúc Hà Nội", "https://hau.edu.vn/", "hau.edu.vn", "university"),
+    ("HUTECH Kiến trúc Xây dựng", "https://www.hutech.edu.vn/khoaktxd/", "hutech.edu.vn", "university"),
+    ("AYDA Việt Nam", "https://ayda.com.vn/", "ayda.com.vn", "organizer"),
+    ("ASDA Việt Nam", "https://asda.americanstandard-apac.com/vn/", "americanstandard-apac.com", "organizer"),
 ]
 NEGATIVE = re.compile(
     r"\b(winner|winners|winning|jury|juror|judge|judges|judging|"
     r"celebration|interview|awardee|alumni|laureate|"
     r"award ceremony|press release|featured news|icons of|"
-    r"results|past edition|gallery|archive|firm of the year)\b", re.I)
+    r"results|past edition|gallery|archive|firm of the year|"
+    r"trao giải|ban giám khảo|công bố kết quả|quán quân|vinh danh)\b", re.I)
 POSITIVE = re.compile(
     r"\b(open call|call for (entries|submissions|projects)|"
     r"applications open|submit your|submission|register now|"
     r"architecture competition|architectural competition|"
     r"design competition|student design challenge|student project awards|"
     r"student architecture award|design award 20\d\d|"
-    r"competition 20\d\d|competitions 20\d\d)\b", re.I)
+    r"competition 20\d\d|competitions 20\d\d|cuộc thi|giải thưởng|"
+    r"phát động|mở đăng ký|nhận đăng ký|nộp bài dự thi)\b", re.I)
 RELEVANCE = re.compile(
     r"\b(architect|urban|interior|design|student|pavilion|"
     r"public space|landscape|housing|built environment|"
-    r"structure|building)\b", re.I)
+    r"structure|building|kiến trúc|nội thất|sinh viên|"
+    r"cảnh quan|đô thị|quy hoạch|xây dựng|thiết kế)\b", re.I)
 BAD_PATH = re.compile(
     r"/(login|account|privacy|cookies?|terms|about|contact|"
     r"newsletters?|jury|judge|winners?|archives?|"
@@ -159,6 +168,16 @@ def main():
             message = str(ex)[:160]
             failures.append({"source": name, "url": source, "reason": message})
             checks.append({"source": name, "url": source, "status": "error", "message": message})
+    # Known contests and already-covered campaigns must not appear as 'new'.
+    # Keep the original curated catalog separate; discovery cannot modify it.
+    catalog = load("catalog.json", {"items": []})
+    catalog_urls = set()
+    for entry in catalog.get("items", []):
+        if isinstance(entry, dict):
+            for field in ("source", "eligibilitySource"):
+                if entry.get(field):
+                    catalog_urls.add(entry[field].split("?")[0].rstrip("/"))
+    stored = {url: item for url, item in stored.items() if url not in catalog_urls}
     # Freshness-first: avoid letting candidate feed accumulate unrelated links forever.
     candidates = sorted(stored.values(), key=lambda x: x.get("lastSeenAt", x.get("firstSeenAt", "")), reverse=True)[:100]
     good = len(checks) - len(failures)
