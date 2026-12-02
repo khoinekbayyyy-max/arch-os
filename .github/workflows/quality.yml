@@ -18,6 +18,8 @@ jobs:
         run: python3 scripts/validate.py
       - name: Test catalog and discovery filters
         run: python3 -m unittest discover -s tests -v
+      - name: Browser behavior regression tests
+        run: node --test tests/app.test.cjs
       - name: Check browser script syntax
         run: node --check app.js
       - name: Confirm frontend references required assets
