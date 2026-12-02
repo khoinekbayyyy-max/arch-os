@@ -1,7 +1,22 @@
 {
-  "checkedAt": null,
-  "ok": 0,
-  "errors": [],
-  "sourcesChecked": 0,
-  "mode": "not-yet-run"
+  "checkedAt": "2026-12-02T17:32:30Z",
+  "sourcesChecked": 7,
+  "ok": 4,
+  "errors": [
+    {
+      "source": "iF DESIGN STUDENT AWARD",
+      "reason": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "INSPIRELI Awards",
+      "reason": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Buildner Competitions",
+      "reason": "HTTP Error 404: Not Found"
+    }
+  ],
+  "newCandidates": 32,
+  "mode": "discovery_only",
+  "note": "Candidate links have not been verified for deadline or eligibility."
 }
