@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-02T18:25:11Z",
-  "sourcesChecked": 16,
-  "ok": 14,
+  "checkedAt": "2026-12-02T18:26:05Z",
+  "sourcesChecked": 15,
+  "ok": 13,
   "errors": [
     {
       "source": "INSPIRELI",
@@ -76,12 +76,6 @@
       "candidatesAdded": 1
     },
     {
-      "source": "Khoa Kiến trúc HAU · Công bố cuộc thi",
-      "url": "https://archihau.edu.vn/",
-      "status": "ok",
-      "candidatesAdded": 4
-    },
-    {
       "source": "Tạp chí Kiến trúc VN",
       "url": "https://www.tapchikientruc.com.vn/",
       "status": "ok",
@@ -112,8 +106,8 @@
       "candidatesAdded": 0
     }
   ],
-  "newCandidates": 9,
-  "candidatesInFeed": 16,
+  "newCandidates": 5,
+  "candidatesInFeed": 12,
   "mode": "discovery_only",
   "health": "partial"
 }
