@@ -18,6 +18,22 @@ class Quality(unittest.TestCase):
         self.assertTrue(scan.accepted("Open Call for Architecture Students: Design Competition 2027", "https://www.archdaily.com/1180000/open-call-for-architecture-students-design-competition-2027"))
     def test_reject_stale_year(self):
         self.assertFalse(scan.accepted("Design Competition 2022 for Architecture Students", "https://www.archdaily.com/2022/architecture-design-competition", 2026))
+    def test_dtu_competition_category_is_not_a_candidate(self):
+        url = "https://kkientruc.duytan.edu.vn/cac-cuoc-thi-kien-truc-thiet-ke"
+        self.assertIsNone(scan.normalize(url,url,"kkientruc.duytan.edu.vn"))
+    def test_dtu_article_eligible_and_success_story_filtered(self):
+        base = "https://kkientruc.duytan.edu.vn/cac-cuoc-thi-kien-truc-thiet-ke"
+        path = "/cac-cuoc-thi-kien-truc-thiet-ke/the-oak-moon-pavilion-2027"
+        article = scan.normalize(path,base,"kkientruc.duytan.edu.vn")
+        self.assertEqual(article, "https://kkientruc.duytan.edu.vn" + path)
+        self.assertTrue(scan.accepted("THE OAK MOON PAVILION 2027 – CUỘC THI THIẾT KẾ KIẾN TRÚC QUỐC TẾ DÀNH CHO SINH VIÊN",article,2026))
+        self.assertFalse(scan.accepted("Sinh viên DTU giành giải nhất cuộc thi kiến trúc",article,2026))
+    def test_dtu_duplicate_disaster_stories_grouped(self):
+        one=scan.group_key({"title":"THÔNG TIN VỀ CUỘC THI THIẾT KẾ CÔNG TRÌNH VÀ GIẢI PHÁP PHÒNG CHỐNG THIÊN TAI","url":"a"})
+        two=scan.group_key({"title":"Cuộc thi thiết kế công trình và giải pháp thích ứng, phòng, chống thiên tai tại Việt Nam","url":"b"})
+        self.assertEqual(one,two)
+    def test_dtu_coverage_present(self):
+        self.assertTrue(any(x[2]=="kkientruc.duytan.edu.vn" and "cac-cuoc-thi-kien-truc-thiet-ke" in x[1] for x in scan.SOURCES))
     def test_domain_restriction(self):
         self.assertIsNone(scan.normalize("https://example.com/contest", "https://www.archdaily.com/student-competitions", "archdaily.com"))
     def test_reject_vietnamese_award_results(self):
