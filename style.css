@@ -118,3 +118,8 @@
 .user-submissions{padding-top:27px;margin-top:24px;border-top:1px solid var(--line)}
 .user-submissions .update{border-left:4px solid #858b92}
 .user-submissions .update a{font:11px var(--mono)}
+
+/* Source-provenance is distinct from year-3 eligibility. */
+.contest-qualifier.reported{color:#9a5a16;font-weight:600}
+.contest .time strong.reported{color:var(--eligible)}
+.reported-note{display:block!important;border-left:3px solid #bc8428;background:#faf0d9;color:#775018!important;padding:7px 9px;margin:7px 0;font-weight:600;line-height:1.55}
