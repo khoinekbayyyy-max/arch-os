@@ -39,6 +39,14 @@ class Quality(unittest.TestCase):
     def test_reject_vietnamese_award_results(self):
         self.assertFalse(scan.accepted("Sinh viên HAU giành giải Nhất cuộc thi thiết kế kiến trúc 2026", "https://hau.edu.vn/tin/contest"))
         self.assertFalse(scan.accepted("Trường Đại học Kiến trúc dẫn đầu giải thưởng năm 2026", "https://hau.edu.vn/tin/awards"))
+    def test_dtu_oak_moon_merged_into_curated_catalog(self):
+        from validate import load
+        catalog=load("data/catalog.json")["items"]
+        self.assertTrue(scan.known_campaign("THE OAK MOON PAVILION 2027 – CUỘC THI THIẾT KẾ KIẾN TRÚC QUỐC TẾ", "https://kkientruc.duytan.edu.vn/cac-cuoc-thi-kien-truc-thiet-ke/test", catalog))
+        item=next(x for x in catalog if x.get("id")=="buildner-oak-moon-2027")
+        self.assertEqual(item["deadline"]["date"],"2027-03-01")
+        self.assertEqual(item["deadline"]["isoUtc"],"2027-03-01T23:59:00Z")
+        self.assertEqual(item["eligibilityClass"],"year3_eligible")
     def test_known_campaign_suppression(self):
         reviewed=[{"id":"archdaily-2027","edition":"2027"},{"id":"amp","verified":True}]
         self.assertTrue(scan.known_campaign("Open Call for ArchDaily Student Project Awards 2027","https://www.archdaily.com/123",reviewed))
