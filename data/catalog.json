@@ -297,22 +297,17 @@
       "theme": "Đồ án sinh viên · Kiến trúc",
       "verified": false,
       "source": "https://www.inspireli.com/en/",
-      "notes": "Chưa xác nhận deadline kỳ 2027; tháng theo dõi lấy từ hồ sơ lịch sử.",
+      "notes": "Mùa 2026 có lịch gia hạn khác nhau theo khu vực; nguồn INSPIRELI liệt kê 30/06 cho Âu/Phi/Bắc Mỹ và cuối tháng 07 cho châu Á. Vì vậy không dự kiến một ngày cố định cho sinh viên Việt Nam.",
       "origin": "danh-muc-goc",
       "eligibilityClass": "year3_eligible",
       "eligibilityBasis": "Inspireli Awards chấp nhận sinh viên đang học kiến trúc, thiết kế đô thị, nội thất toàn cầu; dùng đồ án môn học.",
-      "eligibilitySource": "https://www.inspireli.com/ar/awards/rules",
+      "eligibilitySource": "https://www.inspireli.com/en/awards/rules",
       "watchMonths": [
         5,
         6,
         7
       ],
-      "historicalDeadline": {
-        "date": "2026-06-30",
-        "kind": "registration",
-        "source": "https://www.inspireli.com/en/",
-        "notes": "INSPIRELI đã gia hạn đăng ký mùa 2026 đến 30/06/2026; ngày 2027 chưa công bố."
-      }
+      "historicalDateReview": "Regional deadlines differed in 2026; Asia was reported as July 30/31. Do not project June 30 to Vietnam."
     },
     {
       "id": "holcim",
