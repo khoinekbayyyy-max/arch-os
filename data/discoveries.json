@@ -1,29 +1,18 @@
 {
+  "schemaVersion": 2,
   "updatedAt": "2026-12-02T17:33:11Z",
+  "disclaimer": "Only unverified links: a candidate is NOT proof of an open contest, a deadline, or eligibility.",
   "items": [
-    {
-      "title": "Mictlán Pavilion Competition",
-      "url": "https://www.archdaily.com/1046654/mictlan-pavilion-competition",
-      "publisher": "ArchDaily Student Competitions",
-      "sourceType": "editorial",
-      "firstSeenAt": "2026-12-02T17:33:11Z",
-      "verified": false
-    },
     {
       "title": "Xignux-UDEM Award: Alternative Energy and Sustainable Design Competition 💡 💧 ♻",
       "url": "https://www.archdaily.com/1100037/xignux-udem-award-alternative-energy-and-sustainable-design-competition",
       "publisher": "ArchDaily Student Competitions",
       "sourceType": "editorial",
       "firstSeenAt": "2026-12-02T17:33:11Z",
-      "verified": false
-    },
-    {
-      "title": "Applications Open for the Cátedra Madera Competition",
-      "url": "https://www.archdaily.com/1047170/applications-open-for-the-catedra-madera-competition",
-      "publisher": "ArchDaily Student Competitions",
-      "sourceType": "editorial",
-      "firstSeenAt": "2026-12-02T17:33:11Z",
-      "verified": false
+      "verified": false,
+      "reviewStatus": "candidate",
+      "year3Eligibility": "unknown",
+      "lastSeenAt": "2026-12-02T17:33:11Z"
     },
     {
       "title": "ArchDaily Student Project Awards",
@@ -31,7 +20,10 @@
       "publisher": "ArchDaily Architecture Competitions",
       "sourceType": "editorial",
       "firstSeenAt": "2026-12-02T17:33:11Z",
-      "verified": false
+      "verified": false,
+      "reviewStatus": "candidate",
+      "year3Eligibility": "unknown",
+      "lastSeenAt": "2026-12-02T17:33:11Z"
     },
     {
       "title": "Open Call for Architecture Students: ArchDaily Student Project Awards 2027",
@@ -39,23 +31,10 @@
       "publisher": "ArchDaily Architecture Competitions",
       "sourceType": "editorial",
       "firstSeenAt": "2026-12-02T17:33:11Z",
-      "verified": false
-    },
-    {
-      "title": "International open call for cultural projects for Mugak/ Basque Country International Architecture Biennial",
-      "url": "https://www.archdaily.com/1187824/international-open-call-for-cultural-projects-for-mugak-basque-country-international-architecture-biennial",
-      "publisher": "ArchDaily Architecture Competitions",
-      "sourceType": "editorial",
-      "firstSeenAt": "2026-12-02T17:33:11Z",
-      "verified": false
-    },
-    {
-      "title": "Open Call: The Tycoon's Last Desire - The Client, the House and the Architecture of Power",
-      "url": "https://www.archdaily.com/1187653/open-call-the-tycoons-last-desire-the-client-the-house-and-the-architecture-of-power",
-      "publisher": "ArchDaily Architecture Competitions",
-      "sourceType": "editorial",
-      "firstSeenAt": "2026-12-02T17:33:11Z",
-      "verified": false
+      "verified": false,
+      "reviewStatus": "candidate",
+      "year3Eligibility": "unknown",
+      "lastSeenAt": "2026-12-02T17:33:11Z"
     },
     {
       "title": "Architectural competition for the design and supervision of the construction of the project “Limassol Arts Centre”",
@@ -63,39 +42,10 @@
       "publisher": "ArchDaily Architecture Competitions",
       "sourceType": "editorial",
       "firstSeenAt": "2026-12-02T17:33:11Z",
-      "verified": false
-    },
-    {
-      "title": "Open Call for Artist Participation in the 19th Istanbul Biennial",
-      "url": "https://www.archdaily.com/1187301/open-call-for-artist-participation-in-the-19th-istanbul-biennial",
-      "publisher": "ArchDaily Architecture Competitions",
-      "sourceType": "editorial",
-      "firstSeenAt": "2026-12-02T17:33:11Z",
-      "verified": false
-    },
-    {
-      "title": "National Ideas Competition – Revitalization of Avenida del Mar. Pinamar",
-      "url": "https://www.archdaily.com/1186908/national-ideas-competition-revitalization-of-avenida-del-mar-pinamar",
-      "publisher": "ArchDaily Architecture Competitions",
-      "sourceType": "editorial",
-      "firstSeenAt": "2026-12-02T17:33:11Z",
-      "verified": false
-    },
-    {
-      "title": "Explore the AMP Icons of Architecture",
-      "url": "https://architectureprize.com/icons-of-architecture",
-      "publisher": "Architecture MasterPrize",
-      "sourceType": "official",
-      "firstSeenAt": "2026-12-02T17:33:11Z",
-      "verified": false
-    },
-    {
-      "title": "Architectural Design of the Year 2026 Theodore Roosevelt Presidential Library Snøhetta",
-      "url": "https://architectureprize.com/winners/winner.php",
-      "publisher": "Architecture MasterPrize",
-      "sourceType": "official",
-      "firstSeenAt": "2026-12-02T17:33:11Z",
-      "verified": false
+      "verified": false,
+      "reviewStatus": "candidate",
+      "year3Eligibility": "unknown",
+      "lastSeenAt": "2026-12-02T17:33:11Z"
     },
     {
       "title": "Interior Design Award 2027 The program recognizes interior design excellence, and celebrates the world’s best interior design projects across 11 categories. Learn More",
@@ -103,55 +53,10 @@
       "publisher": "Architecture MasterPrize",
       "sourceType": "official",
       "firstSeenAt": "2026-12-02T17:33:11Z",
-      "verified": false
-    },
-    {
-      "title": "Featured News 2026 Architecture MasterPrize Winners Celebration at the Guggenheim Museum Bilbao The first Winners Forum, the 2026 Titles of the Year and a gala dinner in the Atrium brought the winners",
-      "url": "https://architectureprize.com/2026-architecture-masterprize-winners-celebration-bilbao",
-      "publisher": "Architecture MasterPrize",
-      "sourceType": "official",
-      "firstSeenAt": "2026-12-02T17:33:11Z",
-      "verified": false
-    },
-    {
-      "title": "{ \"@context\": \"http://schema.org\", \"@type\": \"NewsArticle\", \"mainEntityOfPage\": { \"@type\": \"WebPage\", \"@id\": \"https://architectureprize.com/2026-architecture-masterprize-winners/\" }, \"headline\": \"2026 ",
-      "url": "https://architectureprize.com/2026-architecture-masterprize-winners",
-      "publisher": "Architecture MasterPrize",
-      "sourceType": "official",
-      "firstSeenAt": "2026-12-02T17:33:11Z",
-      "verified": false
-    },
-    {
-      "title": "{ \"@context\": \"http://schema.org\", \"@type\": \"NewsArticle\", \"mainEntityOfPage\": { \"@type\": \"WebPage\", \"@id\": \"https://architectureprize.com/2026-architecture-masterprize-call-for-entries/\" }, \"headline",
-      "url": "https://architectureprize.com/2026-architecture-masterprize-call-for-entries",
-      "publisher": "Architecture MasterPrize",
-      "sourceType": "official",
-      "firstSeenAt": "2026-12-02T17:33:11Z",
-      "verified": false
-    },
-    {
-      "title": "Valerie Schweitzer Valerie Schweitzer Architects",
-      "url": "https://architectureprize.com/jury/valerie-schweitzer",
-      "publisher": "Architecture MasterPrize",
-      "sourceType": "official",
-      "firstSeenAt": "2026-12-02T17:33:11Z",
-      "verified": false
-    },
-    {
-      "title": "Joshua Jih Pan, FAIA JJP Architects and Planners",
-      "url": "https://architectureprize.com/jury/joshua-jih-pan-faia",
-      "publisher": "Architecture MasterPrize",
-      "sourceType": "official",
-      "firstSeenAt": "2026-12-02T17:33:11Z",
-      "verified": false
-    },
-    {
-      "title": "Aedas Invites Architecture Graduates Across Saudi Arabia to Enter its 2027 Architecture Graduate Awards",
-      "url": "https://www.archdaily.com/1189008/aedas-invites-architecture-graduates-across-saudi-arabia-to-enter-its-2027-architecture-graduate-awards",
-      "publisher": "ArchDaily Student Competitions",
-      "sourceType": "editorial",
-      "firstSeenAt": "2026-12-02T17:32:30Z",
-      "verified": false
+      "verified": false,
+      "reviewStatus": "candidate",
+      "year3Eligibility": "unknown",
+      "lastSeenAt": "2026-12-02T17:33:11Z"
     },
     {
       "title": "Adventure Play Student Design Challenge",
@@ -159,55 +64,10 @@
       "publisher": "ArchDaily Student Competitions",
       "sourceType": "editorial",
       "firstSeenAt": "2026-12-02T17:32:30Z",
-      "verified": false
-    },
-    {
-      "title": "\"METAMORPHOSIS: From Lines to Space,\" an International Architectural Idea Competition",
-      "url": "https://www.archdaily.com/1187657/metamorphosis-from-lines-to-space-an-international-architectural-idea-competition",
-      "publisher": "ArchDaily Student Competitions",
-      "sourceType": "editorial",
-      "firstSeenAt": "2026-12-02T17:32:30Z",
-      "verified": false
-    },
-    {
-      "title": "Call for Submissions: Figures of Architecture",
-      "url": "https://www.archdaily.com/1187101/call-for-submissions-figures-of-architecture",
-      "publisher": "ArchDaily Student Competitions",
-      "sourceType": "editorial",
-      "firstSeenAt": "2026-12-02T17:32:30Z",
-      "verified": false
-    },
-    {
-      "title": "infrastructures",
-      "url": "https://www.archdaily.com/1042708/i-dont-separate-architecture-and-infrastructure-interview-with-shohei-shigematsu-on-omas-new-museum-addition",
-      "publisher": "ArchDaily Student Competitions",
-      "sourceType": "editorial",
-      "firstSeenAt": "2026-12-02T17:32:30Z",
-      "verified": false
-    },
-    {
-      "title": "National Ideas Competition for Architecture Students: Design a Future Metro Station for Greater Concepción",
-      "url": "https://www.archdaily.com/1098545/national-ideas-competition-for-architecture-students-design-a-future-metro-station-for-greater-concepcion",
-      "publisher": "ArchDaily Student Competitions",
-      "sourceType": "editorial",
-      "firstSeenAt": "2026-12-02T17:32:30Z",
-      "verified": false
-    },
-    {
-      "title": "Ideas competition for the design of the coastal observatory located in the Parque de los Niños in the Autonomous City of Buenos Aires (Argentina)",
-      "url": "https://www.archdaily.com/1095046/ideas-competition-for-the-design-of-the-coastal-observatory-located-in-the-parque-de-los-ninos-in-the-autonomous-city-of-buenos-aires-argentina",
-      "publisher": "ArchDaily Student Competitions",
-      "sourceType": "editorial",
-      "firstSeenAt": "2026-12-02T17:32:30Z",
-      "verified": false
-    },
-    {
-      "title": "1st Construction Details Competition: Staircases - Registration Open",
-      "url": "https://www.archdaily.com/1096977/1st-construction-details-competition-staircases-registration-open",
-      "publisher": "ArchDaily Student Competitions",
-      "sourceType": "editorial",
-      "firstSeenAt": "2026-12-02T17:32:30Z",
-      "verified": false
+      "verified": false,
+      "reviewStatus": "candidate",
+      "year3Eligibility": "unknown",
+      "lastSeenAt": "2026-12-02T17:32:30Z"
     },
     {
       "title": "Alternative Energy and Sustainable Design Competition, Xignux-UDEM Award. Applications open.",
@@ -215,23 +75,10 @@
       "publisher": "ArchDaily Student Competitions",
       "sourceType": "editorial",
       "firstSeenAt": "2026-12-02T17:32:30Z",
-      "verified": false
-    },
-    {
-      "title": "ARCHIMIA: Call for Student Projects",
-      "url": "https://www.archdaily.com/1046989/archimia-call-for-student-projects",
-      "publisher": "ArchDaily Student Competitions",
-      "sourceType": "editorial",
-      "firstSeenAt": "2026-12-02T17:32:30Z",
-      "verified": false
-    },
-    {
-      "title": "Italy Olive Pavilion",
-      "url": "https://www.archdaily.com/1189618/italy-olive-pavilion",
-      "publisher": "ArchDaily Architecture Competitions",
-      "sourceType": "editorial",
-      "firstSeenAt": "2026-12-02T17:32:30Z",
-      "verified": false
+      "verified": false,
+      "reviewStatus": "candidate",
+      "year3Eligibility": "unknown",
+      "lastSeenAt": "2026-12-02T17:32:30Z"
     },
     {
       "title": "CPDI Africa 2026 Global Design Competition",
@@ -239,63 +86,10 @@
       "publisher": "ArchDaily Architecture Competitions",
       "sourceType": "editorial",
       "firstSeenAt": "2026-12-02T17:32:30Z",
-      "verified": false
-    },
-    {
-      "title": "Call for Entries: Creative Colour Awards 2027",
-      "url": "https://www.archdaily.com/1189602/call-for-entries-creative-colour-awards-2027",
-      "publisher": "ArchDaily Architecture Competitions",
-      "sourceType": "editorial",
-      "firstSeenAt": "2026-12-02T17:32:30Z",
-      "verified": false
-    },
-    {
-      "title": "EDEN · IX Félix Candela Award 2026–2027",
-      "url": "https://www.archdaily.com/1189443/eden-star-ix-felix-candela-award-2026-2027",
-      "publisher": "ArchDaily Architecture Competitions",
-      "sourceType": "editorial",
-      "firstSeenAt": "2026-12-02T17:32:30Z",
-      "verified": false
-    },
-    {
-      "title": "Open Call: \"The Bath in the Lake\"",
-      "url": "https://www.archdaily.com/1189281/open-call-the-bath-in-the-lake",
-      "publisher": "ArchDaily Architecture Competitions",
-      "sourceType": "editorial",
-      "firstSeenAt": "2026-12-02T17:32:30Z",
-      "verified": false
-    },
-    {
-      "title": "The Living Mosque: 5 Winning Projects Announced by the Abdullatif Al Fozan Award for Mosque Architecture",
-      "url": "https://www.archdaily.com/1188655/the-living-mosque-5-winning-projects-announced-by-the-abdullatif-al-fozan-award-for-mosque-architecture",
-      "publisher": "ArchDaily Architecture Competitions",
-      "sourceType": "editorial",
-      "firstSeenAt": "2026-12-02T17:32:30Z",
-      "verified": false
-    },
-    {
-      "title": "Islamic architecture",
-      "url": "https://www.archdaily.com/tag/islamic-architecture",
-      "publisher": "ArchDaily Architecture Competitions",
-      "sourceType": "editorial",
-      "firstSeenAt": "2026-12-02T17:32:30Z",
-      "verified": false
-    },
-    {
-      "title": "15th European Prize of Architecture Philippe Rotthier",
-      "url": "https://www.archdaily.com/1188773/15th-european-prize-of-architecture-philippe-rotthier",
-      "publisher": "ArchDaily Architecture Competitions",
-      "sourceType": "editorial",
-      "firstSeenAt": "2026-12-02T17:32:30Z",
-      "verified": false
-    },
-    {
-      "title": "Open Call: Show Garden Competition for Seoul International Garden Show 2027",
-      "url": "https://www.archdaily.com/1188400/open-call-show-garden-competition-for-seoul-international-garden-show-2027",
-      "publisher": "ArchDaily Architecture Competitions",
-      "sourceType": "editorial",
-      "firstSeenAt": "2026-12-02T17:32:30Z",
-      "verified": false
+      "verified": false,
+      "reviewStatus": "candidate",
+      "year3Eligibility": "unknown",
+      "lastSeenAt": "2026-12-02T17:32:30Z"
     },
     {
       "title": "Making the City: ArchDaily Student Project Awards 2027 Open for Submissions",
@@ -303,103 +97,10 @@
       "publisher": "ArchDaily Architecture Competitions",
       "sourceType": "editorial",
       "firstSeenAt": "2026-12-02T17:32:30Z",
-      "verified": false
-    },
-    {
-      "title": "Designs of the Year Award",
-      "url": "https://architectureprize.com/prize",
-      "publisher": "Architecture MasterPrize",
-      "sourceType": "official",
-      "firstSeenAt": "2026-12-02T17:32:30Z",
-      "verified": false
-    },
-    {
-      "title": "Architectural Products Award",
-      "url": "https://architectureprize.com/product-awards",
-      "publisher": "Architecture MasterPrize",
-      "sourceType": "official",
-      "firstSeenAt": "2026-12-02T17:32:30Z",
-      "verified": false
-    },
-    {
-      "title": "Firm of The Year Award",
-      "url": "https://architectureprize.com/firm-of-the-year",
-      "publisher": "Architecture MasterPrize",
-      "sourceType": "official",
-      "firstSeenAt": "2026-12-02T17:32:30Z",
-      "verified": false
-    },
-    {
-      "title": "Architectural Photography Award",
-      "url": "https://architectureprize.com/photography-award",
-      "publisher": "Architecture MasterPrize",
-      "sourceType": "official",
-      "firstSeenAt": "2026-12-02T17:32:30Z",
-      "verified": false
-    },
-    {
-      "title": "Student Architecture Award",
-      "url": "https://architectureprize.com/student-architecture-award",
-      "publisher": "Architecture MasterPrize",
-      "sourceType": "official",
-      "firstSeenAt": "2026-12-02T17:32:30Z",
-      "verified": false
-    },
-    {
-      "title": "Firm Awards 2026",
-      "url": "https://architectureprize.com/winners/2026_f_win.php",
-      "publisher": "Architecture MasterPrize",
-      "sourceType": "official",
-      "firstSeenAt": "2026-12-02T17:32:30Z",
-      "verified": false
-    },
-    {
-      "title": "Product Awards 2026",
-      "url": "https://architectureprize.com/winners/2026_product.php",
-      "publisher": "Architecture MasterPrize",
-      "sourceType": "official",
-      "firstSeenAt": "2026-12-02T17:32:30Z",
-      "verified": false
-    },
-    {
-      "title": "Photo Awards 2026",
-      "url": "https://architectureprize.com/winners/2026_photo.php",
-      "publisher": "Architecture MasterPrize",
-      "sourceType": "official",
-      "firstSeenAt": "2026-12-02T17:32:30Z",
-      "verified": false
-    },
-    {
-      "title": "VIEW THE 2026 ARCHITECTURE AWARDS WINNERS HERE",
-      "url": "https://architectureprize.com/winners",
-      "publisher": "Architecture MasterPrize",
-      "sourceType": "official",
-      "firstSeenAt": "2026-12-02T17:32:30Z",
-      "verified": false
-    },
-    {
-      "title": "REGISTER FOR THE 2027 AWARDS HERE",
-      "url": "https://architectureprize.com/submit",
-      "publisher": "Architecture MasterPrize",
-      "sourceType": "official",
-      "firstSeenAt": "2026-12-02T17:32:30Z",
-      "verified": false
-    },
-    {
-      "title": "Read more about the competition, nominated sites and webinar",
-      "url": "https://www.holcimfoundation.org/news/2026/youth-reinventing-cities-sixth-edition",
-      "publisher": "Holcim Foundation Awards",
-      "sourceType": "official",
-      "firstSeenAt": "2026-12-02T17:32:30Z",
-      "verified": false
-    },
-    {
-      "title": "The landscape architect making the case for trees as critical infrastructure Landscape Architect Johanna Gibbons on Planning London's Urban Forest as Critical Infrastructure",
-      "url": "https://www.holcimfoundation.org/news/2026/citymakers-08-johanna-gibbons",
-      "publisher": "Holcim Foundation Awards",
-      "sourceType": "official",
-      "firstSeenAt": "2026-12-02T17:32:30Z",
-      "verified": false
+      "verified": false,
+      "reviewStatus": "candidate",
+      "year3Eligibility": "unknown",
+      "lastSeenAt": "2026-12-02T17:32:30Z"
     }
   ]
 }
