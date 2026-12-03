@@ -1,11 +1,16 @@
 {
-  "checkedAt": "2026-12-03T13:51:30Z",
-  "sourcesChecked": 19,
-  "ok": 17,
+  "checkedAt": "2026-12-03T14:06:36Z",
+  "sourcesChecked": 28,
+  "ok": 25,
   "errors": [
     {
       "source": "INSPIRELI",
       "url": "https://www.inspireli.com/en/",
+      "reason": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Saint-Gobain Architecture Student Contest",
+      "url": "https://architecture-student-contest.saint-gobain.com/",
       "reason": "HTTP Error 403: Forbidden"
     },
     {
@@ -26,6 +31,12 @@
       "url": "https://ayda.com.vn/",
       "status": "ok",
       "candidatesAdded": 0
+    },
+    {
+      "source": "AZURE Competitions",
+      "url": "https://www.azuremagazine.com/competitions/",
+      "status": "ok",
+      "candidatesAdded": 1
     },
     {
       "source": "ArchDaily Competitions",
@@ -70,10 +81,28 @@
       "candidatesAdded": 0
     },
     {
+      "source": "ICC AUA Competitions",
+      "url": "https://competitions.iccaua.com/",
+      "status": "ok",
+      "candidatesAdded": 2
+    },
+    {
+      "source": "IIDA Competitions",
+      "url": "https://iida.org/competitions-awards",
+      "status": "ok",
+      "candidatesAdded": 2
+    },
+    {
       "source": "INSPIRELI",
       "url": "https://www.inspireli.com/en/",
       "status": "error",
       "message": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Illustrarch Competitions",
+      "url": "https://illustrarch.com/listings/competitions",
+      "status": "ok",
+      "candidatesAdded": 1
     },
     {
       "source": "Khoa Kiến trúc DTU",
@@ -86,6 +115,12 @@
       "url": "https://archihau.edu.vn/",
       "status": "ok",
       "candidatesAdded": 0
+    },
+    {
+      "source": "Saint-Gobain Architecture Student Contest",
+      "url": "https://architecture-student-contest.saint-gobain.com/",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden"
     },
     {
       "source": "TOSTEM Asia Design Award",
@@ -103,11 +138,35 @@
       "source": "Tạp chí Kiến trúc VN",
       "url": "https://www.tapchikientruc.com.vn/",
       "status": "ok",
-      "candidatesAdded": 1
+      "candidatesAdded": 0
     },
     {
       "source": "Tạp chí Kiến trúc · Cuộc thi trong nước",
       "url": "https://www.tapchikientruc.com.vn/category/cuoc-thi/ct-trong-nuoc",
+      "status": "ok",
+      "candidatesAdded": 0
+    },
+    {
+      "source": "VNIA Hội Nội thất Việt Nam",
+      "url": "https://vnia.vn/",
+      "status": "ok",
+      "candidatesAdded": 2
+    },
+    {
+      "source": "Volume Zero Competitions",
+      "url": "https://volumezerocompetitions.com/",
+      "status": "ok",
+      "candidatesAdded": 0
+    },
+    {
+      "source": "YAC Young Architects Competitions",
+      "url": "https://www.youngarchitectscompetitions.com/",
+      "status": "ok",
+      "candidatesAdded": 0
+    },
+    {
+      "source": "eVolo Competitions",
+      "url": "https://www.evolo.us/category/competition/",
       "status": "ok",
       "candidatesAdded": 0
     },
@@ -130,8 +189,8 @@
       "candidatesAdded": 0
     }
   ],
-  "newCandidates": 4,
-  "candidatesInFeed": 17,
+  "newCandidates": 11,
+  "candidatesInFeed": 23,
   "mode": "discovery_only",
   "health": "partial"
 }
