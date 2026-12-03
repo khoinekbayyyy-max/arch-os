@@ -75,6 +75,15 @@ class Quality(unittest.TestCase):
         self.assertFalse(scan.known_campaign("Student Architecture Award 2027","https://example.org/student-award",reviewed))
     def test_campaign_key(self):
         self.assertEqual(scan.group_key({"title":"Xignux UDEM Design Competition","url":"a"}),"xignux-udem")
+    def test_reject_campus_noise_and_results(self):
+        for title in ("Cuộc thi tìm kiếm tài năng ca hát sinh viên Khoa Kiến trúc", "Sinh viên TDMU tranh tài tại Cuộc thi Nói tiếng Hàn năm 2026", "Quy hoạch cảnh quan – Giải Ba Giải thưởng Loa Thành 2026"):
+            self.assertFalse(scan.accepted(title, "https://example.org/contest-2026"))
+        self.assertFalse(scan.accepted("Giải thưởng Kiến trúc Quốc gia 2026", "https://example.org/category/cuoc-thi/giai-thuong"))
+    def test_reviewed_mirror_and_extension(self):
+        catalog=[{"id":"trinh-huu-ngoc-2026"},{"id":"lo-ngo-design-awards-2027"}]
+        self.assertTrue(scan.known_campaign("Giải thưởng Thiết kế Nội thất Trịnh Hữu Ngọc 2026", "https://example.org/a",catalog))
+        self.assertFalse(scan.known_campaign("Thông báo gia hạn Giải thưởng Thiết kế Nội thất Trịnh Hữu Ngọc 2026", "https://example.org/b",catalog))
+        self.assertFalse(scan.known_campaign("Giải thưởng Thiết kế Nội thất Trịnh Hữu Ngọc 2027", "https://example.org/c",catalog))
     def test_strip_tracking_parameters(self):
         link=scan.normalize("/1180001/student-design-competition-2027?utm_source=ref", "https://www.archdaily.com/student-competitions", "archdaily.com")
         self.assertEqual(link, "https://www.archdaily.com/1180001/student-design-competition-2027")

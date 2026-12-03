@@ -54,6 +54,12 @@ SOURCES = [
     ("DesignPlus", "https://www.designplus.vn/", "designplus.vn", "editorial"),
     ("Golden Trezzini", "https://www.goldtrezzini.ru/en/", "goldtrezzini.ru", "organizer"),
     ("UIA-HYP CUP", "https://hypcup.uedmagazine.net/", "hypcup.uedmagazine.net", "organizer"),
+    ("Khoa Kiến trúc HAU · Cuộc thi", "https://archihau.edu.vn/cuoc-thi-giai-thuong/", "archihau.edu.vn", "university"),
+    ("CIE · Tin ánh sáng", "https://cie.co.at/news-and-events/news", "cie.co.at", "organizer"),
+    ("AwardWatch Architecture", "https://www.awardwatch.net/categories/architecture", "awardwatch.net", "editorial"),
+    ("ArchUp Competitions", "https://archup.net/competitions/", "archup.net", "editorial"),
+    ("VietnamArchi", "https://vietnamarchi.vn/", "vietnamarchi.vn", "editorial"),
+    ("IKI Co-creation", "https://ikicocreation.ikivillage.vn/", "ikicocreation.ikivillage.vn", "organizer"),
 ]
 NEGATIVE = re.compile(
     r"\b(winner|winners|winning|jury|juror|judge|judges|judging|"
@@ -123,6 +129,11 @@ def accepted(title, url, year=2026):
     text = (title + " " + urllib.parse.urlparse(url).path.replace("-", " ")).lower()
     if len(title) < 18 or NEGATIVE.search(text):
         return False
+    # Exclude unrelated campus activities and retrospective Vietnamese award stories.
+    if re.search(r"\b(ca hát|nói tiếng|kiến voice|giải ba|giải nhì|giải tư|giải khuyến khích|khẳng định vị thế)\b", text, re.I):
+        return False
+    if urllib.parse.urlparse(url).path.startswith("/category/"):
+        return False
     if BAD_PATH.search(urllib.parse.urlparse(url).path):
         return False
     if not (POSITIVE.search(text) and RELEVANCE.search(text)):
@@ -157,6 +168,21 @@ def dump(filename, document):
 
 def known_campaign(title, url, catalog):
     text = title.casefold()
+    # Keep potential deadline changes visible for manual review.
+    if re.search(r"gia hạn|điều chỉnh|deadline extension|extended deadline|new deadline", text):
+        return False
+    # Same-edition mirrors only; never suppress a future edition on name alone.
+    mirrors = (
+        ("trịnh hữu ngọc", "trinh-huu-ngoc-2026", "2026"),
+        ("kiến trúc xanh sinh viên", "green-student-vn", "2026"),
+        ("architecture masterprize", "amp", "2026"),
+        ("iida student design competition", "iida-student-2027", "2027"),
+        ("house of poetry", "yac-house-poetry-2026", "2026"),
+        ("lơ ngơ design awards", "lo-ngo-design-awards-2027", "2027"),
+    )
+    for phrase, identifier, edition in mirrors:
+        if phrase in text and edition in text and any(x.get("id") == identifier for x in catalog):
+            return True
     # Suppress announcement mirrors for existing, already-reviewed editions.
     if "hutech" in text and "sáng tạo" in text and "kiến trúc" in text:
         return any(x.get("id") == "hutech-green-2026" and x.get("verified") for x in catalog)

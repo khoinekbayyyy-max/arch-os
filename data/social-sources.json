@@ -73,6 +73,16 @@
       "access": "indexed_only_not_tested",
       "lastCheckedAt": null,
       "notes": "Fanpage được dẫn trong bài phát động LAC 2026; chưa đọc trực tiếp qua phiên Facebook."
+    },
+    {
+      "id": "fad-floating",
+      "name": "Floating Architecture & Design",
+      "url": "https://www.facebook.com/share/1DbHJvynbV/",
+      "role": "organizer",
+      "priority": 1,
+      "access": "indexed_only_not_tested",
+      "lastCheckedAt": null,
+      "notes": "Fanpage dẫn từ Khoa Kiến trúc HAU; cần xác nhận thông báo gia hạn 15/12–29/12."
     }
   ]
 }
