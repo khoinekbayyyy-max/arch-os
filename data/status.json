@@ -1,11 +1,16 @@
 {
-  "checkedAt": "2026-12-03T14:06:36Z",
-  "sourcesChecked": 28,
-  "ok": 25,
+  "checkedAt": "2026-12-03T14:10:08Z",
+  "sourcesChecked": 36,
+  "ok": 32,
   "errors": [
     {
       "source": "INSPIRELI",
       "url": "https://www.inspireli.com/en/",
+      "reason": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Prime Group",
+      "url": "https://www.prime.vn/vi/",
       "reason": "HTTP Error 403: Forbidden"
     },
     {
@@ -36,7 +41,7 @@
       "source": "AZURE Competitions",
       "url": "https://www.azuremagazine.com/competitions/",
       "status": "ok",
-      "candidatesAdded": 1
+      "candidatesAdded": 0
     },
     {
       "source": "ArchDaily Competitions",
@@ -69,6 +74,30 @@
       "candidatesAdded": 0
     },
     {
+      "source": "Chi hội / Kiến trúc cảnh quan",
+      "url": "https://www.ktcq.edu.vn/",
+      "status": "ok",
+      "candidatesAdded": 0
+    },
+    {
+      "source": "DesignPlus",
+      "url": "https://www.designplus.vn/",
+      "status": "ok",
+      "candidatesAdded": 0
+    },
+    {
+      "source": "Genesis Eco",
+      "url": "https://genesiseco.vn/",
+      "status": "ok",
+      "candidatesAdded": 1
+    },
+    {
+      "source": "Golden Trezzini",
+      "url": "https://www.goldtrezzini.ru/en/",
+      "status": "ok",
+      "candidatesAdded": 0
+    },
+    {
       "source": "HUTECH Kiến trúc Xây dựng",
       "url": "https://www.hutech.edu.vn/khoaktxd/",
       "status": "ok",
@@ -84,13 +113,13 @@
       "source": "ICC AUA Competitions",
       "url": "https://competitions.iccaua.com/",
       "status": "ok",
-      "candidatesAdded": 2
+      "candidatesAdded": 1
     },
     {
       "source": "IIDA Competitions",
       "url": "https://iida.org/competitions-awards",
       "status": "ok",
-      "candidatesAdded": 2
+      "candidatesAdded": 0
     },
     {
       "source": "INSPIRELI",
@@ -102,7 +131,7 @@
       "source": "Illustrarch Competitions",
       "url": "https://illustrarch.com/listings/competitions",
       "status": "ok",
-      "candidatesAdded": 1
+      "candidatesAdded": 0
     },
     {
       "source": "Khoa Kiến trúc DTU",
@@ -115,6 +144,12 @@
       "url": "https://archihau.edu.vn/",
       "status": "ok",
       "candidatesAdded": 0
+    },
+    {
+      "source": "Prime Group",
+      "url": "https://www.prime.vn/vi/",
+      "status": "error",
+      "message": "HTTP Error 403: Forbidden"
     },
     {
       "source": "Saint-Gobain Architecture Student Contest",
@@ -141,8 +176,20 @@
       "candidatesAdded": 0
     },
     {
+      "source": "Tạp chí Kiến trúc Việt Nam",
+      "url": "https://kientrucvietnam.org.vn/",
+      "status": "ok",
+      "candidatesAdded": 2
+    },
+    {
       "source": "Tạp chí Kiến trúc · Cuộc thi trong nước",
       "url": "https://www.tapchikientruc.com.vn/category/cuoc-thi/ct-trong-nuoc",
+      "status": "ok",
+      "candidatesAdded": 0
+    },
+    {
+      "source": "UIA-HYP CUP",
+      "url": "https://hypcup.uedmagazine.net/",
       "status": "ok",
       "candidatesAdded": 0
     },
@@ -150,7 +197,7 @@
       "source": "VNIA Hội Nội thất Việt Nam",
       "url": "https://vnia.vn/",
       "status": "ok",
-      "candidatesAdded": 2
+      "candidatesAdded": 1
     },
     {
       "source": "Volume Zero Competitions",
@@ -187,10 +234,16 @@
       "url": "https://uah.edu.vn/",
       "status": "ok",
       "candidatesAdded": 0
+    },
+    {
+      "source": "ĐH Thủ Dầu Một",
+      "url": "https://tdmu.edu.vn/",
+      "status": "ok",
+      "candidatesAdded": 1
     }
   ],
-  "newCandidates": 11,
-  "candidatesInFeed": 23,
+  "newCandidates": 9,
+  "candidatesInFeed": 25,
   "mode": "discovery_only",
   "health": "partial"
 }
