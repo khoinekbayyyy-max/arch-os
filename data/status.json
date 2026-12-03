@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-03T14:13:43Z",
+  "checkedAt": "2026-12-03T16:45:11Z",
   "sourcesChecked": 42,
   "ok": 37,
   "errors": [
@@ -64,7 +64,7 @@
       "source": "ArchUp Competitions",
       "url": "https://archup.net/competitions/",
       "status": "ok",
-      "candidatesAdded": 10
+      "candidatesAdded": 0
     },
     {
       "source": "Architecture MasterPrize",
@@ -172,7 +172,7 @@
       "source": "Khoa Kiến trúc HAU · Cuộc thi",
       "url": "https://archihau.edu.vn/cuoc-thi-giai-thuong/",
       "status": "ok",
-      "candidatesAdded": 11
+      "candidatesAdded": 2
     },
     {
       "source": "Khoa Kiến trúc HAU · Công bố cuộc thi",
@@ -283,7 +283,7 @@
       "candidatesAdded": 0
     }
   ],
-  "newCandidates": 26,
+  "newCandidates": 7,
   "candidatesInFeed": 34,
   "mode": "discovery_only",
   "health": "partial"
