@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-02T21:32:12Z",
+  "checkedAt": "2026-12-03T13:51:30Z",
   "sourcesChecked": 19,
   "ok": 17,
   "errors": [
@@ -103,7 +103,7 @@
       "source": "Tạp chí Kiến trúc VN",
       "url": "https://www.tapchikientruc.com.vn/",
       "status": "ok",
-      "candidatesAdded": 0
+      "candidatesAdded": 1
     },
     {
       "source": "Tạp chí Kiến trúc · Cuộc thi trong nước",
@@ -130,8 +130,8 @@
       "candidatesAdded": 0
     }
   ],
-  "newCandidates": 3,
-  "candidatesInFeed": 16,
+  "newCandidates": 4,
+  "candidatesInFeed": 17,
   "mode": "discovery_only",
   "health": "partial"
 }
