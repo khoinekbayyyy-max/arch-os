@@ -1373,6 +1373,33 @@
       "watchMonths": [],
       "notes": "Chỉ theo dõi nguồn trường; chưa đọc được toàn văn thông báo vòng loại. Không đồng nhất với ARCASIA Student's Architectural Design Competition.",
       "comparisonSource": "https://archihau.edu.vn/cuoc-thi-v-acara-2026-vong-loai-viet-nam-cuoc-thi-thiet-ke-kien-truc-danh-cho-sinh-vien-chau-a-lan-thu-15-acara"
+    },
+    {
+      "id": "xfigura-rework-2026",
+      "name": "Rework by xFigura 2026",
+      "edition": "2026",
+      "type": "Competition",
+      "region": "Quốc tế",
+      "theme": "Cải tạo · Tái sử dụng công trình",
+      "verified": true,
+      "accepting": true,
+      "eligibility": "Từ 18 tuổi, toàn thế giới, cá nhân hoặc nhóm tối đa 10 người.",
+      "fee": "Miễn phí, cần tài khoản xFigura miễn phí.",
+      "deadline": {
+        "kind": "submission",
+        "date": "2026-12-09",
+        "time": "23:59",
+        "timezone": "EST (UTC-5)",
+        "isoUtc": "2026-12-10T04:59:00Z"
+      },
+      "source": "https://xfigura.ai/rework",
+      "verifiedAt": "2026-12-03",
+      "notes": "Tổng giải thưởng 15.000 USD; giải sinh viên 1.000 USD. Bắt buộc sử dụng xFigura, nộp board, ảnh, thuyết minh và video 30–60 giây. Chưa công bố hạn đăng ký riêng; kết quả 22/12/2026.",
+      "origin": "ngoai-danh-muc",
+      "eligibilityClass": "year3_eligible",
+      "eligibilityBasis": "Sinh viên từ 18 tuổi trên toàn thế giới.",
+      "eligibilitySource": "https://xfigura.ai/rework",
+      "watchMonths": []
     }
   ],
   "provisionalPolicy": "Các cuộc thi chưa có lịch mới: màu xanh lá, thông tin dự kiến dựa trên mốc 2026 hoặc khoảng tháng trong tài liệu lịch sử; không thể coi là thời hạn chính thức. Không đặt ngày tùy ý."
