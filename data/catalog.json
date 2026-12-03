@@ -759,6 +759,347 @@
         "page": "Lơ Ngơ Design Awards",
         "scope": "Organizer announcement read; full rules and form not reviewed."
       }
+    },
+    {
+      "id": "trinh-huu-ngoc-2026",
+      "name": "Giải thưởng Thiết kế Nội thất Trịnh Hữu Ngọc 2026",
+      "source": "https://vnia.vn/giai-thuong-thiet-ke-noi-that-trinh-huu-ngoc-2026-chinh-thuc-mo-cong-nhan-ho-so-dang-ky-va-de-cu/",
+      "region": "Việt Nam",
+      "theme": "Thiết kế nội thất",
+      "type": "Award",
+      "edition": "2026",
+      "origin": "manual-source-expansion-2026-12-03",
+      "verified": true,
+      "deadline": {
+        "kind": "submission",
+        "date": "2026-12-12",
+        "time": "23:00",
+        "timezone": "Asia/Ho_Chi_Minh (UTC+7)",
+        "isoUtc": "2026-12-12T16:00:00Z"
+      },
+      "verifiedAt": "2026-12-03",
+      "verificationUrl": "https://vnia.vn/giai-thuong-thiet-ke-noi-that-trinh-huu-ngoc-2026-chinh-thuc-mo-cong-nhan-ho-so-dang-ky-va-de-cu/",
+      "eligibilityClass": "needs_review",
+      "eligibilityBasis": "Cần kiểm tra hạng mục và yêu cầu ngành học cụ thể.",
+      "eligibilitySource": "https://vnia.vn/giai-thuong-thiet-ke-noi-that-trinh-huu-ngoc-2026-chinh-thuc-mo-cong-nhan-ho-so-dang-ky-va-de-cu/",
+      "fee": "Chưa kiểm tra mức phí.",
+      "watchMonths": [],
+      "notes": "Hội Nội thất Việt Nam và Trường Đại học Mỹ thuật Công nghiệp tổ chức; hạn nhận hồ sơ."
+    },
+    {
+      "id": "asia-design-prize-2027",
+      "name": "Asia Design Prize 2027",
+      "source": "https://asiadesignprize.com/rules",
+      "region": "Châu Á",
+      "theme": "Không gian · Kiến trúc · Cảnh quan",
+      "type": "Award",
+      "edition": "2027",
+      "origin": "manual-source-expansion-2026-12-03",
+      "verified": true,
+      "deadline": {
+        "kind": "submission",
+        "date": "2026-12-30",
+        "time": "24:00",
+        "timezone": "KST (UTC+9)",
+        "isoUtc": "2026-12-30T15:00:00Z"
+      },
+      "verifiedAt": "2026-12-03",
+      "verificationUrl": "https://asiadesignprize.com/rules",
+      "eligibilityClass": "year3_eligible",
+      "eligibilityBasis": "Mở toàn cầu; hạng mục sinh viên, nhóm tối đa 5 người.",
+      "eligibilitySource": "https://asiadesignprize.com/rules",
+      "fee": "75 USD/hồ sơ ở đợt cuối; nếu lọt vòng finalist thêm 185 USD cho sinh viên. Có thể phát sinh phí vận chuyển/đi lễ.",
+      "watchMonths": [],
+      "notes": "24:00 ngày 30/12 tại Hàn Quốc tương ứng 22:00 cùng ngày Việt Nam."
+    },
+    {
+      "id": "buildner-ny-market-2027",
+      "name": "New York High Falls Riverfront Market",
+      "source": "https://architecturecompetitions.com/newyorkmarket/",
+      "region": "Quốc tế",
+      "theme": "Chợ · Không gian công cộng ven sông",
+      "type": "Competition",
+      "edition": "2027",
+      "origin": "manual-source-expansion-2026-12-03",
+      "verified": true,
+      "deadline": {
+        "kind": "submission",
+        "date": "2027-01-18",
+        "time": "23:59",
+        "timezone": "London (GMT, UTC+0)",
+        "isoUtc": "2027-01-18T23:59:00Z"
+      },
+      "verifiedAt": "2026-12-03",
+      "verificationUrl": "https://architecturecompetitions.com/newyorkmarket/",
+      "eligibilityClass": "year3_eligible",
+      "eligibilityBasis": "BTC mở cho mọi đối tượng, không yêu cầu bằng hành nghề; hồ sơ tiếng Anh.",
+      "eligibilitySource": "https://architecturecompetitions.com/newyorkmarket/",
+      "fee": "Có phí; xem biểu phí BTC.",
+      "watchMonths": [],
+      "notes": "Đăng ký trước 2026-12-10; hạn nộp theo giờ London, tại Việt Nam là 06:59 ngày kế tiếp.",
+      "milestones": [
+        {
+          "date": "2026-12-10",
+          "kind": "registration",
+          "label": "Hạn đăng ký cuối (chưa xác nhận giờ chốt)"
+        }
+      ]
+    },
+    {
+      "id": "buildner-quiet-tower-2027",
+      "name": "The Quiet Tower",
+      "source": "https://architecturecompetitions.com/quiettower/",
+      "region": "Quốc tế",
+      "theme": "Tháp quan sát · Cảnh quan ven biển Latvia",
+      "type": "Competition",
+      "edition": "2027",
+      "origin": "manual-source-expansion-2026-12-03",
+      "verified": true,
+      "deadline": {
+        "kind": "submission",
+        "date": "2027-02-15",
+        "time": "23:59",
+        "timezone": "London (GMT, UTC+0)",
+        "isoUtc": "2027-02-15T23:59:00Z"
+      },
+      "verifiedAt": "2026-12-03",
+      "verificationUrl": "https://architecturecompetitions.com/quiettower/",
+      "eligibilityClass": "year3_eligible",
+      "eligibilityBasis": "BTC mở cho mọi đối tượng, không yêu cầu bằng hành nghề; hồ sơ tiếng Anh.",
+      "eligibilitySource": "https://architecturecompetitions.com/quiettower/",
+      "fee": "Có phí; xem biểu phí BTC.",
+      "watchMonths": [],
+      "notes": "Đăng ký trước 2027-01-13; hạn nộp theo giờ London, tại Việt Nam là 06:59 ngày kế tiếp.",
+      "milestones": [
+        {
+          "date": "2027-01-13",
+          "kind": "registration",
+          "label": "Hạn đăng ký cuối (chưa xác nhận giờ chốt)"
+        }
+      ]
+    },
+    {
+      "id": "buildner-valli-2027",
+      "name": "Valli Wine Tasting Room",
+      "source": "https://architecturecompetitions.com/valliwinetastingroom/",
+      "region": "Quốc tế",
+      "theme": "Không gian trải nghiệm · Kiến trúc nông thôn Ý",
+      "type": "Competition",
+      "edition": "2027",
+      "origin": "manual-source-expansion-2026-12-03",
+      "verified": true,
+      "deadline": {
+        "kind": "submission",
+        "date": "2027-02-15",
+        "time": "23:59",
+        "timezone": "London (GMT, UTC+0)",
+        "isoUtc": "2027-02-15T23:59:00Z"
+      },
+      "verifiedAt": "2026-12-03",
+      "verificationUrl": "https://architecturecompetitions.com/valliwinetastingroom/",
+      "eligibilityClass": "year3_eligible",
+      "eligibilityBasis": "BTC mở cho mọi đối tượng, không yêu cầu bằng hành nghề; hồ sơ tiếng Anh.",
+      "eligibilitySource": "https://architecturecompetitions.com/valliwinetastingroom/",
+      "fee": "Có phí; xem biểu phí BTC.",
+      "watchMonths": [],
+      "notes": "Đăng ký trước 2027-01-14; hạn nộp theo giờ London, tại Việt Nam là 06:59 ngày kế tiếp.",
+      "milestones": [
+        {
+          "date": "2027-01-14",
+          "kind": "registration",
+          "label": "Hạn đăng ký cuối (chưa xác nhận giờ chốt)"
+        }
+      ]
+    },
+    {
+      "id": "evolo-skyscraper-2027",
+      "name": "eVolo Skyscraper Competition 2027",
+      "source": "https://www.evolo.us/registration-2027-skyscraper-competition/",
+      "region": "Quốc tế",
+      "theme": "Nhà cao tầng · Kiến trúc tương lai",
+      "type": "Competition",
+      "edition": "2027",
+      "origin": "manual-source-expansion-2026-12-03",
+      "verified": true,
+      "deadline": {
+        "kind": "submission",
+        "date": "2027-03-09",
+        "time": "23:59",
+        "timezone": "US Eastern Time (UTC-5)",
+        "isoUtc": "2027-03-10T04:59:00Z"
+      },
+      "verifiedAt": "2026-12-03",
+      "verificationUrl": "https://www.evolo.us/registration-2027-skyscraper-competition/",
+      "eligibilityClass": "year3_eligible",
+      "eligibilityBasis": "BTC mời sinh viên, kiến trúc sư, kỹ sư và nhà thiết kế từ mọi quốc gia.",
+      "eligibilitySource": "https://www.evolo.us/registration-2027-skyscraper-competition/",
+      "fee": "Có phí đăng ký, kiểm tra biểu phí.",
+      "watchMonths": [],
+      "notes": "Hạn đăng ký 23/02/2027; nộp lúc 11:59 ngày 10/03 theo giờ Việt Nam.",
+      "milestones": [
+        {
+          "date": "2027-02-23",
+          "kind": "registration",
+          "label": "Hạn đăng ký cuối (chưa xác nhận giờ chốt)"
+        }
+      ]
+    },
+    {
+      "id": "iadc-2027",
+      "name": "2nd International Aesthetic Design Competition (IADC 2027)",
+      "source": "https://competitions.iccaua.com/IADC",
+      "region": "Quốc tế",
+      "theme": "Mỹ học kiến trúc · Môi trường xây dựng",
+      "type": "Competition",
+      "edition": "2027",
+      "origin": "manual-source-expansion-2026-12-03",
+      "verified": true,
+      "deadline": {
+        "kind": "submission",
+        "date": "2027-03-29",
+        "precision": "date_only"
+      },
+      "verifiedAt": "2026-12-03",
+      "verificationUrl": "https://competitions.iccaua.com/IADC",
+      "eligibilityClass": "year3_eligible",
+      "eligibilityBasis": "Hạng mục sinh viên; tối thiểu một thành viên học ngành liên quan kiến trúc, quy hoạch, nội thất, cảnh quan.",
+      "eligibilitySource": "https://competitions.iccaua.com/IADC",
+      "fee": "25 EUR đến hết 28/02/2027; kiểm tra phí giai đoạn sau.",
+      "watchMonths": [],
+      "notes": "Đã xác nhận ngày nộp trên trang BTC; chưa xác nhận giờ và múi giờ. Phí: https://competitions.iccaua.com/IADC/Registration"
+    },
+    {
+      "id": "iida-student-2027",
+      "name": "IIDA Student Design Competition 2027",
+      "source": "https://iida.org/submissions/2027-iida-student-design-competition",
+      "region": "Quốc tế",
+      "theme": "Thiết kế nội thất",
+      "type": "Competition",
+      "edition": "2027",
+      "origin": "manual-source-expansion-2026-12-03",
+      "verified": true,
+      "deadline": {
+        "kind": "submission",
+        "date": "2027-02-08",
+        "precision": "date_only"
+      },
+      "verifiedAt": "2026-12-03",
+      "verificationUrl": "https://iida.org/submissions/2027-iida-student-design-competition",
+      "eligibilityClass": "needs_review",
+      "eligibilityBasis": "Dành cho sinh viên đang học chương trình nội thất hoặc kiến trúc nội thất. Sinh viên kiến trúc chung cần hỏi BTC.",
+      "eligibilitySource": "https://iida.org/submissions/2027-iida-student-design-competition",
+      "fee": "Chưa kiểm tra biểu phí 2027.",
+      "watchMonths": [],
+      "notes": "Mở nhận bài 04/01/2027; chưa xác nhận giờ đóng cổng.",
+      "accepting": false
+    },
+    {
+      "id": "az-awards-2027",
+      "name": "AZ Awards 2027 — Student Work",
+      "source": "https://www.azuremagazine.com/article/az-awards-2027-submissions-open/",
+      "region": "Quốc tế",
+      "theme": "Kiến trúc · Nội thất · Cảnh quan",
+      "type": "Award",
+      "edition": "2027",
+      "origin": "manual-source-expansion-2026-12-03",
+      "verified": true,
+      "deadline": {
+        "kind": "submission",
+        "date": "2027-02-26",
+        "precision": "date_only"
+      },
+      "verifiedAt": "2026-12-03",
+      "verificationUrl": "https://www.azuremagazine.com/article/az-awards-2027-submissions-open/",
+      "eligibilityClass": "needs_review",
+      "eligibilityBasis": "Giải A+ dành cho đồ án luận văn và có giải dự án học tập; cần kiểm tra điều kiện năm học và loại đồ án.",
+      "eligibilitySource": "https://www.azuremagazine.com/article/az-awards-2027-submissions-open/",
+      "fee": "Có phí, kiểm tra thể lệ 2027.",
+      "watchMonths": [],
+      "notes": "Trang chi tiết có bản cache mùa cũ; chỉ dùng thông báo 2027 để xác nhận ngày."
+    },
+    {
+      "id": "graines-avenir-2027",
+      "name": "Graines d’Avenir 2027",
+      "source": "https://opportunites.f-maj.org/opportunites/etudiants-jeunes/graines-avenir",
+      "region": "Quốc tế",
+      "theme": "Kiến trúc thích ứng khí hậu · La Réunion và Mayotte",
+      "type": "Competition",
+      "edition": "2027",
+      "origin": "manual-source-expansion-2026-12-03",
+      "verified": true,
+      "deadline": {
+        "kind": "submission",
+        "date": "2027-04-30",
+        "time": "23:59",
+        "timezone": "Paris (CEST UTC+2)",
+        "isoUtc": "2027-04-30T21:59:00Z"
+      },
+      "verifiedAt": "2026-12-03",
+      "verificationUrl": "https://opportunites.f-maj.org/opportunites/etudiants-jeunes/graines-avenir",
+      "eligibilityClass": "needs_review",
+      "eligibilityBasis": "Nguồn BTC nêu sinh viên kiến trúc, nhóm 1–3 người; chưa xác minh đầy đủ điều kiện quốc gia/năm học.",
+      "eligibilitySource": "https://opportunites.f-maj.org/opportunites/etudiants-jeunes/graines-avenir",
+      "fee": "Chưa đối chiếu thể lệ đầy đủ.",
+      "watchMonths": [],
+      "notes": "Hạn nộp theo thông báo Fonds MAJ; cần đọc thể lệ và yêu cầu ngôn ngữ trước khi đăng ký."
+    },
+    {
+      "id": "saint-gobain-asc-2027",
+      "name": "Saint-Gobain Architecture Student Contest 2027 — Madrid",
+      "source": "https://architecture-student-contest.saint-gobain.com/edition-2027-madrid",
+      "region": "Quốc tế",
+      "theme": "Tái sinh đô thị · Bền vững",
+      "type": "Competition",
+      "edition": "2027",
+      "origin": "manual-source-expansion-2026-12-03",
+      "verified": false,
+      "eligibilityClass": "needs_review",
+      "eligibilityBasis": "Cuộc thi sinh viên qua vòng quốc gia; chưa xác nhận lịch hoặc điều kiện vòng Việt Nam.",
+      "eligibilitySource": "https://architecture-student-contest.saint-gobain.com/edition-2027-madrid",
+      "fee": "Chưa kiểm tra.",
+      "watchMonths": [],
+      "notes": "Đã công bố đề Madrid. Không lấy lịch vòng quốc gia khác làm hạn cho sinh viên Việt Nam."
+    },
+    {
+      "id": "vn-national-architecture-2026-2027",
+      "name": "Giải thưởng Kiến trúc Quốc gia 2026–2027",
+      "source": "https://www.tapchikientruc.com.vn/tin-tuc/phat-dong-giai-thuong-kien-truc-quoc-gia-2026-2027-thuc-day-sang-tao-huong-toi-phat-trien-ben-vung.html",
+      "region": "Việt Nam",
+      "theme": "Kiến trúc · Quy hoạch · Nghiên cứu",
+      "type": "Award",
+      "edition": "2026–2027",
+      "origin": "manual-source-expansion-2026-12-03",
+      "verified": true,
+      "deadline": {
+        "kind": "submission",
+        "date": "2026-12-15",
+        "precision": "date_only"
+      },
+      "verifiedAt": "2026-12-03",
+      "verificationUrl": "https://www.tapchikientruc.com.vn/tin-tuc/phat-dong-giai-thuong-kien-truc-quoc-gia-2026-2027-thuc-day-sang-tao-huong-toi-phat-trien-ben-vung.html",
+      "eligibilityClass": "needs_review",
+      "eligibilityBasis": "Giải nghề nghiệp; kiểm tra thể lệ hạng mục và điều kiện tác giả, không mặc định sinh viên đủ điều kiện.",
+      "eligibilitySource": "https://www.tapchikientruc.com.vn/tin-tuc/phat-dong-giai-thuong-kien-truc-quoc-gia-2026-2027-thuc-day-sang-tao-huong-toi-phat-trien-ben-vung.html",
+      "fee": "Chưa kiểm tra.",
+      "watchMonths": [],
+      "notes": "Hạn nhận hồ sơ theo thông báo chính thức."
+    },
+    {
+      "id": "creative-space-hanoi",
+      "name": "Thiết kế Không gian sáng tạo — Hà Nội",
+      "source": "https://www.tapchikientruc.com.vn/tin-tuc/the-le-cuoc-thi-thiet-ke-khong-gian-sang-tao-2026-voi-chu-de-ha-noi-danh-thuc-khong-gian-do-thi.html",
+      "region": "Việt Nam",
+      "theme": "Không gian công cộng · Đô thị",
+      "type": "Competition",
+      "edition": "Theo dõi mùa mới",
+      "origin": "manual-source-expansion-2026-12-03",
+      "verified": false,
+      "eligibilityClass": "year3_eligible",
+      "eligibilityBasis": "Mùa 2026 có nhóm không chuyên bao gồm sinh viên kiến trúc; mùa mới có thể thay đổi.",
+      "eligibilitySource": "https://www.tapchikientruc.com.vn/tin-tuc/the-le-cuoc-thi-thiet-ke-khong-gian-sang-tao-2026-voi-chu-de-ha-noi-danh-thuc-khong-gian-do-thi.html",
+      "fee": "Chưa có thông báo mùa mới.",
+      "watchMonths": [],
+      "notes": "Mùa 2026 đã kết thúc nhận bài; chưa công bố mùa 2027."
     }
   ],
   "provisionalPolicy": "Các cuộc thi chưa có lịch mới: màu xanh lá, thông tin dự kiến dựa trên mốc 2026 hoặc khoảng tháng trong tài liệu lịch sử; không thể coi là thời hạn chính thức. Không đặt ngày tùy ý."

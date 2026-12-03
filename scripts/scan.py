@@ -37,6 +37,15 @@ SOURCES = [
     ("Tamayouz Award", "https://www.tamayouz-award.com/", "tamayouz-award.com", "organizer"),
     ("TOSTEM Asia Design Award", "https://www.tostemasia.com/TADA/vn/index", "tostemasia.com", "organizer"),
     ("Khoa Kiến trúc DTU", "https://kkientruc.duytan.edu.vn/cac-cuoc-thi-kien-truc-thiet-ke", "kkientruc.duytan.edu.vn", "university"),
+    ("VNIA Hội Nội thất Việt Nam", "https://vnia.vn/", "vnia.vn", "organizer"),
+    ("YAC Young Architects Competitions", "https://www.youngarchitectscompetitions.com/", "youngarchitectscompetitions.com", "organizer"),
+    ("Volume Zero Competitions", "https://volumezerocompetitions.com/", "volumezerocompetitions.com", "organizer"),
+    ("Illustrarch Competitions", "https://illustrarch.com/listings/competitions", "illustrarch.com", "editorial"),
+    ("IIDA Competitions", "https://iida.org/competitions-awards", "iida.org", "organizer"),
+    ("AZURE Competitions", "https://www.azuremagazine.com/competitions/", "azuremagazine.com", "editorial"),
+    ("eVolo Competitions", "https://www.evolo.us/category/competition/", "evolo.us", "organizer"),
+    ("Saint-Gobain Architecture Student Contest", "https://architecture-student-contest.saint-gobain.com/", "architecture-student-contest.saint-gobain.com", "organizer"),
+    ("ICC AUA Competitions", "https://competitions.iccaua.com/", "competitions.iccaua.com", "organizer"),
 ]
 NEGATIVE = re.compile(
     r"\b(winner|winners|winning|jury|juror|judge|judges|judging|"
