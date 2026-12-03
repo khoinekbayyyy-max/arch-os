@@ -63,6 +63,16 @@
       "access": "authenticated_read_tested",
       "lastCheckedAt": "2026-12-03",
       "notes": "Mùa 2027: cổng đăng ký 02/12–31/12/2026. Theo dõi thể lệ, thời hạn nộp và mùa mới."
+    },
+    {
+      "id": "huce-landscape",
+      "name": "NCM Kiến trúc cảnh quan HUCE — LAC",
+      "url": "https://www.facebook.com/ncmktcqhuce",
+      "role": "university_club",
+      "priority": 2,
+      "access": "indexed_only_not_tested",
+      "lastCheckedAt": null,
+      "notes": "Fanpage được dẫn trong bài phát động LAC 2026; chưa đọc trực tiếp qua phiên Facebook."
     }
   ]
 }

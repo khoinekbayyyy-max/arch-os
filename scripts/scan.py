@@ -46,6 +46,14 @@ SOURCES = [
     ("eVolo Competitions", "https://www.evolo.us/category/competition/", "evolo.us", "organizer"),
     ("Saint-Gobain Architecture Student Contest", "https://architecture-student-contest.saint-gobain.com/", "architecture-student-contest.saint-gobain.com", "organizer"),
     ("ICC AUA Competitions", "https://competitions.iccaua.com/", "competitions.iccaua.com", "organizer"),
+    ("Chi hội / Kiến trúc cảnh quan", "https://www.ktcq.edu.vn/", "ktcq.edu.vn", "editorial"),
+    ("Genesis Eco", "https://genesiseco.vn/", "genesiseco.vn", "organizer"),
+    ("Tạp chí Kiến trúc Việt Nam", "https://kientrucvietnam.org.vn/", "kientrucvietnam.org.vn", "editorial"),
+    ("ĐH Thủ Dầu Một", "https://tdmu.edu.vn/", "tdmu.edu.vn", "university"),
+    ("Prime Group", "https://www.prime.vn/vi/", "prime.vn", "organizer"),
+    ("DesignPlus", "https://www.designplus.vn/", "designplus.vn", "editorial"),
+    ("Golden Trezzini", "https://www.goldtrezzini.ru/en/", "goldtrezzini.ru", "organizer"),
+    ("UIA-HYP CUP", "https://hypcup.uedmagazine.net/", "hypcup.uedmagazine.net", "organizer"),
 ]
 NEGATIVE = re.compile(
     r"\b(winner|winners|winning|jury|juror|judge|judges|judging|"
