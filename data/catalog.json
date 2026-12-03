@@ -723,6 +723,42 @@
         },
         "scope": "Confirmed Facebook post content only. Official organizer amended regulations still not independently verified."
       }
+    },
+    {
+      "id": "lo-ngo-design-awards-2027",
+      "name": "Lơ Ngơ Design Awards 2027",
+      "edition": "2027",
+      "type": "Award",
+      "region": "Việt Nam",
+      "theme": "Kiến trúc · Cảnh quan & Quy hoạch · Nội thất",
+      "verified": false,
+      "deadlineReported": true,
+      "deadlineVerification": "organizer_facebook_post_read_registration_window_full_rules_unreviewed",
+      "eligibilityClass": "needs_review",
+      "eligibilityBasis": "Bài phát động hướng tới đồ án sinh viên; chưa đọc được thể lệ đầy đủ để xác nhận năm học, loại đồ án và các điều kiện cụ thể.",
+      "eligibilitySource": "https://www.facebook.com/share/1FT9vEKZev/?mibextid=wwXIfr",
+      "source": "https://www.facebook.com/share/1FT9vEKZev/?mibextid=wwXIfr",
+      "organizerWebsite": "https://www.facebook.com/longodesignawards/",
+      "registrationUrl": "https://forms.gle/Zhy19V3EQY7AWHci7",
+      "deadline": {
+        "kind": "registration",
+        "date": "2026-12-31",
+        "time": "23:59",
+        "timezone": "Asia/Ho_Chi_Minh (UTC+7)",
+        "isoUtc": "2026-12-31T16:59:00Z"
+      },
+      "watchMonths": [],
+      "fee": "Chưa công bố trong bài đã đọc.",
+      "prizes": "Đồ án tham gia và lọt vào Shortlist nhận chứng nhận BTC; chưa xác định giải thưởng khác.",
+      "notes": "Bài mở cổng của BTC đã đọc trực tiếp: 19:00 ngày 02/12/2026 đến 23:59 ngày 31/12/2026. Đây là hạn đóng cổng đăng ký, chưa xác định hạn nộp đồ án riêng. Giờ Việt Nam được suy theo bối cảnh. Form: https://forms.gle/Zhy19V3EQY7AWHci7 — chưa đọc được thể lệ chi tiết; cần kiểm tra trước khi dự thi.",
+      "origin": "user-submitted-facebook",
+      "facebookPostRead": {
+        "checkedAt": "2026-12-03",
+        "via": "TinyFish authenticated Facebook browser",
+        "postUrl": "https://www.facebook.com/share/1FT9vEKZev/?mibextid=wwXIfr",
+        "page": "Lơ Ngơ Design Awards",
+        "scope": "Organizer announcement read; full rules and form not reviewed."
+      }
     }
   ],
   "provisionalPolicy": "Các cuộc thi chưa có lịch mới: màu xanh lá, thông tin dự kiến dựa trên mốc 2026 hoặc khoảng tháng trong tài liệu lịch sử; không thể coi là thời hạn chính thức. Không đặt ngày tùy ý."

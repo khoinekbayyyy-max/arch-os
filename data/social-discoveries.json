@@ -21,6 +21,12 @@
       "checkedAt": "2026-12-03",
       "status": "read_ok",
       "summary": "Sampled recent posts; no open student architecture competition in checked sample."
+    },
+    {
+      "sourceId": "lo-ngo-design-awards",
+      "checkedAt": "2026-12-03",
+      "status": "read_ok",
+      "summary": "Đọc bài chính thức mở cổng LNDA 2027; chưa đọc được thể lệ đầy đủ."
     }
   ],
   "items": [
@@ -62,6 +68,19 @@
       "deadline": "2026-11-30",
       "sourceConfidence": "organizer_facebook_post_read",
       "notes": "Deadline Nov 30 at 23:00 Vietnam; results expected Dec 15, 2026."
+    },
+    {
+      "id": "lnda-2027-launch",
+      "sourceId": "lo-ngo-design-awards",
+      "title": "CHÍNH THỨC MỞ CỔNG ĐĂNG KÝ | LƠ NGƠ DESIGN AWARDS 2027",
+      "postUrl": "https://www.facebook.com/share/1FT9vEKZev/?mibextid=wwXIfr",
+      "postedAt": null,
+      "kind": "call_for_entries",
+      "status": "cataloged_pending_organizer",
+      "contestId": "lo-ngo-design-awards-2027",
+      "deadline": "2026-12-31",
+      "sourceConfidence": "organizer_facebook_post_read_full_rules_unreviewed",
+      "notes": "Cổng đăng ký đóng 23:59 31/12/2026; không đồng nhất với hạn nộp đồ án riêng. Form: https://forms.gle/Zhy19V3EQY7AWHci7"
     }
   ]
 }

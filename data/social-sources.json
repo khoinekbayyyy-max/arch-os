@@ -53,6 +53,16 @@
       "access": "indexed_only_not_tested",
       "lastCheckedAt": null,
       "notes": "Đã đăng thông báo Bamboo; dùng đối chiếu, không thay thế BTC."
+    },
+    {
+      "id": "lo-ngo-design-awards",
+      "name": "Lơ Ngơ Design Awards",
+      "url": "https://www.facebook.com/longodesignawards/",
+      "role": "organizer",
+      "priority": 1,
+      "access": "authenticated_read_tested",
+      "lastCheckedAt": "2026-12-03",
+      "notes": "Mùa 2027: cổng đăng ký 02/12–31/12/2026. Theo dõi thể lệ, thời hạn nộp và mùa mới."
     }
   ]
 }
