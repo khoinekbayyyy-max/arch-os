@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-03T16:45:11Z",
+  "checkedAt": "2026-12-04T15:39:08Z",
   "sourcesChecked": 42,
   "ok": 37,
   "errors": [
@@ -280,11 +280,11 @@
       "source": "ĐH Thủ Dầu Một",
       "url": "https://tdmu.edu.vn/",
       "status": "ok",
-      "candidatesAdded": 0
+      "candidatesAdded": 1
     }
   ],
-  "newCandidates": 7,
-  "candidatesInFeed": 34,
+  "newCandidates": 8,
+  "candidatesInFeed": 35,
   "mode": "discovery_only",
   "health": "partial"
 }
