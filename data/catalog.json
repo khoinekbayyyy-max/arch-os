@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "verifiedAt": "2026-12-03",
+  "verifiedAt": "2026-12-05",
   "disclaimer": "Phân loại dành cho người học kiến trúc năm 3 tại Việt Nam. Màu đỏ/xanh theo điều kiện ngành học ở hạng mục được nêu, cần kiểm tra từng mùa. Chỉ ngày verified và deadline.date mới lên ô lịch; ngày chưa chắc chắn không đặt mốc giả.",
   "items": [
     {
@@ -1399,6 +1399,80 @@
       "eligibilityClass": "year3_eligible",
       "eligibilityBasis": "Sinh viên từ 18 tuổi trên toàn thế giới.",
       "eligibilitySource": "https://xfigura.ai/rework",
+      "watchMonths": []
+    },
+    {
+      "id": "terraviva-sky-to-moon-2027",
+      "name": "Sky to Moon — Terraviva",
+      "edition": "2026–2027",
+      "type": "Competition",
+      "region": "Quốc tế",
+      "theme": "Kiến trúc cảnh quan · Nhà ga Fly Line",
+      "verified": true,
+      "accepting": true,
+      "eligibilityClass": "year3_eligible",
+      "eligibilityBasis": "FAQ BTC cho phép sinh viên và không giới hạn quốc tịch hoặc nơi cư trú.",
+      "eligibilitySource": "https://www.terravivacompetitions.com/sky-to-moon-competition-2026/",
+      "source": "https://www.terravivacompetitions.com/sky-to-moon-competition-2026/",
+      "fee": "€89 đến 18/12/2026; €109 đến 22/01/2027; €139 đến 05/02/2027 (đã gồm VAT).",
+      "deadline": {
+        "kind": "submission",
+        "date": "2027-02-05",
+        "time": "15:00",
+        "timezone": "CET (UTC+1)",
+        "isoUtc": "2027-02-05T14:00:00Z"
+      },
+      "milestones": [
+        {
+          "date": "2026-12-18",
+          "kind": "early_registration",
+          "label": "Hết đăng ký sớm (15:00 CET)"
+        },
+        {
+          "date": "2027-01-22",
+          "kind": "regular_registration",
+          "label": "Hết đăng ký tiêu chuẩn (15:00 CET)"
+        },
+        {
+          "date": "2027-02-05",
+          "kind": "registration",
+          "label": "Hạn đăng ký cuối (15:00 CET)"
+        },
+        {
+          "date": "2027-02-26",
+          "kind": "results",
+          "label": "Kết quả (12:00 CET)"
+        }
+      ],
+      "notes": "Hai bảng A1 ngang và thuyết minh; tổng giá trị giải €12.000 gồm tiền mặt €10.000 và coupon €2.000. Cá nhân hoặc nhóm; giới hạn nhóm tùy gói đăng ký.",
+      "origin": "ngoai-danh-muc",
+      "verifiedAt": "2026-12-05",
+      "watchMonths": []
+    },
+    {
+      "id": "volume-zero-tiny-house-2026",
+      "name": "Tiny House 2026 — Volume Zero",
+      "edition": "2026",
+      "type": "Competition",
+      "region": "Quốc tế",
+      "theme": "Nhà ở nhỏ · Bền vững",
+      "verified": true,
+      "eligibilityClass": "year3_eligible",
+      "eligibilityBasis": "FAQ BTC mở cho sinh viên, không yêu cầu bằng cấp chuyên nghiệp; cá nhân hoặc nhóm tối đa 3.",
+      "eligibilitySource": "https://volumezerocompetitions.com/tinyhouse-2026",
+      "source": "https://volumezerocompetitions.com/tinyhouse-2026",
+      "verificationUrl": "https://volzero.com/news/view/call-for-ideas-tiny-house-2026-architecture-competition",
+      "fee": "USD 106,20/đội ngoài Ấn Độ theo bảng phí tiêu chuẩn.",
+      "deadline": {
+        "kind": "submission",
+        "date": "2026-12-23",
+        "time": "23:59",
+        "timezone": "IST (UTC+5:30)",
+        "isoUtc": "2026-12-23T18:29:00Z"
+      },
+      "notes": "Một bảng A1 ngang JPG tối đa 5 MB; nhà 2 người, tối đa 300 ft² diện tích xây dựng. Tổng giải USD 5.000. Kết quả 04/03/2027. Hạn đăng ký mâu thuẫn: mục Schedule trên trang BTC ghi 30/10/2026, bảng phí và thông báo Volume Zero ghi 10/12/2026. Chưa xác nhận cổng còn nhận đăng ký; không đưa mốc đăng ký vào lịch cho đến khi BTC làm rõ.",
+      "origin": "ngoai-danh-muc",
+      "verifiedAt": "2026-12-05",
       "watchMonths": []
     }
   ],
