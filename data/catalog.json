@@ -1474,6 +1474,49 @@
       "origin": "ngoai-danh-muc",
       "verifiedAt": "2026-12-05",
       "watchMonths": []
+    },
+    {
+      "id": "buildner-museum-emotions-9",
+      "name": "Museum of Emotions #9 — Buildner",
+      "edition": "9 (2027)",
+      "type": "Competition",
+      "region": "Quốc tế",
+      "theme": "Bảo tàng · Không gian cảm xúc",
+      "verified": true,
+      "accepting": true,
+      "eligibilityClass": "year3_eligible",
+      "eligibilityBasis": "BTC công bố open to all và có giải sinh viên.",
+      "eligibilitySource": "https://architecturecompetitions.com/museumofemotions/",
+      "source": "https://architecturecompetitions.com/museumofemotions9",
+      "fee": "€120 sinh viên; €140 thông thường; kiểm tra thuế/phụ phí khi thanh toán.",
+      "deadline": {
+        "kind": "submission",
+        "date": "2027-02-22",
+        "time": "23:59",
+        "timezone": "London (GMT)",
+        "isoUtc": "2027-02-22T23:59:00Z"
+      },
+      "milestones": [
+        {
+          "date": "2027-01-21",
+          "kind": "registration",
+          "label": "Hạn đăng ký (chưa xác minh giờ)"
+        },
+        {
+          "date": "2027-01-26",
+          "kind": "qa",
+          "label": "Hạn hỏi đáp"
+        },
+        {
+          "date": "2027-04-13",
+          "kind": "results",
+          "label": "Công bố kết quả"
+        }
+      ],
+      "notes": "Tổng giải €8.000; giải nhất €4.000; giải sinh viên €1.000. Thi diễn họa không dùng văn bản mô tả. Chưa kiểm tra brief đầy đủ về quy cách và số thành viên.",
+      "origin": "ngoai-danh-muc",
+      "verifiedAt": "2026-12-05",
+      "watchMonths": []
     }
   ],
   "provisionalPolicy": "Các cuộc thi chưa có lịch mới: màu xanh lá, thông tin dự kiến dựa trên mốc 2026 hoặc khoảng tháng trong tài liệu lịch sử; không thể coi là thời hạn chính thức. Không đặt ngày tùy ý."
