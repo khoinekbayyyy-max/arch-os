@@ -1,12 +1,17 @@
 {
-  "checkedAt": "2026-12-04T15:39:08Z",
+  "checkedAt": "2026-12-05T15:16:59Z",
   "sourcesChecked": 42,
-  "ok": 37,
+  "ok": 36,
   "errors": [
     {
       "source": "AwardWatch Architecture",
       "url": "https://www.awardwatch.net/categories/architecture",
       "reason": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "Genesis Eco",
+      "url": "https://genesiseco.vn/",
+      "reason": "HTTP Error 502: Bad Gateway"
     },
     {
       "source": "INSPIRELI",
@@ -111,8 +116,8 @@
     {
       "source": "Genesis Eco",
       "url": "https://genesiseco.vn/",
-      "status": "ok",
-      "candidatesAdded": 1
+      "status": "error",
+      "message": "HTTP Error 502: Bad Gateway"
     },
     {
       "source": "Golden Trezzini",
@@ -280,10 +285,10 @@
       "source": "ĐH Thủ Dầu Một",
       "url": "https://tdmu.edu.vn/",
       "status": "ok",
-      "candidatesAdded": 1
+      "candidatesAdded": 0
     }
   ],
-  "newCandidates": 8,
+  "newCandidates": 6,
   "candidatesInFeed": 35,
   "mode": "discovery_only",
   "health": "partial"
