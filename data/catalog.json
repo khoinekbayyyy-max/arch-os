@@ -54,7 +54,7 @@
       "source": "https://ifdesign.com/en/if-design-student-award",
       "verificationUrl": "https://ifdesign.com/en/if-design-student-award-faqs",
       "verifiedAt": "2026-12-03",
-      "notes": "Hồ sơ bằng tiếng Anh, ý tưởng theo 15 mục tiêu SDG. Khác với iF Design Award dành cho chuyên nghiệp.",
+      "notes": "MIỄN PHÍ. Miễn phí. Hồ sơ bằng tiếng Anh, ý tưởng theo 15 mục tiêu SDG. Khác với iF Design Award dành cho chuyên nghiệp.",
       "origin": "ngoai-danh-muc",
       "eligibilityClass": "year3_eligible",
       "eligibilityBasis": "Sinh viên đang theo học hoặc tốt nghiệp không quá hai năm; hiện có mùa 2027.",
@@ -72,7 +72,7 @@
       "theme": "Không gian phòng tắm · Nội thất",
       "verified": false,
       "source": "https://asda.americanstandard-apac.com/vn/",
-      "notes": "Đối tượng được đối chiếu theo thể lệ đã biết; cần kiểm tra lại khi có mùa giải mới.",
+      "notes": "CHƯA XÁC MINH LỆ PHÍ MÙA MỚI. Chưa xác minh lệ phí mùa mới. Mùa 2026: đăng ký miễn phí. Nguồn đối chiếu: https://www.americanstandard.com.vn/press-room/american-standard-design-award-2026-calling-apac-design-students-to-reimagine-the-bathroom (08/12/2026). Đối tượng được đối chiếu theo thể lệ đã biết; cần kiểm tra lại khi có mùa giải mới.",
       "origin": "danh-muc-goc",
       "eligibilityClass": "year3_eligible",
       "eligibilityBasis": "ASDA 2026 yêu cầu sinh viên đại học kiến trúc/nội thất từ năm 2 trở lên; chưa xác nhận mùa mới.",
@@ -88,7 +88,8 @@
         "source": "https://www.americanstandard.com.vn/press-room/american-standard-design-award-2026-calling-apac-design-students-to-reimagine-the-bathroom",
         "notes": "Hạn nộp ASDA 2026 do thương hiệu công bố; mốc 2027 chưa xác minh."
       },
-      "historicalDeadlineSourceYear": 2026
+      "historicalDeadlineSourceYear": 2026,
+      "fee": "Chưa xác minh lệ phí mùa mới. Mùa 2026: đăng ký miễn phí."
     },
     {
       "id": "ayda",
@@ -98,7 +99,7 @@
       "theme": "Kiến trúc · Nội thất",
       "verified": false,
       "source": "https://ayda.com.vn/",
-      "notes": "Đối tượng được đối chiếu theo thể lệ đã biết; cần kiểm tra lại khi có mùa giải mới.",
+      "notes": "CHƯA XÁC MINH LỆ PHÍ. Chưa xác minh lệ phí. Đối tượng được đối chiếu theo thể lệ đã biết; cần kiểm tra lại khi có mùa giải mới.",
       "origin": "danh-muc-goc",
       "eligibilityClass": "year3_eligible",
       "eligibilityBasis": "Cuộc thi dành cho sinh viên kiến trúc và nội thất; mùa AYDA Việt Nam 2026 đã đóng ngày 01/12/2026.",
@@ -116,7 +117,8 @@
         "kind": "submission",
         "source": "https://ayda.com.vn/thiet-ke-kien-truc/",
         "notes": "Hạn nộp AYDA 2026 23:59 giờ Việt Nam, chỉ để tham khảo mùa kế tiếp."
-      }
+      },
+      "fee": "Chưa xác minh lệ phí."
     },
     {
       "id": "jc",
@@ -137,7 +139,8 @@
         7,
         8
       ],
-      "notes": "Workshop, không phải cuộc thi độc lập; không hiển thị trên lịch cuộc thi."
+      "notes": "CHƯA XÁC MINH LỆ PHÍ. Chưa xác minh lệ phí. Workshop, không phải cuộc thi độc lập; không hiển thị trên lịch cuộc thi.",
+      "fee": "Chưa xác minh lệ phí."
     },
     {
       "id": "iaute",
@@ -154,7 +157,9 @@
         1,
         2,
         3
-      ]
+      ],
+      "fee": "Chưa xác minh lệ phí.",
+      "notes": "CHƯA XÁC MINH LỆ PHÍ. Chưa xác minh lệ phí."
     },
     {
       "id": "mass-timber-tdc",
@@ -173,7 +178,9 @@
         4,
         5,
         6
-      ]
+      ],
+      "fee": "Chưa xác minh lệ phí.",
+      "notes": "CHƯA XÁC MINH LỆ PHÍ. Chưa xác minh lệ phí."
     },
     {
       "id": "insee",
@@ -191,7 +198,9 @@
         4,
         5,
         6
-      ]
+      ],
+      "fee": "Chưa xác minh lệ phí.",
+      "notes": "CHƯA XÁC MINH LỆ PHÍ. Chưa xác minh lệ phí."
     },
     {
       "id": "netzero",
@@ -209,7 +218,9 @@
         4,
         5,
         6
-      ]
+      ],
+      "fee": "Chưa xác minh lệ phí.",
+      "notes": "CHƯA XÁC MINH LỆ PHÍ. Chưa xác minh lệ phí."
     },
     {
       "id": "uah-iae",
@@ -231,7 +242,8 @@
         10,
         11
       ],
-      "notes": "Chủ đề 2026 là Urban Identity, khác đề 2025."
+      "notes": "CHƯA XÁC MINH LỆ PHÍ. Chưa xác minh lệ phí. Chủ đề 2026 là Urban Identity, khác đề 2025.",
+      "fee": "Chưa xác minh lệ phí."
     },
     {
       "id": "psp",
@@ -260,13 +272,14 @@
       "monitoringSource": "https://www.facebook.com/ArchitecturalInnovationFund",
       "mirrorSource": "https://archihau.edu.vn/",
       "verifiedAt": "2026-12-03",
-      "notes": "Kênh Facebook của Quỹ AIF là nguồn BTC; trang có thể chặn bot nên không cam kết tự đọc bài Facebook. Theo dõi thủ công Facebook, đồng thời quét nguồn đại học và báo chí. PSP03 2026: phát động 11/06, giảng đề 28/06, nộp bài 20/08, chấm chọn 29/08. Không có xác nhận mùa 2027. Bài đăng kết quả PSP03 2026 trên Facebook AIF ghi nhận mùa 2026 đã kết thúc; điều này không xác minh lịch mùa 2027.",
+      "notes": "CHƯA XÁC MINH LỆ PHÍ. Chưa xác minh lệ phí. Kênh Facebook của Quỹ AIF là nguồn BTC; trang có thể chặn bot nên không cam kết tự đọc bài Facebook. Theo dõi thủ công Facebook, đồng thời quét nguồn đại học và báo chí. PSP03 2026: phát động 11/06, giảng đề 28/06, nộp bài 20/08, chấm chọn 29/08. Không có xác nhận mùa 2027. Bài đăng kết quả PSP03 2026 trên Facebook AIF ghi nhận mùa 2026 đã kết thúc; điều này không xác minh lịch mùa 2027.",
       "resultsPost2026": {
         "observedAt": "2026-12-03",
         "postedOn": "2026-10-25",
         "url": "https://www.facebook.com/ArchitecturalInnovationFund/posts/pfbid02GRmLQnkomD4UbKs51Y22n5bB3mKd5iLGYixSvvVnHJWXLC23Tqe2KtR9cdYsWyRgl",
         "status": "closed_2026"
-      }
+      },
+      "fee": "Chưa xác minh lệ phí."
     },
     {
       "id": "toto",
@@ -276,7 +289,7 @@
       "theme": "Thiết kế không gian",
       "verified": false,
       "source": "https://www.facebook.com/TOTOinformationcenter",
-      "notes": "Chỉ đưa vào lịch khi có thông báo chính thức về cuộc thi thiết kế.",
+      "notes": "CHƯA XÁC MINH LỆ PHÍ. Chưa xác minh lệ phí. Chỉ đưa vào lịch khi có thông báo chính thức về cuộc thi thiết kế.",
       "origin": "danh-muc-goc",
       "eligibilityClass": "year3_eligible",
       "eligibilityBasis": "Cuộc thi TOTO Thiết kế kiến trúc 2026 mở cho cá nhân/nhóm cư trú tại Việt Nam; không giới hạn năm học.",
@@ -285,7 +298,8 @@
         9,
         10,
         11
-      ]
+      ],
+      "fee": "Chưa xác minh lệ phí."
     },
     {
       "id": "bamboo",
@@ -313,7 +327,8 @@
       },
       "expected2026Results": "2026-12-15",
       "lastFacebookReadAt": "2026-12-03",
-      "notes": "Đã đọc bài phát động Facebook 22/10/2026. Đăng ký 22–30/10; hạn nộp 23:00 30/11/2026; dự kiến công bố kết quả 15/12/2026. Mùa 2027 chưa có lịch chính thức."
+      "notes": "CHƯA XÁC MINH LỆ PHÍ. Chưa xác minh lệ phí. Đã đọc bài phát động Facebook 22/10/2026. Đăng ký 22–30/10; hạn nộp 23:00 30/11/2026; dự kiến công bố kết quả 15/12/2026. Mùa 2027 chưa có lịch chính thức.",
+      "fee": "Chưa xác minh lệ phí."
     },
     {
       "id": "inspireli",
@@ -323,7 +338,7 @@
       "theme": "Đồ án sinh viên · Kiến trúc",
       "verified": false,
       "source": "https://www.inspireli.com/en/",
-      "notes": "Mùa 2026 có lịch gia hạn khác nhau theo khu vực; nguồn INSPIRELI liệt kê 30/06 cho Âu/Phi/Bắc Mỹ và cuối tháng 07 cho châu Á. Vì vậy không dự kiến một ngày cố định cho sinh viên Việt Nam.",
+      "notes": "CHƯA XÁC MINH LỆ PHÍ MÙA MỚI. Chưa xác minh lệ phí mùa mới. Mùa 2026: miễn phí. Nguồn đối chiếu: https://www.inspireli.com/en/awards/photogallery?realProject=1 (08/12/2026). Mùa 2026 có lịch gia hạn khác nhau theo khu vực; nguồn INSPIRELI liệt kê 30/06 cho Âu/Phi/Bắc Mỹ và cuối tháng 07 cho châu Á. Vì vậy không dự kiến một ngày cố định cho sinh viên Việt Nam.",
       "origin": "danh-muc-goc",
       "eligibilityClass": "year3_eligible",
       "eligibilityBasis": "Inspireli Awards chấp nhận sinh viên đang học kiến trúc, thiết kế đô thị, nội thất toàn cầu; dùng đồ án môn học.",
@@ -333,7 +348,8 @@
         6,
         7
       ],
-      "historicalDateReview": "Regional deadlines differed in 2026; Asia was reported as July 30/31. Do not project June 30 to Vietnam."
+      "historicalDateReview": "Regional deadlines differed in 2026; Asia was reported as July 30/31. Do not project June 30 to Vietnam.",
+      "fee": "Chưa xác minh lệ phí mùa mới. Mùa 2026: miễn phí."
     },
     {
       "id": "holcim",
@@ -343,13 +359,14 @@
       "theme": "Thiết kế bền vững",
       "verified": false,
       "source": "https://awards.holcimfoundation.org/faqs",
-      "notes": "Không còn căn cứ về mùa 2028 như tài liệu tham khảo cũ. Chỉ lưu để tra cứu lịch sử.",
+      "notes": "CHƯA XÁC MINH LỆ PHÍ MÙA MỚI. Chưa xác minh lệ phí mùa mới. Mùa 2025: miễn phí nộp bài. Nguồn đối chiếu: https://www.holcimfoundation.org/news/2025/awards-last-call (08/12/2026). Không còn căn cứ về mùa 2028 như tài liệu tham khảo cũ. Chỉ lưu để tra cứu lịch sử.",
       "origin": "danh-muc-goc",
       "eligibilityClass": "needs_review",
       "eligibilityBasis": "Holcim Foundation đã thông báo chu kỳ thứ 8 năm 2025 là chu kỳ cuối của giải thưởng; không lập lịch giả cho 2028.",
       "eligibilitySource": "https://www.holcimfoundation.org/news/2026/20-years-awards-announcement",
       "watchMonths": [],
-      "archived": true
+      "archived": true,
+      "fee": "Chưa xác minh lệ phí mùa mới. Mùa 2025: miễn phí nộp bài."
     },
     {
       "id": "timber",
@@ -359,7 +376,7 @@
       "theme": "Kết cấu gỗ",
       "verified": false,
       "source": "https://timberunlimited.co.nz/get-involved/timber-design-awards/2026-tda-finalists",
-      "notes": "Cần đối chiếu hạng mục sinh viên ở từng mùa.",
+      "notes": "CHƯA XÁC MINH LỆ PHÍ. Chưa xác minh lệ phí. Cần đối chiếu hạng mục sinh viên ở từng mùa.",
       "origin": "danh-muc-goc",
       "eligibilityClass": "not_year3",
       "eligibilityBasis": "Dù chấp nhận Year 3–4, hạng mục Student Design 2026 chỉ cho sinh viên đang học tại cơ sở đào tạo New Zealand; sinh viên học ở Việt Nam không đáp ứng.",
@@ -369,7 +386,8 @@
         3,
         6,
         7
-      ]
+      ],
+      "fee": "Chưa xác minh lệ phí."
     },
     {
       "id": "amp",
@@ -379,7 +397,7 @@
       "theme": "Kiến trúc · Đô thị",
       "verified": true,
       "source": "https://architectureprize.com/prize-2/",
-      "notes": "CÓ LỆ PHÍ. Có lệ phí dự thi; chưa xác nhận mức cụ thể. Các mốc 2027 đã được đăng trên website AMP; trang không nêu giờ cụ thể. Có phí dự thi.",
+      "notes": "CÓ LỆ PHÍ. Có lệ phí — €76 hoặc US$80/hồ sơ sinh viên theo biểu phí BTC 2027; có ưu đãi theo đợt. Nguồn đối chiếu: https://architectureprize.com/prize-2/ (08/12/2026). Các mốc 2027 đã được đăng trên website AMP; trang không nêu giờ cụ thể. Có phí dự thi.",
       "origin": "danh-muc-goc",
       "eligibilityClass": "year3_eligible",
       "eligibilityBasis": "AMP có hạng mục Student Architecture / Student profile, chấp nhận đồ án sinh viên và tác phẩm ý niệm, quốc tế.",
@@ -409,7 +427,7 @@
         }
       ],
       "verifiedAt": "2026-12-03",
-      "fee": "Có lệ phí dự thi; chưa xác nhận mức cụ thể."
+      "fee": "Có lệ phí — €76 hoặc US$80/hồ sơ sinh viên theo biểu phí BTC 2027; có ưu đãi theo đợt."
     },
     {
       "id": "aiac",
@@ -423,7 +441,8 @@
       "hiddenFromCompetitions": true,
       "eligibilityClass": "needs_review",
       "watchMonths": [],
-      "notes": "Chương trình atelier/workshop; chỉ đưa vào khi có vòng thi rõ ràng."
+      "notes": "CHƯA XÁC MINH LỆ PHÍ. Chưa xác minh lệ phí. Chương trình atelier/workshop; chỉ đưa vào khi có vòng thi rõ ràng.",
+      "fee": "Chưa xác minh lệ phí."
     },
     {
       "id": "tada",
@@ -433,7 +452,7 @@
       "theme": "Kiến trúc nhà ở",
       "verified": false,
       "source": "https://www.tostemasia.com/TADA/vn/index",
-      "notes": "Phân loại theo NEXTGEN; không mặc định đủ điều kiện cho các hạng mục chuyên nghiệp khác.",
+      "notes": "CHƯA XÁC MINH LỆ PHÍ. Chưa xác minh lệ phí. Phân loại theo NEXTGEN; không mặc định đủ điều kiện cho các hạng mục chuyên nghiệp khác.",
       "origin": "danh-muc-goc",
       "eligibilityClass": "year3_eligible",
       "eligibilityBasis": "Hạng mục NEXTGEN năm 2026 cho sinh viên, người mới tốt nghiệp và người làm nghề dưới 30 tuổi; các hạng mục built khác nhau.",
@@ -443,7 +462,8 @@
         9,
         10,
         11
-      ]
+      ],
+      "fee": "Chưa xác minh lệ phí."
     },
     {
       "id": "hutech-green-2026",
@@ -469,7 +489,8 @@
       ],
       "origin": "ngoai-danh-muc",
       "verifiedAt": "2026-12-03",
-      "notes": "Đây là hạn ĐĂNG KÝ, không phải hạn nộp phương án kiến trúc."
+      "notes": "CHƯA XÁC MINH LỆ PHÍ. Chưa xác minh lệ phí. Đây là hạn ĐĂNG KÝ, không phải hạn nộp phương án kiến trúc.",
+      "fee": "Chưa xác minh lệ phí."
     },
     {
       "id": "fad-floating-2026",
@@ -491,8 +512,9 @@
         "2026-12-15",
         "2026-12-29"
       ],
-      "notes": "Khoa Kiến trúc HAU đăng 09/09/2026 ghi hạn 15/12/2026; Báo Xây dựng đưa tin 29/10/2026 ghi hạn 29/12/2026. Chưa tìm được thể lệ sửa đổi của BTC. Nên chuẩn bị theo mốc sớm 15/12 và hỏi BTC; không đưa ngày xung đột lên lịch chính thức.",
-      "comparisonSource": "https://baoxaydung.vn/dai-hoc-kien-truc-ha-noi-phat-dong-cuoc-thi-thiet-ke-noi-that-cong-trinh-noi-192261029173422071.htm"
+      "notes": "CHƯA XÁC MINH LỆ PHÍ. Chưa xác minh lệ phí. Khoa Kiến trúc HAU đăng 09/09/2026 ghi hạn 15/12/2026; Báo Xây dựng đưa tin 29/10/2026 ghi hạn 29/12/2026. Chưa tìm được thể lệ sửa đổi của BTC. Nên chuẩn bị theo mốc sớm 15/12 và hỏi BTC; không đưa ngày xung đột lên lịch chính thức.",
+      "comparisonSource": "https://baoxaydung.vn/dai-hoc-kien-truc-ha-noi-phat-dong-cuoc-thi-thiet-ke-noi-that-cong-trinh-noi-192261029173422071.htm",
+      "fee": "Chưa xác minh lệ phí."
     },
     {
       "id": "loa-thanh",
@@ -509,7 +531,8 @@
         8
       ],
       "origin": "ngoai-danh-muc",
-      "notes": "Mùa 2026 đóng 31/08/2026; tháng theo dõi không phải hạn 2027."
+      "notes": "CHƯA XÁC MINH LỆ PHÍ. Chưa xác minh lệ phí. Mùa 2026 đóng 31/08/2026; tháng theo dõi không phải hạn 2027.",
+      "fee": "Chưa xác minh lệ phí."
     },
     {
       "id": "tada-pro",
@@ -529,7 +552,8 @@
         11
       ],
       "origin": "ngoai-danh-muc",
-      "notes": "Khác TADA NEXTGEN dành cho sinh viên."
+      "notes": "CHƯA XÁC MINH LỆ PHÍ. Chưa xác minh lệ phí. Khác TADA NEXTGEN dành cho sinh viên.",
+      "fee": "Chưa xác minh lệ phí."
     },
     {
       "id": "arcasia-sdc",
@@ -547,13 +571,14 @@
         6
       ],
       "origin": "ngoai-danh-muc",
-      "notes": "Chưa xác nhận kỳ 2027 và cách tuyển chọn đại diện Việt Nam.",
+      "notes": "CHƯA XÁC MINH LỆ PHÍ. Chưa xác minh lệ phí. Chưa xác nhận kỳ 2027 và cách tuyển chọn đại diện Việt Nam.",
       "historicalDeadline": {
         "date": "2026-06-10",
         "kind": "submission_to_member_institute",
         "source": "https://jia-intl.org/2026-4-23/",
         "notes": "ARCASIA SDC 2026, hạn nộp đến hội thành viên; thời hạn tuyển chọn tại Việt Nam có thể sớm hơn."
-      }
+      },
+      "fee": "Chưa xác minh lệ phí."
     },
     {
       "id": "tamayouz-graduation",
@@ -571,13 +596,14 @@
         8
       ],
       "origin": "ngoai-danh-muc",
-      "notes": "Chưa xác nhận kỳ, hạn nộp mới.",
+      "notes": "CHƯA XÁC MINH LỆ PHÍ MÙA MỚI. Chưa xác minh lệ phí mùa mới. Mùa 2026: có lệ phí đăng ký, chưa xác nhận mức cụ thể từ BTC. Nguồn đối chiếu: https://tamayouz-award.com/architecture-graduation-projects-award/ (08/12/2026). Chưa xác nhận kỳ, hạn nộp mới.",
       "historicalDeadline": {
         "date": "2026-08-16",
         "kind": "submission",
         "source": "https://tamayouz-award.com/architecture-graduation-projects-award/",
         "notes": "Tamayouz Graduation Projects 2026, hạn nộp 16/08/2026 18:00 GMT; 2027 chưa xác minh."
-      }
+      },
+      "fee": "Chưa xác minh lệ phí mùa mới. Mùa 2026: có lệ phí đăng ký, chưa xác nhận mức cụ thể từ BTC."
     },
     {
       "id": "buildner-oak-moon-2027",
@@ -658,10 +684,10 @@
         }
       ],
       "watchMonths": [],
-      "fee": "Miễn phí tham dự và phát hành hồ sơ (theo bài truyền thông).",
+      "fee": "Chưa xác minh lệ phí chính thức; bài truyền thông ghi miễn phí tham dự và phát hành hồ sơ.",
       "verifiedAt": "2026-12-03",
       "origin": "bao-cao-bang-2026",
-      "notes": "CẢNH BÁO: Bài truyền thông AIF được đọc trực tiếp qua phiên Facebook đã đăng nhập và ghi hạn 17:00 ngày 31/01/2027 và bảng sinh viên. Báo Cao Bằng 29/10/2026 vẫn ghi hạn 09/11/2026, lịch chấm tháng 01/2027. Chưa có tài liệu sửa đổi từ Sở Xây dựng được đối chiếu độc lập. Trên web mốc mới phải gắn nhãn bài đăng chưa xác minh, không đưa vào .ics chính thức.",
+      "notes": "CHƯA XÁC MINH LỆ PHÍ. Chưa xác minh lệ phí chính thức; bài truyền thông ghi miễn phí tham dự và phát hành hồ sơ. CẢNH BÁO: Bài truyền thông AIF được đọc trực tiếp qua phiên Facebook đã đăng nhập và ghi hạn 17:00 ngày 31/01/2027 và bảng sinh viên. Báo Cao Bằng 29/10/2026 vẫn ghi hạn 09/11/2026, lịch chấm tháng 01/2027. Chưa có tài liệu sửa đổi từ Sở Xây dựng được đối chiếu độc lập. Trên web mốc mới phải gắn nhãn bài đăng chưa xác minh, không đưa vào .ics chính thức.",
       "deadlineReported": true,
       "deadlineVerification": "user_transcribed_facebook_communications_post_pending_organizer_crosscheck",
       "verificationStatus": "pending_official_revision_confirmation",
@@ -750,9 +776,9 @@
         "isoUtc": "2026-12-31T16:59:00Z"
       },
       "watchMonths": [],
-      "fee": "Chưa công bố trong bài đã đọc.",
+      "fee": "Chưa xác minh lệ phí — Chưa công bố trong bài đã đọc.",
       "prizes": "Đồ án tham gia và lọt vào Shortlist nhận chứng nhận BTC; chưa xác định giải thưởng khác.",
-      "notes": "Bài mở cổng của BTC đã đọc trực tiếp: 19:00 ngày 02/12/2026 đến 23:59 ngày 31/12/2026. Đây là hạn đóng cổng đăng ký, chưa xác định hạn nộp đồ án riêng. Giờ Việt Nam được suy theo bối cảnh. Form: https://forms.gle/Zhy19V3EQY7AWHci7 — chưa đọc được thể lệ chi tiết; cần kiểm tra trước khi dự thi.",
+      "notes": "CHƯA XÁC MINH LỆ PHÍ. Chưa xác minh lệ phí — Chưa công bố trong bài đã đọc. Bài mở cổng của BTC đã đọc trực tiếp: 19:00 ngày 02/12/2026 đến 23:59 ngày 31/12/2026. Đây là hạn đóng cổng đăng ký, chưa xác định hạn nộp đồ án riêng. Giờ Việt Nam được suy theo bối cảnh. Form: https://forms.gle/Zhy19V3EQY7AWHci7 — chưa đọc được thể lệ chi tiết; cần kiểm tra trước khi dự thi.",
       "origin": "user-submitted-facebook",
       "facebookPostRead": {
         "checkedAt": "2026-12-03",
@@ -784,9 +810,9 @@
       "eligibilityClass": "needs_review",
       "eligibilityBasis": "Cần kiểm tra hạng mục và yêu cầu ngành học cụ thể.",
       "eligibilitySource": "https://vnia.vn/giai-thuong-thiet-ke-noi-that-trinh-huu-ngoc-2026-chinh-thuc-mo-cong-nhan-ho-so-dang-ky-va-de-cu/",
-      "fee": "Chưa kiểm tra mức phí.",
+      "fee": "Chưa xác minh lệ phí — Chưa kiểm tra mức phí.",
       "watchMonths": [],
-      "notes": "Hội Nội thất Việt Nam và Trường Đại học Mỹ thuật Công nghiệp tổ chức; hạn nhận hồ sơ."
+      "notes": "CHƯA XÁC MINH LỆ PHÍ. Chưa xác minh lệ phí — Chưa kiểm tra mức phí. Hội Nội thất Việt Nam và Trường Đại học Mỹ thuật Công nghiệp tổ chức; hạn nhận hồ sơ."
     },
     {
       "id": "asia-design-prize-2027",
@@ -990,9 +1016,9 @@
       "eligibilityClass": "needs_review",
       "eligibilityBasis": "Dành cho sinh viên đang học chương trình nội thất hoặc kiến trúc nội thất. Sinh viên kiến trúc chung cần hỏi BTC.",
       "eligibilitySource": "https://iida.org/submissions/2027-iida-student-design-competition",
-      "fee": "Chưa kiểm tra biểu phí 2027.",
+      "fee": "Chưa xác minh lệ phí — Chưa kiểm tra biểu phí 2027.",
       "watchMonths": [],
-      "notes": "Mở nhận bài 04/01/2027; chưa xác nhận giờ đóng cổng.",
+      "notes": "CHƯA XÁC MINH LỆ PHÍ. Chưa xác minh lệ phí — Chưa kiểm tra biểu phí 2027. Mở nhận bài 04/01/2027; chưa xác nhận giờ đóng cổng.",
       "accepting": false
     },
     {
@@ -1041,9 +1067,9 @@
       "eligibilityClass": "needs_review",
       "eligibilityBasis": "Nguồn BTC nêu sinh viên kiến trúc, nhóm 1–3 người; chưa xác minh đầy đủ điều kiện quốc gia/năm học.",
       "eligibilitySource": "https://opportunites.f-maj.org/opportunites/etudiants-jeunes/graines-avenir",
-      "fee": "Chưa đối chiếu thể lệ đầy đủ.",
+      "fee": "Miễn phí — mùa 2027; không có tiền thưởng hoặc hiện vật.",
       "watchMonths": [],
-      "notes": "Hạn nộp theo thông báo Fonds MAJ; cần đọc thể lệ và yêu cầu ngôn ngữ trước khi đăng ký."
+      "notes": "MIỄN PHÍ. Miễn phí — mùa 2027; không có tiền thưởng hoặc hiện vật. Nguồn đối chiếu: https://opportunites.f-maj.org/opportunites/etudiants-jeunes/graines-avenir (08/12/2026). Hạn nộp theo thông báo Fonds MAJ; cần đọc thể lệ và yêu cầu ngôn ngữ trước khi đăng ký."
     },
     {
       "id": "saint-gobain-asc-2027",
@@ -1058,9 +1084,9 @@
       "eligibilityClass": "needs_review",
       "eligibilityBasis": "Cuộc thi sinh viên qua vòng quốc gia; chưa xác nhận lịch hoặc điều kiện vòng Việt Nam.",
       "eligibilitySource": "https://architecture-student-contest.saint-gobain.com/edition-2027-madrid",
-      "fee": "Chưa kiểm tra.",
+      "fee": "Miễn phí nộp bài vòng quốc gia và quốc tế theo quy chế chung 2027; chưa xác nhận lịch/điều kiện vòng Việt Nam.",
       "watchMonths": [],
-      "notes": "Đã công bố đề Madrid. Không lấy lịch vòng quốc gia khác làm hạn cho sinh viên Việt Nam."
+      "notes": "MIỄN PHÍ. Miễn phí nộp bài vòng quốc gia và quốc tế theo quy chế chung 2027; chưa xác nhận lịch/điều kiện vòng Việt Nam. Nguồn đối chiếu: https://www.saint-gobain.es/documents/nuestros-negocios/bases-asc-2027.pdf (08/12/2026). Đã công bố đề Madrid. Không lấy lịch vòng quốc gia khác làm hạn cho sinh viên Việt Nam."
     },
     {
       "id": "vn-national-architecture-2026-2027",
@@ -1082,9 +1108,9 @@
       "eligibilityClass": "needs_review",
       "eligibilityBasis": "Giải nghề nghiệp; kiểm tra thể lệ hạng mục và điều kiện tác giả, không mặc định sinh viên đủ điều kiện.",
       "eligibilitySource": "https://www.tapchikientruc.com.vn/tin-tuc/phat-dong-giai-thuong-kien-truc-quoc-gia-2026-2027-thuc-day-sang-tao-huong-toi-phat-trien-ben-vung.html",
-      "fee": "Chưa kiểm tra.",
+      "fee": "Chưa xác minh lệ phí — Chưa kiểm tra.",
       "watchMonths": [],
-      "notes": "Hạn nhận hồ sơ theo thông báo chính thức."
+      "notes": "CHƯA XÁC MINH LỆ PHÍ. Chưa xác minh lệ phí — Chưa kiểm tra. Hạn nhận hồ sơ theo thông báo chính thức."
     },
     {
       "id": "creative-space-hanoi",
@@ -1099,9 +1125,9 @@
       "eligibilityClass": "year3_eligible",
       "eligibilityBasis": "Mùa 2026 có nhóm không chuyên bao gồm sinh viên kiến trúc; mùa mới có thể thay đổi.",
       "eligibilitySource": "https://www.tapchikientruc.com.vn/tin-tuc/the-le-cuoc-thi-thiet-ke-khong-gian-sang-tao-2026-voi-chu-de-ha-noi-danh-thuc-khong-gian-do-thi.html",
-      "fee": "Chưa có thông báo mùa mới.",
+      "fee": "Chưa xác minh lệ phí — Chưa có thông báo mùa mới.",
       "watchMonths": [],
-      "notes": "Mùa 2026 đã kết thúc nhận bài; chưa công bố mùa 2027."
+      "notes": "CHƯA XÁC MINH LỆ PHÍ. Chưa xác minh lệ phí — Chưa có thông báo mùa mới. Mùa 2026 đã kết thúc nhận bài; chưa công bố mùa 2027."
     },
     {
       "id": "lac-landscape",
@@ -1117,9 +1143,10 @@
       "eligibilitySource": "https://www.ktcq.edu.vn/lac-2026-chinh-thuc-phat-dong-cuoc-thi-thiet-ke-diem-dung-nghi-trong-vuon-hoa-cong-cong.html",
       "origin": "manual-source-expansion-2026-12-03",
       "watchMonths": [],
-      "notes": "Chi hội KTS Cảnh quan Việt Nam và ECUE tổ chức. Mùa 2026 đã trao giải ngày 04/11. Chưa có thông báo mùa mới.",
+      "notes": "CHƯA XÁC MINH LỆ PHÍ. Chưa xác minh lệ phí. Chi hội KTS Cảnh quan Việt Nam và ECUE tổ chức. Mùa 2026 đã trao giải ngày 04/11. Chưa có thông báo mùa mới.",
       "organizerWebsite": "https://www.ktcq.edu.vn/",
-      "resultSource": "https://ktcq.edu.vn/le-trao-giai-cuoc-thi-thiet-ke-sang-tao-diem-dung-chan-trong-vuon-hoa-cong-cong.html"
+      "resultSource": "https://ktcq.edu.vn/le-trao-giai-cuoc-thi-thiet-ke-sang-tao-diem-dung-chan-trong-vuon-hoa-cong-cong.html",
+      "fee": "Chưa xác minh lệ phí."
     },
     {
       "id": "genesis-green-living",
@@ -1135,8 +1162,9 @@
       "eligibilitySource": "https://genesiseco.vn/tin-tuc/khoi-dong-cuoc-thi-thiet-ke-kien-truc-genesis-green-living-challenge-2026-urban-pulse",
       "origin": "manual-source-expansion-2026-12-03",
       "watchMonths": [],
-      "notes": "Mùa Urban Pulse 2026 đã trao giải; chưa có lịch mùa mới.",
-      "organizerWebsite": "https://www.urbanpulse.vn/"
+      "notes": "CHƯA XÁC MINH LỆ PHÍ. Chưa xác minh lệ phí. Mùa Urban Pulse 2026 đã trao giải; chưa có lịch mùa mới.",
+      "organizerWebsite": "https://www.urbanpulse.vn/",
+      "fee": "Chưa xác minh lệ phí."
     },
     {
       "id": "gop-vat-thanh-canh",
@@ -1152,7 +1180,8 @@
       "eligibilitySource": "https://tdmu.edu.vn/cuoc-song-sinh-vien/bang-tin-hoat-dong-sinh-vien-tong-hop/sinh-vien-nganh-kien-truc-dat-giai-tai-cuoc-thi-hoc-thuat-gop-vat-thanh-canh-nam-2026-1",
       "origin": "manual-source-expansion-2026-12-03",
       "watchMonths": [],
-      "notes": "SIHUB và Gallery Architecture & Materials tổ chức trong Smart Green Living Expo 2026; mùa 2026 đã có kết quả."
+      "notes": "CHƯA XÁC MINH LỆ PHÍ. Chưa xác minh lệ phí. SIHUB và Gallery Architecture & Materials tổ chức trong Smart Green Living Expo 2026; mùa 2026 đã có kết quả.",
+      "fee": "Chưa xác minh lệ phí."
     },
     {
       "id": "green-student-vn",
@@ -1168,7 +1197,8 @@
       "eligibilitySource": "https://kientrucvietnam.org.vn/giai-thuong-kien-truc-xanh-sinh-vien-2026/",
       "origin": "manual-source-expansion-2026-12-03",
       "watchMonths": [],
-      "notes": "Giải tổ chức từ năm 2017; chưa công bố lịch nhận đồ án mùa tiếp theo."
+      "notes": "CHƯA XÁC MINH LỆ PHÍ. Chưa xác minh lệ phí. Giải tổ chức từ năm 2017; chưa công bố lịch nhận đồ án mùa tiếp theo.",
+      "fee": "Chưa xác minh lệ phí."
     },
     {
       "id": "disaster-adaptation-vn",
@@ -1184,7 +1214,8 @@
       "eligibilitySource": "https://mattran.org.vn/hoat-dong/phat-dong-cuoc-thi-thiet-ke-cong-trinh-va-giai-phap-thich-ung-phong-chong-thien-tai-tai-viet-nam-73306.html",
       "origin": "manual-source-expansion-2026-12-03",
       "watchMonths": [],
-      "notes": "Đợt 2026 đã qua hạn nhận hồ sơ; chưa có thông báo đợt mới. Không giả định là giải thường niên."
+      "notes": "CHƯA XÁC MINH LỆ PHÍ. Chưa xác minh lệ phí. Đợt 2026 đã qua hạn nhận hồ sơ; chưa có thông báo đợt mới. Không giả định là giải thường niên.",
+      "fee": "Chưa xác minh lệ phí."
     },
     {
       "id": "prime-iconic",
@@ -1200,7 +1231,8 @@
       "eligibilitySource": "https://www.prime.vn/vi/tin-prime/prime-iconic-design-contest-26",
       "origin": "manual-source-expansion-2026-12-03",
       "watchMonths": [],
-      "notes": "Đã trao giải ngày 03/06/2026; chưa công bố mùa tiếp theo."
+      "notes": "CHƯA XÁC MINH LỆ PHÍ. Chưa xác minh lệ phí. Đã trao giải ngày 03/06/2026; chưa công bố mùa tiếp theo.",
+      "fee": "Chưa xác minh lệ phí."
     },
     {
       "id": "viet-furniture-design",
@@ -1216,7 +1248,8 @@
       "eligibilitySource": "https://www.designplus.vn/en/tin-tuc/414",
       "origin": "manual-source-expansion-2026-12-03",
       "watchMonths": [],
-      "notes": "Mùa 2026 đã qua hạn đăng ký 21/09 và sơ khảo 15/10; chưa có lịch mới."
+      "notes": "CHƯA XÁC MINH LỆ PHÍ. Chưa xác minh lệ phí. Mùa 2026 đã qua hạn đăng ký 21/09 và sơ khảo 15/10; chưa có lịch mới.",
+      "fee": "Chưa xác minh lệ phí."
     },
     {
       "id": "national-architecture-student-festival",
@@ -1232,7 +1265,8 @@
       "eligibilitySource": "https://www.tapchikientruc.com.vn/dao-tao/festival-sinh-vien-kien-truc-toan-quoc-lan-thu-xv-the-he-kts-tre-buoc-vao-ky-nguyen-cong-nghe.html",
       "origin": "manual-source-expansion-2026-12-03",
       "watchMonths": [],
-      "notes": "Kỳ XV đã diễn ra tháng 4/2026; kỳ XVI năm 2028 giao Trường Khoa học Liên ngành và Nghệ thuật, ĐHQGHN đăng cai."
+      "notes": "CHƯA XÁC MINH LỆ PHÍ. Chưa xác minh lệ phí. Kỳ XV đã diễn ra tháng 4/2026; kỳ XVI năm 2028 giao Trường Khoa học Liên ngành và Nghệ thuật, ĐHQGHN đăng cai.",
+      "fee": "Chưa xác minh lệ phí."
     },
     {
       "id": "golden-trezzini",
@@ -1250,8 +1284,8 @@
       "watchMonths": [
         2
       ],
-      "notes": "BTC xác nhận mở cổng tháng 02/2027; chưa công bố ngày cụ thể. FAQ hiện hành xác nhận miễn phí. Không tự đặt ngày hạn.",
-      "fee": "Miễn phí theo FAQ hiện hành; kiểm tra thể lệ 2027."
+      "notes": "CHƯA XÁC MINH LỆ PHÍ MÙA MỚI. Chưa xác minh lệ phí mùa 2027; FAQ hiện hành trong hồ sơ cũ ghi miễn phí. BTC xác nhận mở cổng tháng 02/2027; chưa công bố ngày cụ thể. FAQ hiện hành xác nhận miễn phí. Không tự đặt ngày hạn.",
+      "fee": "Chưa xác minh lệ phí mùa 2027; FAQ hiện hành trong hồ sơ cũ ghi miễn phí."
     },
     {
       "id": "uia-hyp-cup",
@@ -1267,7 +1301,8 @@
       "eligibilitySource": "https://illustrarch.com/competitions/uia-hyp-cup-2026-international-student-competition-in-architectural-design",
       "origin": "manual-source-expansion-2026-12-03",
       "watchMonths": [],
-      "notes": "Mùa 2026 đã qua hạn; chưa công bố thể lệ 2027. Kiểm tra phí và quy định khi mở mùa mới."
+      "notes": "CHƯA XÁC MINH LỆ PHÍ MÙA MỚI. Chưa xác minh lệ phí mùa 2027. Mùa 2025: €50/nhóm quốc tế; mùa 2026: có thông tin nhóm quốc tế miễn phí từ nguồn thứ cấp, cần đối chiếu quy chế BTC. Nguồn đối chiếu: https://hypcup.uedmagazine.net/HYPCUP/2025/en_rule.html (08/12/2026). Mùa 2026 đã qua hạn; chưa công bố thể lệ 2027. Kiểm tra phí và quy định khi mở mùa mới.",
+      "fee": "Chưa xác minh lệ phí mùa 2027. Mùa 2025: €50/nhóm quốc tế; mùa 2026: có thông tin nhóm quốc tế miễn phí từ nguồn thứ cấp, cần đối chiếu quy chế BTC."
     },
     {
       "id": "yac-house-poetry-2026",
@@ -1307,7 +1342,7 @@
       "eligibilitySource": "https://www.cie.co.at/news/cie-global-student-challenge-2027",
       "origin": "manual-source-expansion-2026-12-03",
       "watchMonths": [],
-      "notes": "Cuộc thi liên ngành về ánh sáng và AI. Có thể đóng sớm khi đủ 300 bài. Xem yêu cầu sản phẩm trước khi làm.",
+      "notes": "MIỄN PHÍ. Miễn phí theo thông báo CIE. Cuộc thi liên ngành về ánh sáng và AI. Có thể đóng sớm khi đủ 300 bài. Xem yêu cầu sản phẩm trước khi làm.",
       "verifiedAt": "2026-12-03",
       "deadline": {
         "kind": "submission",
@@ -1334,13 +1369,14 @@
       "eligibilitySource": "https://www.futureprojects.architectural-review.com/2027/en/page/entry-information",
       "origin": "manual-source-expansion-2026-12-03",
       "watchMonths": [],
-      "notes": "Hạn cuối theo trang chính thức; giải sinh viên £500. Kiểm tra chi phí và điều kiện.",
+      "notes": "CHƯA XÁC MINH LỆ PHÍ. Có thông tin thu phí hạng mục sinh viên từ nguồn thứ cấp; chưa đối chiếu biểu phí BTC 2027. Nguồn đối chiếu: https://www.awardwatch.net/competitions/ar-future-projects-awards-2027 (08/12/2026). Hạn cuối theo trang chính thức; giải sinh viên £500. Kiểm tra chi phí và điều kiện.",
       "verifiedAt": "2026-12-03",
       "deadline": {
         "kind": "submission",
         "date": "2026-12-04",
         "precision": "date_only"
-      }
+      },
+      "fee": "Có thông tin thu phí hạng mục sinh viên từ nguồn thứ cấp; chưa đối chiếu biểu phí BTC 2027."
     },
     {
       "id": "iki-cocreation",
@@ -1356,7 +1392,8 @@
       "eligibilitySource": "https://ikicocreation.ikivillage.vn/",
       "origin": "manual-source-expansion-2026-12-03",
       "watchMonths": [],
-      "notes": "Mùa 2026 đã qua vòng 1; chưa có thông báo mùa tiếp theo. Không tự suy ra lịch năm 2027."
+      "notes": "CHƯA XÁC MINH LỆ PHÍ. Chưa xác minh lệ phí. Mùa 2026 đã qua vòng 1; chưa có thông báo mùa tiếp theo. Không tự suy ra lịch năm 2027.",
+      "fee": "Chưa xác minh lệ phí."
     },
     {
       "id": "v-acara",
@@ -1372,8 +1409,9 @@
       "eligibilitySource": "https://archihau.edu.vn/cuoc-thi-giai-thuong/",
       "origin": "manual-source-expansion-2026-12-03",
       "watchMonths": [],
-      "notes": "Chỉ theo dõi nguồn trường; chưa đọc được toàn văn thông báo vòng loại. Không đồng nhất với ARCASIA Student's Architectural Design Competition.",
-      "comparisonSource": "https://archihau.edu.vn/cuoc-thi-v-acara-2026-vong-loai-viet-nam-cuoc-thi-thiet-ke-kien-truc-danh-cho-sinh-vien-chau-a-lan-thu-15-acara"
+      "notes": "CHƯA XÁC MINH LỆ PHÍ. Chưa xác minh lệ phí. Chỉ theo dõi nguồn trường; chưa đọc được toàn văn thông báo vòng loại. Không đồng nhất với ARCASIA Student's Architectural Design Competition.",
+      "comparisonSource": "https://archihau.edu.vn/cuoc-thi-v-acara-2026-vong-loai-viet-nam-cuoc-thi-thiet-ke-kien-truc-danh-cho-sinh-vien-chau-a-lan-thu-15-acara",
+      "fee": "Chưa xác minh lệ phí."
     },
     {
       "id": "xfigura-rework-2026",
@@ -1395,7 +1433,7 @@
       },
       "source": "https://xfigura.ai/rework",
       "verifiedAt": "2026-12-03",
-      "notes": "Tổng giải thưởng 15.000 USD; giải sinh viên 1.000 USD. Bắt buộc sử dụng xFigura, nộp board, ảnh, thuyết minh và video 30–60 giây. Chưa công bố hạn đăng ký riêng; kết quả 22/12/2026.",
+      "notes": "MIỄN PHÍ. Miễn phí, cần tài khoản xFigura miễn phí. Tổng giải thưởng 15.000 USD; giải sinh viên 1.000 USD. Bắt buộc sử dụng xFigura, nộp board, ảnh, thuyết minh và video 30–60 giây. Chưa công bố hạn đăng ký riêng; kết quả 22/12/2026.",
       "origin": "ngoai-danh-muc",
       "eligibilityClass": "year3_eligible",
       "eligibilityBasis": "Sinh viên từ 18 tuổi trên toàn thế giới.",
