@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-07T23:57:24Z",
+  "checkedAt": "2026-12-07T23:58:23Z",
   "mode": "evidence_review_only",
   "aiConfigured": false,
   "items": [
@@ -11,7 +11,7 @@
       "contestIds": [
         "archdaily-2027"
       ],
-      "checkedAt": "2026-12-07T23:57:24Z",
+      "checkedAt": "2026-12-07T23:58:23Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://www.archdaily.com/campus/awards/2027/terms-conditions",
@@ -49,7 +49,7 @@
         ]
       },
       "evidenceHash": "a53946fbb9b956f08f6c8d980534263947aa0680d92691e89f879920e81e818a",
-      "lastSuccessfulAt": "2026-12-07T23:57:24Z"
+      "lastSuccessfulAt": "2026-12-07T23:58:23Z"
     },
     {
       "url": "https://ifdesign.com/en/if-design-student-award",
@@ -58,7 +58,7 @@
       "contestIds": [
         "if-student-2027"
       ],
-      "checkedAt": "2026-12-07T23:57:24Z",
+      "checkedAt": "2026-12-07T23:58:23Z",
       "verified": false,
       "status": "source_error",
       "error": "HTTP 403",
@@ -74,7 +74,7 @@
       "contestIds": [
         "if-student-2027"
       ],
-      "checkedAt": "2026-12-07T23:57:24Z",
+      "checkedAt": "2026-12-07T23:58:23Z",
       "verified": false,
       "status": "source_error",
       "error": "HTTP 403",
@@ -90,7 +90,7 @@
       "contestIds": [
         "asda"
       ],
-      "checkedAt": "2026-12-07T23:57:24Z",
+      "checkedAt": "2026-12-07T23:58:23Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://asda.americanstandard-apac.com/vn/",
@@ -117,7 +117,7 @@
         ]
       },
       "evidenceHash": "0e86025f9720ed6caef7892f8740e20d93700fa3378237cef896b7b38f801cc2",
-      "lastSuccessfulAt": "2026-12-07T23:57:24Z"
+      "lastSuccessfulAt": "2026-12-07T23:58:23Z"
     },
     {
       "url": "https://asda.americanstandard-apac.com/faq/",
@@ -126,7 +126,7 @@
       "contestIds": [
         "asda"
       ],
-      "checkedAt": "2026-12-07T23:57:24Z",
+      "checkedAt": "2026-12-07T23:58:23Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://asda.americanstandard-apac.com/faq/",
@@ -153,7 +153,7 @@
         ]
       },
       "evidenceHash": "fff335ab14d726c7903d66f5c94bb8b43e0fc13a57fac15b4fb884e6b47f9fec",
-      "lastSuccessfulAt": "2026-12-07T23:57:24Z"
+      "lastSuccessfulAt": "2026-12-07T23:58:23Z"
     },
     {
       "url": "https://ayda.com.vn/",
@@ -162,7 +162,7 @@
       "contestIds": [
         "ayda"
       ],
-      "checkedAt": "2026-12-07T23:57:24Z",
+      "checkedAt": "2026-12-07T23:58:23Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://ayda.com.vn/",
@@ -186,7 +186,7 @@
         ]
       },
       "evidenceHash": "589d731d64cfdcee11165e043dbe99f49199dd8814191fe4d6f0f1340136aab3",
-      "lastSuccessfulAt": "2026-12-07T23:57:24Z"
+      "lastSuccessfulAt": "2026-12-07T23:58:23Z"
     },
     {
       "url": "https://jcworkshop.vn/",
@@ -195,7 +195,7 @@
       "contestIds": [
         "jc"
       ],
-      "checkedAt": "2026-12-07T23:57:24Z",
+      "checkedAt": "2026-12-07T23:58:23Z",
       "verified": false,
       "status": "source_error",
       "error": "ValueError",
@@ -211,7 +211,7 @@
       "contestIds": [
         "mass-timber-tdc"
       ],
-      "checkedAt": "2026-12-07T23:57:24Z",
+      "checkedAt": "2026-12-07T23:58:23Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://uah.edu.vn/phat-dong-cuoc-thi-mass-timber-design-awards-2026-by-tdc-ket-noi-dao-tao-voi-cong-trinh-thuc-te",
@@ -237,7 +237,7 @@
         ]
       },
       "evidenceHash": "31122e2d505cbbe78fb24a5b05838b5a1554e3c8faa5dc9b7e2e90925cdc5048",
-      "lastSuccessfulAt": "2026-12-07T23:57:24Z"
+      "lastSuccessfulAt": "2026-12-07T23:58:23Z"
     },
     {
       "url": "https://luma.com/0k6sfvio",
@@ -246,7 +246,7 @@
       "contestIds": [
         "netzero"
       ],
-      "checkedAt": "2026-12-07T23:57:24Z",
+      "checkedAt": "2026-12-07T23:58:23Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://luma.com/0k6sfvio",
@@ -262,7 +262,7 @@
         ]
       },
       "evidenceHash": "7de79f0130d8dfde480f53e868eea00509627e49371dac4eaf02ba7c4210d4ce",
-      "lastSuccessfulAt": "2026-12-07T23:57:24Z"
+      "lastSuccessfulAt": "2026-12-07T23:58:23Z"
     },
     {
       "url": "https://saca.com.vn/vn/hiep-hoi-saca-bao-tro-truyen-thong-cuoc-thi-uah-iae-2026-kien-tao-ban-sac-do-thi-tu-nep-song-cong-dong.html",
@@ -271,7 +271,7 @@
       "contestIds": [
         "uah-iae"
       ],
-      "checkedAt": "2026-12-07T23:57:24Z",
+      "checkedAt": "2026-12-07T23:58:23Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://saca.com.vn/vn/hiep-hoi-saca-bao-tro-truyen-thong-cuoc-thi-uah-iae-2026-kien-tao-ban-sac-do-thi-tu-nep-song-cong-dong.html",
@@ -285,7 +285,7 @@
         "other": []
       },
       "evidenceHash": "4136c46bfdf9e2191ba2291a3c9f7012fef3970fb3d0a4ffdafd9fd536f10a5c",
-      "lastSuccessfulAt": "2026-12-07T23:57:24Z"
+      "lastSuccessfulAt": "2026-12-07T23:58:23Z"
     },
     {
       "url": "https://archihau.edu.vn/buoi-giao-giang-de-cuoc-thi-psp03-public-spaces-for-people/",
@@ -294,7 +294,7 @@
       "contestIds": [
         "psp"
       ],
-      "checkedAt": "2026-12-07T23:57:24Z",
+      "checkedAt": "2026-12-07T23:58:23Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://archihau.edu.vn/buoi-giao-giang-de-cuoc-thi-psp03-public-spaces-for-people/",
@@ -323,7 +323,7 @@
         ]
       },
       "evidenceHash": "620de484d1d850f0c84c5dc048a0ceacf7177b999b6e8210c0b729b4b77e25bf",
-      "lastSuccessfulAt": "2026-12-07T23:57:24Z"
+      "lastSuccessfulAt": "2026-12-07T23:58:23Z"
     },
     {
       "url": "https://www.designplus.vn/tin-tuc/413",
@@ -332,7 +332,7 @@
       "contestIds": [
         "toto"
       ],
-      "checkedAt": "2026-12-07T23:57:24Z",
+      "checkedAt": "2026-12-07T23:58:23Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://www.designplus.vn/tin-tuc/413",
@@ -350,7 +350,7 @@
         ]
       },
       "evidenceHash": "6aba68b8a8df8780decbe25091a81b35db24f61d1202999516eb92a57e0ecc55",
-      "lastSuccessfulAt": "2026-12-07T23:57:24Z"
+      "lastSuccessfulAt": "2026-12-07T23:58:23Z"
     },
     {
       "url": "https://www.inspireli.com/en/",
@@ -359,7 +359,7 @@
       "contestIds": [
         "inspireli"
       ],
-      "checkedAt": "2026-12-07T23:57:24Z",
+      "checkedAt": "2026-12-07T23:58:23Z",
       "verified": false,
       "status": "source_error",
       "error": "HTTP 403",
@@ -375,7 +375,7 @@
       "contestIds": [
         "inspireli"
       ],
-      "checkedAt": "2026-12-07T23:57:24Z",
+      "checkedAt": "2026-12-07T23:58:23Z",
       "verified": false,
       "status": "source_error",
       "error": "HTTP 403",
@@ -391,7 +391,7 @@
       "contestIds": [
         "timber"
       ],
-      "checkedAt": "2026-12-07T23:57:24Z",
+      "checkedAt": "2026-12-07T23:58:23Z",
       "verified": false,
       "status": "source_error",
       "error": "HTTP 404",
@@ -407,7 +407,7 @@
       "contestIds": [
         "timber"
       ],
-      "checkedAt": "2026-12-07T23:57:24Z",
+      "checkedAt": "2026-12-07T23:58:23Z",
       "verified": false,
       "status": "source_error",
       "error": "ValueError",
@@ -423,7 +423,7 @@
       "contestIds": [
         "amp"
       ],
-      "checkedAt": "2026-12-07T23:57:24Z",
+      "checkedAt": "2026-12-07T23:58:23Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://architectureprize.com/prize-2/",
@@ -468,7 +468,7 @@
         ]
       },
       "evidenceHash": "44bef4587574c5720da8beaf1346782ced8b166898e1508a877b7fe9f655b288",
-      "lastSuccessfulAt": "2026-12-07T23:57:24Z"
+      "lastSuccessfulAt": "2026-12-07T23:58:23Z"
     },
     {
       "url": "https://architectureprize.com/student-architecture-award/",
@@ -477,7 +477,7 @@
       "contestIds": [
         "amp"
       ],
-      "checkedAt": "2026-12-07T23:57:24Z",
+      "checkedAt": "2026-12-07T23:58:23Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://architectureprize.com/student-architecture-award/",
@@ -510,7 +510,7 @@
         ]
       },
       "evidenceHash": "fd9e7cda27c8cb1d322ea5a21373ffa5db01505c0f69770c7db8dd4b77c5ae02",
-      "lastSuccessfulAt": "2026-12-07T23:57:24Z"
+      "lastSuccessfulAt": "2026-12-07T23:58:23Z"
     },
     {
       "url": "https://aiac-edu.com/en-us/home/",
@@ -519,7 +519,7 @@
       "contestIds": [
         "aiac"
       ],
-      "checkedAt": "2026-12-07T23:57:24Z",
+      "checkedAt": "2026-12-07T23:58:23Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://aiac-edu.com/en-us/home/",
@@ -538,7 +538,7 @@
         ]
       },
       "evidenceHash": "c5716e9d2b4418c093d40d213981df5c2b441a7386b76e9eb60797c439cf1c21",
-      "lastSuccessfulAt": "2026-12-07T23:57:24Z"
+      "lastSuccessfulAt": "2026-12-07T23:58:23Z"
     },
     {
       "url": "https://www.tostemasia.com/TADA/vn/index",
@@ -547,7 +547,7 @@
       "contestIds": [
         "tada"
       ],
-      "checkedAt": "2026-12-07T23:57:24Z",
+      "checkedAt": "2026-12-07T23:58:23Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://www.tostemasia.com/TADA/vn/index",
@@ -585,7 +585,7 @@
         ]
       },
       "evidenceHash": "a73feb6bd5e3adea288c90d4e73c0c51ec5c18114c72745fd1b71d08c8acc24c",
-      "lastSuccessfulAt": "2026-12-07T23:57:24Z"
+      "lastSuccessfulAt": "2026-12-07T23:58:23Z"
     },
     {
       "url": "https://tostemasia.com/TADA/en/entry-information",
@@ -595,7 +595,7 @@
         "tada",
         "tada-pro"
       ],
-      "checkedAt": "2026-12-07T23:57:24Z",
+      "checkedAt": "2026-12-07T23:58:23Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://tostemasia.com/TADA/en/entry-information",
@@ -611,7 +611,7 @@
         "other": []
       },
       "evidenceHash": "43d751859029e6b635d98dfb57be75918fff638b399d17cf87dadcf066ad6f48",
-      "lastSuccessfulAt": "2026-12-07T23:57:24Z"
+      "lastSuccessfulAt": "2026-12-07T23:58:23Z"
     },
     {
       "url": "https://www.hutech.edu.vn/khoaktxd/hoat-dong-sinh-vien/14636608-hutech-mo-dang-ky-cuoc-thi-sang-tao-kien-truc-xay-dung-xanh-lan-thu-i-den-ngay-1312",
@@ -620,7 +620,7 @@
       "contestIds": [
         "hutech-green-2026"
       ],
-      "checkedAt": "2026-12-07T23:57:24Z",
+      "checkedAt": "2026-12-07T23:58:23Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://www.hutech.edu.vn/khoaktxd/hoat-dong-sinh-vien/14636608-hutech-mo-dang-ky-cuoc-thi-sang-tao-kien-truc-xay-dung-xanh-lan-thu-i-den-ngay-1312",
@@ -652,7 +652,7 @@
         ]
       },
       "evidenceHash": "4a5ef59d5afa3d5a611aca5a25e4846cb2f4cc58959dc1aecd89dc578f2d0f89",
-      "lastSuccessfulAt": "2026-12-07T23:57:24Z"
+      "lastSuccessfulAt": "2026-12-07T23:58:23Z"
     },
     {
       "url": "https://archihau.edu.vn/floating-architecture-design-2026-cuoc-thi-hoc-thuat-chuyen-nganh-dau-tien-ve-kien-truc-noi-tai-viet-nam/",
@@ -661,7 +661,7 @@
       "contestIds": [
         "fad-floating-2026"
       ],
-      "checkedAt": "2026-12-07T23:57:24Z",
+      "checkedAt": "2026-12-07T23:58:23Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://archihau.edu.vn/floating-architecture-design-2026-cuoc-thi-hoc-thuat-chuyen-nganh-dau-tien-ve-kien-truc-noi-tai-viet-nam/",
@@ -697,7 +697,7 @@
         ]
       },
       "evidenceHash": "9121f65fc65a279ca6ce449e42fd96974bf97cfa4b13692bcaaa7f6e3ca4e07f",
-      "lastSuccessfulAt": "2026-12-07T23:57:24Z"
+      "lastSuccessfulAt": "2026-12-07T23:58:23Z"
     },
     {
       "url": "https://www.tapchikientruc.com.vn/tin-tuc/thong-bao-so-1-giai-thuong-loa-thanh-2026-keu-goi-cac-truong-dao-tao-nganh-xay-dung-kien-truc-gui-do-an-tham-du.html",
@@ -706,7 +706,7 @@
       "contestIds": [
         "loa-thanh"
       ],
-      "checkedAt": "2026-12-07T23:57:24Z",
+      "checkedAt": "2026-12-07T23:58:23Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://www.tapchikientruc.com.vn/tin-tuc/thong-bao-so-1-giai-thuong-loa-thanh-2026-keu-goi-cac-truong-dao-tao-nganh-xay-dung-kien-truc-gui-do-an-tham-du.html",
@@ -744,7 +744,7 @@
         ]
       },
       "evidenceHash": "30131dca51b5f97c5ff5b6615a1b21fdf10390f16740dd9534896c3790ec6f60",
-      "lastSuccessfulAt": "2026-12-07T23:57:24Z"
+      "lastSuccessfulAt": "2026-12-07T23:58:23Z"
     },
     {
       "url": "https://www.uah.edu.vn/hai-sinh-vien-viet-nam-duy-nhat-gianh-giai-tai-arcasia-2026-uah-giu-chuoi-thanh-tich-quoc-te",
@@ -753,7 +753,7 @@
       "contestIds": [
         "arcasia-sdc"
       ],
-      "checkedAt": "2026-12-07T23:57:24Z",
+      "checkedAt": "2026-12-07T23:58:23Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://www.uah.edu.vn/hai-sinh-vien-viet-nam-duy-nhat-gianh-giai-tai-arcasia-2026-uah-giu-chuoi-thanh-tich-quoc-te",
@@ -778,7 +778,7 @@
         ]
       },
       "evidenceHash": "d58cc938e0539ff98a298670a93305fd6d2bf2f5d6407678c97dd673312bb187",
-      "lastSuccessfulAt": "2026-12-07T23:57:24Z"
+      "lastSuccessfulAt": "2026-12-07T23:58:23Z"
     },
     {
       "url": "https://www.tamayouz-award.com/",
@@ -787,7 +787,7 @@
       "contestIds": [
         "tamayouz-graduation"
       ],
-      "checkedAt": "2026-12-07T23:57:24Z",
+      "checkedAt": "2026-12-07T23:58:23Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://tamayouz-award.com/",
@@ -806,7 +806,7 @@
         ]
       },
       "evidenceHash": "48f1b0268da9fca12b537e49ef7e5a7cdad0596cfab25ebb0a4fa7b3f6b7864e",
-      "lastSuccessfulAt": "2026-12-07T23:57:24Z"
+      "lastSuccessfulAt": "2026-12-07T23:58:23Z"
     },
     {
       "url": "https://architecturecompetitions.com/oakmoonpavilion/archd",
@@ -815,7 +815,7 @@
       "contestIds": [
         "buildner-oak-moon-2027"
       ],
-      "checkedAt": "2026-12-07T23:57:24Z",
+      "checkedAt": "2026-12-07T23:58:23Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://architecturecompetitions.com/oakmoonpavilion/archd",
@@ -854,7 +854,7 @@
         ]
       },
       "evidenceHash": "a0266ca00a5d68bf5058eb55293605dc406445a7154a3ba5b59aeb9e9e7f6d38",
-      "lastSuccessfulAt": "2026-12-07T23:57:24Z"
+      "lastSuccessfulAt": "2026-12-07T23:58:23Z"
     },
     {
       "url": "https://vnia.vn/giai-thuong-thiet-ke-noi-that-trinh-huu-ngoc-2026-chinh-thuc-mo-cong-nhan-ho-so-dang-ky-va-de-cu/",
@@ -863,7 +863,7 @@
       "contestIds": [
         "trinh-huu-ngoc-2026"
       ],
-      "checkedAt": "2026-12-07T23:57:24Z",
+      "checkedAt": "2026-12-07T23:58:23Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://vnia.vn/giai-thuong-thiet-ke-noi-that-trinh-huu-ngoc-2026-chinh-thuc-mo-cong-nhan-ho-so-dang-ky-va-de-cu/",
@@ -890,7 +890,7 @@
         ]
       },
       "evidenceHash": "99755e24147250f90026852dd36f240f47fb301e0c7f9e9cf0802fe72d906ff7",
-      "lastSuccessfulAt": "2026-12-07T23:57:24Z"
+      "lastSuccessfulAt": "2026-12-07T23:58:23Z"
     },
     {
       "url": "https://asiadesignprize.com/rules",
@@ -899,7 +899,7 @@
       "contestIds": [
         "asia-design-prize-2027"
       ],
-      "checkedAt": "2026-12-07T23:57:24Z",
+      "checkedAt": "2026-12-07T23:58:23Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://asiadesignprize.com/rules",
@@ -932,7 +932,7 @@
         ]
       },
       "evidenceHash": "e33b27711e1e674748717c15b006d096b300be37fc5d8ee5ba9ba797066ec623",
-      "lastSuccessfulAt": "2026-12-07T23:57:24Z"
+      "lastSuccessfulAt": "2026-12-07T23:58:23Z"
     },
     {
       "url": "https://architecturecompetitions.com/newyorkmarket/",
@@ -941,7 +941,7 @@
       "contestIds": [
         "buildner-ny-market-2027"
       ],
-      "checkedAt": "2026-12-07T23:57:24Z",
+      "checkedAt": "2026-12-07T23:58:23Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://architecturecompetitions.com/newyorkmarket/",
@@ -981,7 +981,7 @@
         ]
       },
       "evidenceHash": "dc2fcb150abc7ea54009317604c5e945435e178f019299caae41035a69df5f4a",
-      "lastSuccessfulAt": "2026-12-07T23:57:24Z"
+      "lastSuccessfulAt": "2026-12-07T23:58:23Z"
     },
     {
       "url": "https://architecturecompetitions.com/quiettower/",
@@ -990,7 +990,7 @@
       "contestIds": [
         "buildner-quiet-tower-2027"
       ],
-      "checkedAt": "2026-12-07T23:57:24Z",
+      "checkedAt": "2026-12-07T23:58:23Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://architecturecompetitions.com/quiettower/",
@@ -1029,7 +1029,7 @@
         ]
       },
       "evidenceHash": "f7583193bf11b6a769edafedfb4b188c34008458232b916b539967129b5b37af",
-      "lastSuccessfulAt": "2026-12-07T23:57:24Z"
+      "lastSuccessfulAt": "2026-12-07T23:58:23Z"
     },
     {
       "url": "https://architecturecompetitions.com/valliwinetastingroom/",
@@ -1038,7 +1038,7 @@
       "contestIds": [
         "buildner-valli-2027"
       ],
-      "checkedAt": "2026-12-07T23:57:24Z",
+      "checkedAt": "2026-12-07T23:58:23Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://architecturecompetitions.com/valliwinetastingroom/",
@@ -1077,7 +1077,7 @@
         ]
       },
       "evidenceHash": "caf76849d190899b3397fc6241b8f1caa85d9f9ff3b5caed0bd9f106456057b0",
-      "lastSuccessfulAt": "2026-12-07T23:57:24Z"
+      "lastSuccessfulAt": "2026-12-07T23:58:23Z"
     },
     {
       "url": "https://www.evolo.us/registration-2027-skyscraper-competition/",
@@ -1086,7 +1086,7 @@
       "contestIds": [
         "evolo-skyscraper-2027"
       ],
-      "checkedAt": "2026-12-07T23:57:24Z",
+      "checkedAt": "2026-12-07T23:58:23Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://www.evolo.us/registration-2027-skyscraper-competition/",
@@ -1108,7 +1108,7 @@
         ]
       },
       "evidenceHash": "5451e949928fab41d47565a2359c205e68f4d5c332bf5f9d778997d89c48e2f8",
-      "lastSuccessfulAt": "2026-12-07T23:57:24Z"
+      "lastSuccessfulAt": "2026-12-07T23:58:23Z"
     },
     {
       "url": "https://competitions.iccaua.com/IADC",
@@ -1117,7 +1117,7 @@
       "contestIds": [
         "iadc-2027"
       ],
-      "checkedAt": "2026-12-07T23:57:24Z",
+      "checkedAt": "2026-12-07T23:58:23Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://competitions.iccaua.com/IADC",
@@ -1144,7 +1144,7 @@
         ]
       },
       "evidenceHash": "7a5997fe6d4d49e795c98e9f9582f2a62552cf7e19073b059847c371aa325ff9",
-      "lastSuccessfulAt": "2026-12-07T23:57:24Z"
+      "lastSuccessfulAt": "2026-12-07T23:58:23Z"
     },
     {
       "url": "https://iida.org/submissions/2027-iida-student-design-competition",
@@ -1153,7 +1153,7 @@
       "contestIds": [
         "iida-student-2027"
       ],
-      "checkedAt": "2026-12-07T23:57:24Z",
+      "checkedAt": "2026-12-07T23:58:23Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://iida.org/submissions/2027-iida-student-design-competition",
@@ -1178,7 +1178,7 @@
         ]
       },
       "evidenceHash": "009829ee78c9b8d50d6ed119e51680d5cfb16da30edaa1f7ed77fc760f0fead5",
-      "lastSuccessfulAt": "2026-12-07T23:57:24Z"
+      "lastSuccessfulAt": "2026-12-07T23:58:23Z"
     },
     {
       "url": "https://www.azuremagazine.com/article/az-awards-2027-submissions-open/",
@@ -1187,7 +1187,7 @@
       "contestIds": [
         "az-awards-2027"
       ],
-      "checkedAt": "2026-12-07T23:57:24Z",
+      "checkedAt": "2026-12-07T23:58:23Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://www.azuremagazine.com/article/az-awards-2027-submissions-open/",
@@ -1202,7 +1202,7 @@
         "other": []
       },
       "evidenceHash": "6bea9b50d6d0d8a69b19a7555a5415b98884682e44ebaaf0d603b772a2ec9b0d",
-      "lastSuccessfulAt": "2026-12-07T23:57:24Z"
+      "lastSuccessfulAt": "2026-12-07T23:58:23Z"
     },
     {
       "url": "https://opportunites.f-maj.org/opportunites/etudiants-jeunes/graines-avenir",
@@ -1211,7 +1211,7 @@
       "contestIds": [
         "graines-avenir-2027"
       ],
-      "checkedAt": "2026-12-07T23:57:24Z",
+      "checkedAt": "2026-12-07T23:58:23Z",
       "verified": false,
       "status": "no_evidence",
       "finalUrl": "https://opportunites.f-maj.org/opportunites/etudiants-jeunes/graines-avenir",
@@ -1221,7 +1221,7 @@
         "other": []
       },
       "evidenceHash": "c48fd41fcec2db0692a06628af3a2f3940d0938bce39035e1d263f21c1d435c1",
-      "lastSuccessfulAt": "2026-12-07T23:57:24Z"
+      "lastSuccessfulAt": "2026-12-07T23:58:23Z"
     },
     {
       "url": "https://architecture-student-contest.saint-gobain.com/edition-2027-madrid",
@@ -1230,7 +1230,7 @@
       "contestIds": [
         "saint-gobain-asc-2027"
       ],
-      "checkedAt": "2026-12-07T23:57:24Z",
+      "checkedAt": "2026-12-07T23:58:23Z",
       "verified": false,
       "status": "source_error",
       "error": "HTTP 403",
@@ -1246,7 +1246,7 @@
       "contestIds": [
         "vn-national-architecture-2026-2027"
       ],
-      "checkedAt": "2026-12-07T23:57:24Z",
+      "checkedAt": "2026-12-07T23:58:23Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://www.tapchikientruc.com.vn/tin-tuc/phat-dong-giai-thuong-kien-truc-quoc-gia-2026-2027-thuc-day-sang-tao-huong-toi-phat-trien-ben-vung.html",
@@ -1286,7 +1286,7 @@
         ]
       },
       "evidenceHash": "927b28b60200b063e1e649f896dcbea32b701268f5a0313489dcda2d800228e6",
-      "lastSuccessfulAt": "2026-12-07T23:57:24Z"
+      "lastSuccessfulAt": "2026-12-07T23:58:23Z"
     },
     {
       "url": "https://www.tapchikientruc.com.vn/tin-tuc/the-le-cuoc-thi-thiet-ke-khong-gian-sang-tao-2026-voi-chu-de-ha-noi-danh-thuc-khong-gian-do-thi.html",
@@ -1295,7 +1295,7 @@
       "contestIds": [
         "creative-space-hanoi"
       ],
-      "checkedAt": "2026-12-07T23:57:24Z",
+      "checkedAt": "2026-12-07T23:58:23Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://www.tapchikientruc.com.vn/tin-tuc/the-le-cuoc-thi-thiet-ke-khong-gian-sang-tao-2026-voi-chu-de-ha-noi-danh-thuc-khong-gian-do-thi.html",
@@ -1326,7 +1326,7 @@
         ]
       },
       "evidenceHash": "1f42e92e3ce8832c765fddecae1ea126cb7cf706d63e1fd22c38a83b08b295bb",
-      "lastSuccessfulAt": "2026-12-07T23:57:24Z"
+      "lastSuccessfulAt": "2026-12-07T23:58:23Z"
     },
     {
       "url": "https://www.ktcq.edu.vn/lac-2026-chinh-thuc-phat-dong-cuoc-thi-thiet-ke-diem-dung-nghi-trong-vuon-hoa-cong-cong.html",
@@ -1335,7 +1335,7 @@
       "contestIds": [
         "lac-landscape"
       ],
-      "checkedAt": "2026-12-07T23:57:24Z",
+      "checkedAt": "2026-12-07T23:58:23Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://www.ktcq.edu.vn/lac-2026-chinh-thuc-phat-dong-cuoc-thi-thiet-ke-diem-dung-nghi-trong-vuon-hoa-cong-cong.html",
@@ -1359,7 +1359,7 @@
         ]
       },
       "evidenceHash": "1ef51bf03d677985ba2acb2e33516876c728eb891e9c83b81c9545a068ffa235",
-      "lastSuccessfulAt": "2026-12-07T23:57:24Z"
+      "lastSuccessfulAt": "2026-12-07T23:58:23Z"
     },
     {
       "url": "https://genesiseco.vn/tin-tuc/khoi-dong-cuoc-thi-thiet-ke-kien-truc-genesis-green-living-challenge-2026-urban-pulse",
@@ -1368,7 +1368,7 @@
       "contestIds": [
         "genesis-green-living"
       ],
-      "checkedAt": "2026-12-07T23:57:24Z",
+      "checkedAt": "2026-12-07T23:58:23Z",
       "verified": false,
       "status": "source_error",
       "error": "HTTP 502",
@@ -1392,7 +1392,7 @@
       "contestIds": [
         "gop-vat-thanh-canh"
       ],
-      "checkedAt": "2026-12-07T23:57:24Z",
+      "checkedAt": "2026-12-07T23:58:23Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://tdmu.edu.vn/cuoc-song-sinh-vien/bang-tin-hoat-dong-sinh-vien-tong-hop/sinh-vien-nganh-kien-truc-dat-giai-tai-cuoc-thi-hoc-thuat-gop-vat-thanh-canh-nam-2026-1",
@@ -1418,7 +1418,7 @@
         ]
       },
       "evidenceHash": "e8d5b7a7a7602bde2e75268d0afbe2898ec3899ed57627d979f8db09b4cbbc05",
-      "lastSuccessfulAt": "2026-12-07T23:57:24Z",
+      "lastSuccessfulAt": "2026-12-07T23:58:23Z",
       "ai": {
         "status": "not_configured"
       }
@@ -1430,7 +1430,7 @@
       "contestIds": [
         "green-student-vn"
       ],
-      "checkedAt": "2026-12-07T23:57:24Z",
+      "checkedAt": "2026-12-07T23:58:23Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://kientrucvietnam.org.vn/giai-thuong-kien-truc-xanh-sinh-vien-2026/",
@@ -1465,7 +1465,7 @@
         ]
       },
       "evidenceHash": "6379e77360e0ab4651f9a64caabc7bdd574fbb57bf5670c862027eb84604139b",
-      "lastSuccessfulAt": "2026-12-07T23:57:24Z"
+      "lastSuccessfulAt": "2026-12-07T23:58:23Z"
     },
     {
       "url": "https://mattran.org.vn/hoat-dong/phat-dong-cuoc-thi-thiet-ke-cong-trinh-va-giai-phap-thich-ung-phong-chong-thien-tai-tai-viet-nam-73306.html",
@@ -1474,7 +1474,7 @@
       "contestIds": [
         "disaster-adaptation-vn"
       ],
-      "checkedAt": "2026-12-07T23:57:24Z",
+      "checkedAt": "2026-12-07T23:58:23Z",
       "verified": false,
       "status": "source_error",
       "error": "URLError",
@@ -1490,7 +1490,7 @@
       "contestIds": [
         "prime-iconic"
       ],
-      "checkedAt": "2026-12-07T23:57:24Z",
+      "checkedAt": "2026-12-07T23:58:23Z",
       "verified": false,
       "status": "source_error",
       "error": "HTTP 403",
@@ -1506,7 +1506,7 @@
       "contestIds": [
         "viet-furniture-design"
       ],
-      "checkedAt": "2026-12-07T23:57:24Z",
+      "checkedAt": "2026-12-07T23:58:23Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://www.designplus.vn/en/tin-tuc/414",
@@ -1530,7 +1530,7 @@
         ]
       },
       "evidenceHash": "1fc1cf11cf8900d7c195f2ace3ae7ed79d278a9a515fbe84096dc66a4a5754b1",
-      "lastSuccessfulAt": "2026-12-07T23:57:24Z"
+      "lastSuccessfulAt": "2026-12-07T23:58:23Z"
     },
     {
       "url": "https://www.tapchikientruc.com.vn/dao-tao/festival-sinh-vien-kien-truc-toan-quoc-lan-thu-xv-the-he-kts-tre-buoc-vao-ky-nguyen-cong-nghe.html",
@@ -1539,7 +1539,7 @@
       "contestIds": [
         "national-architecture-student-festival"
       ],
-      "checkedAt": "2026-12-07T23:57:24Z",
+      "checkedAt": "2026-12-07T23:58:23Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://www.tapchikientruc.com.vn/dao-tao/festival-sinh-vien-kien-truc-toan-quoc-lan-thu-xv-the-he-kts-tre-buoc-vao-ky-nguyen-cong-nghe.html",
@@ -1566,7 +1566,7 @@
         ]
       },
       "evidenceHash": "308aa8a729db96ee4066dc1ecad962d8dd5085c5cc968a42d7a1f28bb1c8dd42",
-      "lastSuccessfulAt": "2026-12-07T23:57:24Z"
+      "lastSuccessfulAt": "2026-12-07T23:58:23Z"
     },
     {
       "url": "https://www.goldtrezzini.ru/en/",
@@ -1575,7 +1575,7 @@
       "contestIds": [
         "golden-trezzini"
       ],
-      "checkedAt": "2026-12-07T23:57:24Z",
+      "checkedAt": "2026-12-07T23:58:23Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://www.goldtrezzini.ru/en/",
@@ -1597,7 +1597,7 @@
         ]
       },
       "evidenceHash": "2d54c22041be6ffbf404f29eb3643b7f95c84b4be40a245f63224104a44d87d2",
-      "lastSuccessfulAt": "2026-12-07T23:57:24Z"
+      "lastSuccessfulAt": "2026-12-07T23:58:23Z"
     },
     {
       "url": "https://goldtrezzini.ru/en/award_categories_2026/",
@@ -1606,7 +1606,7 @@
       "contestIds": [
         "golden-trezzini"
       ],
-      "checkedAt": "2026-12-07T23:57:24Z",
+      "checkedAt": "2026-12-07T23:58:23Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://goldtrezzini.ru/en/award_categories_2026/",
@@ -1628,7 +1628,7 @@
         ]
       },
       "evidenceHash": "8df633f45e2851ebcbfea1f061756165326a6e1bffd0b07eb11543b4a95260b0",
-      "lastSuccessfulAt": "2026-12-07T23:57:24Z"
+      "lastSuccessfulAt": "2026-12-07T23:58:23Z"
     },
     {
       "url": "https://hypcup.uedmagazine.net/index.php?a=index&c=Lists&m=home&tid=53",
@@ -1637,7 +1637,7 @@
       "contestIds": [
         "uia-hyp-cup"
       ],
-      "checkedAt": "2026-12-07T23:57:24Z",
+      "checkedAt": "2026-12-07T23:58:23Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://hypcup.uedmagazine.net/index.php?a=index&c=Lists&m=home&tid=53",
@@ -1652,7 +1652,7 @@
         "other": []
       },
       "evidenceHash": "f88314c55931ade3d34895de8b9fd35e83c7ec3e9a03a9293d6e125e2c764036",
-      "lastSuccessfulAt": "2026-12-07T23:57:24Z"
+      "lastSuccessfulAt": "2026-12-07T23:58:23Z"
     },
     {
       "url": "https://illustrarch.com/competitions/uia-hyp-cup-2026-international-student-competition-in-architectural-design",
@@ -1661,7 +1661,7 @@
       "contestIds": [
         "uia-hyp-cup"
       ],
-      "checkedAt": "2026-12-07T23:57:24Z",
+      "checkedAt": "2026-12-07T23:58:23Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://illustrarch.com/competitions/uia-hyp-cup-2026-international-student-competition-in-architectural-design",
@@ -1700,7 +1700,7 @@
         ]
       },
       "evidenceHash": "c5288753b48b26ca6de7b5cd840bdde375a06783b5ca355dfdbbb4a2f0fd6959",
-      "lastSuccessfulAt": "2026-12-07T23:57:24Z"
+      "lastSuccessfulAt": "2026-12-07T23:58:23Z"
     },
     {
       "url": "https://www.youngarchitectscompetitions.com/open-competitions/house-of-poetry",
@@ -1709,7 +1709,7 @@
       "contestIds": [
         "yac-house-poetry-2026"
       ],
-      "checkedAt": "2026-12-07T23:57:24Z",
+      "checkedAt": "2026-12-07T23:58:23Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://www.youngarchitectscompetitions.com/open-competitions/house-of-poetry",
@@ -1730,7 +1730,7 @@
         ]
       },
       "evidenceHash": "07f2575d37a524c2f10f669d6d6d7401f6aeca372700d2e30d4f13c2578b5894",
-      "lastSuccessfulAt": "2026-12-07T23:57:24Z"
+      "lastSuccessfulAt": "2026-12-07T23:58:23Z"
     },
     {
       "url": "https://www.cie.co.at/news/cie-global-student-challenge-2027",
@@ -1739,7 +1739,7 @@
       "contestIds": [
         "cie-student-2027"
       ],
-      "checkedAt": "2026-12-07T23:57:24Z",
+      "checkedAt": "2026-12-07T23:58:23Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://www.cie.co.at/news/cie-global-student-challenge-2027",
@@ -1766,7 +1766,7 @@
         ]
       },
       "evidenceHash": "e74a73562e542d116d9893295e635c3dfe2971062c69691ef3d85a78e0d1225a",
-      "lastSuccessfulAt": "2026-12-07T23:57:24Z"
+      "lastSuccessfulAt": "2026-12-07T23:58:23Z"
     },
     {
       "url": "https://www.futureprojects.architectural-review.com/2027/en/page/entry-information",
@@ -1775,7 +1775,7 @@
       "contestIds": [
         "ar-future-projects-2027"
       ],
-      "checkedAt": "2026-12-07T23:57:24Z",
+      "checkedAt": "2026-12-07T23:58:23Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://www.futureprojects.architectural-review.com/2027/en/page/entry-information",
@@ -1811,7 +1811,7 @@
         ]
       },
       "evidenceHash": "fdacc995b31505bb5d91414af3c445771535894ef00c522e013f05478fa93604",
-      "lastSuccessfulAt": "2026-12-07T23:57:24Z"
+      "lastSuccessfulAt": "2026-12-07T23:58:23Z"
     },
     {
       "url": "https://ikicocreation.ikivillage.vn/",
@@ -1820,7 +1820,7 @@
       "contestIds": [
         "iki-cocreation"
       ],
-      "checkedAt": "2026-12-07T23:57:24Z",
+      "checkedAt": "2026-12-07T23:58:23Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://ikicocreation.ikivillage.vn/",
@@ -1836,7 +1836,7 @@
         ]
       },
       "evidenceHash": "9a2bd72a6e0b43e63b06aec5fad304db6f0fa6829cc6b0bb530b63e6f66ea396",
-      "lastSuccessfulAt": "2026-12-07T23:57:24Z"
+      "lastSuccessfulAt": "2026-12-07T23:58:23Z"
     },
     {
       "url": "https://archihau.edu.vn/cuoc-thi-giai-thuong/",
@@ -1845,7 +1845,7 @@
       "contestIds": [
         "v-acara"
       ],
-      "checkedAt": "2026-12-07T23:57:24Z",
+      "checkedAt": "2026-12-07T23:58:23Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://archihau.edu.vn/cuoc-thi-giai-thuong/",
@@ -1883,7 +1883,7 @@
         ]
       },
       "evidenceHash": "f38872a59a3640bca251cb7e0c2e6922bb76d8bc32810def7d7df3d1e74d6d28",
-      "lastSuccessfulAt": "2026-12-07T23:57:24Z"
+      "lastSuccessfulAt": "2026-12-07T23:58:23Z"
     },
     {
       "url": "https://xfigura.ai/rework",
@@ -1892,7 +1892,7 @@
       "contestIds": [
         "xfigura-rework-2026"
       ],
-      "checkedAt": "2026-12-07T23:57:24Z",
+      "checkedAt": "2026-12-07T23:58:23Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://xfigura.ai/rework",
@@ -1927,7 +1927,7 @@
         ]
       },
       "evidenceHash": "5729db3634b8e57fd09a1b308b8264ca26799e59b368fd33fea80c10237a17c2",
-      "lastSuccessfulAt": "2026-12-07T23:57:24Z"
+      "lastSuccessfulAt": "2026-12-07T23:58:23Z"
     },
     {
       "url": "https://www.terravivacompetitions.com/sky-to-moon-competition-2026/",
@@ -1936,7 +1936,7 @@
       "contestIds": [
         "terraviva-sky-to-moon-2027"
       ],
-      "checkedAt": "2026-12-07T23:57:24Z",
+      "checkedAt": "2026-12-07T23:58:23Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://www.terravivacompetitions.com/sky-to-moon-competition-2026/",
@@ -1964,7 +1964,7 @@
         ]
       },
       "evidenceHash": "8fed3dddfa0cc714cfb1105d9d2c89d36c2c535c41853d90975bb8955d4999f5",
-      "lastSuccessfulAt": "2026-12-07T23:57:24Z"
+      "lastSuccessfulAt": "2026-12-07T23:58:23Z"
     },
     {
       "url": "https://volumezerocompetitions.com/tinyhouse-2026",
@@ -1973,7 +1973,7 @@
       "contestIds": [
         "volume-zero-tiny-house-2026"
       ],
-      "checkedAt": "2026-12-07T23:57:24Z",
+      "checkedAt": "2026-12-07T23:58:23Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://volumezerocompetitions.com/tinyhouse-2026",
@@ -1993,7 +1993,7 @@
         ]
       },
       "evidenceHash": "bfd3f15d40a534c78c337c89ba3527434e29ae486d7a111c6aacad6eef1f1462",
-      "lastSuccessfulAt": "2026-12-07T23:57:24Z"
+      "lastSuccessfulAt": "2026-12-07T23:58:23Z"
     },
     {
       "url": "https://architecturecompetitions.com/museumofemotions9",
@@ -2002,7 +2002,7 @@
       "contestIds": [
         "buildner-museum-emotions-9"
       ],
-      "checkedAt": "2026-12-07T23:57:24Z",
+      "checkedAt": "2026-12-07T23:58:23Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://architecturecompetitions.com/museumofemotions9",
@@ -2040,7 +2040,7 @@
         ]
       },
       "evidenceHash": "fbdab1b4d49f869f0854ba1a2b9fa0a59183303778260ccf7298af7713a55602",
-      "lastSuccessfulAt": "2026-12-07T23:57:24Z"
+      "lastSuccessfulAt": "2026-12-07T23:58:23Z"
     },
     {
       "url": "https://architecturecompetitions.com/museumofemotions/",
@@ -2049,7 +2049,7 @@
       "contestIds": [
         "buildner-museum-emotions-9"
       ],
-      "checkedAt": "2026-12-07T23:57:24Z",
+      "checkedAt": "2026-12-07T23:58:23Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://architecturecompetitions.com/museumofemotions/",
@@ -2075,7 +2075,7 @@
         ]
       },
       "evidenceHash": "62fbc088d493bc7a73606f5d15e6c7259c06f6878cc10ec3c0b8acf281a34cf6",
-      "lastSuccessfulAt": "2026-12-07T23:57:24Z"
+      "lastSuccessfulAt": "2026-12-07T23:58:23Z"
     },
     {
       "url": "https://www.terravivacompetitions.com/rural-housing-ii-competition-2026/",
@@ -2084,7 +2084,7 @@
       "contestIds": [
         "terraviva-rural-housing-ii-2026"
       ],
-      "checkedAt": "2026-12-07T23:57:24Z",
+      "checkedAt": "2026-12-07T23:58:23Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://www.terravivacompetitions.com/rural-housing-ii-competition-2026/",
@@ -2113,7 +2113,7 @@
         ]
       },
       "evidenceHash": "47dc75339926a40a0f3228758a65ddbc39e70aadacaf8bdec8029a3b74743822",
-      "lastSuccessfulAt": "2026-12-07T23:57:24Z"
+      "lastSuccessfulAt": "2026-12-07T23:58:23Z"
     },
     {
       "url": "https://architecturecompetitions.com/longtable/",
@@ -2122,7 +2122,7 @@
       "contestIds": [
         "buildner-longtable-2026"
       ],
-      "checkedAt": "2026-12-07T23:57:24Z",
+      "checkedAt": "2026-12-07T23:58:23Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://architecturecompetitions.com/longtable/",
@@ -2161,7 +2161,7 @@
         ]
       },
       "evidenceHash": "ee39c220527fd9c4de798bc635cbe936c17aaa45f9c0fd1e34b837224d9488f5",
-      "lastSuccessfulAt": "2026-12-07T23:57:24Z"
+      "lastSuccessfulAt": "2026-12-07T23:58:23Z"
     },
     {
       "url": "https://architecturecompetitions.com/architecture-projects",
@@ -2170,7 +2170,7 @@
       "contestIds": [
         "buildner-longtable-2026"
       ],
-      "checkedAt": "2026-12-07T23:57:24Z",
+      "checkedAt": "2026-12-07T23:58:23Z",
       "verified": false,
       "status": "source_error",
       "error": "HTTP 403",
@@ -2184,7 +2184,7 @@
       "title": "Xignux-UDEM Award: Alternative Energy and Sustainable Design Competition 💡 💧 ♻",
       "kind": "candidate",
       "contestIds": [],
-      "checkedAt": "2026-12-07T23:57:24Z",
+      "checkedAt": "2026-12-07T23:58:23Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://www.archdaily.com/1100037/xignux-udem-award-alternative-energy-and-sustainable-design-competition",
@@ -2196,7 +2196,7 @@
         "other": []
       },
       "evidenceHash": "4f0d924cfd8657c69142f5ff2404ea2f323585693a8014e081bf283274c5e24d",
-      "lastSuccessfulAt": "2026-12-07T23:57:24Z",
+      "lastSuccessfulAt": "2026-12-07T23:58:23Z",
       "ai": {
         "status": "not_configured"
       }
@@ -2206,7 +2206,7 @@
       "title": "Adventure Play Student Design Challenge",
       "kind": "candidate",
       "contestIds": [],
-      "checkedAt": "2026-12-07T23:57:24Z",
+      "checkedAt": "2026-12-07T23:58:23Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://www.archdaily.com/1187829/adventure-play-student-design-challenge",
@@ -2222,7 +2222,7 @@
         "other": []
       },
       "evidenceHash": "648752010cd9cd2831496d37200925724cf72c4b4f261b15f74d16ca2662782b",
-      "lastSuccessfulAt": "2026-12-07T23:57:24Z",
+      "lastSuccessfulAt": "2026-12-07T23:58:23Z",
       "ai": {
         "status": "not_configured"
       }
@@ -2232,7 +2232,7 @@
       "title": "CPDI Africa 2026 Global Design Competition",
       "kind": "candidate",
       "contestIds": [],
-      "checkedAt": "2026-12-07T23:57:24Z",
+      "checkedAt": "2026-12-07T23:58:23Z",
       "verified": false,
       "status": "no_evidence",
       "finalUrl": "https://www.archdaily.com/1189610/cpdi-africa-2026-global-design-competition",
@@ -2242,14 +2242,14 @@
         "other": []
       },
       "evidenceHash": "c48fd41fcec2db0692a06628af3a2f3940d0938bce39035e1d263f21c1d435c1",
-      "lastSuccessfulAt": "2026-12-07T23:57:24Z"
+      "lastSuccessfulAt": "2026-12-07T23:58:23Z"
     },
     {
       "url": "https://www.archdaily.com/1186350/call-for-entries-open-1st-design-plus-ai-hackathon-urp-2026-transformable-multifunctional-furniture",
       "title": "Call for Entries Open | 1st Design + AI Hackathon URP 2026: Transformable Multifunctional Furniture",
       "kind": "candidate",
       "contestIds": [],
-      "checkedAt": "2026-12-07T23:57:24Z",
+      "checkedAt": "2026-12-07T23:58:23Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://www.archdaily.com/1186350/call-for-entries-open-1st-design-plus-ai-hackathon-urp-2026-transformable-multifunctional-furniture",
@@ -2261,7 +2261,7 @@
         "other": []
       },
       "evidenceHash": "7d0b21bd677f41c9cef4ae4894cd527166f634f5ef365844c6803144f2c98f74",
-      "lastSuccessfulAt": "2026-12-07T23:57:24Z",
+      "lastSuccessfulAt": "2026-12-07T23:58:23Z",
       "ai": {
         "status": "not_configured"
       }
@@ -2271,7 +2271,7 @@
       "title": "Call for submissions: Aurelia Institute Prize in Design for Space Urbanism",
       "kind": "candidate",
       "contestIds": [],
-      "checkedAt": "2026-12-07T23:57:24Z",
+      "checkedAt": "2026-12-07T23:58:23Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://www.archdaily.com/1189614/call-for-submissions-aurelia-institute-prize-in-design-for-space-urbanism",
@@ -2286,7 +2286,7 @@
         ]
       },
       "evidenceHash": "c48fd41fcec2db0692a06628af3a2f3940d0938bce39035e1d263f21c1d435c1",
-      "lastSuccessfulAt": "2026-12-07T23:57:24Z",
+      "lastSuccessfulAt": "2026-12-07T23:58:23Z",
       "ai": {
         "status": "not_configured"
       }
@@ -2296,7 +2296,7 @@
     {
       "url": "https://tdmu.edu.vn/cuoc-song-sinh-vien/bang-tin-hoat-dong-sinh-vien-tong-hop/sinh-vien-nganh-kien-truc-dat-giai-tai-cuoc-thi-hoc-thuat-gop-vat-thanh-canh-nam-2026-1",
       "title": "Góp Vật thành Cảnh",
-      "detectedAt": "2026-12-07T23:57:24Z",
+      "detectedAt": "2026-12-07T23:58:23Z",
       "kind": "evidence_changed",
       "before": {
         "deadline": [],
