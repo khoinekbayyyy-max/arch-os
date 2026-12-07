@@ -109,11 +109,23 @@
       'Đỏ/xanh dương: điều kiện tham gia của mốc chính thức. Xanh lá: thời gian dự kiến theo mùa cũ; tuyệt đối không phải hạn nộp đã công bố.';
     document.querySelectorAll('.nav-tab').forEach(function(b){var on=b.dataset.view===state.view;b.classList.toggle('active',on);b.setAttribute('aria-pressed',String(on))});
   }
+  function feeLabel(x){
+    var fee=String(x.fee||'').trim(),notes=String(x.notes||'').trim();
+    if(/^CHƯA XÁC MINH LỆ PHÍ/i.test(notes)||/^(Chưa xác minh|Chưa kiểm|Chưa công bố|Chưa có)/i.test(fee))return 'Chưa xác minh lệ phí';
+    if(/^CÓ ĐIỀU KIỆN TRẢ PHÍ/i.test(notes)||/thuê bao.*Campus/i.test(fee))return 'Có điều kiện trả phí';
+    if(/^CÓ LỆ PHÍ/i.test(notes)||/^(Có lệ phí|Có phí)/i.test(fee))return 'Có lệ phí';
+    if(/^MIỄN PHÍ/i.test(notes)||/^Miễn phí/i.test(fee))return 'Miễn phí';
+    return 'Chưa xác minh lệ phí';
+  }
+  function feeRow(x){
+    return '<p class="row-meta contest-fee"><strong>'+e(feeLabel(x))+'</strong></p>';
+  }
   function contestCard(x){
     var d=dateInfo(x),tone=eligibilityClass(x),days=daysLabel(x);
     return '<article class="contest '+tone+'"><div class="contest-summary">'+
       '<button type="button" class="contest-name" data-detail="'+e(x.id)+'">'+e(x.name)+'</button>'+
       '<p class="row-meta">'+e(x.region||'')+' · '+e(x.type||'Cuộc thi')+'</p>'+
+      feeRow(x)+
       '<span class="status '+tone+'">'+eligibilityLabel(x)+'</span>'+
       (x.dateConflict?'<span class="conflict-label">Cần kiểm tra hạn</span>':'')+'</div>'+
       '<div class="contest-deadline"><span class="deadline-kind">'+e(hasDatedDeadline(x)?deadlineKind(x):'Theo dõi mùa')+'</span><strong class="date-value '+d.tone+'">'+e(d.date)+'</strong><span class="date-meta"><span class="date-status '+d.tone+'">'+e(d.label)+'</span>'+(days?'<span class="days-left"> · '+e(days)+'</span>':'')+'</span></div>'+
