@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "verifiedAt": "2026-12-05",
+  "verifiedAt": "2026-12-07",
   "disclaimer": "Phân loại dành cho người học kiến trúc năm 3 tại Việt Nam. Màu đỏ/xanh theo điều kiện ngành học ở hạng mục được nêu, cần kiểm tra từng mùa. Chỉ ngày verified và deadline.date mới lên ô lịch; ngày chưa chắc chắn không đặt mốc giả.",
   "items": [
     {
@@ -1516,6 +1516,87 @@
       "notes": "Tổng giải €8.000; giải nhất €4.000; giải sinh viên €1.000. Thi diễn họa không dùng văn bản mô tả. Chưa kiểm tra brief đầy đủ về quy cách và số thành viên.",
       "origin": "ngoai-danh-muc",
       "verifiedAt": "2026-12-05",
+      "watchMonths": []
+    },
+    {
+      "id": "terraviva-rural-housing-ii-2026",
+      "name": "Rural Housing II — Terraviva",
+      "edition": "2026",
+      "type": "Competition",
+      "region": "Quốc tế",
+      "theme": "Cải tạo di sản nông thôn · Nhà ở",
+      "verified": true,
+      "accepting": true,
+      "eligibilityClass": "year3_eligible",
+      "eligibilityBasis": "FAQ BTC mở cho sinh viên, không hạn chế quốc tịch hoặc nơi cư trú.",
+      "eligibilitySource": "https://www.terravivacompetitions.com/rural-housing-ii-competition-2026/",
+      "source": "https://www.terravivacompetitions.com/rural-housing-ii-competition-2026/",
+      "fee": "€139 đăng ký muộn.",
+      "deadline": {
+        "kind": "submission",
+        "date": "2026-12-11",
+        "time": "15:00",
+        "timezone": "CET (UTC+1)",
+        "isoUtc": "2026-12-11T14:00:00Z"
+      },
+      "milestones": [
+        {
+          "kind": "registration",
+          "date": "2026-12-11",
+          "label": "Hạn đăng ký 15:00 CET"
+        },
+        {
+          "kind": "results",
+          "date": "2027-01-25",
+          "label": "Kết quả"
+        }
+      ],
+      "notes": "Hai bảng A1 ngang và thuyết minh. Tổng giải €10.000 gồm €8.000 tiền mặt và €2.000 coupon. Cổng upload đang bảo trì theo BTC.",
+      "origin": "ngoai-danh-muc",
+      "verifiedAt": "2026-12-07",
+      "watchMonths": []
+    },
+    {
+      "id": "buildner-longtable-2026",
+      "name": "Portugal Long Table Restaurant — Buildner",
+      "edition": "2026–2027",
+      "type": "Competition",
+      "region": "Quốc tế",
+      "theme": "Nhà hàng · Cải tạo · Cảnh quan",
+      "verified": true,
+      "accepting": true,
+      "eligibilityClass": "year3_eligible",
+      "eligibilityBasis": "Danh mục BTC ghi mở cho mọi đối tượng; có lựa chọn đăng ký sinh viên.",
+      "eligibilitySource": "https://architecturecompetitions.com/architecture-projects",
+      "source": "https://architecturecompetitions.com/longtable/",
+      "fee": "Trang BTC hiển thị €120 và €140; chưa xác định mức áp dụng chính xác cho sinh viên.",
+      "deadline": {
+        "kind": "submission",
+        "date": "2027-01-11",
+        "time": "23:59",
+        "timezone": "London (GMT)",
+        "isoUtc": "2027-01-11T23:59:00Z"
+      },
+      "milestones": [
+        {
+          "kind": "registration",
+          "date": "2026-12-09",
+          "label": "Hạn đăng ký (chưa rõ giờ)"
+        },
+        {
+          "kind": "qa",
+          "date": "2026-12-15",
+          "label": "Hạn hỏi đáp"
+        },
+        {
+          "kind": "results",
+          "date": "2027-03-02",
+          "label": "Kết quả"
+        }
+      ],
+      "notes": "Tổng giải €10.000; chưa đọc brief đầy đủ.",
+      "origin": "ngoai-danh-muc",
+      "verifiedAt": "2026-12-07",
       "watchMonths": []
     }
   ],
