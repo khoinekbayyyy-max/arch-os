@@ -23,7 +23,7 @@
       },
       "source": "https://www.archdaily.com/campus/awards/2027/terms-conditions",
       "verifiedAt": "2026-12-03",
-      "notes": "Nguồn trực tiếp BTC. 01 dự án bằng tiếng Anh; không nhận dự án tạo hoàn toàn bằng AI.",
+      "notes": "CÓ ĐIỀU KIỆN TRẢ PHÍ. Cần thuê bao ArchDaily Campus; không thu phí dự thi bổ sung. Nguồn trực tiếp BTC. 01 dự án bằng tiếng Anh; không nhận dự án tạo hoàn toàn bằng AI.",
       "origin": "ngoai-danh-muc",
       "eligibilityClass": "year3_eligible",
       "eligibilityBasis": "Năm 1–6 ngành kiến trúc và các ngành thiết kế được nêu; yêu cầu thuê bao ArchDaily Campus.",
@@ -379,7 +379,7 @@
       "theme": "Kiến trúc · Đô thị",
       "verified": true,
       "source": "https://architectureprize.com/prize-2/",
-      "notes": "Các mốc 2027 đã được đăng trên website AMP; trang không nêu giờ cụ thể. Có phí dự thi.",
+      "notes": "CÓ LỆ PHÍ. Có lệ phí dự thi; chưa xác nhận mức cụ thể. Các mốc 2027 đã được đăng trên website AMP; trang không nêu giờ cụ thể. Có phí dự thi.",
       "origin": "danh-muc-goc",
       "eligibilityClass": "year3_eligible",
       "eligibilityBasis": "AMP có hạng mục Student Architecture / Student profile, chấp nhận đồ án sinh viên và tác phẩm ý niệm, quốc tế.",
@@ -408,7 +408,8 @@
           "label": "Hạn nộp tiêu chuẩn"
         }
       ],
-      "verifiedAt": "2026-12-03"
+      "verifiedAt": "2026-12-03",
+      "fee": "Có lệ phí dự thi; chưa xác nhận mức cụ thể."
     },
     {
       "id": "aiac",
@@ -589,7 +590,7 @@
       "eligibilityClass": "year3_eligible",
       "eligibilityBasis": "Ban tổ chức công bố Open to all; sinh viên kiến trúc năm 3 ở Việt Nam có thể tham gia, đăng ký cá nhân hoặc nhóm (theo bài giới thiệu DTU tối đa 4 người).",
       "eligibilitySource": "https://architecturecompetitions.com/oakmoonpavilion/archd",
-      "fee": "Có phí đăng ký; xem mức phí hiện hành trên trang BTC.",
+      "fee": "Có lệ phí — Có phí đăng ký; xem mức phí hiện hành trên trang BTC.",
       "deadline": {
         "kind": "submission",
         "date": "2027-03-01",
@@ -619,7 +620,7 @@
         3
       ],
       "origin": "danh-muc-nguon-dtu",
-      "notes": "Lưu ý 28/01 là hạn đăng ký, 01/03 là hạn nộp dự án. Giờ nộp 23:59 London GMT tương ứng 06:59 sáng 02/03/2027 ở Việt Nam. Có phí đăng ký và phải kiểm tra thể lệ trước khi tham gia."
+      "notes": "CÓ LỆ PHÍ. Có phí đăng ký; xem mức phí hiện hành trên trang BTC. Lưu ý 28/01 là hạn đăng ký, 01/03 là hạn nộp dự án. Giờ nộp 23:59 London GMT tương ứng 06:59 sáng 02/03/2027 ở Việt Nam. Có phí đăng ký và phải kiểm tra thể lệ trước khi tham gia."
     },
     {
       "id": "cao-bang-public-toilet-2026",
@@ -809,9 +810,9 @@
       "eligibilityClass": "year3_eligible",
       "eligibilityBasis": "Mở toàn cầu; hạng mục sinh viên, nhóm tối đa 5 người.",
       "eligibilitySource": "https://asiadesignprize.com/rules",
-      "fee": "75 USD/hồ sơ ở đợt cuối; nếu lọt vòng finalist thêm 185 USD cho sinh viên. Có thể phát sinh phí vận chuyển/đi lễ.",
+      "fee": "Có lệ phí — 75 USD/hồ sơ ở đợt cuối; nếu lọt vòng finalist thêm 185 USD cho sinh viên. Có thể phát sinh phí vận chuyển/đi lễ.",
       "watchMonths": [],
-      "notes": "24:00 ngày 30/12 tại Hàn Quốc tương ứng 22:00 cùng ngày Việt Nam."
+      "notes": "CÓ LỆ PHÍ. 75 USD/hồ sơ ở đợt cuối; nếu lọt vòng finalist thêm 185 USD cho sinh viên. Có thể phát sinh phí vận chuyển/đi lễ. 24:00 ngày 30/12 tại Hàn Quốc tương ứng 22:00 cùng ngày Việt Nam."
     },
     {
       "id": "buildner-ny-market-2027",
@@ -835,9 +836,9 @@
       "eligibilityClass": "year3_eligible",
       "eligibilityBasis": "BTC mở cho mọi đối tượng, không yêu cầu bằng hành nghề; hồ sơ tiếng Anh.",
       "eligibilitySource": "https://architecturecompetitions.com/newyorkmarket/",
-      "fee": "Có phí; xem biểu phí BTC.",
+      "fee": "Có lệ phí — Có phí; xem biểu phí BTC.",
       "watchMonths": [],
-      "notes": "Đăng ký trước 2026-12-10; hạn nộp theo giờ London, tại Việt Nam là 06:59 ngày kế tiếp.",
+      "notes": "CÓ LỆ PHÍ. Có phí; xem biểu phí BTC. Đăng ký trước 2026-12-10; hạn nộp theo giờ London, tại Việt Nam là 06:59 ngày kế tiếp.",
       "milestones": [
         {
           "date": "2026-12-10",
@@ -868,9 +869,9 @@
       "eligibilityClass": "year3_eligible",
       "eligibilityBasis": "BTC mở cho mọi đối tượng, không yêu cầu bằng hành nghề; hồ sơ tiếng Anh.",
       "eligibilitySource": "https://architecturecompetitions.com/quiettower/",
-      "fee": "Có phí; xem biểu phí BTC.",
+      "fee": "Có lệ phí — Có phí; xem biểu phí BTC.",
       "watchMonths": [],
-      "notes": "Đăng ký trước 2027-01-13; hạn nộp theo giờ London, tại Việt Nam là 06:59 ngày kế tiếp.",
+      "notes": "CÓ LỆ PHÍ. Có phí; xem biểu phí BTC. Đăng ký trước 2027-01-13; hạn nộp theo giờ London, tại Việt Nam là 06:59 ngày kế tiếp.",
       "milestones": [
         {
           "date": "2027-01-13",
@@ -901,9 +902,9 @@
       "eligibilityClass": "year3_eligible",
       "eligibilityBasis": "BTC mở cho mọi đối tượng, không yêu cầu bằng hành nghề; hồ sơ tiếng Anh.",
       "eligibilitySource": "https://architecturecompetitions.com/valliwinetastingroom/",
-      "fee": "Có phí; xem biểu phí BTC.",
+      "fee": "Có lệ phí — Có phí; xem biểu phí BTC.",
       "watchMonths": [],
-      "notes": "Đăng ký trước 2027-01-14; hạn nộp theo giờ London, tại Việt Nam là 06:59 ngày kế tiếp.",
+      "notes": "CÓ LỆ PHÍ. Có phí; xem biểu phí BTC. Đăng ký trước 2027-01-14; hạn nộp theo giờ London, tại Việt Nam là 06:59 ngày kế tiếp.",
       "milestones": [
         {
           "date": "2027-01-14",
@@ -934,9 +935,9 @@
       "eligibilityClass": "year3_eligible",
       "eligibilityBasis": "BTC mời sinh viên, kiến trúc sư, kỹ sư và nhà thiết kế từ mọi quốc gia.",
       "eligibilitySource": "https://www.evolo.us/registration-2027-skyscraper-competition/",
-      "fee": "Có phí đăng ký, kiểm tra biểu phí.",
+      "fee": "Có lệ phí — Có phí đăng ký, kiểm tra biểu phí.",
       "watchMonths": [],
-      "notes": "Hạn đăng ký 23/02/2027; nộp lúc 11:59 ngày 10/03 theo giờ Việt Nam.",
+      "notes": "CÓ LỆ PHÍ. Có phí đăng ký, kiểm tra biểu phí. Hạn đăng ký 23/02/2027; nộp lúc 11:59 ngày 10/03 theo giờ Việt Nam.",
       "milestones": [
         {
           "date": "2027-02-23",
@@ -965,9 +966,9 @@
       "eligibilityClass": "year3_eligible",
       "eligibilityBasis": "Hạng mục sinh viên; tối thiểu một thành viên học ngành liên quan kiến trúc, quy hoạch, nội thất, cảnh quan.",
       "eligibilitySource": "https://competitions.iccaua.com/IADC",
-      "fee": "25 EUR đến hết 28/02/2027; kiểm tra phí giai đoạn sau.",
+      "fee": "Có lệ phí — 25 EUR đến hết 28/02/2027; kiểm tra phí giai đoạn sau.",
       "watchMonths": [],
-      "notes": "Đã xác nhận ngày nộp trên trang BTC; chưa xác nhận giờ và múi giờ. Phí: https://competitions.iccaua.com/IADC/Registration"
+      "notes": "CÓ LỆ PHÍ. 25 EUR đến hết 28/02/2027; kiểm tra phí giai đoạn sau. Đã xác nhận ngày nộp trên trang BTC; chưa xác nhận giờ và múi giờ. Phí: https://competitions.iccaua.com/IADC/Registration"
     },
     {
       "id": "iida-student-2027",
@@ -1014,9 +1015,9 @@
       "eligibilityClass": "needs_review",
       "eligibilityBasis": "Giải A+ dành cho đồ án luận văn và có giải dự án học tập; cần kiểm tra điều kiện năm học và loại đồ án.",
       "eligibilitySource": "https://www.azuremagazine.com/article/az-awards-2027-submissions-open/",
-      "fee": "Có phí, kiểm tra thể lệ 2027.",
+      "fee": "Có lệ phí — Có phí, kiểm tra thể lệ 2027.",
       "watchMonths": [],
-      "notes": "Trang chi tiết có bản cache mùa cũ; chỉ dùng thông báo 2027 để xác nhận ngày."
+      "notes": "CÓ LỆ PHÍ. Có phí, kiểm tra thể lệ 2027. Trang chi tiết có bản cache mùa cũ; chỉ dùng thông báo 2027 để xác nhận ngày."
     },
     {
       "id": "graines-avenir-2027",
@@ -1282,14 +1283,14 @@
       "eligibilitySource": "https://www.youngarchitectscompetitions.com/open-competitions/house-of-poetry",
       "origin": "manual-source-expansion-2026-12-03",
       "watchMonths": [],
-      "notes": "Nguồn YAC công bố ngày 16/12; nguồn ArchUp ghi đăng ký cuối 13/12, nộp 12:00 GMT ngày 16/12. Chưa đọc được toàn trang BTC để xác nhận giờ; không coi giờ này là đã xác minh.",
+      "notes": "CÓ LỆ PHÍ. Có phí đăng ký; kiểm tra biểu phí BTC. Nguồn YAC công bố ngày 16/12; nguồn ArchUp ghi đăng ký cuối 13/12, nộp 12:00 GMT ngày 16/12. Chưa đọc được toàn trang BTC để xác nhận giờ; không coi giờ này là đã xác minh.",
       "verifiedAt": "2026-12-03",
       "deadline": {
         "kind": "submission",
         "date": "2026-12-16",
         "precision": "date_only"
       },
-      "fee": "Có phí đăng ký; kiểm tra biểu phí BTC.",
+      "fee": "Có lệ phí — Có phí đăng ký; kiểm tra biểu phí BTC.",
       "comparisonSource": "https://archup.net/house-of-poetry-competition-2026/"
     },
     {
@@ -1414,7 +1415,7 @@
       "eligibilityBasis": "FAQ BTC cho phép sinh viên và không giới hạn quốc tịch hoặc nơi cư trú.",
       "eligibilitySource": "https://www.terravivacompetitions.com/sky-to-moon-competition-2026/",
       "source": "https://www.terravivacompetitions.com/sky-to-moon-competition-2026/",
-      "fee": "€89 đến 18/12/2026; €109 đến 22/01/2027; €139 đến 05/02/2027 (đã gồm VAT).",
+      "fee": "Có lệ phí — €89 đến 18/12/2026; €109 đến 22/01/2027; €139 đến 05/02/2027 (đã gồm VAT).",
       "deadline": {
         "kind": "submission",
         "date": "2027-02-05",
@@ -1444,7 +1445,7 @@
           "label": "Kết quả (12:00 CET)"
         }
       ],
-      "notes": "Hai bảng A1 ngang và thuyết minh; tổng giá trị giải €12.000 gồm tiền mặt €10.000 và coupon €2.000. Cá nhân hoặc nhóm; giới hạn nhóm tùy gói đăng ký.",
+      "notes": "CÓ LỆ PHÍ. €89 đến 18/12/2026; €109 đến 22/01/2027; €139 đến 05/02/2027 (đã gồm VAT). Hai bảng A1 ngang và thuyết minh; tổng giá trị giải €12.000 gồm tiền mặt €10.000 và coupon €2.000. Cá nhân hoặc nhóm; giới hạn nhóm tùy gói đăng ký.",
       "origin": "ngoai-danh-muc",
       "verifiedAt": "2026-12-05",
       "watchMonths": []
@@ -1462,7 +1463,7 @@
       "eligibilitySource": "https://volumezerocompetitions.com/tinyhouse-2026",
       "source": "https://volumezerocompetitions.com/tinyhouse-2026",
       "verificationUrl": "https://volzero.com/news/view/call-for-ideas-tiny-house-2026-architecture-competition",
-      "fee": "USD 106,20/đội ngoài Ấn Độ theo bảng phí tiêu chuẩn.",
+      "fee": "Có lệ phí — USD 106,20/đội ngoài Ấn Độ theo bảng phí tiêu chuẩn.",
       "deadline": {
         "kind": "submission",
         "date": "2026-12-23",
@@ -1470,7 +1471,7 @@
         "timezone": "IST (UTC+5:30)",
         "isoUtc": "2026-12-23T18:29:00Z"
       },
-      "notes": "Một bảng A1 ngang JPG tối đa 5 MB; nhà 2 người, tối đa 300 ft² diện tích xây dựng. Tổng giải USD 5.000. Kết quả 04/03/2027. Hạn đăng ký mâu thuẫn: mục Schedule trên trang BTC ghi 30/10/2026, bảng phí và thông báo Volume Zero ghi 10/12/2026. Chưa xác nhận cổng còn nhận đăng ký; không đưa mốc đăng ký vào lịch cho đến khi BTC làm rõ.",
+      "notes": "CÓ LỆ PHÍ. USD 106,20/đội ngoài Ấn Độ theo bảng phí tiêu chuẩn. Một bảng A1 ngang JPG tối đa 5 MB; nhà 2 người, tối đa 300 ft² diện tích xây dựng. Tổng giải USD 5.000. Kết quả 04/03/2027. Hạn đăng ký mâu thuẫn: mục Schedule trên trang BTC ghi 30/10/2026, bảng phí và thông báo Volume Zero ghi 10/12/2026. Chưa xác nhận cổng còn nhận đăng ký; không đưa mốc đăng ký vào lịch cho đến khi BTC làm rõ.",
       "origin": "ngoai-danh-muc",
       "verifiedAt": "2026-12-05",
       "watchMonths": []
@@ -1488,7 +1489,7 @@
       "eligibilityBasis": "BTC công bố open to all và có giải sinh viên.",
       "eligibilitySource": "https://architecturecompetitions.com/museumofemotions/",
       "source": "https://architecturecompetitions.com/museumofemotions9",
-      "fee": "€120 sinh viên; €140 thông thường; kiểm tra thuế/phụ phí khi thanh toán.",
+      "fee": "Có lệ phí — €120 sinh viên; €140 thông thường; kiểm tra thuế/phụ phí khi thanh toán.",
       "deadline": {
         "kind": "submission",
         "date": "2027-02-22",
@@ -1513,7 +1514,7 @@
           "label": "Công bố kết quả"
         }
       ],
-      "notes": "Tổng giải €8.000; giải nhất €4.000; giải sinh viên €1.000. Thi diễn họa không dùng văn bản mô tả. Chưa kiểm tra brief đầy đủ về quy cách và số thành viên.",
+      "notes": "CÓ LỆ PHÍ. €120 sinh viên; €140 thông thường; kiểm tra thuế/phụ phí khi thanh toán. Tổng giải €8.000; giải nhất €4.000; giải sinh viên €1.000. Thi diễn họa không dùng văn bản mô tả. Chưa kiểm tra brief đầy đủ về quy cách và số thành viên.",
       "origin": "ngoai-danh-muc",
       "verifiedAt": "2026-12-05",
       "watchMonths": []
@@ -1531,7 +1532,7 @@
       "eligibilityBasis": "FAQ BTC mở cho sinh viên, không hạn chế quốc tịch hoặc nơi cư trú.",
       "eligibilitySource": "https://www.terravivacompetitions.com/rural-housing-ii-competition-2026/",
       "source": "https://www.terravivacompetitions.com/rural-housing-ii-competition-2026/",
-      "fee": "€139 đăng ký muộn.",
+      "fee": "Có lệ phí — €139 đăng ký muộn.",
       "deadline": {
         "kind": "submission",
         "date": "2026-12-11",
@@ -1551,7 +1552,7 @@
           "label": "Kết quả"
         }
       ],
-      "notes": "Hai bảng A1 ngang và thuyết minh. Tổng giải €10.000 gồm €8.000 tiền mặt và €2.000 coupon. Cổng upload đang bảo trì theo BTC.",
+      "notes": "CÓ LỆ PHÍ. €139 đăng ký muộn. Hai bảng A1 ngang và thuyết minh. Tổng giải €10.000 gồm €8.000 tiền mặt và €2.000 coupon. Cổng upload đang bảo trì theo BTC.",
       "origin": "ngoai-danh-muc",
       "verifiedAt": "2026-12-07",
       "watchMonths": []
@@ -1569,7 +1570,7 @@
       "eligibilityBasis": "Danh mục BTC ghi mở cho mọi đối tượng; có lựa chọn đăng ký sinh viên.",
       "eligibilitySource": "https://architecturecompetitions.com/architecture-projects",
       "source": "https://architecturecompetitions.com/longtable/",
-      "fee": "Trang BTC hiển thị €120 và €140; chưa xác định mức áp dụng chính xác cho sinh viên.",
+      "fee": "Có lệ phí — Trang BTC hiển thị €120 và €140; chưa xác định mức áp dụng chính xác cho sinh viên.",
       "deadline": {
         "kind": "submission",
         "date": "2027-01-11",
@@ -1594,7 +1595,7 @@
           "label": "Kết quả"
         }
       ],
-      "notes": "Tổng giải €10.000; chưa đọc brief đầy đủ.",
+      "notes": "CÓ LỆ PHÍ. Trang BTC hiển thị €120 và €140; chưa xác định mức áp dụng chính xác cho sinh viên. Tổng giải €10.000; chưa đọc brief đầy đủ.",
       "origin": "ngoai-danh-muc",
       "verifiedAt": "2026-12-07",
       "watchMonths": []
