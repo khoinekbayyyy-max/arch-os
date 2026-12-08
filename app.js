@@ -43,7 +43,7 @@
     var x=state.catalog.find(function(c){return c.id===id});if(!x)return;
     var d=dateInfo(x),panel=document.getElementById('contestDialog'),content=document.getElementById('detailContent');
     if(!panel||!content)return;
-    content.innerHTML='<p class="detail-overline">'+e(x.region||'')+' · '+e(x.type||'Cuộc thi')+'</p><h2 id="detailTitle">'+e(x.name)+'</h2><div class="detail-labels"><span class="status '+eligibilityClass(x)+'">'+eligibilityLabel(x)+'</span><span class="date-status '+d.tone+'">'+e(d.label)+'</span></div><dl class="detail-data"><dt>Thời hạn</dt><dd>'+e(d.detail)+'</dd><dt>Đối tượng</dt><dd>'+e(x.eligibility||x.eligibilityBasis||'Chưa rõ')+'</dd><dt>Chủ đề</dt><dd>'+e(x.theme||'Chưa rõ')+'</dd><dt>Lệ phí</dt><dd><strong>'+e(feeLabel(x))+'</strong><br>'+e(x.fee||'Chưa xác minh lệ phí')+'</dd></dl>'+
+    content.innerHTML='<p class="detail-overline">'+e(x.region||'')+' · '+e(x.type||'Cuộc thi')+'</p><h2 id="detailTitle">'+e(x.name)+'</h2><div class="detail-labels"><span class="status '+eligibilityClass(x)+'">'+eligibilityLabel(x)+'</span><span class="date-status '+d.tone+'">'+e(d.label)+'</span></div><dl class="detail-data"><dt>Thời hạn</dt><dd>'+e(d.detail)+'</dd><dt>Đối tượng</dt><dd>'+e(x.eligibility||x.eligibilityBasis||'Chưa rõ')+'</dd><dt>Chủ đề</dt><dd>'+e(x.theme||'Chưa rõ')+'</dd><dt>Lệ phí</dt><dd>'+e(x.fee||feeLabel(x))+'</dd></dl>'+
     (x.dateConflict?'<p class="dispute">Thông báo cũ và bài đăng mới có deadline khác nhau. Kiểm tra với BTC.</p>':'')+
     ((x.milestoneMonths||[]).length?'<p class="stage-note">Giai đoạn tiếp theo: '+e(x.milestoneMonths.map(function(m){return m.month+' · '+m.label}).join('; '))+'</p>':'')+
     (x.notes?'<p class="small">'+e(x.notes)+'</p>':'')+'<div class="detail-actions"><a class="primary-link" href="'+e(link(x.source))+'" target="_blank" rel="noopener noreferrer">'+(reportedDeadline(x)?'Mở bài đăng gốc':'Mở nguồn gốc')+' ↗</a>'+(x.registrationUrl?'<a class="primary-link" href="'+e(link(x.registrationUrl))+'" target="_blank" rel="noopener noreferrer">Đăng ký ↗</a>':'')+bookmark(x)+'</div>'+
@@ -119,9 +119,9 @@
   }
   function feeRow(x){
     var label=feeLabel(x),fee=String(x.fee||'').trim();
-    var detail=label==='Chưa xác minh lệ phí'?'':fee.replace(/^(Có lệ phí|Có phí|Miễn phí)\s*[—:–.-]?\s*/i,'').trim();
-    if(detail===label||/^(Có phí|Có lệ phí)/i.test(detail))detail='';
-    return '<p class="row-meta contest-fee" style="color:var(--ink);overflow-wrap:anywhere;white-space:normal"><strong>Lệ phí: '+e(label)+'</strong>'+(detail?' · '+e(detail):'')+'</p>';
+    var detail=label==='Có lệ phí'?fee.replace(/^(Có lệ phí|Có phí)\s*[—:–.-]?\s*/i,'').split(';')[0].trim():'';
+    if(detail.length>32||!/(?:[€$£]|\b(?:USD|EUR|VND|GBP)\b|₫)/i.test(detail)||/^(Có phí|Có lệ phí)/i.test(detail))detail='';
+    return '<p class="row-meta contest-fee">Lệ phí: '+e(label)+(detail?' · '+e(detail):'')+'</p>';
   }
   function contestCard(x){
     var d=dateInfo(x),tone=eligibilityClass(x),days=daysLabel(x);
