@@ -588,3 +588,19 @@ body.focus-mode::before{background-image:none;background-color:#e6e9e1}
 .site-header .brand-name{font:inherit;color:inherit;font-weight:700;white-space:nowrap}
 @media(max-width:780px){.site-header .brand{gap:5px;font-size:17px}.site-header .brand-logo{width:34px;height:28px}}
 @media(max-width:390px){.site-header .brand{font-size:15px;gap:4px}.site-header .brand-logo{width:29px;height:24px}}
+
+/* Fee is secondary metadata, not a second title or eligibility badge. */
+.contest-summary .contest-fee,
+.calendar-shell .calendar-side .deadline-item .contest-fee,
+.watch-card .contest-fee {
+  font: 400 12px/1.45 var(--sans);
+  color: var(--dim);
+  margin: 2px 0 5px;
+  overflow-wrap: anywhere;
+  white-space: normal;
+}
+@media (max-width: 780px) {
+  .contest-summary .contest-fee,
+  .calendar-shell .calendar-side .deadline-item .contest-fee,
+  .watch-card .contest-fee { font-size: 11px; }
+}
