@@ -232,3 +232,18 @@ test('Calendar grid precedes explanatory content and month milestones',async()=>
   assert.ok(h.indexOf('class="cal-grid"')<h.indexOf('milestone-month-panel'));
   assert.match(h,/aria-label="01\/02\/2027/);
 });
+
+test('Fee status is explicit in radar and calendar agenda',async()=>{
+  await ready;const q=sandbox.__qa;
+  q.state.view='radar';q.state.filter='all';q.state.region='all';q.state.audience='all';q.state.query='';q.renderRadar();
+  const h=element('app').innerHTML;
+  assert.match(h,/Lệ phí: Có lệ phí/);
+  assert.match(h,/Lệ phí: Miễn phí/);
+  assert.match(h,/Lệ phí: Có điều kiện trả phí/);
+  assert.match(h,/Lệ phí: Chưa xác minh lệ phí/);
+  assert.match(h,/€120 sinh viên/);
+  q.state.view='calendar';q.state.month='2027-02';q.state.selected=null;q.state.calendarOnlyYear3=false;q.calendarView();
+  const agenda=element('app').innerHTML;
+  assert.match(agenda,/Lệ phí: Có lệ phí/);
+  assert.match(agenda,/Lệ phí: Miễn phí/);
+});
