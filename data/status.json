@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-08T00:07:05Z",
+  "checkedAt": "2026-12-08T15:37:50Z",
   "sourcesChecked": 42,
   "ok": 36,
   "errors": [
@@ -69,7 +69,7 @@
       "source": "ArchUp Competitions",
       "url": "https://archup.net/competitions/",
       "status": "ok",
-      "candidatesAdded": 0
+      "candidatesAdded": 2
     },
     {
       "source": "Architecture MasterPrize",
@@ -288,8 +288,8 @@
       "candidatesAdded": 0
     }
   ],
-  "newCandidates": 6,
-  "candidatesInFeed": 37,
+  "newCandidates": 8,
+  "candidatesInFeed": 39,
   "mode": "discovery_only",
   "health": "partial"
 }
