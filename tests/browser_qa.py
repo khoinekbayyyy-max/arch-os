@@ -19,6 +19,12 @@ try:
             page.on('pageerror',lambda exc:errors.append(str(exc)))
             page.goto('http://127.0.0.1:8765/',wait_until='networkidle')
             page.locator('.contest').first.wait_for()
+            for cid,label in [('buildner-museum-emotions-9','Có lệ phí'),('if-student-2027','Miễn phí'),('archdaily-2027','Có điều kiện trả phí'),('asda','Chưa xác minh lệ phí')]:
+                fee=page.locator(f'.contest:has(.contest-name[data-detail="{cid}"]) .contest-fee')
+                assert fee.is_visible(), f'Fee not visible: {cid} {width}'
+                assert f'Lệ phí: {label}' in fee.inner_text(), fee.inner_text()
+            assert '€120' in page.locator('.contest:has(.contest-name[data-detail="buildner-museum-emotions-9"]) .contest-fee').inner_text()
+
             assert page.locator('.brand-name').inner_text()=='ARCH Competition'
             assert page.locator('.brand-logo').evaluate("async img=>{await img.decode();return img.naturalWidth===585&&img.naturalHeight===460}")
             assert page.locator('.brand').evaluate("(e)=>e.getBoundingClientRect().right<=innerWidth")
@@ -79,6 +85,12 @@ try:
             page.locator('#jumpMonth').select_option('02')
             assert 'Tháng 02 / 2027' in page.locator('.monthtitle').inner_text()
             assert page.locator('.cal-chip').count()>0
+            fees=page.locator('#calendarAgenda .deadline-item .contest-fee')
+            assert fees.count()==page.locator('#calendarAgenda .deadline-item').count()
+            assert fees.first.is_visible()
+            assert 'Lệ phí: Miễn phí' in page.locator('#calendarAgenda').inner_text()
+            assert 'Lệ phí: Có lệ phí' in page.locator('#calendarAgenda').inner_text()
+
             assert page.evaluate('document.documentElement.scrollWidth <= innerWidth+1'), f'Calendar overflow {width}'
             assert page.locator('.cal-grid').bounding_box()['y']<height*0.65, 'calendar grid below useful fold'
             page.screenshot(path=out/f'{width}-calendar.png')
