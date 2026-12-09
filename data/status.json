@@ -1,8 +1,13 @@
 {
-  "checkedAt": "2026-12-08T15:37:50Z",
+  "checkedAt": "2026-12-09T16:13:09Z",
   "sourcesChecked": 42,
-  "ok": 36,
+  "ok": 35,
   "errors": [
+    {
+      "source": "ArchUp Competitions",
+      "url": "https://archup.net/competitions/",
+      "reason": "<urlopen error [Errno 101] Network is unreachable>"
+    },
     {
       "source": "AwardWatch Architecture",
       "url": "https://www.awardwatch.net/categories/architecture",
@@ -68,8 +73,8 @@
     {
       "source": "ArchUp Competitions",
       "url": "https://archup.net/competitions/",
-      "status": "ok",
-      "candidatesAdded": 2
+      "status": "error",
+      "message": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "source": "Architecture MasterPrize",
@@ -141,7 +146,7 @@
       "source": "ICC AUA Competitions",
       "url": "https://competitions.iccaua.com/",
       "status": "ok",
-      "candidatesAdded": 1
+      "candidatesAdded": 0
     },
     {
       "source": "IIDA Competitions",
@@ -213,7 +218,7 @@
       "source": "Tạp chí Kiến trúc VN",
       "url": "https://www.tapchikientruc.com.vn/",
       "status": "ok",
-      "candidatesAdded": 0
+      "candidatesAdded": 1
     },
     {
       "source": "Tạp chí Kiến trúc Việt Nam",
@@ -288,8 +293,8 @@
       "candidatesAdded": 0
     }
   ],
-  "newCandidates": 8,
-  "candidatesInFeed": 39,
+  "newCandidates": 6,
+  "candidatesInFeed": 40,
   "mode": "discovery_only",
   "health": "partial"
 }
