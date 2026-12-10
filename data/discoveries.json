@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-09T16:13:09Z",
+  "updatedAt": "2026-12-10T16:11:37Z",
   "disclaimer": "Unverified links. A match is NOT evidence of an open competition, year-3 eligibility or deadline.",
   "items": [
     {
@@ -12,7 +12,7 @@
       "verified": false,
       "reviewStatus": "candidate",
       "year3Eligibility": "unknown",
-      "lastSeenAt": "2026-12-09T16:13:09Z"
+      "lastSeenAt": "2026-12-10T16:11:37Z"
     },
     {
       "title": "Adventure Play Student Design Challenge",
@@ -23,7 +23,7 @@
       "verified": false,
       "reviewStatus": "candidate",
       "year3Eligibility": "unknown",
-      "lastSeenAt": "2026-12-09T16:13:09Z"
+      "lastSeenAt": "2026-12-10T16:11:37Z"
     },
     {
       "title": "CPDI Africa 2026 Global Design Competition",
@@ -34,7 +34,7 @@
       "verified": false,
       "reviewStatus": "candidate",
       "year3Eligibility": "unknown",
-      "lastSeenAt": "2026-12-09T16:13:09Z"
+      "lastSeenAt": "2026-12-10T16:11:37Z"
     },
     {
       "title": "Call for Entries Open | 1st Design + AI Hackathon URP 2026: Transformable Multifunctional Furniture",
@@ -42,7 +42,7 @@
       "publisher": "ArchDaily Student Competitions",
       "sourceType": "editorial",
       "firstSeenAt": "2026-12-02T18:07:15Z",
-      "lastSeenAt": "2026-12-09T16:13:09Z",
+      "lastSeenAt": "2026-12-10T16:11:37Z",
       "verified": false,
       "reviewStatus": "candidate",
       "year3Eligibility": "unknown"
@@ -53,7 +53,7 @@
       "publisher": "ArchDaily Competitions",
       "sourceType": "editorial",
       "firstSeenAt": "2026-12-02T18:07:15Z",
-      "lastSeenAt": "2026-12-09T16:13:09Z",
+      "lastSeenAt": "2026-12-10T16:11:37Z",
       "verified": false,
       "reviewStatus": "candidate",
       "year3Eligibility": "unknown"
@@ -64,7 +64,7 @@
       "publisher": "Khoa Kiến trúc DTU",
       "sourceType": "university",
       "firstSeenAt": "2026-12-02T18:12:16Z",
-      "lastSeenAt": "2026-12-09T16:13:09Z",
+      "lastSeenAt": "2026-12-10T16:11:37Z",
       "verified": false,
       "reviewStatus": "candidate",
       "year3Eligibility": "unknown"
@@ -75,7 +75,183 @@
       "publisher": "Khoa Kiến trúc DTU",
       "sourceType": "university",
       "firstSeenAt": "2026-12-02T18:12:16Z",
-      "lastSeenAt": "2026-12-09T16:13:09Z",
+      "lastSeenAt": "2026-12-10T16:11:37Z",
+      "verified": false,
+      "reviewStatus": "candidate",
+      "year3Eligibility": "unknown"
+    },
+    {
+      "title": "CartesianForms: Architecture Reimagined AI Design Competition",
+      "url": "https://illustrarch.com/competitions/cartesianforms-architecture-reimagined",
+      "publisher": "Illustrarch Competitions",
+      "sourceType": "editorial",
+      "firstSeenAt": "2026-12-03T14:06:36Z",
+      "lastSeenAt": "2026-12-10T16:11:37Z",
+      "verified": false,
+      "reviewStatus": "candidate",
+      "year3Eligibility": "unknown"
+    },
+    {
+      "title": "IIDA Showroom and Booth Design Awards",
+      "url": "https://iida.org/competitions-awards/iida-showroom-and-booth-design-competition-at-neocon-design-days",
+      "publisher": "IIDA Competitions",
+      "sourceType": "organizer",
+      "firstSeenAt": "2026-12-03T14:06:36Z",
+      "lastSeenAt": "2026-12-10T16:11:37Z",
+      "verified": false,
+      "reviewStatus": "candidate",
+      "year3Eligibility": "unknown"
+    },
+    {
+      "title": "Porada International Design Award 2026",
+      "url": "https://www.azuremagazine.com/competitions/porada-international-design-award-2026",
+      "publisher": "AZURE Competitions",
+      "sourceType": "editorial",
+      "firstSeenAt": "2026-12-03T14:06:36Z",
+      "lastSeenAt": "2026-12-10T16:11:37Z",
+      "verified": false,
+      "reviewStatus": "candidate",
+      "year3Eligibility": "unknown"
+    },
+    {
+      "title": "Thông báo gia hạn nộp hồ sơ tham dự Giải thưởng Kiến trúc Quốc gia 2026–2027",
+      "url": "https://www.tapchikientruc.com.vn/cuoc-thi/thong-bao-gia-han-nop-ho-so-tham-du-giai-thuong-kien-truc-quoc-gia-2026-2027.html",
+      "publisher": "Tạp chí Kiến trúc VN",
+      "sourceType": "editorial",
+      "firstSeenAt": "2026-12-09T16:13:09Z",
+      "lastSeenAt": "2026-12-10T16:11:37Z",
+      "verified": false,
+      "reviewStatus": "candidate",
+      "year3Eligibility": "unknown"
+    },
+    {
+      "title": "1st Industrial Design Competition on Ergonomics and Aesthetics",
+      "url": "https://competitions.iccaua.com/ErgoAesthetics/en",
+      "publisher": "ICC AUA Competitions",
+      "sourceType": "organizer",
+      "firstSeenAt": "2026-12-03T14:06:36Z",
+      "lastSeenAt": "2026-12-10T16:11:37Z",
+      "verified": false,
+      "reviewStatus": "candidate",
+      "year3Eligibility": "unknown"
+    },
+    {
+      "title": "Porada International Design Award 2026 31 Jan 2027",
+      "url": "https://archup.net/porada-international-design-award-2026",
+      "publisher": "ArchUp Competitions",
+      "sourceType": "editorial",
+      "firstSeenAt": "2026-12-03T14:13:43Z",
+      "lastSeenAt": "2026-12-10T16:11:37Z",
+      "verified": false,
+      "reviewStatus": "candidate",
+      "year3Eligibility": "unknown"
+    },
+    {
+      "title": "National Competition for the Conceptual Architectural Design of the amphitheater and student dormitory facilities for the needs of the Public Institution Higher Vocational School \"Police Aca",
+      "url": "https://archup.net/police-academy-danilovgrad-design-competition",
+      "publisher": "ArchUp Competitions",
+      "sourceType": "editorial",
+      "firstSeenAt": "2026-12-03T14:13:43Z",
+      "lastSeenAt": "2026-12-10T16:11:37Z",
+      "verified": false,
+      "reviewStatus": "candidate",
+      "year3Eligibility": "unknown"
+    },
+    {
+      "title": "MBMA Public Library Design Competition 2026 11 Jan 2027",
+      "url": "https://archup.net/mbma-public-library-design-competition-2026",
+      "publisher": "ArchUp Competitions",
+      "sourceType": "editorial",
+      "firstSeenAt": "2026-12-03T14:13:43Z",
+      "lastSeenAt": "2026-12-10T16:11:37Z",
+      "verified": false,
+      "reviewStatus": "candidate",
+      "year3Eligibility": "unknown"
+    },
+    {
+      "title": "2nd International Aesthetic Design Competition 29 Mar 2027",
+      "url": "https://archup.net/2nd-international-aesthetic-design-competition",
+      "publisher": "ArchUp Competitions",
+      "sourceType": "editorial",
+      "firstSeenAt": "2026-12-03T14:13:43Z",
+      "lastSeenAt": "2026-12-10T16:11:37Z",
+      "verified": false,
+      "reviewStatus": "candidate",
+      "year3Eligibility": "unknown"
+    },
+    {
+      "title": "ACRP University Design Competition 15 May 2027",
+      "url": "https://archup.net/acrp-university-design-competition",
+      "publisher": "ArchUp Competitions",
+      "sourceType": "editorial",
+      "firstSeenAt": "2026-12-03T14:13:43Z",
+      "lastSeenAt": "2026-12-10T16:11:37Z",
+      "verified": false,
+      "reviewStatus": "candidate",
+      "year3Eligibility": "unknown"
+    },
+    {
+      "title": "Better Design Award 2026",
+      "url": "https://archup.net/better-design-award-2026",
+      "publisher": "ArchUp Competitions",
+      "sourceType": "editorial",
+      "firstSeenAt": "2026-12-03T14:13:43Z",
+      "lastSeenAt": "2026-12-10T16:11:37Z",
+      "verified": false,
+      "reviewStatus": "candidate",
+      "year3Eligibility": "unknown"
+    },
+    {
+      "title": "Rural Housing II 11 Dec 2026",
+      "url": "https://archup.net/rural-housing-ii-competition-2026",
+      "publisher": "ArchUp Competitions",
+      "sourceType": "editorial",
+      "firstSeenAt": "2026-12-06T15:20:14Z",
+      "lastSeenAt": "2026-12-10T16:11:37Z",
+      "verified": false,
+      "reviewStatus": "candidate",
+      "year3Eligibility": "unknown"
+    },
+    {
+      "title": "International Furniture Design Competition Asahikawa 2027 11 Dec 2026",
+      "url": "https://archup.net/international-furniture-design-competition-asahikawa-2027",
+      "publisher": "ArchUp Competitions",
+      "sourceType": "editorial",
+      "firstSeenAt": "2026-12-06T15:20:14Z",
+      "lastSeenAt": "2026-12-10T16:11:37Z",
+      "verified": false,
+      "reviewStatus": "candidate",
+      "year3Eligibility": "unknown"
+    },
+    {
+      "title": "International Design Competition: Protective Shelter at Tell es-Sultan/Ancient Jericho, State of Palestine 15 Dec 2026",
+      "url": "https://archup.net/tell-es-sultan-ancient-jericho-protective-shelter-competition",
+      "publisher": "ArchUp Competitions",
+      "sourceType": "editorial",
+      "firstSeenAt": "2026-12-08T15:37:50Z",
+      "lastSeenAt": "2026-12-10T16:11:37Z",
+      "verified": false,
+      "reviewStatus": "candidate",
+      "year3Eligibility": "unknown"
+    },
+    {
+      "title": "International Competition for the Urban and Architectural Concept Design of a Section of the Coastal Zone in Budva 15 Dec 2026",
+      "url": "https://archup.net/budva-coastal-zone-design-competition",
+      "publisher": "ArchUp Competitions",
+      "sourceType": "editorial",
+      "firstSeenAt": "2026-12-08T15:37:50Z",
+      "lastSeenAt": "2026-12-10T16:11:37Z",
+      "verified": false,
+      "reviewStatus": "candidate",
+      "year3Eligibility": "unknown"
+    },
+    {
+      "title": "Gần 900 sinh viên, học sinh tranh tài tại cuộc thi “Sáng tạo Xây dựng 2026”",
+      "url": "https://hau.edu.vn/Gan-900-sinh-vien-hoc-sinh-tranh-tai-tai-cuoc-thi-Sang-tao-Xay-dung-2026_n4967.html",
+      "publisher": "ĐH Kiến trúc Hà Nội",
+      "sourceType": "university",
+      "firstSeenAt": "2026-12-10T16:11:37Z",
+      "lastSeenAt": "2026-12-10T16:11:37Z",
       "verified": false,
       "reviewStatus": "candidate",
       "year3Eligibility": "unknown"
@@ -108,39 +284,6 @@
       "publisher": "Khoa Kiến trúc HAU · Công bố cuộc thi",
       "sourceType": "university",
       "firstSeenAt": "2026-12-02T19:29:16Z",
-      "lastSeenAt": "2026-12-09T16:13:09Z",
-      "verified": false,
-      "reviewStatus": "candidate",
-      "year3Eligibility": "unknown"
-    },
-    {
-      "title": "CartesianForms: Architecture Reimagined AI Design Competition",
-      "url": "https://illustrarch.com/competitions/cartesianforms-architecture-reimagined",
-      "publisher": "Illustrarch Competitions",
-      "sourceType": "editorial",
-      "firstSeenAt": "2026-12-03T14:06:36Z",
-      "lastSeenAt": "2026-12-09T16:13:09Z",
-      "verified": false,
-      "reviewStatus": "candidate",
-      "year3Eligibility": "unknown"
-    },
-    {
-      "title": "IIDA Showroom and Booth Design Awards",
-      "url": "https://iida.org/competitions-awards/iida-showroom-and-booth-design-competition-at-neocon-design-days",
-      "publisher": "IIDA Competitions",
-      "sourceType": "organizer",
-      "firstSeenAt": "2026-12-03T14:06:36Z",
-      "lastSeenAt": "2026-12-09T16:13:09Z",
-      "verified": false,
-      "reviewStatus": "candidate",
-      "year3Eligibility": "unknown"
-    },
-    {
-      "title": "Porada International Design Award 2026",
-      "url": "https://www.azuremagazine.com/competitions/porada-international-design-award-2026",
-      "publisher": "AZURE Competitions",
-      "sourceType": "editorial",
-      "firstSeenAt": "2026-12-03T14:06:36Z",
       "lastSeenAt": "2026-12-09T16:13:09Z",
       "verified": false,
       "reviewStatus": "candidate",
@@ -246,143 +389,11 @@
       "year3Eligibility": "unknown"
     },
     {
-      "title": "Thông báo gia hạn nộp hồ sơ tham dự Giải thưởng Kiến trúc Quốc gia 2026–2027",
-      "url": "https://www.tapchikientruc.com.vn/cuoc-thi/thong-bao-gia-han-nop-ho-so-tham-du-giai-thuong-kien-truc-quoc-gia-2026-2027.html",
-      "publisher": "Tạp chí Kiến trúc VN",
-      "sourceType": "editorial",
-      "firstSeenAt": "2026-12-09T16:13:09Z",
-      "lastSeenAt": "2026-12-09T16:13:09Z",
-      "verified": false,
-      "reviewStatus": "candidate",
-      "year3Eligibility": "unknown"
-    },
-    {
       "title": "IIDA Student Design Competition",
       "url": "https://iida.org/competitions-awards/iida-student-design-competition",
       "publisher": "IIDA Competitions",
       "sourceType": "organizer",
       "firstSeenAt": "2026-12-03T14:06:36Z",
-      "lastSeenAt": "2026-12-08T15:37:50Z",
-      "verified": false,
-      "reviewStatus": "candidate",
-      "year3Eligibility": "unknown"
-    },
-    {
-      "title": "1st Industrial Design Competition on Ergonomics and Aesthetics",
-      "url": "https://competitions.iccaua.com/ErgoAesthetics/en",
-      "publisher": "ICC AUA Competitions",
-      "sourceType": "organizer",
-      "firstSeenAt": "2026-12-03T14:06:36Z",
-      "lastSeenAt": "2026-12-08T15:37:50Z",
-      "verified": false,
-      "reviewStatus": "candidate",
-      "year3Eligibility": "unknown"
-    },
-    {
-      "title": "Porada International Design Award 2026 31 Jan 2027",
-      "url": "https://archup.net/porada-international-design-award-2026",
-      "publisher": "ArchUp Competitions",
-      "sourceType": "editorial",
-      "firstSeenAt": "2026-12-03T14:13:43Z",
-      "lastSeenAt": "2026-12-08T15:37:50Z",
-      "verified": false,
-      "reviewStatus": "candidate",
-      "year3Eligibility": "unknown"
-    },
-    {
-      "title": "National Competition for the Conceptual Architectural Design of the amphitheater and student dormitory facilities for the needs of the Public Institution Higher Vocational School \"Police Aca",
-      "url": "https://archup.net/police-academy-danilovgrad-design-competition",
-      "publisher": "ArchUp Competitions",
-      "sourceType": "editorial",
-      "firstSeenAt": "2026-12-03T14:13:43Z",
-      "lastSeenAt": "2026-12-08T15:37:50Z",
-      "verified": false,
-      "reviewStatus": "candidate",
-      "year3Eligibility": "unknown"
-    },
-    {
-      "title": "MBMA Public Library Design Competition 2026 11 Jan 2027",
-      "url": "https://archup.net/mbma-public-library-design-competition-2026",
-      "publisher": "ArchUp Competitions",
-      "sourceType": "editorial",
-      "firstSeenAt": "2026-12-03T14:13:43Z",
-      "lastSeenAt": "2026-12-08T15:37:50Z",
-      "verified": false,
-      "reviewStatus": "candidate",
-      "year3Eligibility": "unknown"
-    },
-    {
-      "title": "2nd International Aesthetic Design Competition 29 Mar 2027",
-      "url": "https://archup.net/2nd-international-aesthetic-design-competition",
-      "publisher": "ArchUp Competitions",
-      "sourceType": "editorial",
-      "firstSeenAt": "2026-12-03T14:13:43Z",
-      "lastSeenAt": "2026-12-08T15:37:50Z",
-      "verified": false,
-      "reviewStatus": "candidate",
-      "year3Eligibility": "unknown"
-    },
-    {
-      "title": "ACRP University Design Competition 15 May 2027",
-      "url": "https://archup.net/acrp-university-design-competition",
-      "publisher": "ArchUp Competitions",
-      "sourceType": "editorial",
-      "firstSeenAt": "2026-12-03T14:13:43Z",
-      "lastSeenAt": "2026-12-08T15:37:50Z",
-      "verified": false,
-      "reviewStatus": "candidate",
-      "year3Eligibility": "unknown"
-    },
-    {
-      "title": "Better Design Award 2026",
-      "url": "https://archup.net/better-design-award-2026",
-      "publisher": "ArchUp Competitions",
-      "sourceType": "editorial",
-      "firstSeenAt": "2026-12-03T14:13:43Z",
-      "lastSeenAt": "2026-12-08T15:37:50Z",
-      "verified": false,
-      "reviewStatus": "candidate",
-      "year3Eligibility": "unknown"
-    },
-    {
-      "title": "Rural Housing II 11 Dec 2026",
-      "url": "https://archup.net/rural-housing-ii-competition-2026",
-      "publisher": "ArchUp Competitions",
-      "sourceType": "editorial",
-      "firstSeenAt": "2026-12-06T15:20:14Z",
-      "lastSeenAt": "2026-12-08T15:37:50Z",
-      "verified": false,
-      "reviewStatus": "candidate",
-      "year3Eligibility": "unknown"
-    },
-    {
-      "title": "International Furniture Design Competition Asahikawa 2027 11 Dec 2026",
-      "url": "https://archup.net/international-furniture-design-competition-asahikawa-2027",
-      "publisher": "ArchUp Competitions",
-      "sourceType": "editorial",
-      "firstSeenAt": "2026-12-06T15:20:14Z",
-      "lastSeenAt": "2026-12-08T15:37:50Z",
-      "verified": false,
-      "reviewStatus": "candidate",
-      "year3Eligibility": "unknown"
-    },
-    {
-      "title": "International Design Competition: Protective Shelter at Tell es-Sultan/Ancient Jericho, State of Palestine 15 Dec 2026",
-      "url": "https://archup.net/tell-es-sultan-ancient-jericho-protective-shelter-competition",
-      "publisher": "ArchUp Competitions",
-      "sourceType": "editorial",
-      "firstSeenAt": "2026-12-08T15:37:50Z",
-      "lastSeenAt": "2026-12-08T15:37:50Z",
-      "verified": false,
-      "reviewStatus": "candidate",
-      "year3Eligibility": "unknown"
-    },
-    {
-      "title": "International Competition for the Urban and Architectural Concept Design of a Section of the Coastal Zone in Budva 15 Dec 2026",
-      "url": "https://archup.net/budva-coastal-zone-design-competition",
-      "publisher": "ArchUp Competitions",
-      "sourceType": "editorial",
-      "firstSeenAt": "2026-12-08T15:37:50Z",
       "lastSeenAt": "2026-12-08T15:37:50Z",
       "verified": false,
       "reviewStatus": "candidate",

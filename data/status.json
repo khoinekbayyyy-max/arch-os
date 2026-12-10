@@ -1,13 +1,8 @@
 {
-  "checkedAt": "2026-12-09T16:13:09Z",
+  "checkedAt": "2026-12-10T16:11:37Z",
   "sourcesChecked": 42,
-  "ok": 35,
+  "ok": 34,
   "errors": [
-    {
-      "source": "ArchUp Competitions",
-      "url": "https://archup.net/competitions/",
-      "reason": "<urlopen error [Errno 101] Network is unreachable>"
-    },
     {
       "source": "AwardWatch Architecture",
       "url": "https://www.awardwatch.net/categories/architecture",
@@ -22,6 +17,16 @@
       "source": "INSPIRELI",
       "url": "https://www.inspireli.com/en/",
       "reason": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Khoa Kiến trúc HAU · Cuộc thi",
+      "url": "https://archihau.edu.vn/cuoc-thi-giai-thuong/",
+      "reason": "<urlopen error timed out>"
+    },
+    {
+      "source": "Khoa Kiến trúc HAU · Công bố cuộc thi",
+      "url": "https://archihau.edu.vn/",
+      "reason": "<urlopen error timed out>"
     },
     {
       "source": "Prime Group",
@@ -73,8 +78,8 @@
     {
       "source": "ArchUp Competitions",
       "url": "https://archup.net/competitions/",
-      "status": "error",
-      "message": "<urlopen error [Errno 101] Network is unreachable>"
+      "status": "ok",
+      "candidatesAdded": 0
     },
     {
       "source": "Architecture MasterPrize",
@@ -146,7 +151,7 @@
       "source": "ICC AUA Competitions",
       "url": "https://competitions.iccaua.com/",
       "status": "ok",
-      "candidatesAdded": 0
+      "candidatesAdded": 1
     },
     {
       "source": "IIDA Competitions",
@@ -181,14 +186,14 @@
     {
       "source": "Khoa Kiến trúc HAU · Cuộc thi",
       "url": "https://archihau.edu.vn/cuoc-thi-giai-thuong/",
-      "status": "ok",
-      "candidatesAdded": 2
+      "status": "error",
+      "message": "<urlopen error timed out>"
     },
     {
       "source": "Khoa Kiến trúc HAU · Công bố cuộc thi",
       "url": "https://archihau.edu.vn/",
-      "status": "ok",
-      "candidatesAdded": 0
+      "status": "error",
+      "message": "<urlopen error timed out>"
     },
     {
       "source": "Prime Group",
@@ -218,7 +223,7 @@
       "source": "Tạp chí Kiến trúc VN",
       "url": "https://www.tapchikientruc.com.vn/",
       "status": "ok",
-      "candidatesAdded": 1
+      "candidatesAdded": 0
     },
     {
       "source": "Tạp chí Kiến trúc Việt Nam",
@@ -278,7 +283,7 @@
       "source": "ĐH Kiến trúc Hà Nội",
       "url": "https://hau.edu.vn/",
       "status": "ok",
-      "candidatesAdded": 0
+      "candidatesAdded": 1
     },
     {
       "source": "ĐH Kiến trúc TP.HCM",
@@ -293,8 +298,8 @@
       "candidatesAdded": 0
     }
   ],
-  "newCandidates": 6,
-  "candidatesInFeed": 40,
+  "newCandidates": 5,
+  "candidatesInFeed": 41,
   "mode": "discovery_only",
   "health": "partial"
 }
