@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-10T16:11:37Z",
+  "checkedAt": "2026-12-11T16:02:55Z",
   "sourcesChecked": 42,
-  "ok": 34,
+  "ok": 36,
   "errors": [
     {
       "source": "AwardWatch Architecture",
@@ -17,16 +17,6 @@
       "source": "INSPIRELI",
       "url": "https://www.inspireli.com/en/",
       "reason": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "Khoa Kiến trúc HAU · Cuộc thi",
-      "url": "https://archihau.edu.vn/cuoc-thi-giai-thuong/",
-      "reason": "<urlopen error timed out>"
-    },
-    {
-      "source": "Khoa Kiến trúc HAU · Công bố cuộc thi",
-      "url": "https://archihau.edu.vn/",
-      "reason": "<urlopen error timed out>"
     },
     {
       "source": "Prime Group",
@@ -186,14 +176,14 @@
     {
       "source": "Khoa Kiến trúc HAU · Cuộc thi",
       "url": "https://archihau.edu.vn/cuoc-thi-giai-thuong/",
-      "status": "error",
-      "message": "<urlopen error timed out>"
+      "status": "ok",
+      "candidatesAdded": 2
     },
     {
       "source": "Khoa Kiến trúc HAU · Công bố cuộc thi",
       "url": "https://archihau.edu.vn/",
-      "status": "error",
-      "message": "<urlopen error timed out>"
+      "status": "ok",
+      "candidatesAdded": 0
     },
     {
       "source": "Prime Group",
@@ -283,7 +273,7 @@
       "source": "ĐH Kiến trúc Hà Nội",
       "url": "https://hau.edu.vn/",
       "status": "ok",
-      "candidatesAdded": 1
+      "candidatesAdded": 0
     },
     {
       "source": "ĐH Kiến trúc TP.HCM",
@@ -298,7 +288,7 @@
       "candidatesAdded": 0
     }
   ],
-  "newCandidates": 5,
+  "newCandidates": 6,
   "candidatesInFeed": 41,
   "mode": "discovery_only",
   "health": "partial"
