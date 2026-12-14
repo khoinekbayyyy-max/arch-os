@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-13T15:42:00Z",
+  "updatedAt": "2026-12-14T16:15:43Z",
   "disclaimer": "Unverified links. A match is NOT evidence of an open competition, year-3 eligibility or deadline.",
   "items": [
     {
@@ -12,7 +12,7 @@
       "verified": false,
       "reviewStatus": "candidate",
       "year3Eligibility": "unknown",
-      "lastSeenAt": "2026-12-13T15:42:00Z"
+      "lastSeenAt": "2026-12-14T16:15:43Z"
     },
     {
       "title": "Adventure Play Student Design Challenge",
@@ -23,7 +23,7 @@
       "verified": false,
       "reviewStatus": "candidate",
       "year3Eligibility": "unknown",
-      "lastSeenAt": "2026-12-13T15:42:00Z"
+      "lastSeenAt": "2026-12-14T16:15:43Z"
     },
     {
       "title": "CPDI Africa 2026 Global Design Competition",
@@ -34,7 +34,7 @@
       "verified": false,
       "reviewStatus": "candidate",
       "year3Eligibility": "unknown",
-      "lastSeenAt": "2026-12-13T15:42:00Z"
+      "lastSeenAt": "2026-12-14T16:15:43Z"
     },
     {
       "title": "Call for Entries Open | 1st Design + AI Hackathon URP 2026: Transformable Multifunctional Furniture",
@@ -42,7 +42,7 @@
       "publisher": "ArchDaily Student Competitions",
       "sourceType": "editorial",
       "firstSeenAt": "2026-12-02T18:07:15Z",
-      "lastSeenAt": "2026-12-13T15:42:00Z",
+      "lastSeenAt": "2026-12-14T16:15:43Z",
       "verified": false,
       "reviewStatus": "candidate",
       "year3Eligibility": "unknown"
@@ -53,7 +53,7 @@
       "publisher": "ArchDaily Competitions",
       "sourceType": "editorial",
       "firstSeenAt": "2026-12-02T18:07:15Z",
-      "lastSeenAt": "2026-12-13T15:42:00Z",
+      "lastSeenAt": "2026-12-14T16:15:43Z",
       "verified": false,
       "reviewStatus": "candidate",
       "year3Eligibility": "unknown"
@@ -64,7 +64,7 @@
       "publisher": "Khoa Kiến trúc DTU",
       "sourceType": "university",
       "firstSeenAt": "2026-12-02T18:12:16Z",
-      "lastSeenAt": "2026-12-13T15:42:00Z",
+      "lastSeenAt": "2026-12-14T16:15:43Z",
       "verified": false,
       "reviewStatus": "candidate",
       "year3Eligibility": "unknown"
@@ -75,18 +75,7 @@
       "publisher": "Khoa Kiến trúc DTU",
       "sourceType": "university",
       "firstSeenAt": "2026-12-02T18:12:16Z",
-      "lastSeenAt": "2026-12-13T15:42:00Z",
-      "verified": false,
-      "reviewStatus": "candidate",
-      "year3Eligibility": "unknown"
-    },
-    {
-      "title": "CartesianForms: Architecture Reimagined AI Design Competition",
-      "url": "https://illustrarch.com/competitions/cartesianforms-architecture-reimagined",
-      "publisher": "Illustrarch Competitions",
-      "sourceType": "editorial",
-      "firstSeenAt": "2026-12-03T14:06:36Z",
-      "lastSeenAt": "2026-12-13T15:42:00Z",
+      "lastSeenAt": "2026-12-14T16:15:43Z",
       "verified": false,
       "reviewStatus": "candidate",
       "year3Eligibility": "unknown"
@@ -97,7 +86,7 @@
       "publisher": "IIDA Competitions",
       "sourceType": "organizer",
       "firstSeenAt": "2026-12-03T14:06:36Z",
-      "lastSeenAt": "2026-12-13T15:42:00Z",
+      "lastSeenAt": "2026-12-14T16:15:43Z",
       "verified": false,
       "reviewStatus": "candidate",
       "year3Eligibility": "unknown"
@@ -108,7 +97,7 @@
       "publisher": "AZURE Competitions",
       "sourceType": "editorial",
       "firstSeenAt": "2026-12-03T14:06:36Z",
-      "lastSeenAt": "2026-12-13T15:42:00Z",
+      "lastSeenAt": "2026-12-14T16:15:43Z",
       "verified": false,
       "reviewStatus": "candidate",
       "year3Eligibility": "unknown"
@@ -119,7 +108,7 @@
       "publisher": "Tạp chí Kiến trúc VN",
       "sourceType": "editorial",
       "firstSeenAt": "2026-12-09T16:13:09Z",
-      "lastSeenAt": "2026-12-13T15:42:00Z",
+      "lastSeenAt": "2026-12-14T16:15:43Z",
       "verified": false,
       "reviewStatus": "candidate",
       "year3Eligibility": "unknown"
@@ -130,7 +119,7 @@
       "publisher": "ICC AUA Competitions",
       "sourceType": "organizer",
       "firstSeenAt": "2026-12-03T14:06:36Z",
-      "lastSeenAt": "2026-12-13T15:42:00Z",
+      "lastSeenAt": "2026-12-14T16:15:43Z",
       "verified": false,
       "reviewStatus": "candidate",
       "year3Eligibility": "unknown"
@@ -141,7 +130,7 @@
       "publisher": "ArchUp Competitions",
       "sourceType": "editorial",
       "firstSeenAt": "2026-12-03T14:13:43Z",
-      "lastSeenAt": "2026-12-13T15:42:00Z",
+      "lastSeenAt": "2026-12-14T16:15:43Z",
       "verified": false,
       "reviewStatus": "candidate",
       "year3Eligibility": "unknown"
@@ -152,7 +141,7 @@
       "publisher": "ArchUp Competitions",
       "sourceType": "editorial",
       "firstSeenAt": "2026-12-03T14:13:43Z",
-      "lastSeenAt": "2026-12-13T15:42:00Z",
+      "lastSeenAt": "2026-12-14T16:15:43Z",
       "verified": false,
       "reviewStatus": "candidate",
       "year3Eligibility": "unknown"
@@ -163,7 +152,7 @@
       "publisher": "ArchUp Competitions",
       "sourceType": "editorial",
       "firstSeenAt": "2026-12-03T14:13:43Z",
-      "lastSeenAt": "2026-12-13T15:42:00Z",
+      "lastSeenAt": "2026-12-14T16:15:43Z",
       "verified": false,
       "reviewStatus": "candidate",
       "year3Eligibility": "unknown"
@@ -174,7 +163,7 @@
       "publisher": "ArchUp Competitions",
       "sourceType": "editorial",
       "firstSeenAt": "2026-12-03T14:13:43Z",
-      "lastSeenAt": "2026-12-13T15:42:00Z",
+      "lastSeenAt": "2026-12-14T16:15:43Z",
       "verified": false,
       "reviewStatus": "candidate",
       "year3Eligibility": "unknown"
@@ -185,7 +174,7 @@
       "publisher": "ArchUp Competitions",
       "sourceType": "editorial",
       "firstSeenAt": "2026-12-03T14:13:43Z",
-      "lastSeenAt": "2026-12-13T15:42:00Z",
+      "lastSeenAt": "2026-12-14T16:15:43Z",
       "verified": false,
       "reviewStatus": "candidate",
       "year3Eligibility": "unknown"
@@ -196,7 +185,7 @@
       "publisher": "ArchUp Competitions",
       "sourceType": "editorial",
       "firstSeenAt": "2026-12-03T14:13:43Z",
-      "lastSeenAt": "2026-12-13T15:42:00Z",
+      "lastSeenAt": "2026-12-14T16:15:43Z",
       "verified": false,
       "reviewStatus": "candidate",
       "year3Eligibility": "unknown"
@@ -207,7 +196,7 @@
       "publisher": "ArchUp Competitions",
       "sourceType": "editorial",
       "firstSeenAt": "2026-12-08T15:37:50Z",
-      "lastSeenAt": "2026-12-13T15:42:00Z",
+      "lastSeenAt": "2026-12-14T16:15:43Z",
       "verified": false,
       "reviewStatus": "candidate",
       "year3Eligibility": "unknown"
@@ -218,7 +207,7 @@
       "publisher": "ArchUp Competitions",
       "sourceType": "editorial",
       "firstSeenAt": "2026-12-08T15:37:50Z",
-      "lastSeenAt": "2026-12-13T15:42:00Z",
+      "lastSeenAt": "2026-12-14T16:15:43Z",
       "verified": false,
       "reviewStatus": "candidate",
       "year3Eligibility": "unknown"
@@ -229,7 +218,7 @@
       "publisher": "ĐH Kiến trúc Hà Nội",
       "sourceType": "university",
       "firstSeenAt": "2026-12-10T16:11:37Z",
-      "lastSeenAt": "2026-12-13T15:42:00Z",
+      "lastSeenAt": "2026-12-14T16:15:43Z",
       "verified": false,
       "reviewStatus": "candidate",
       "year3Eligibility": "unknown"
@@ -240,7 +229,7 @@
       "publisher": "Khoa Kiến trúc HAU · Công bố cuộc thi",
       "sourceType": "university",
       "firstSeenAt": "2026-12-02T19:29:16Z",
-      "lastSeenAt": "2026-12-13T15:42:00Z",
+      "lastSeenAt": "2026-12-14T16:15:43Z",
       "verified": false,
       "reviewStatus": "candidate",
       "year3Eligibility": "unknown"
@@ -251,7 +240,7 @@
       "publisher": "Khoa Kiến trúc HAU · Công bố cuộc thi",
       "sourceType": "university",
       "firstSeenAt": "2026-12-02T19:29:16Z",
-      "lastSeenAt": "2026-12-13T15:42:00Z",
+      "lastSeenAt": "2026-12-14T16:15:43Z",
       "verified": false,
       "reviewStatus": "candidate",
       "year3Eligibility": "unknown"
@@ -262,7 +251,7 @@
       "publisher": "Khoa Kiến trúc HAU · Công bố cuộc thi",
       "sourceType": "university",
       "firstSeenAt": "2026-12-02T19:29:16Z",
-      "lastSeenAt": "2026-12-13T15:42:00Z",
+      "lastSeenAt": "2026-12-14T16:15:43Z",
       "verified": false,
       "reviewStatus": "candidate",
       "year3Eligibility": "unknown"
@@ -273,7 +262,7 @@
       "publisher": "Khoa Kiến trúc HAU · Cuộc thi",
       "sourceType": "university",
       "firstSeenAt": "2026-12-03T14:13:43Z",
-      "lastSeenAt": "2026-12-13T15:42:00Z",
+      "lastSeenAt": "2026-12-14T16:15:43Z",
       "verified": false,
       "reviewStatus": "candidate",
       "year3Eligibility": "unknown"
@@ -284,7 +273,7 @@
       "publisher": "Khoa Kiến trúc HAU · Cuộc thi",
       "sourceType": "university",
       "firstSeenAt": "2026-12-03T14:13:43Z",
-      "lastSeenAt": "2026-12-13T15:42:00Z",
+      "lastSeenAt": "2026-12-14T16:15:43Z",
       "verified": false,
       "reviewStatus": "candidate",
       "year3Eligibility": "unknown"
@@ -295,7 +284,7 @@
       "publisher": "Khoa Kiến trúc HAU · Cuộc thi",
       "sourceType": "university",
       "firstSeenAt": "2026-12-03T14:13:43Z",
-      "lastSeenAt": "2026-12-13T15:42:00Z",
+      "lastSeenAt": "2026-12-14T16:15:43Z",
       "verified": false,
       "reviewStatus": "candidate",
       "year3Eligibility": "unknown"
@@ -306,7 +295,7 @@
       "publisher": "Khoa Kiến trúc HAU · Cuộc thi",
       "sourceType": "university",
       "firstSeenAt": "2026-12-03T14:13:43Z",
-      "lastSeenAt": "2026-12-13T15:42:00Z",
+      "lastSeenAt": "2026-12-14T16:15:43Z",
       "verified": false,
       "reviewStatus": "candidate",
       "year3Eligibility": "unknown"
@@ -317,7 +306,7 @@
       "publisher": "Khoa Kiến trúc HAU · Cuộc thi",
       "sourceType": "university",
       "firstSeenAt": "2026-12-03T14:13:43Z",
-      "lastSeenAt": "2026-12-13T15:42:00Z",
+      "lastSeenAt": "2026-12-14T16:15:43Z",
       "verified": false,
       "reviewStatus": "candidate",
       "year3Eligibility": "unknown"
@@ -328,7 +317,7 @@
       "publisher": "Khoa Kiến trúc HAU · Cuộc thi",
       "sourceType": "university",
       "firstSeenAt": "2026-12-03T14:13:43Z",
-      "lastSeenAt": "2026-12-13T15:42:00Z",
+      "lastSeenAt": "2026-12-14T16:15:43Z",
       "verified": false,
       "reviewStatus": "candidate",
       "year3Eligibility": "unknown"
@@ -339,7 +328,7 @@
       "publisher": "Khoa Kiến trúc HAU · Cuộc thi",
       "sourceType": "university",
       "firstSeenAt": "2026-12-03T14:13:43Z",
-      "lastSeenAt": "2026-12-13T15:42:00Z",
+      "lastSeenAt": "2026-12-14T16:15:43Z",
       "verified": false,
       "reviewStatus": "candidate",
       "year3Eligibility": "unknown"
@@ -350,7 +339,7 @@
       "publisher": "Khoa Kiến trúc HAU · Cuộc thi",
       "sourceType": "university",
       "firstSeenAt": "2026-12-03T14:13:43Z",
-      "lastSeenAt": "2026-12-13T15:42:00Z",
+      "lastSeenAt": "2026-12-14T16:15:43Z",
       "verified": false,
       "reviewStatus": "candidate",
       "year3Eligibility": "unknown"
@@ -361,6 +350,61 @@
       "publisher": "Khoa Kiến trúc HAU · Cuộc thi",
       "sourceType": "university",
       "firstSeenAt": "2026-12-03T14:13:43Z",
+      "lastSeenAt": "2026-12-14T16:15:43Z",
+      "verified": false,
+      "reviewStatus": "candidate",
+      "year3Eligibility": "unknown"
+    },
+    {
+      "title": "Lotus Clubhouse – Giải thưởng Materprize 2026: Kiến trúc như một sinh thể sống cùng thiên nhiên",
+      "url": "https://www.tapchikientruc.com.vn/tac-gia-tac-pham/lotus-clubhouse-giai-thuong-materprize-2026-kien-truc-nhu-mot-sinh-the-song-cung-thien-nhien.html",
+      "publisher": "Tạp chí Kiến trúc · Cuộc thi trong nước",
+      "sourceType": "editorial",
+      "firstSeenAt": "2026-12-14T16:15:43Z",
+      "lastSeenAt": "2026-12-14T16:15:43Z",
+      "verified": false,
+      "reviewStatus": "candidate",
+      "year3Eligibility": "unknown"
+    },
+    {
+      "title": "Baumit Design Competition 2026: Müşterekmekan Intergenerational Living Space",
+      "url": "https://illustrarch.com/competitions/baumit-design-competition-musterekmekan",
+      "publisher": "Illustrarch Competitions",
+      "sourceType": "editorial",
+      "firstSeenAt": "2026-12-14T16:15:43Z",
+      "lastSeenAt": "2026-12-14T16:15:43Z",
+      "verified": false,
+      "reviewStatus": "candidate",
+      "year3Eligibility": "unknown"
+    },
+    {
+      "title": "GIA HẠN THỜI GIAN NHẬN BÀI DỰ THI GIẢI THƯỞNG THIẾT KẾ NỘI THẤT TRỊNH HỮU NGỌC 2026",
+      "url": "https://vnia.vn/gia-han-thoi-gian-nhan-bai-du-thi-giai-thuong-thiet-ke-noi-that-trinh-huu-ngoc-2026",
+      "publisher": "VNIA Hội Nội thất Việt Nam",
+      "sourceType": "organizer",
+      "firstSeenAt": "2026-12-14T16:15:43Z",
+      "lastSeenAt": "2026-12-14T16:15:43Z",
+      "verified": false,
+      "reviewStatus": "candidate",
+      "year3Eligibility": "unknown"
+    },
+    {
+      "title": "Sinh viên Trường Đại học Thủ Dầu Một đạt 05 giải thưởng tại Olympic Tin học Sinh viên Việt Nam lần thứ 35",
+      "url": "https://tdmu.edu.vn/tin-tuc/tin-tong-hop/sinh-vien-truong-dai-hoc-thu-dau-mot-dat-05-giai-thuong-tai-olympic-tin-hoc-sinh-vien-viet-nam-lan-thu-35",
+      "publisher": "ĐH Thủ Dầu Một",
+      "sourceType": "university",
+      "firstSeenAt": "2026-12-14T16:15:43Z",
+      "lastSeenAt": "2026-12-14T16:15:43Z",
+      "verified": false,
+      "reviewStatus": "candidate",
+      "year3Eligibility": "unknown"
+    },
+    {
+      "title": "CartesianForms: Architecture Reimagined AI Design Competition",
+      "url": "https://illustrarch.com/competitions/cartesianforms-architecture-reimagined",
+      "publisher": "Illustrarch Competitions",
+      "sourceType": "editorial",
+      "firstSeenAt": "2026-12-03T14:06:36Z",
       "lastSeenAt": "2026-12-13T15:42:00Z",
       "verified": false,
       "reviewStatus": "candidate",

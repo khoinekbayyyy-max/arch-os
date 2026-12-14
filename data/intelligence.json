@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-13T15:42:20Z",
+  "checkedAt": "2026-12-14T16:16:09Z",
   "mode": "evidence_review_only",
   "aiConfigured": false,
   "items": [
@@ -11,7 +11,7 @@
       "contestIds": [
         "archdaily-2027"
       ],
-      "checkedAt": "2026-12-13T15:42:20Z",
+      "checkedAt": "2026-12-14T16:16:09Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://www.archdaily.com/campus/awards/2027/terms-conditions",
@@ -49,7 +49,7 @@
         ]
       },
       "evidenceHash": "a53946fbb9b956f08f6c8d980534263947aa0680d92691e89f879920e81e818a",
-      "lastSuccessfulAt": "2026-12-13T15:42:20Z"
+      "lastSuccessfulAt": "2026-12-14T16:16:09Z"
     },
     {
       "url": "https://ifdesign.com/en/if-design-student-award",
@@ -58,7 +58,7 @@
       "contestIds": [
         "if-student-2027"
       ],
-      "checkedAt": "2026-12-13T15:42:20Z",
+      "checkedAt": "2026-12-14T16:16:09Z",
       "verified": false,
       "status": "source_error",
       "error": "HTTP 403",
@@ -74,7 +74,7 @@
       "contestIds": [
         "if-student-2027"
       ],
-      "checkedAt": "2026-12-13T15:42:20Z",
+      "checkedAt": "2026-12-14T16:16:09Z",
       "verified": false,
       "status": "source_error",
       "error": "HTTP 403",
@@ -90,7 +90,7 @@
       "contestIds": [
         "asda"
       ],
-      "checkedAt": "2026-12-13T15:42:20Z",
+      "checkedAt": "2026-12-14T16:16:09Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://asda.americanstandard-apac.com/vn/",
@@ -117,7 +117,7 @@
         ]
       },
       "evidenceHash": "0e86025f9720ed6caef7892f8740e20d93700fa3378237cef896b7b38f801cc2",
-      "lastSuccessfulAt": "2026-12-13T15:42:20Z"
+      "lastSuccessfulAt": "2026-12-14T16:16:09Z"
     },
     {
       "url": "https://asda.americanstandard-apac.com/faq/",
@@ -126,7 +126,7 @@
       "contestIds": [
         "asda"
       ],
-      "checkedAt": "2026-12-13T15:42:20Z",
+      "checkedAt": "2026-12-14T16:16:09Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://asda.americanstandard-apac.com/faq/",
@@ -153,7 +153,7 @@
         ]
       },
       "evidenceHash": "fff335ab14d726c7903d66f5c94bb8b43e0fc13a57fac15b4fb884e6b47f9fec",
-      "lastSuccessfulAt": "2026-12-13T15:42:20Z"
+      "lastSuccessfulAt": "2026-12-14T16:16:09Z"
     },
     {
       "url": "https://ayda.com.vn/",
@@ -162,10 +162,11 @@
       "contestIds": [
         "ayda"
       ],
-      "checkedAt": "2026-12-13T15:42:20Z",
+      "checkedAt": "2026-12-14T16:16:09Z",
       "verified": false,
-      "status": "evidence_found",
-      "finalUrl": "https://ayda.com.vn/",
+      "status": "source_error",
+      "error": "URLError",
+      "lastSuccessfulAt": "2026-12-13T15:42:20Z",
       "evidence": {
         "deadline": [
           "Khái niệm “Hội tụ” trong chủ đề năm nay là sự cộng hưởng của nhiều yếu tố đa dạng, có liên kết chặt chẽ với nhau: giữa truyền thống và đổi mới, giữa tri thức địa phương và tính phù hợp toàn cầu, giữa nhu cầu con người và trách nhiệm với môi trường. Chính từ sự hội tụ này, những giải pháp toàn diện và có tác động rõ rệt sẽ được hình thành. Hạn nộp bài dự thi: 01/12/2026 Hiểu về sự hội tụ trong thiết kế: Góc nhìn lấy con người làm trung tâm"
@@ -186,7 +187,7 @@
         ]
       },
       "evidenceHash": "589d731d64cfdcee11165e043dbe99f49199dd8814191fe4d6f0f1340136aab3",
-      "lastSuccessfulAt": "2026-12-13T15:42:20Z"
+      "staleEvidence": true
     },
     {
       "url": "https://jcworkshop.vn/",
@@ -195,7 +196,7 @@
       "contestIds": [
         "jc"
       ],
-      "checkedAt": "2026-12-13T15:42:20Z",
+      "checkedAt": "2026-12-14T16:16:09Z",
       "verified": false,
       "status": "source_error",
       "error": "ValueError",
@@ -211,7 +212,7 @@
       "contestIds": [
         "mass-timber-tdc"
       ],
-      "checkedAt": "2026-12-13T15:42:20Z",
+      "checkedAt": "2026-12-14T16:16:09Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://uah.edu.vn/phat-dong-cuoc-thi-mass-timber-design-awards-2026-by-tdc-ket-noi-dao-tao-voi-cong-trinh-thuc-te",
@@ -226,18 +227,21 @@
           "Không chỉ dừng lại ở giá trị giải thưởng, Mass Timber Design Awards 2026 là minh chứng cho sự hợp tác chặt chẽ giữa Nhà trường và doanh nghiệp trong đào tạo gắn với thực tiễn. Thông qua cuộc thi, sinh viên không chỉ được tiếp cận đề bài mang tính ứng dụng cao, mà còn có cơ hội tham gia vào hệ sinh thái công nghệ Mass Timber của Tập đoàn Trần Đức. Buổi phát động ghi nhận nhiều câu hỏi từ sinh viên về concept và hướng tiếp cận đề bài Ông Nguyễn Huy Hiển đánh giá cao hướng tiếp cận và tinh thần nghiên cứu nghiêm túc của sinh viên đối với đề bài cuộc thi",
           "Ông Nguyễn Huy Hiển đánh giá cao hướng tiếp cận và tinh thần nghiên cứu nghiêm túc của sinh viên đối với đề bài cuộc thi",
           "Đáng chú ý, các phương án xuất sắc không chỉ được trao giải mà còn có khả năng được lựa chọn để triển khai xây dựng thực tế với sự đồng hành của doanh nghiệp và sự hỗ trợ chuyên môn từ Nhà trường. Đây được xem là bước tiến quan trọng trong việc rút ngắn khoảng cách giữa đào tạo và thị trường lao động. Song song đó, đại diện Tập đoàn Trần Đức cho biết doanh nghiệp hiện có nhu cầu tuyển dụng khoảng 50 Kiến trúc sư và Kỹ sư, trong đó luôn dành 10-15 vị trí cho sinh viên mới tốt nghiệp có năng lực, đặc biệt là các thí sinh nổi bật từ cuộc thi.",
+          "14/12/2026 Những ý tưởng xanh và lời giải công nghệ của sinh viên UAH tại Euréka 2026 Xem tất cả",
           "Phòng Hành chính Tổng hợp Phòng Công tác sinh viên và Truyền thông Phòng Pháp chế và Kiểm tra nội bộ",
           "Công đoàn Đoàn Thanh niên - Hội Sinh viên Đoàn Thanh Niên",
-          "Đoàn Thanh Niên Hội Sinh viên Cơ sở vật chất - Campus tour",
-          "Thông tin Tuyển sinh Đại học Chính quy Tuyển sinh Đại học Chính quy năm 2026 Tuyển sinh Đại học Chính quy năm 2025"
+          "Đoàn Thanh Niên Hội Sinh viên Cơ sở vật chất - Campus tour"
         ],
         "other": [
           "Sáng 21/4/2026, Trường Đại học Kiến trúc Thành phố Hồ Chí Minh (UAH) phối hợp cùng Tập đoàn Trần Đức đã chính thức tổ chức Lễ phát động Cuộc thi Mass Timber Design Awards 2026 by TDC. Với tổng giải thưởng lên đến hàng trăm triệu đồng, cuộc thi mang đến cơ hội hiện thực hóa bản vẽ của sinh viên thành một công trình thực tế, đón đầu xu hướng kiến trúc phát thải thấp Net Zero.",
           "Ông Khiêm Nguyễn nhấn mạnh vai trò của thế hệ trẻ trong việc tiếp nối và phát triển kiến trúc gỗ Không chỉ dừng lại ở giá trị giải thưởng, Mass Timber Design Awards 2026 là minh chứng cho sự hợp tác chặt chẽ giữa Nhà trường và doanh nghiệp trong đào tạo gắn với thực tiễn. Thông qua cuộc thi, sinh viên không chỉ được tiếp cận đề bài mang tính ứng dụng cao, mà còn có cơ hội tham gia vào hệ sinh thái công nghệ Mass Timber của Tập đoàn Trần Đức. Buổi phát động ghi nhận nhiều câu hỏi từ sinh viên về concept và hướng tiếp cận đề bài"
         ]
       },
-      "evidenceHash": "87d05e3de8ec94b318a4e94bb6c2cec42e12f861cfce0caaca30770b3df0b14b",
-      "lastSuccessfulAt": "2026-12-13T15:42:20Z"
+      "evidenceHash": "c9cfd9330c7e23b80217ae1f5b7a120e3223c014441dba499b5af28f17de0e3d",
+      "lastSuccessfulAt": "2026-12-14T16:16:09Z",
+      "ai": {
+        "status": "not_configured"
+      }
     },
     {
       "url": "https://luma.com/0k6sfvio",
@@ -246,7 +250,7 @@
       "contestIds": [
         "netzero"
       ],
-      "checkedAt": "2026-12-13T15:42:20Z",
+      "checkedAt": "2026-12-14T16:16:09Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://luma.com/0k6sfvio",
@@ -262,7 +266,7 @@
         ]
       },
       "evidenceHash": "7de79f0130d8dfde480f53e868eea00509627e49371dac4eaf02ba7c4210d4ce",
-      "lastSuccessfulAt": "2026-12-13T15:42:20Z"
+      "lastSuccessfulAt": "2026-12-14T16:16:09Z"
     },
     {
       "url": "https://saca.com.vn/vn/hiep-hoi-saca-bao-tro-truyen-thong-cuoc-thi-uah-iae-2026-kien-tao-ban-sac-do-thi-tu-nep-song-cong-dong.html",
@@ -271,7 +275,7 @@
       "contestIds": [
         "uah-iae"
       ],
-      "checkedAt": "2026-12-13T15:42:20Z",
+      "checkedAt": "2026-12-14T16:16:09Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://saca.com.vn/vn/hiep-hoi-saca-bao-tro-truyen-thong-cuoc-thi-uah-iae-2026-kien-tao-ban-sac-do-thi-tu-nep-song-cong-dong.html",
@@ -279,13 +283,15 @@
         "deadline": [],
         "eligibility": [
           "Hiệp hội Xây dựng và Vật liệu Xây dựng TP.HCM (SACA) là đơn vị bảo trợ truyền thông cho Cuộc thi học thuật liên ngành UAH IAE 2026 (Interior, Architecture & Engineering 2026) do Trường Đại học Kiến trúc TP.HCM tổ chức, với chủ đề “URBAN IDENTITY – Bản sắc đô thị từ nếp sống cộng đồng”. Cuộc thi dành cho sinh viên các ngành Kiến trúc, Nội thất, Xây dựng, Thiết kế đô thị, Quy hoạch và Cảnh quan trên toàn quốc, hướng đến khai thác giá trị văn hóa, lịch sử và đời sống cộng đồng trong phát triển đô thị.",
-          "Mở đăng ký: từ 10/10/2026 trên Fanpage UAH IAE – Interior, Architecture, and Engineering. Với vai trò đơn vị bảo trợ truyền thông, SACA đồng hành cùng chương trình trong việc lan tỏa cuộc thi đến cộng đồng kiến trúc – xây dựng – vật liệu xây dựng – nội thất, góp phần kết nối sinh viên với chuyên gia, doanh nghiệp và thực tiễn phát triển đô thị. Thông tin chi tiết chương trình vui lòng xem tại link: https://www.facebook.com/share/p/1DzCkoNU8z/",
-          "NIPPON PAINT – CXP MOST CUSTOMER TRUSTED BRAND 2026 - TỰ HÀO LÀ THƯƠNG HIỆU ĐƯỢC KHÁCH HÀNG TIN CHỌN SACA CÔNG BỐ LỊCH TRÌNH SỰ KIỆN NĂM 2027 – MỞ RỘNG KẾT NỐI, THÚC ĐẨY HỢP TÁC VÀ PHÁT TRIỂN DOANH NGHIỆP VICOSTONE VÀ TẬP ĐOÀN MẸ PHENIKAA ĐƯỢC VINH DANH TOP 100 DOANH NGHIỆP BỀN VỮNG VIỆT NAM"
+          "Mở đăng ký: từ 10/10/2026 trên Fanpage UAH IAE – Interior, Architecture, and Engineering. Với vai trò đơn vị bảo trợ truyền thông, SACA đồng hành cùng chương trình trong việc lan tỏa cuộc thi đến cộng đồng kiến trúc – xây dựng – vật liệu xây dựng – nội thất, góp phần kết nối sinh viên với chuyên gia, doanh nghiệp và thực tiễn phát triển đô thị. Thông tin chi tiết chương trình vui lòng xem tại link: https://www.facebook.com/share/p/1DzCkoNU8z/"
         ],
         "other": []
       },
-      "evidenceHash": "5e1b6b4d3673b4d8d61785d18f02ccb58c199e2b6aeef4c62ba83273a0cfbde3",
-      "lastSuccessfulAt": "2026-12-13T15:42:20Z"
+      "evidenceHash": "d067494590b19e7c6888d7dfce5a63eed57ffbd1231cce1bc6c00d0eb6ab9610",
+      "lastSuccessfulAt": "2026-12-14T16:16:09Z",
+      "ai": {
+        "status": "not_configured"
+      }
     },
     {
       "url": "https://archihau.edu.vn/buoi-giao-giang-de-cuoc-thi-psp03-public-spaces-for-people/",
@@ -294,7 +300,7 @@
       "contestIds": [
         "psp"
       ],
-      "checkedAt": "2026-12-13T15:42:20Z",
+      "checkedAt": "2026-12-14T16:16:09Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://archihau.edu.vn/buoi-giao-giang-de-cuoc-thi-psp03-public-spaces-for-people/",
@@ -322,7 +328,7 @@
         ]
       },
       "evidenceHash": "620de484d1d850f0c84c5dc048a0ceacf7177b999b6e8210c0b729b4b77e25bf",
-      "lastSuccessfulAt": "2026-12-13T15:42:20Z"
+      "lastSuccessfulAt": "2026-12-14T16:16:09Z"
     },
     {
       "url": "https://www.designplus.vn/tin-tuc/413",
@@ -331,7 +337,7 @@
       "contestIds": [
         "toto"
       ],
-      "checkedAt": "2026-12-13T15:42:20Z",
+      "checkedAt": "2026-12-14T16:16:09Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://www.designplus.vn/tin-tuc/413",
@@ -340,7 +346,7 @@
         "eligibility": [
           "Trong triết lý của Ryue Nishizawa, ranh giới truyền thống giữa căn phòng và cảnh quan, ngôi nhà và đô thị, nội thất và ngoại thất, cá nhân và tập thể luôn ở trạng thái linh hoạt, thẩm thấu và đảo chiều. Thí sinh được yêu cầu không dừng lại ở việc phóng to hay thu nhỏ vật thể về mặt kích thước vật lý, mà phải trích xuất logic vận hành, hành vi và xã hội của một tỷ lệ này để tái thiết lập tại một tỷ lệ hoàn toàn mới. Điểm xuất phát gợi ý: Một chi tiết nội thất, khoảng sân trong, căn phòng, nếp nhà, con ngõ cho đến một điều kiện không gian đặc thù trong đô thị. THÔNG TIN CẦN LƯU Ý CHO THÍ SINH",
           "THÔNG TIN CẦN LƯU Ý CHO THÍ SINH 1. Điều kiện dự thi Thành phần: Công dân Việt Nam hoặc người nước ngoài đang sinh sống tại Việt Nam, dưới dạng cá nhân hoặc nhóm (tối đa 03 thành viên).",
-          "James Dyson Award 2026: cảm biến “nghe” vết nứt và kính dò chấn động não đăng quang Hai quán quân toàn cầu của giải thiết kế kỹ thuật dành cho sinh viên đã lộ diện: một cảm biến giúp phát hiện hư hại ẩn trong bê tông sau động đất và một thiết bị theo dõi chuyển động mắt để sàng lọc chấn động não ngay bên sân. Điểm chung là ý tưởng giản dị, giải quyết một mối nguy khó nhìn thấy. Trước"
+          "Golden Pin Design Award 2026: ba ý tưởng trẻ đoạt giải cao nhất Lễ trao giải tại Đài Bắc khép lại mùa 2026 với bài dự thi từ 26 quốc gia và vùng lãnh thổ. Ở hạng mục ý tưởng, sân chơi mở cho cả sinh viên, ba đề xuất về nông sản, giáo dục và hành lý được vinh danh cao nhất. Festival Hoa Đà Lạt 2026: cả đô thị thành không gian hoa"
         ],
         "other": [
           "Trải qua 07 mùa giải gắn liền với tư duy của 07 kiến trúc sư đỉnh cao đến từ Nhật Bản, Cuộc thi Thiết kế Kiến trúc TOTO do Công ty TNHH TOTO Việt Nam phối hợp tổ chức cùng TOTO Gallery·MA, dưới sự bảo trợ chuyên môn của Hội Kiến trúc sư Việt Nam (VAA), đã trở thành bệ phóng uy tín cho nhiều thế hệ kiến trúc sư trẻ. Tiếp nối sứ mệnh ươm mầm sáng tạo, mùa giải 2026 mang đến một góc nhìn hoàn toàn mới, lấy cảm hứng từ triết lý thực hành của KTS. Ryue Nishizawa — Chủ nhân giải thưởng Pritzker 2010, đồng sáng lập SANAA và nhà sáng lập Office of Ryue Nishizawa. ĐỀ BÀI CHÍNH THỨC: “SỰ CHUYỂN DỊCH TỶ LỆ — SCALAR INVERSION”",
@@ -349,8 +355,11 @@
           "CƠ CẤU GIẢI THƯỞNG & ĐẶC QUYỀN TOP 10 Tổng giá trị giải thưởng lên đến 100.000.000 VNĐ, cùng các đặc quyền danh giá: 01 Giải Đặc Biệt (Do trực tiếp KTS. Ryue Nishizawa tuyển chọn): 30.000.000 VNĐ."
         ]
       },
-      "evidenceHash": "d4128023dac813faff94e0e2c70c50ba0ea75eeeaed7f3139ad3976ec7ebf385",
-      "lastSuccessfulAt": "2026-12-13T15:42:20Z"
+      "evidenceHash": "3abd364bb61f0f7955be2fe51e8a481e88a602f47d9029a16e881d7870dfd23d",
+      "lastSuccessfulAt": "2026-12-14T16:16:09Z",
+      "ai": {
+        "status": "not_configured"
+      }
     },
     {
       "url": "https://www.inspireli.com/en/",
@@ -359,7 +368,7 @@
       "contestIds": [
         "inspireli"
       ],
-      "checkedAt": "2026-12-13T15:42:20Z",
+      "checkedAt": "2026-12-14T16:16:09Z",
       "verified": false,
       "status": "source_error",
       "error": "HTTP 403",
@@ -375,7 +384,7 @@
       "contestIds": [
         "inspireli"
       ],
-      "checkedAt": "2026-12-13T15:42:20Z",
+      "checkedAt": "2026-12-14T16:16:09Z",
       "verified": false,
       "status": "source_error",
       "error": "HTTP 403",
@@ -391,7 +400,7 @@
       "contestIds": [
         "timber"
       ],
-      "checkedAt": "2026-12-13T15:42:20Z",
+      "checkedAt": "2026-12-14T16:16:09Z",
       "verified": false,
       "status": "source_error",
       "error": "HTTP 404",
@@ -407,7 +416,7 @@
       "contestIds": [
         "timber"
       ],
-      "checkedAt": "2026-12-13T15:42:20Z",
+      "checkedAt": "2026-12-14T16:16:09Z",
       "verified": false,
       "status": "source_error",
       "error": "ValueError",
@@ -423,7 +432,7 @@
       "contestIds": [
         "amp"
       ],
-      "checkedAt": "2026-12-13T15:42:20Z",
+      "checkedAt": "2026-12-14T16:16:09Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://architectureprize.com/prize-2/",
@@ -468,7 +477,7 @@
         ]
       },
       "evidenceHash": "4358f75da4eac839372f35d3165e606dab8eaf37cf61bc4ed46383e6be4b8e38",
-      "lastSuccessfulAt": "2026-12-13T15:42:20Z"
+      "lastSuccessfulAt": "2026-12-14T16:16:09Z"
     },
     {
       "url": "https://architectureprize.com/student-architecture-award/",
@@ -477,7 +486,7 @@
       "contestIds": [
         "amp"
       ],
-      "checkedAt": "2026-12-13T15:42:20Z",
+      "checkedAt": "2026-12-14T16:16:09Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://architectureprize.com/student-architecture-award/",
@@ -510,7 +519,7 @@
         ]
       },
       "evidenceHash": "32d5212822c7ba7e40cc40b4e64b2785fc5e3715c368e629aa8865d35ffa335d",
-      "lastSuccessfulAt": "2026-12-13T15:42:20Z"
+      "lastSuccessfulAt": "2026-12-14T16:16:09Z"
     },
     {
       "url": "https://aiac-edu.com/en-us/home/",
@@ -519,7 +528,7 @@
       "contestIds": [
         "aiac"
       ],
-      "checkedAt": "2026-12-13T15:42:20Z",
+      "checkedAt": "2026-12-14T16:16:09Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://aiac-edu.com/en-us/home/",
@@ -538,7 +547,7 @@
         ]
       },
       "evidenceHash": "c5716e9d2b4418c093d40d213981df5c2b441a7386b76e9eb60797c439cf1c21",
-      "lastSuccessfulAt": "2026-12-13T15:42:20Z"
+      "lastSuccessfulAt": "2026-12-14T16:16:09Z"
     },
     {
       "url": "https://www.tostemasia.com/TADA/vn/index",
@@ -547,7 +556,7 @@
       "contestIds": [
         "tada"
       ],
-      "checkedAt": "2026-12-13T15:42:20Z",
+      "checkedAt": "2026-12-14T16:16:09Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://www.tostemasia.com/TADA/vn/index",
@@ -585,7 +594,7 @@
         ]
       },
       "evidenceHash": "a73feb6bd5e3adea288c90d4e73c0c51ec5c18114c72745fd1b71d08c8acc24c",
-      "lastSuccessfulAt": "2026-12-13T15:42:20Z"
+      "lastSuccessfulAt": "2026-12-14T16:16:09Z"
     },
     {
       "url": "https://tostemasia.com/TADA/en/entry-information",
@@ -595,7 +604,7 @@
         "tada",
         "tada-pro"
       ],
-      "checkedAt": "2026-12-13T15:42:20Z",
+      "checkedAt": "2026-12-14T16:16:09Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://tostemasia.com/TADA/en/entry-information",
@@ -611,7 +620,7 @@
         "other": []
       },
       "evidenceHash": "43d751859029e6b635d98dfb57be75918fff638b399d17cf87dadcf066ad6f48",
-      "lastSuccessfulAt": "2026-12-13T15:42:20Z"
+      "lastSuccessfulAt": "2026-12-14T16:16:09Z"
     },
     {
       "url": "https://www.hutech.edu.vn/khoaktxd/hoat-dong-sinh-vien/14636608-hutech-mo-dang-ky-cuoc-thi-sang-tao-kien-truc-xay-dung-xanh-lan-thu-i-den-ngay-1312",
@@ -620,7 +629,7 @@
       "contestIds": [
         "hutech-green-2026"
       ],
-      "checkedAt": "2026-12-13T15:42:20Z",
+      "checkedAt": "2026-12-14T16:16:09Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://www.hutech.edu.vn/khoaktxd/hoat-dong-sinh-vien/14636608-hutech-mo-dang-ky-cuoc-thi-sang-tao-kien-truc-xay-dung-xanh-lan-thu-i-den-ngay-1312",
@@ -652,7 +661,7 @@
         ]
       },
       "evidenceHash": "448f09bcc45a03ef3a8bbce7dbe658f8147e0ff2559fa484acfa7c98f7759533",
-      "lastSuccessfulAt": "2026-12-13T15:42:20Z"
+      "lastSuccessfulAt": "2026-12-14T16:16:09Z"
     },
     {
       "url": "https://archihau.edu.vn/floating-architecture-design-2026-cuoc-thi-hoc-thuat-chuyen-nganh-dau-tien-ve-kien-truc-noi-tai-viet-nam/",
@@ -661,7 +670,7 @@
       "contestIds": [
         "fad-floating-2026"
       ],
-      "checkedAt": "2026-12-13T15:42:20Z",
+      "checkedAt": "2026-12-14T16:16:09Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://archihau.edu.vn/floating-architecture-design-2026-cuoc-thi-hoc-thuat-chuyen-nganh-dau-tien-ve-kien-truc-noi-tai-viet-nam/",
@@ -696,7 +705,7 @@
         ]
       },
       "evidenceHash": "9121f65fc65a279ca6ce449e42fd96974bf97cfa4b13692bcaaa7f6e3ca4e07f",
-      "lastSuccessfulAt": "2026-12-13T15:42:20Z"
+      "lastSuccessfulAt": "2026-12-14T16:16:09Z"
     },
     {
       "url": "https://www.tapchikientruc.com.vn/tin-tuc/thong-bao-so-1-giai-thuong-loa-thanh-2026-keu-goi-cac-truong-dao-tao-nganh-xay-dung-kien-truc-gui-do-an-tham-du.html",
@@ -705,7 +714,7 @@
       "contestIds": [
         "loa-thanh"
       ],
-      "checkedAt": "2026-12-13T15:42:20Z",
+      "checkedAt": "2026-12-14T16:16:09Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://www.tapchikientruc.com.vn/tin-tuc/thong-bao-so-1-giai-thuong-loa-thanh-2026-keu-goi-cac-truong-dao-tao-nganh-xay-dung-kien-truc-gui-do-an-tham-du.html",
@@ -736,12 +745,13 @@
           "IV. Hồ sơ đăng ký Hồ sơ dự thi gồm: Công văn có đóng dấu của Nhà trường đề nghị được tham gia cuộc thi kèm theo Danh sách các đồ án và thí sinh, điểm đồ án tốt nghiệp, điểm trung bình toàn khóa đã được xét chọn đúng tiêu chí tại Hội đồng cơ sở (vui lòng gửi kèm danh sách file .doc hoặc excel) và thông tin liên hệ của các cá nhân/phòng ban chịu trách nhiệm về Giải thưởng Loa Thành của đơn vị mình. Đồ án tốt nghiệp (gồm: thuyết minh, phụ lục tính toán và các bản vẽ theo quy định cụ thể về đồ án tốt nghiệp của từng ngành/chuyên ngành).",
           "3. Địa chỉ nhận hồ sơ: Bản cứng: Cơ quan Thường trực Giải thưởng là Văn phòng Tổng hội Xây dựng Việt Nam, địa chỉ: Tầng 2 Tòa B Vina2, Khu đô thị mới Kim Văn – Kim Lũ, phường Đại Kim, thành phố Hà Nội, điện thoại: 0243.831.4733. Bản mềm: Gửi đến địa chỉ hòm thư: [email protected] .",
           "1. Tiêu chí chọn đồ án dự thi chuyên ngành Kiến trúc – Quy hoạch: Cùng với các tiêu chí chung của giải thưởng Loa Thành là: tính tổng hợp kiến thức, tính khoa học, tính thực tiễn và thể hiện đẹp, Hội Kiến trúc sư VN đề nghị các trường xét chọn đồ án chuyên ngành Kiến trúc – Quy hoạch (bao gồm cả Thiết kế đô thị, Kiến trúc cảnh quan, Kiến trúc nội thất) chú trọng những tiêu chí sau: Nội dung đồ án mang tính xã hội và nhân văn, giải quyết được những vấn đề thiết thực.",
+          "Bài mới Lotus Clubhouse – Giải thưởng Materprize 2026: Kiến trúc như một sinh thể sống cùng thiên nhiên 14/12/2026",
           "Vừa qua, UBND tỉnh Gia Lai đã phê duyệt kết quả thi tuyển phương án kiến trúc Dự án: Mở… Thông báo gia hạn nộp hồ sơ tham dự Giải thưởng Kiến trúc Quốc gia 2026–2027 09/12/2026",
           "09/12/2026 Vừa qua, Ban Tổ chức Giải thưởng Kiến trúc Quốc gia 2026-2027 đã ra Thông báo số 2 về việc… Hội thảo “Gặp gỡ Mùa thu 2026″: Bảo tồn bản sắc vùng cao, kiến tạo động lực phát triển mới"
         ]
       },
       "evidenceHash": "61d5cd990e23e7acfb4b11085d1905da5cf194ec9d0f6f4098bce076b643452a",
-      "lastSuccessfulAt": "2026-12-13T15:42:20Z"
+      "lastSuccessfulAt": "2026-12-14T16:16:09Z"
     },
     {
       "url": "https://www.uah.edu.vn/hai-sinh-vien-viet-nam-duy-nhat-gianh-giai-tai-arcasia-2026-uah-giu-chuoi-thanh-tich-quoc-te",
@@ -750,7 +760,7 @@
       "contestIds": [
         "arcasia-sdc"
       ],
-      "checkedAt": "2026-12-13T15:42:20Z",
+      "checkedAt": "2026-12-14T16:16:09Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://www.uah.edu.vn/hai-sinh-vien-viet-nam-duy-nhat-gianh-giai-tai-arcasia-2026-uah-giu-chuoi-thanh-tich-quoc-te",
@@ -775,7 +785,7 @@
         ]
       },
       "evidenceHash": "d58cc938e0539ff98a298670a93305fd6d2bf2f5d6407678c97dd673312bb187",
-      "lastSuccessfulAt": "2026-12-13T15:42:20Z"
+      "lastSuccessfulAt": "2026-12-14T16:16:09Z"
     },
     {
       "url": "https://www.tamayouz-award.com/",
@@ -784,7 +794,7 @@
       "contestIds": [
         "tamayouz-graduation"
       ],
-      "checkedAt": "2026-12-13T15:42:20Z",
+      "checkedAt": "2026-12-14T16:16:09Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://tamayouz-award.com/",
@@ -803,7 +813,7 @@
         ]
       },
       "evidenceHash": "48f1b0268da9fca12b537e49ef7e5a7cdad0596cfab25ebb0a4fa7b3f6b7864e",
-      "lastSuccessfulAt": "2026-12-13T15:42:20Z"
+      "lastSuccessfulAt": "2026-12-14T16:16:09Z"
     },
     {
       "url": "https://architecturecompetitions.com/oakmoonpavilion/archd",
@@ -812,7 +822,7 @@
       "contestIds": [
         "buildner-oak-moon-2027"
       ],
-      "checkedAt": "2026-12-13T15:42:20Z",
+      "checkedAt": "2026-12-14T16:16:09Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://architecturecompetitions.com/oakmoonpavilion/archd",
@@ -850,7 +860,7 @@
         ]
       },
       "evidenceHash": "fac0baab13ca157152ff4ceeb846bfaf908e083f4a33b466437b9c8488557073",
-      "lastSuccessfulAt": "2026-12-13T15:42:20Z"
+      "lastSuccessfulAt": "2026-12-14T16:16:09Z"
     },
     {
       "url": "https://vnia.vn/giai-thuong-thiet-ke-noi-that-trinh-huu-ngoc-2026-chinh-thuc-mo-cong-nhan-ho-so-dang-ky-va-de-cu/",
@@ -859,34 +869,43 @@
       "contestIds": [
         "trinh-huu-ngoc-2026"
       ],
-      "checkedAt": "2026-12-13T15:42:20Z",
+      "checkedAt": "2026-12-14T16:16:09Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://vnia.vn/giai-thuong-thiet-ke-noi-that-trinh-huu-ngoc-2026-chinh-thuc-mo-cong-nhan-ho-so-dang-ky-va-de-cu/",
       "evidence": {
-        "deadline": [],
+        "deadline": [
+          "All Sự kiện Tin quốc tế Tin trong nước GIA HẠN THỜI GIAN NHẬN BÀI DỰ THI GIẢI THƯỞNG THIẾT KẾ NỘI THẤT TRỊNH HỮU NGỌC 2026 Thời hạn tiếp nhận bài dự thi mới: Đến hết ngày 06/01/2027",
+          "GIA HẠN THỜI GIAN NHẬN BÀI DỰ THI GIẢI THƯỞNG THIẾT KẾ NỘI THẤT TRỊNH HỮU NGỌC 2026 Thời hạn tiếp nhận bài dự thi mới: Đến hết ngày 06/01/2027 Nhằm tạo điều kiện để các đơn vị thiết kế, nhà thiết kế...",
+          "All Công trình đạt giải Cuộc thi thiết kế Đồ án đạt giải GIA HẠN THỜI GIAN NHẬN BÀI DỰ THI GIẢI THƯỞNG THIẾT KẾ NỘI THẤT TRỊNH HỮU NGỌC 2026 Thời hạn tiếp nhận bài dự thi mới: Đến hết ngày 06/01/2027",
+          "THÔNG TIN ĐĂNG KÝ Thời gian nhận hồ sơ: Từ ngày 10/10/2026 đến hết ngày 06/01/2027 Đăng ký và đề cử: https://forms.gle/HhuGuvNhSUzEm2s67"
+        ],
         "eligibility": [
-          "Nhận lời mời từ Hiệp hội Thiết kế Không gian Châu Á – Thái Bình Dương (APSDA), Hội Nội thất Việt Nam (VNIA) sẽ... Tôn vinh 10 tác phẩm thiết kế nội thất xuất sắc nhất của sinh viên Ngày 18/05/2024, chuỗi sự kiện ID.Forum với các hoạt động trao đổi chuyên môn, trưng bày tác phẩm cùng Lễ trao giải Giải thưởng...",
+          "Thời hạn tiếp nhận bài dự thi mới: Đến hết ngày 06/01/2027 Nhằm tạo điều kiện để các đơn vị thiết kế, nhà thiết kế... LIXIL VIỆT NAM CÔNG BỐ KẾT QUẢ SÁU ĐỀ TÀI NGHIÊN CỨU “SỨC KHỎE ĐÔ THỊ” TỪ CHƯƠNG TRÌNH LIXIL ALP 2025–2026",
+          "Thời hạn tiếp nhận bài dự thi mới: Đến hết ngày 06/01/2027 Nhằm tạo điều kiện để các đơn vị thiết kế, nhà thiết kế... KHI DI SẢN ĐƯỢC VIẾT TIẾP: Giải thưởng Thiết kế Nội thất Trịnh Hữu Ngọc 2026",
           "XU HƯỚNG MÀU SẮC KIẾN TRÚC 2025: KHI SẮC NÂU ĐẤT HÒA QUYỆN CÙNG TÔNG MÀU RỰC RỠ Năm 2025 đánh dấu sự lên ngôi của những bảng màu mang tinh thần tự nhiên và tràn đầy sức sống trong kiến trúc... Top 5 thiết kế nội thất độc đáo được yêu thích nhất tại NeoCon 2025",
-          "Một giải thưởng dành cho nghề vì vậy cần nhìn nhận cả kết quả sáng tạo và những giá trị làm nên kết quả ấy. BA HẠNG MỤC CỦA GIẢI THƯỞNG NĂM 2026 1. Nhà thiết kế Nội thất của năm"
+          "Một giải thưởng dành cho nghề vì vậy cần nhìn nhận cả kết quả sáng tạo và những giá trị làm nên kết quả ấy. BA HẠNG MỤC CỦA GIẢI THƯỞNG NĂM 2026 1. Nhà thiết kế của năm"
         ],
         "other": [
           "GIẢI THƯỞNG THIẾT KẾ NỘI THẤT TRỊNH HỮU NGỌC 2026 CHÍNH THỨC MỞ CỔNG NHẬN HỒ SƠ ĐĂNG KÝ VÀ ĐỀ CỬ | Hội Nội Thất Việt Nam Trang chủ",
-          "All Công trình đạt giải Cuộc thi thiết kế Đồ án đạt giải KHI DI SẢN ĐƯỢC VIẾT TIẾP: Giải thưởng Thiết kế Nội thất Trịnh Hữu Ngọc 2026 MỘT TÊN TUỔI.",
+          "All Sự kiện Tin quốc tế Tin trong nước GIA HẠN THỜI GIAN NHẬN BÀI DỰ THI GIẢI THƯỞNG THIẾT KẾ NỘI THẤT TRỊNH HỮU NGỌC 2026 Thời hạn tiếp nhận bài dự thi mới: Đến hết ngày 06/01/2027",
+          "All Công trình đạt giải Cuộc thi thiết kế Đồ án đạt giải GIA HẠN THỜI GIAN NHẬN BÀI DỰ THI GIẢI THƯỞNG THIẾT KẾ NỘI THẤT TRỊNH HỮU NGỌC 2026 Thời hạn tiếp nhận bài dự thi mới: Đến hết ngày 06/01/2027",
+          "Nhằm tạo điều kiện để các đơn vị thiết kế, nhà thiết kế... KHI DI SẢN ĐƯỢC VIẾT TIẾP: Giải thưởng Thiết kế Nội thất Trịnh Hữu Ngọc 2026 MỘT TÊN TUỔI.",
           "Có... GIẢI THƯỞNG THIẾT KẾ NỘI THẤT TRỊNH HỮU NGỌC 2026 CHÍNH THỨC MỞ CỔNG NHẬN HỒ SƠ ĐĂNG KÝ VÀ ĐỀ CỬ Mỗi thời kỳ của nghề đều để lại những dấu ấn riêng. Có những giá trị được khẳng định qua thời gian, cũng có...",
-          "Tôn vinh 10 tác phẩm thiết kế nội thất xuất sắc nhất của sinh viên Ngày 18/05/2024, chuỗi sự kiện ID.Forum với các hoạt động trao đổi chuyên môn, trưng bày tác phẩm cùng Lễ trao giải Giải thưởng... Xu hướng",
           "More Trang chủ Cuộc thi - Giải thưởng Cuộc thi thiết kế GIẢI THƯỞNG THIẾT KẾ NỘI THẤT TRỊNH HỮU NGỌC 2026 CHÍNH THỨC... Cuộc thi - Giải thưởng",
           "Trang chủ Cuộc thi - Giải thưởng Cuộc thi thiết kế GIẢI THƯỞNG THIẾT KẾ NỘI THẤT TRỊNH HỮU NGỌC 2026 CHÍNH THỨC... Cuộc thi - Giải thưởng Cuộc thi thiết kế",
           "Giải thưởng Thiết kế Nội thất Trịnh Hữu Ngọc 2026 được tổ chức với mong muốn ghi nhận những giá trị đó – những thành tựu, tác phẩm, sản phẩm và những cá nhân đang góp phần làm nên diện mạo của thiết kế nội thất Việt Nam đương đại.",
           "Trong thiết kế nội thất, giá trị của một công việc không chỉ nằm ở hình thức được nhìn thấy. Đằng sau một không gian hay một sản phẩm là tư duy thiết kế, năng lực chuyên môn, sự hiểu biết về vật liệu và công năng, quá trình thực hiện, cũng như trách nhiệm đối với người sử dụng và cộng đồng. Một giải thưởng dành cho nghề vì vậy cần nhìn nhận cả kết quả sáng tạo và những giá trị làm nên kết quả ấy. BA HẠNG MỤC CỦA GIẢI THƯỞNG NĂM 2026",
-          "Một giải thưởng dành cho nghề vì vậy cần nhìn nhận cả kết quả sáng tạo và những giá trị làm nên kết quả ấy. BA HẠNG MỤC CỦA GIẢI THƯỞNG NĂM 2026 1. Nhà thiết kế Nội thất của năm",
+          "Một giải thưởng dành cho nghề vì vậy cần nhìn nhận cả kết quả sáng tạo và những giá trị làm nên kết quả ấy. BA HẠNG MỤC CỦA GIẢI THƯỞNG NĂM 2026 1. Nhà thiết kế của năm",
           "Dành cho những người trẻ có tư duy sáng tạo, năng lực chuyên môn và tiềm năng đóng góp cho tương lai của thiết kế nội thất Việt Nam. Giải thưởng được định hướng theo triết lý: TÔN VINH SÁNG TẠO · KIẾN TẠO GIÁ TRỊ · PHỤNG SỰ CỘNG ĐỒNG",
-          "ĐIÊU LUYỆN · SÁNG TẠO · CHUYÊN NGHIỆP · NHÂN VĂN · BỀN VỮNG · BẢN SẮC · HỘI NHẬP Việc mang tên Nhà giáo – Họa sĩ Trịnh Hữu Ngọc cũng đặt ra cho Giải thưởng một định hướng: trân trọng những giá trị nghề nghiệp đã được tạo dựng, đồng thời ghi nhận và khuyến khích những sáng tạo đang góp phần làm nên tương lai của thiết kế nội thất Việt Nam. Giải thưởng Thiết kế Nội thất Trịnh Hữu Ngọc 2026 do Hội Nội thất Việt Nam và Trường Đại học Mỹ thuật Công nghiệp tổ chức, với sự tham gia của KTS. Hoàng Thúc Hào , đại diện Công ty Cổ phần Kiến trúc Xây dựng Quốc tế 1+1>2, và nhà văn Trịnh Lữ , đại diện gia đình Nhà giáo – Họa sĩ Trịnh Hữu Ngọc.",
-          "Giải thưởng Thiết kế Nội thất Trịnh Hữu Ngọc 2026 do Hội Nội thất Việt Nam và Trường Đại học Mỹ thuật Công nghiệp tổ chức, với sự tham gia của KTS. Hoàng Thúc Hào , đại diện Công ty Cổ phần Kiến trúc Xây dựng Quốc tế 1+1>2, và nhà văn Trịnh Lữ , đại diện gia đình Nhà giáo – Họa sĩ Trịnh Hữu Ngọc."
+          "ĐIÊU LUYỆN · SÁNG TẠO · CHUYÊN NGHIỆP · NHÂN VĂN · BỀN VỮNG · BẢN SẮC · HỘI NHẬP Việc mang tên Nhà giáo – Họa sĩ Trịnh Hữu Ngọc cũng đặt ra cho Giải thưởng một định hướng: trân trọng những giá trị nghề nghiệp đã được tạo dựng, đồng thời ghi nhận và khuyến khích những sáng tạo đang góp phần làm nên tương lai của thiết kế nội thất Việt Nam. Giải thưởng Thiết kế Nội thất Trịnh Hữu Ngọc 2026 do Hội Nội thất Việt Nam và Trường Đại học Mỹ thuật Công nghiệp tổ chức, với sự tham gia của KTS. Hoàng Thúc Hào , đại diện Công ty Cổ phần Kiến trúc Xây dựng Quốc tế 1+1>2, và nhà văn Trịnh Lữ , đại diện gia đình Nhà giáo – Họa sĩ Trịnh Hữu Ngọc."
         ]
       },
-      "evidenceHash": "99755e24147250f90026852dd36f240f47fb301e0c7f9e9cf0802fe72d906ff7",
-      "lastSuccessfulAt": "2026-12-13T15:42:20Z"
+      "evidenceHash": "cd2f16491f47438a52aa9d8fefc91cfb0a525e3abc5e918184c68f0493a5eb30",
+      "lastSuccessfulAt": "2026-12-14T16:16:09Z",
+      "ai": {
+        "status": "not_configured"
+      }
     },
     {
       "url": "https://asiadesignprize.com/rules",
@@ -895,7 +914,7 @@
       "contestIds": [
         "asia-design-prize-2027"
       ],
-      "checkedAt": "2026-12-13T15:42:20Z",
+      "checkedAt": "2026-12-14T16:16:09Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://asiadesignprize.com/rules",
@@ -928,7 +947,7 @@
         ]
       },
       "evidenceHash": "e33b27711e1e674748717c15b006d096b300be37fc5d8ee5ba9ba797066ec623",
-      "lastSuccessfulAt": "2026-12-13T15:42:20Z"
+      "lastSuccessfulAt": "2026-12-14T16:16:09Z"
     },
     {
       "url": "https://architecturecompetitions.com/newyorkmarket/",
@@ -937,7 +956,7 @@
       "contestIds": [
         "buildner-ny-market-2027"
       ],
-      "checkedAt": "2026-12-13T15:42:20Z",
+      "checkedAt": "2026-12-14T16:16:09Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://architecturecompetitions.com/newyorkmarket/",
@@ -970,7 +989,7 @@
         ]
       },
       "evidenceHash": "7dfaba4068e38198bd99ce54eb2efb8cea35e35b3c00ea642808bc02a44f720c",
-      "lastSuccessfulAt": "2026-12-13T15:42:20Z"
+      "lastSuccessfulAt": "2026-12-14T16:16:09Z"
     },
     {
       "url": "https://architecturecompetitions.com/quiettower/",
@@ -979,7 +998,7 @@
       "contestIds": [
         "buildner-quiet-tower-2027"
       ],
-      "checkedAt": "2026-12-13T15:42:20Z",
+      "checkedAt": "2026-12-14T16:16:09Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://architecturecompetitions.com/quiettower/",
@@ -1017,7 +1036,7 @@
         ]
       },
       "evidenceHash": "5f9807072004303e45cdafec4c7fd0b6a9fca72e70527461b4464738d1b6a79e",
-      "lastSuccessfulAt": "2026-12-13T15:42:20Z"
+      "lastSuccessfulAt": "2026-12-14T16:16:09Z"
     },
     {
       "url": "https://architecturecompetitions.com/valliwinetastingroom/",
@@ -1026,7 +1045,7 @@
       "contestIds": [
         "buildner-valli-2027"
       ],
-      "checkedAt": "2026-12-13T15:42:20Z",
+      "checkedAt": "2026-12-14T16:16:09Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://architecturecompetitions.com/valliwinetastingroom/",
@@ -1064,7 +1083,7 @@
         ]
       },
       "evidenceHash": "76117ab29c984f64c00a2bb30d626da14801df4f4aca211bda1cc798fb18e704",
-      "lastSuccessfulAt": "2026-12-13T15:42:20Z"
+      "lastSuccessfulAt": "2026-12-14T16:16:09Z"
     },
     {
       "url": "https://www.evolo.us/registration-2027-skyscraper-competition/",
@@ -1073,7 +1092,7 @@
       "contestIds": [
         "evolo-skyscraper-2027"
       ],
-      "checkedAt": "2026-12-13T15:42:20Z",
+      "checkedAt": "2026-12-14T16:16:09Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://www.evolo.us/registration-2027-skyscraper-competition/",
@@ -1095,7 +1114,7 @@
         ]
       },
       "evidenceHash": "5451e949928fab41d47565a2359c205e68f4d5c332bf5f9d778997d89c48e2f8",
-      "lastSuccessfulAt": "2026-12-13T15:42:20Z"
+      "lastSuccessfulAt": "2026-12-14T16:16:09Z"
     },
     {
       "url": "https://competitions.iccaua.com/IADC",
@@ -1104,7 +1123,7 @@
       "contestIds": [
         "iadc-2027"
       ],
-      "checkedAt": "2026-12-13T15:42:20Z",
+      "checkedAt": "2026-12-14T16:16:09Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://competitions.iccaua.com/IADC",
@@ -1131,7 +1150,7 @@
         ]
       },
       "evidenceHash": "7a5997fe6d4d49e795c98e9f9582f2a62552cf7e19073b059847c371aa325ff9",
-      "lastSuccessfulAt": "2026-12-13T15:42:20Z"
+      "lastSuccessfulAt": "2026-12-14T16:16:09Z"
     },
     {
       "url": "https://iida.org/submissions/2027-iida-student-design-competition",
@@ -1140,7 +1159,7 @@
       "contestIds": [
         "iida-student-2027"
       ],
-      "checkedAt": "2026-12-13T15:42:20Z",
+      "checkedAt": "2026-12-14T16:16:09Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://iida.org/submissions/2027-iida-student-design-competition-awards",
@@ -1165,7 +1184,7 @@
         ]
       },
       "evidenceHash": "bce3600e6edbb95615c608bb8920120ed1df58421f2a6802509a644e259a9978",
-      "lastSuccessfulAt": "2026-12-13T15:42:20Z"
+      "lastSuccessfulAt": "2026-12-14T16:16:09Z"
     },
     {
       "url": "https://www.azuremagazine.com/article/az-awards-2027-submissions-open/",
@@ -1174,7 +1193,7 @@
       "contestIds": [
         "az-awards-2027"
       ],
-      "checkedAt": "2026-12-13T15:42:20Z",
+      "checkedAt": "2026-12-14T16:16:09Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://www.azuremagazine.com/article/az-awards-2027-submissions-open/",
@@ -1189,7 +1208,7 @@
         "other": []
       },
       "evidenceHash": "6bea9b50d6d0d8a69b19a7555a5415b98884682e44ebaaf0d603b772a2ec9b0d",
-      "lastSuccessfulAt": "2026-12-13T15:42:20Z"
+      "lastSuccessfulAt": "2026-12-14T16:16:09Z"
     },
     {
       "url": "https://opportunites.f-maj.org/opportunites/etudiants-jeunes/graines-avenir",
@@ -1198,7 +1217,7 @@
       "contestIds": [
         "graines-avenir-2027"
       ],
-      "checkedAt": "2026-12-13T15:42:20Z",
+      "checkedAt": "2026-12-14T16:16:09Z",
       "verified": false,
       "status": "no_evidence",
       "finalUrl": "https://opportunites.f-maj.org/opportunites/etudiants-jeunes/graines-avenir",
@@ -1208,7 +1227,7 @@
         "other": []
       },
       "evidenceHash": "c48fd41fcec2db0692a06628af3a2f3940d0938bce39035e1d263f21c1d435c1",
-      "lastSuccessfulAt": "2026-12-13T15:42:20Z"
+      "lastSuccessfulAt": "2026-12-14T16:16:09Z"
     },
     {
       "url": "https://architecture-student-contest.saint-gobain.com/edition-2027-madrid",
@@ -1217,7 +1236,7 @@
       "contestIds": [
         "saint-gobain-asc-2027"
       ],
-      "checkedAt": "2026-12-13T15:42:20Z",
+      "checkedAt": "2026-12-14T16:16:09Z",
       "verified": false,
       "status": "source_error",
       "error": "HTTP 403",
@@ -1233,7 +1252,7 @@
       "contestIds": [
         "vn-national-architecture-2026-2027"
       ],
-      "checkedAt": "2026-12-13T15:42:20Z",
+      "checkedAt": "2026-12-14T16:16:09Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://www.tapchikientruc.com.vn/tin-tuc/phat-dong-giai-thuong-kien-truc-quoc-gia-2026-2027-thuc-day-sang-tao-huong-toi-phat-trien-ben-vung.html",
@@ -1271,7 +1290,7 @@
         ]
       },
       "evidenceHash": "37cd8d5858ffae3ee3a8e4b812672badc3be42776945aee50eae7c9d53fdb7b8",
-      "lastSuccessfulAt": "2026-12-13T15:42:20Z"
+      "lastSuccessfulAt": "2026-12-14T16:16:09Z"
     },
     {
       "url": "https://www.tapchikientruc.com.vn/tin-tuc/the-le-cuoc-thi-thiet-ke-khong-gian-sang-tao-2026-voi-chu-de-ha-noi-danh-thuc-khong-gian-do-thi.html",
@@ -1280,7 +1299,7 @@
       "contestIds": [
         "creative-space-hanoi"
       ],
-      "checkedAt": "2026-12-13T15:42:20Z",
+      "checkedAt": "2026-12-14T16:16:09Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://www.tapchikientruc.com.vn/tin-tuc/the-le-cuoc-thi-thiet-ke-khong-gian-sang-tao-2026-voi-chu-de-ha-noi-danh-thuc-khong-gian-do-thi.html",
@@ -1299,12 +1318,13 @@
         "other": [
           "Lưu ý: Thời gian nhận bài dự thi đã được gia hạn tới 17:00 ngày 15/10/2026 6 . Giải thưởng Cuộc thi mang đến cơ cấu giải thưởng đa dạng với tổng giá trị lên tới 420.000.000 đồng, dành cho cả hai nhóm Chuyên nghiệp và Không chuyên, tạo cơ hội để mọi ý tưởng sáng tạo đều được ghi nhận và tỏa sáng.",
           "6 . Giải thưởng Cuộc thi mang đến cơ cấu giải thưởng đa dạng với tổng giá trị lên tới 420.000.000 đồng, dành cho cả hai nhóm Chuyên nghiệp và Không chuyên, tạo cơ hội để mọi ý tưởng sáng tạo đều được ghi nhận và tỏa sáng. 7. Thông tin liên hệ",
+          "Bài mới Lotus Clubhouse – Giải thưởng Materprize 2026: Kiến trúc như một sinh thể sống cùng thiên nhiên 14/12/2026",
           "Vừa qua, UBND tỉnh Gia Lai đã phê duyệt kết quả thi tuyển phương án kiến trúc Dự án: Mở… Thông báo gia hạn nộp hồ sơ tham dự Giải thưởng Kiến trúc Quốc gia 2026–2027 09/12/2026",
           "09/12/2026 Vừa qua, Ban Tổ chức Giải thưởng Kiến trúc Quốc gia 2026-2027 đã ra Thông báo số 2 về việc… Hội thảo “Gặp gỡ Mùa thu 2026″: Bảo tồn bản sắc vùng cao, kiến tạo động lực phát triển mới"
         ]
       },
       "evidenceHash": "e796e33b25aa92bab641c9fb7da19ac2475951ff3ffbf9f66b01a45e26152c7e",
-      "lastSuccessfulAt": "2026-12-13T15:42:20Z"
+      "lastSuccessfulAt": "2026-12-14T16:16:09Z"
     },
     {
       "url": "https://www.ktcq.edu.vn/lac-2026-chinh-thuc-phat-dong-cuoc-thi-thiet-ke-diem-dung-nghi-trong-vuon-hoa-cong-cong.html",
@@ -1313,7 +1333,7 @@
       "contestIds": [
         "lac-landscape"
       ],
-      "checkedAt": "2026-12-13T15:42:20Z",
+      "checkedAt": "2026-12-14T16:16:09Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://www.ktcq.edu.vn/lac-2026-chinh-thuc-phat-dong-cuoc-thi-thiet-ke-diem-dung-nghi-trong-vuon-hoa-cong-cong.html",
@@ -1336,7 +1356,7 @@
         ]
       },
       "evidenceHash": "1ef51bf03d677985ba2acb2e33516876c728eb891e9c83b81c9545a068ffa235",
-      "lastSuccessfulAt": "2026-12-13T15:42:20Z"
+      "lastSuccessfulAt": "2026-12-14T16:16:09Z"
     },
     {
       "url": "https://genesiseco.vn/tin-tuc/khoi-dong-cuoc-thi-thiet-ke-kien-truc-genesis-green-living-challenge-2026-urban-pulse",
@@ -1345,7 +1365,7 @@
       "contestIds": [
         "genesis-green-living"
       ],
-      "checkedAt": "2026-12-13T15:42:20Z",
+      "checkedAt": "2026-12-14T16:16:09Z",
       "verified": false,
       "status": "source_error",
       "error": "HTTP 502",
@@ -1369,7 +1389,7 @@
       "contestIds": [
         "gop-vat-thanh-canh"
       ],
-      "checkedAt": "2026-12-13T15:42:20Z",
+      "checkedAt": "2026-12-14T16:16:09Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://tdmu.edu.vn/cuoc-song-sinh-vien/bang-tin-hoat-dong-sinh-vien-tong-hop/sinh-vien-nganh-kien-truc-dat-giai-tai-cuoc-thi-hoc-thuat-gop-vat-thanh-canh-nam-2026-1",
@@ -1385,17 +1405,17 @@
           "Tham gia cuộc thi, hai đội sinh viên ngành Kiến trúc của Trường Đại học Thủ Dầu Một đã mang đến những sản phẩm thể hiện sự sáng tạo, khả năng vận dụng kiến thức chuyên môn và tinh thần hướng đến phát triển bền vững. Kết quả, tác phẩm \"Thác nguồn sinh thái\" được trao Giải Cộng đồng, trong khi tác phẩm \"Phục sinh\" đạt Giải Khuyến khích.",
           "Thành tích đạt được tại cuộc thi là sự ghi nhận những nỗ lực học tập, nghiên cứu và sáng tạo của sinh viên ngành Kiến trúc, đồng thời khẳng định hiệu quả đào tạo theo định hướng gắn lý thuyết với thực tiễn của Trường Đại học Thủ Dầu Một. Qua các sân chơi học thuật và sáng tạo, sinh viên có cơ hội phát huy năng lực chuyên môn, tư duy thiết kế, ý thức bảo vệ môi trường và đóng góp các ý tưởng hướng đến xây dựng không gian sống xanh, thông minh và bền vững.",
           "SDG 17 - Quan hệ đối tác vì các mục tiêu Từ khoá: Sinh viên ngành Kiến trúc, Trường Đại học Thủ Dầu Một, Góp Vật thành Cảnh 2026, Smart Green Living Expo 2026, thiết kế bền vững Bài đăng cùng chủ đề",
-          "10/12/2026 8:38:02 AM — 517 Nhằm tạo điều kiện thuận lợi để sinh viên, học viên chủ động sắp xếp kế hoạch di chuyển, mua vé tàu xe và trở về quê đón Tết Nguyên đán 2027, Trường Đại học Thủ Dầu Một triển khai hình thức giảng dạy và học tập trực tuyến trong tuần trước và tuần sau kỳ nghỉ Tết. Kế hoạch được xây dựng nhằm bảo đảm tiến độ đào tạo, đồng thời tạo điều kiện để sinh viên, học viên cân đối thời gian học tập và sinh hoạt trong dịp Tết. Talkshow cùng LC Foods: Giúp sinh viên tiếp cận thực tiễn nghề nghiệp",
-          "Nhằm tạo điều kiện thuận lợi để sinh viên, học viên chủ động sắp xếp kế hoạch di chuyển, mua vé tàu xe và trở về quê đón Tết Nguyên đán 2027, Trường Đại học Thủ Dầu Một triển khai hình thức giảng dạy và học tập trực tuyến trong tuần trước và tuần sau kỳ nghỉ Tết. Kế hoạch được xây dựng nhằm bảo đảm tiến độ đào tạo, đồng thời tạo điều kiện để sinh viên, học viên cân đối thời gian học tập và sinh hoạt trong dịp Tết. Talkshow cùng LC Foods: Giúp sinh viên tiếp cận thực tiễn nghề nghiệp 10/12/2026 8:26:07 AM — 488",
-          "10/12/2026 8:26:07 AM — 488 Từ kinh nghiệm quản lý, vận hành sản xuất đến những yêu cầu cụ thể trong tuyển dụng và phát triển nghề nghiệp, Talkshow “Định hướng nghề nghiệp – Kiến tạo tương lai cùng LC Foods” mang đến cho sinh viên Trường Đại học Thủ Dầu Một cơ hội tìm hiểu môi trường làm việc tại doanh nghiệp, nhận diện năng lực cần chuẩn bị và định hướng công việc phù hợp sau khi tốt nghiệp. Sinh viên Trường Đại học Thủ Dầu Một trang bị kỹ năng quản lý ngân sách cá nhân tại s-fintalk 05"
+          "10/12/2026 8:38:02 AM — 603 Nhằm tạo điều kiện thuận lợi để sinh viên, học viên chủ động sắp xếp kế hoạch di chuyển, mua vé tàu xe và trở về quê đón Tết Nguyên đán 2027, Trường Đại học Thủ Dầu Một triển khai hình thức giảng dạy và học tập trực tuyến trong tuần trước và tuần sau kỳ nghỉ Tết. Kế hoạch được xây dựng nhằm bảo đảm tiến độ đào tạo, đồng thời tạo điều kiện để sinh viên, học viên cân đối thời gian học tập và sinh hoạt trong dịp Tết. Talkshow cùng LC Foods: Giúp sinh viên tiếp cận thực tiễn nghề nghiệp",
+          "Nhằm tạo điều kiện thuận lợi để sinh viên, học viên chủ động sắp xếp kế hoạch di chuyển, mua vé tàu xe và trở về quê đón Tết Nguyên đán 2027, Trường Đại học Thủ Dầu Một triển khai hình thức giảng dạy và học tập trực tuyến trong tuần trước và tuần sau kỳ nghỉ Tết. Kế hoạch được xây dựng nhằm bảo đảm tiến độ đào tạo, đồng thời tạo điều kiện để sinh viên, học viên cân đối thời gian học tập và sinh hoạt trong dịp Tết. Talkshow cùng LC Foods: Giúp sinh viên tiếp cận thực tiễn nghề nghiệp 10/12/2026 8:26:07 AM — 554",
+          "10/12/2026 8:26:07 AM — 554 Từ kinh nghiệm quản lý, vận hành sản xuất đến những yêu cầu cụ thể trong tuyển dụng và phát triển nghề nghiệp, Talkshow “Định hướng nghề nghiệp – Kiến tạo tương lai cùng LC Foods” mang đến cho sinh viên Trường Đại học Thủ Dầu Một cơ hội tìm hiểu môi trường làm việc tại doanh nghiệp, nhận diện năng lực cần chuẩn bị và định hướng công việc phù hợp sau khi tốt nghiệp. Sinh viên Trường Đại học Thủ Dầu Một trang bị kỹ năng quản lý ngân sách cá nhân tại s-fintalk 05"
         ],
         "other": [
-          "Ngày 03/12/2026, sinh viên ngành Kỹ thuật môi trường, Trường Đại học Thủ Dầu Một tham quan, học tập thực tế tại Khu liên hợp xử lý chất thải Đa Phước thuộc Công ty TNHH Xử lý chất thải Việt Nam (VWS), xã Hưng Long, TP. Hồ Chí Minh. Chuyến đi giúp sinh viên tìm hiểu quy trình xử lý chất thải sinh hoạt, công nghệ tái chế và các giải pháp tận dụng nguồn tài nguyên từ rác thải. Đồ án quy hoạch của sinh viên Trần Như Huỳnh đạt giải Khuyến khích Giải thưởng Kiến trúc xanh năm 2026 01/12/2026 9:26:48 AM — 1019",
-          "01/12/2026 9:26:48 AM — 1019 Tại Giải thưởng Loa Thành lần thứ 38 năm 2026, sinh viên Trần Như Huỳnh, Trường Đại học Thủ Dầu Một, đạt giải Khuyến khích hạng mục Quy hoạch cộng đồng bền vững với đồ án tốt nghiệp “Quy hoạch phát triển du lịch sinh thái rừng ngập mặn tại khu vực xã Tắc Vân, tỉnh Cà Mau (cũ)”, do ThS. Phạm Việt Quang hướng dẫn. Công bố 10 đội thi vào vòng chung kết Cuộc thi sáng tác ca khúc “AI - Âm nhạc và quyền tác giả”"
+          "Ngày 03/12/2026, sinh viên ngành Kỹ thuật môi trường, Trường Đại học Thủ Dầu Một tham quan, học tập thực tế tại Khu liên hợp xử lý chất thải Đa Phước thuộc Công ty TNHH Xử lý chất thải Việt Nam (VWS), xã Hưng Long, TP. Hồ Chí Minh. Chuyến đi giúp sinh viên tìm hiểu quy trình xử lý chất thải sinh hoạt, công nghệ tái chế và các giải pháp tận dụng nguồn tài nguyên từ rác thải. Đồ án quy hoạch của sinh viên Trần Như Huỳnh đạt giải Khuyến khích Giải thưởng Kiến trúc xanh năm 2026 01/12/2026 9:26:48 AM — 1024",
+          "01/12/2026 9:26:48 AM — 1024 Tại Giải thưởng Loa Thành lần thứ 38 năm 2026, sinh viên Trần Như Huỳnh, Trường Đại học Thủ Dầu Một, đạt giải Khuyến khích hạng mục Quy hoạch cộng đồng bền vững với đồ án tốt nghiệp “Quy hoạch phát triển du lịch sinh thái rừng ngập mặn tại khu vực xã Tắc Vân, tỉnh Cà Mau (cũ)”, do ThS. Phạm Việt Quang hướng dẫn. Công bố 10 đội thi vào vòng chung kết Cuộc thi sáng tác ca khúc “AI - Âm nhạc và quyền tác giả”"
         ]
       },
-      "evidenceHash": "6235a643ead31575a4e93f25850c7f0bb0ceba935d412b68d6e09d0df119749f",
-      "lastSuccessfulAt": "2026-12-13T15:42:20Z",
+      "evidenceHash": "533065bea7635427ee6013e6e77b7e7f035b7fd4a3bd0dd0bd05763fbfc2a03f",
+      "lastSuccessfulAt": "2026-12-14T16:16:09Z",
       "ai": {
         "status": "not_configured"
       }
@@ -1407,7 +1427,7 @@
       "contestIds": [
         "green-student-vn"
       ],
-      "checkedAt": "2026-12-13T15:42:20Z",
+      "checkedAt": "2026-12-14T16:16:09Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://kientrucvietnam.org.vn/giai-thuong-kien-truc-xanh-sinh-vien-2026/",
@@ -1442,7 +1462,7 @@
         ]
       },
       "evidenceHash": "6379e77360e0ab4651f9a64caabc7bdd574fbb57bf5670c862027eb84604139b",
-      "lastSuccessfulAt": "2026-12-13T15:42:20Z"
+      "lastSuccessfulAt": "2026-12-14T16:16:09Z"
     },
     {
       "url": "https://mattran.org.vn/hoat-dong/phat-dong-cuoc-thi-thiet-ke-cong-trinh-va-giai-phap-thich-ung-phong-chong-thien-tai-tai-viet-nam-73306.html",
@@ -1451,7 +1471,7 @@
       "contestIds": [
         "disaster-adaptation-vn"
       ],
-      "checkedAt": "2026-12-13T15:42:20Z",
+      "checkedAt": "2026-12-14T16:16:09Z",
       "verified": false,
       "status": "source_error",
       "error": "URLError",
@@ -1467,7 +1487,7 @@
       "contestIds": [
         "prime-iconic"
       ],
-      "checkedAt": "2026-12-13T15:42:20Z",
+      "checkedAt": "2026-12-14T16:16:09Z",
       "verified": false,
       "status": "source_error",
       "error": "HTTP 403",
@@ -1483,15 +1503,13 @@
       "contestIds": [
         "viet-furniture-design"
       ],
-      "checkedAt": "2026-12-13T15:42:20Z",
+      "checkedAt": "2026-12-14T16:16:09Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://www.designplus.vn/en/tin-tuc/414",
       "evidence": {
         "deadline": [
-          "Entry format: Individual or team Registration deadline: 21/9/2026 Preliminary round: 15/10/2026",
-          "Recent posts VMARK Design Award 2027 is open: standard deadline 15 January 2027 Just over a month remains before the standard deadline of the VMARK International Design Award 2027. Architects, designers, companies and students with graduation projects can all take part, provided the work was made for Vietnam.",
-          "VMARK Design Award 2027 is open: standard deadline 15 January 2027 Just over a month remains before the standard deadline of the VMARK International Design Award 2027. Architects, designers, companies and students with graduation projects can all take part, provided the work was made for Vietnam. Heimtextil 2027: interiors, colour and the “Home-Maxxing” trend"
+          "Entry format: Individual or team Registration deadline: 21/9/2026 Preliminary round: 15/10/2026"
         ],
         "eligibility": [
           "On August 25, 2026, the Organizing Committee of the Vietnam Furniture Design Competition 2026 held the launch program at the University of Architecture and the University of Industrial Fine Arts, continuing efforts to bring the competition closer to the design student community.",
@@ -1501,7 +1519,7 @@
           "This approach helps students picture more clearly the journey of a furniture product: from the initial idea, design development and production feasibility research to entering the market. Thereby, design is seen not only as a creative field but also as part of the value chain in the wood and furniture industry.",
           "From architecture, fine arts and design lecture halls, new ideas have the chance to enter a longer journey – where creativity is tested by materials, technology, usage needs and the market. The Vietnamese Furniture Design Competition 2026 therefore not only asks about a new furniture product but also suggests a way to tell Vietnam's story in the language of contemporary design. The Organizers Take a Commemorative Photo with Students of the University of Industrial Fine Arts REGISTER FOR THE 'NET Y, HON VIET' FURNITURE DESIGN COMPETITION",
           "Preliminary round: 15/10/2026 Eligibility: Design lovers and creative enthusiasts of furniture products with Vietnamese identity Registration link: https://forms.gle/pfihfa48eTA2Tg4t7",
-          "VMARK Design Award 2027 is open: standard deadline 15 January 2027 Just over a month remains before the standard deadline of the VMARK International Design Award 2027. Architects, designers, companies and students with graduation projects can all take part, provided the work was made for Vietnam. Heimtextil 2027: interiors, colour and the “Home-Maxxing” trend"
+          "Golden Pin Design Award 2026: three young concepts take top honours The ceremony in Taipei closed a season that drew entries from 26 countries and regions. In the concept award, which is open to students, proposals on farm produce, learning and luggage received the highest recognition. Da Lat Flower Festival 2026: a city turned flower space"
         ],
         "other": [
           "REGISTER FOR THE 'NET Y, HON VIET' FURNITURE DESIGN COMPETITION Total prize pool of 100 million VND, including a First Prize worth 30 million VND, plus online voting prizes. You can enter individually or as a team.",
@@ -1509,8 +1527,8 @@
           "Total prize pool: 100 million VND First Prize: 30 million VND Entry format: Individual or team"
         ]
       },
-      "evidenceHash": "321056aefe83f49745a8160a1fea059b1fd141a3d81f4c53bded361fb525388d",
-      "lastSuccessfulAt": "2026-12-13T15:42:20Z",
+      "evidenceHash": "d7d06b39d0d6ff6752930c9ad2529b84750bc62d0c87ab647c46d7f18507a7c3",
+      "lastSuccessfulAt": "2026-12-14T16:16:09Z",
       "ai": {
         "status": "not_configured"
       }
@@ -1522,7 +1540,7 @@
       "contestIds": [
         "national-architecture-student-festival"
       ],
-      "checkedAt": "2026-12-13T15:42:20Z",
+      "checkedAt": "2026-12-14T16:16:09Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://www.tapchikientruc.com.vn/dao-tao/festival-sinh-vien-kien-truc-toan-quoc-lan-thu-xv-the-he-kts-tre-buoc-vao-ky-nguyen-cong-nghe.html",
@@ -1544,11 +1562,12 @@
         ],
         "other": [
           "Khép lại ngày 18/4, Lễ bế mạc Festival Sinh viên Kiến trúc toàn quốc lần thứ XV diễn ra trong không khí trang trọng, ghi nhận những nỗ lực và thành quả của một hành trình sáng tạo kéo dài 4 ngày liên tục. 42 giải thưởng đã được trao cho hơn 160 sinh viên kiến trúc ở nhiều hạng mục, từ thiết kế nhanh, đồ họa đến ký họa và nghệ thuật sắp đặt, phản ánh rõ nét năng lực chuyên môn, tư duy đổi mới và khả năng thích ứng của thế hệ KTS kế cận.",
-          "Phát biểu tại lễ bế mạc, Ông Hà Thúc Viên – Hiệu trưởng Trường ĐH Việt Đức khẳng định: Giá trị của Festival không nằm ở số lượng giải thưởng, mà ở chính quá trình trải nghiệm, thử thách và vượt qua giới hạn bản thân của mỗi sinh viên – nơi những ý tưởng ban đầu được thử nghiệm, va chạm và từng bước định hình thành tư duy nghề nghiệp."
+          "Phát biểu tại lễ bế mạc, Ông Hà Thúc Viên – Hiệu trưởng Trường ĐH Việt Đức khẳng định: Giá trị của Festival không nằm ở số lượng giải thưởng, mà ở chính quá trình trải nghiệm, thử thách và vượt qua giới hạn bản thân của mỗi sinh viên – nơi những ý tưởng ban đầu được thử nghiệm, va chạm và từng bước định hình thành tư duy nghề nghiệp.",
+          "Bài mới Lotus Clubhouse – Giải thưởng Materprize 2026: Kiến trúc như một sinh thể sống cùng thiên nhiên 14/12/2026"
         ]
       },
       "evidenceHash": "308aa8a729db96ee4066dc1ecad962d8dd5085c5cc968a42d7a1f28bb1c8dd42",
-      "lastSuccessfulAt": "2026-12-13T15:42:20Z"
+      "lastSuccessfulAt": "2026-12-14T16:16:09Z"
     },
     {
       "url": "https://www.goldtrezzini.ru/en/",
@@ -1557,7 +1576,7 @@
       "contestIds": [
         "golden-trezzini"
       ],
-      "checkedAt": "2026-12-13T15:42:20Z",
+      "checkedAt": "2026-12-14T16:16:09Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://www.goldtrezzini.ru/en/",
@@ -1579,7 +1598,7 @@
         ]
       },
       "evidenceHash": "2d54c22041be6ffbf404f29eb3643b7f95c84b4be40a245f63224104a44d87d2",
-      "lastSuccessfulAt": "2026-12-13T15:42:20Z"
+      "lastSuccessfulAt": "2026-12-14T16:16:09Z"
     },
     {
       "url": "https://goldtrezzini.ru/en/award_categories_2026/",
@@ -1588,7 +1607,7 @@
       "contestIds": [
         "golden-trezzini"
       ],
-      "checkedAt": "2026-12-13T15:42:20Z",
+      "checkedAt": "2026-12-14T16:16:09Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://goldtrezzini.ru/en/award_categories_2026/",
@@ -1610,7 +1629,7 @@
         ]
       },
       "evidenceHash": "8df633f45e2851ebcbfea1f061756165326a6e1bffd0b07eb11543b4a95260b0",
-      "lastSuccessfulAt": "2026-12-13T15:42:20Z"
+      "lastSuccessfulAt": "2026-12-14T16:16:09Z"
     },
     {
       "url": "https://hypcup.uedmagazine.net/index.php?a=index&c=Lists&m=home&tid=53",
@@ -1619,7 +1638,7 @@
       "contestIds": [
         "uia-hyp-cup"
       ],
-      "checkedAt": "2026-12-13T15:42:20Z",
+      "checkedAt": "2026-12-14T16:16:09Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://hypcup.uedmagazine.net/index.php?a=index&c=Lists&m=home&tid=53",
@@ -1634,7 +1653,7 @@
         "other": []
       },
       "evidenceHash": "f88314c55931ade3d34895de8b9fd35e83c7ec3e9a03a9293d6e125e2c764036",
-      "lastSuccessfulAt": "2026-12-13T15:42:20Z"
+      "lastSuccessfulAt": "2026-12-14T16:16:09Z"
     },
     {
       "url": "https://illustrarch.com/competitions/uia-hyp-cup-2026-international-student-competition-in-architectural-design",
@@ -1643,7 +1662,7 @@
       "contestIds": [
         "uia-hyp-cup"
       ],
-      "checkedAt": "2026-12-13T15:42:20Z",
+      "checkedAt": "2026-12-14T16:16:09Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://illustrarch.com/competitions/uia-hyp-cup-2026-international-student-competition-in-architectural-design",
@@ -1682,7 +1701,7 @@
         ]
       },
       "evidenceHash": "c5288753b48b26ca6de7b5cd840bdde375a06783b5ca355dfdbbb4a2f0fd6959",
-      "lastSuccessfulAt": "2026-12-13T15:42:20Z"
+      "lastSuccessfulAt": "2026-12-14T16:16:09Z"
     },
     {
       "url": "https://www.youngarchitectscompetitions.com/open-competitions/house-of-poetry",
@@ -1691,7 +1710,7 @@
       "contestIds": [
         "yac-house-poetry-2026"
       ],
-      "checkedAt": "2026-12-13T15:42:20Z",
+      "checkedAt": "2026-12-14T16:16:09Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://www.youngarchitectscompetitions.com/open-competitions/house-of-poetry",
@@ -1712,7 +1731,7 @@
         ]
       },
       "evidenceHash": "07f2575d37a524c2f10f669d6d6d7401f6aeca372700d2e30d4f13c2578b5894",
-      "lastSuccessfulAt": "2026-12-13T15:42:20Z"
+      "lastSuccessfulAt": "2026-12-14T16:16:09Z"
     },
     {
       "url": "https://www.cie.co.at/news/cie-global-student-challenge-2027",
@@ -1721,7 +1740,7 @@
       "contestIds": [
         "cie-student-2027"
       ],
-      "checkedAt": "2026-12-13T15:42:20Z",
+      "checkedAt": "2026-12-14T16:16:09Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://www.cie.co.at/news/cie-global-student-challenge-2027",
@@ -1748,7 +1767,7 @@
         ]
       },
       "evidenceHash": "e74a73562e542d116d9893295e635c3dfe2971062c69691ef3d85a78e0d1225a",
-      "lastSuccessfulAt": "2026-12-13T15:42:20Z"
+      "lastSuccessfulAt": "2026-12-14T16:16:09Z"
     },
     {
       "url": "https://www.futureprojects.architectural-review.com/2027/en/page/entry-information",
@@ -1757,7 +1776,7 @@
       "contestIds": [
         "ar-future-projects-2027"
       ],
-      "checkedAt": "2026-12-13T15:42:20Z",
+      "checkedAt": "2026-12-14T16:16:09Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://www.futureprojects.architectural-review.com/2027/en/page/entry-information",
@@ -1793,7 +1812,7 @@
         ]
       },
       "evidenceHash": "fdacc995b31505bb5d91414af3c445771535894ef00c522e013f05478fa93604",
-      "lastSuccessfulAt": "2026-12-13T15:42:20Z"
+      "lastSuccessfulAt": "2026-12-14T16:16:09Z"
     },
     {
       "url": "https://ikicocreation.ikivillage.vn/",
@@ -1802,7 +1821,7 @@
       "contestIds": [
         "iki-cocreation"
       ],
-      "checkedAt": "2026-12-13T15:42:20Z",
+      "checkedAt": "2026-12-14T16:16:09Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://ikicocreation.ikivillage.vn/",
@@ -1818,7 +1837,7 @@
         ]
       },
       "evidenceHash": "9a2bd72a6e0b43e63b06aec5fad304db6f0fa6829cc6b0bb530b63e6f66ea396",
-      "lastSuccessfulAt": "2026-12-13T15:42:20Z"
+      "lastSuccessfulAt": "2026-12-14T16:16:09Z"
     },
     {
       "url": "https://archihau.edu.vn/cuoc-thi-giai-thuong/",
@@ -1827,7 +1846,7 @@
       "contestIds": [
         "v-acara"
       ],
-      "checkedAt": "2026-12-13T15:42:20Z",
+      "checkedAt": "2026-12-14T16:16:09Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://archihau.edu.vn/cuoc-thi-giai-thuong/",
@@ -1865,10 +1884,7 @@
         ]
       },
       "evidenceHash": "91a69371927e3b3f6074a4dd840b25f4e57f8c6b888a7b6913e7273e48031703",
-      "lastSuccessfulAt": "2026-12-13T15:42:20Z",
-      "ai": {
-        "status": "not_configured"
-      }
+      "lastSuccessfulAt": "2026-12-14T16:16:09Z"
     },
     {
       "url": "https://xfigura.ai/rework",
@@ -1877,7 +1893,7 @@
       "contestIds": [
         "xfigura-rework-2026"
       ],
-      "checkedAt": "2026-12-13T15:42:20Z",
+      "checkedAt": "2026-12-14T16:16:09Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://xfigura.ai/rework",
@@ -1911,7 +1927,7 @@
         ]
       },
       "evidenceHash": "3735277d639b7e2ed15b427d819184adfcc9acd8196fe96cf99c88d4f146cfd6",
-      "lastSuccessfulAt": "2026-12-13T15:42:20Z"
+      "lastSuccessfulAt": "2026-12-14T16:16:09Z"
     },
     {
       "url": "https://www.terravivacompetitions.com/sky-to-moon-competition-2026/",
@@ -1920,7 +1936,7 @@
       "contestIds": [
         "terraviva-sky-to-moon-2027"
       ],
-      "checkedAt": "2026-12-13T15:42:20Z",
+      "checkedAt": "2026-12-14T16:16:09Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://www.terravivacompetitions.com/sky-to-moon-competition-2026/",
@@ -1948,7 +1964,7 @@
         ]
       },
       "evidenceHash": "8fed3dddfa0cc714cfb1105d9d2c89d36c2c535c41853d90975bb8955d4999f5",
-      "lastSuccessfulAt": "2026-12-13T15:42:20Z"
+      "lastSuccessfulAt": "2026-12-14T16:16:09Z"
     },
     {
       "url": "https://volumezerocompetitions.com/tinyhouse-2026",
@@ -1957,7 +1973,7 @@
       "contestIds": [
         "volume-zero-tiny-house-2026"
       ],
-      "checkedAt": "2026-12-13T15:42:20Z",
+      "checkedAt": "2026-12-14T16:16:09Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://volumezerocompetitions.com/tinyhouse-2026",
@@ -1979,7 +1995,7 @@
         ]
       },
       "evidenceHash": "f184d300aab283c4b105ee15f0ee048999c6313fa15f19115ce79b242731fd24",
-      "lastSuccessfulAt": "2026-12-13T15:42:20Z"
+      "lastSuccessfulAt": "2026-12-14T16:16:09Z"
     },
     {
       "url": "https://architecturecompetitions.com/museumofemotions9",
@@ -1988,7 +2004,7 @@
       "contestIds": [
         "buildner-museum-emotions-9"
       ],
-      "checkedAt": "2026-12-13T15:42:20Z",
+      "checkedAt": "2026-12-14T16:16:09Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://architecturecompetitions.com/museumofemotions9",
@@ -2023,7 +2039,7 @@
         ]
       },
       "evidenceHash": "f76a3e77de47210826ae06cba2f992afb63c61fca684c7fc46355b8648ddb568",
-      "lastSuccessfulAt": "2026-12-13T15:42:20Z"
+      "lastSuccessfulAt": "2026-12-14T16:16:09Z"
     },
     {
       "url": "https://architecturecompetitions.com/museumofemotions/",
@@ -2032,7 +2048,7 @@
       "contestIds": [
         "buildner-museum-emotions-9"
       ],
-      "checkedAt": "2026-12-13T15:42:20Z",
+      "checkedAt": "2026-12-14T16:16:09Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://architecturecompetitions.com/museumofemotions/",
@@ -2058,7 +2074,7 @@
         ]
       },
       "evidenceHash": "62fbc088d493bc7a73606f5d15e6c7259c06f6878cc10ec3c0b8acf281a34cf6",
-      "lastSuccessfulAt": "2026-12-13T15:42:20Z"
+      "lastSuccessfulAt": "2026-12-14T16:16:09Z"
     },
     {
       "url": "https://www.terravivacompetitions.com/rural-housing-ii-competition-2026/",
@@ -2067,7 +2083,7 @@
       "contestIds": [
         "terraviva-rural-housing-ii-2026"
       ],
-      "checkedAt": "2026-12-13T15:42:20Z",
+      "checkedAt": "2026-12-14T16:16:09Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://www.terravivacompetitions.com/rural-housing-ii-competition-2026/",
@@ -2096,7 +2112,7 @@
         ]
       },
       "evidenceHash": "47dc75339926a40a0f3228758a65ddbc39e70aadacaf8bdec8029a3b74743822",
-      "lastSuccessfulAt": "2026-12-13T15:42:20Z"
+      "lastSuccessfulAt": "2026-12-14T16:16:09Z"
     },
     {
       "url": "https://architecturecompetitions.com/longtable/",
@@ -2105,7 +2121,7 @@
       "contestIds": [
         "buildner-longtable-2026"
       ],
-      "checkedAt": "2026-12-13T15:42:20Z",
+      "checkedAt": "2026-12-14T16:16:09Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://architecturecompetitions.com/longtable/",
@@ -2137,7 +2153,7 @@
         ]
       },
       "evidenceHash": "689608a253b5264c94455418b60559e9faa401f2f1e59460377e83f9fc4e18d2",
-      "lastSuccessfulAt": "2026-12-13T15:42:20Z"
+      "lastSuccessfulAt": "2026-12-14T16:16:09Z"
     },
     {
       "url": "https://architecturecompetitions.com/architecture-projects",
@@ -2146,7 +2162,7 @@
       "contestIds": [
         "buildner-longtable-2026"
       ],
-      "checkedAt": "2026-12-13T15:42:20Z",
+      "checkedAt": "2026-12-14T16:16:09Z",
       "verified": false,
       "status": "source_error",
       "error": "HTTP 403",
@@ -2160,7 +2176,7 @@
       "title": "Xignux-UDEM Award: Alternative Energy and Sustainable Design Competition 💡 💧 ♻",
       "kind": "candidate",
       "contestIds": [],
-      "checkedAt": "2026-12-13T15:42:20Z",
+      "checkedAt": "2026-12-14T16:16:09Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://www.archdaily.com/1100037/xignux-udem-award-alternative-energy-and-sustainable-design-competition",
@@ -2172,7 +2188,7 @@
         "other": []
       },
       "evidenceHash": "4f0d924cfd8657c69142f5ff2404ea2f323585693a8014e081bf283274c5e24d",
-      "lastSuccessfulAt": "2026-12-13T15:42:20Z",
+      "lastSuccessfulAt": "2026-12-14T16:16:09Z",
       "ai": {
         "status": "not_configured"
       }
@@ -2182,7 +2198,7 @@
       "title": "Adventure Play Student Design Challenge",
       "kind": "candidate",
       "contestIds": [],
-      "checkedAt": "2026-12-13T15:42:20Z",
+      "checkedAt": "2026-12-14T16:16:09Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://www.archdaily.com/1187829/adventure-play-student-design-challenge",
@@ -2198,7 +2214,7 @@
         "other": []
       },
       "evidenceHash": "648752010cd9cd2831496d37200925724cf72c4b4f261b15f74d16ca2662782b",
-      "lastSuccessfulAt": "2026-12-13T15:42:20Z",
+      "lastSuccessfulAt": "2026-12-14T16:16:09Z",
       "ai": {
         "status": "not_configured"
       }
@@ -2208,7 +2224,7 @@
       "title": "CPDI Africa 2026 Global Design Competition",
       "kind": "candidate",
       "contestIds": [],
-      "checkedAt": "2026-12-13T15:42:20Z",
+      "checkedAt": "2026-12-14T16:16:09Z",
       "verified": false,
       "status": "no_evidence",
       "finalUrl": "https://www.archdaily.com/1189610/cpdi-africa-2026-global-design-competition",
@@ -2218,14 +2234,14 @@
         "other": []
       },
       "evidenceHash": "c48fd41fcec2db0692a06628af3a2f3940d0938bce39035e1d263f21c1d435c1",
-      "lastSuccessfulAt": "2026-12-13T15:42:20Z"
+      "lastSuccessfulAt": "2026-12-14T16:16:09Z"
     },
     {
       "url": "https://www.archdaily.com/1186350/call-for-entries-open-1st-design-plus-ai-hackathon-urp-2026-transformable-multifunctional-furniture",
       "title": "Call for Entries Open | 1st Design + AI Hackathon URP 2026: Transformable Multifunctional Furniture",
       "kind": "candidate",
       "contestIds": [],
-      "checkedAt": "2026-12-13T15:42:20Z",
+      "checkedAt": "2026-12-14T16:16:09Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://www.archdaily.com/1186350/call-for-entries-open-1st-design-plus-ai-hackathon-urp-2026-transformable-multifunctional-furniture",
@@ -2237,17 +2253,14 @@
         "other": []
       },
       "evidenceHash": "7d0b21bd677f41c9cef4ae4894cd527166f634f5ef365844c6803144f2c98f74",
-      "lastSuccessfulAt": "2026-12-13T15:42:20Z",
-      "ai": {
-        "status": "not_configured"
-      }
+      "lastSuccessfulAt": "2026-12-14T16:16:09Z"
     },
     {
       "url": "https://www.archdaily.com/1189614/call-for-submissions-aurelia-institute-prize-in-design-for-space-urbanism",
       "title": "Call for submissions: Aurelia Institute Prize in Design for Space Urbanism",
       "kind": "candidate",
       "contestIds": [],
-      "checkedAt": "2026-12-13T15:42:20Z",
+      "checkedAt": "2026-12-14T16:16:09Z",
       "verified": false,
       "status": "evidence_found",
       "finalUrl": "https://www.archdaily.com/1189614/call-for-submissions-aurelia-institute-prize-in-design-for-space-urbanism",
@@ -2262,13 +2275,273 @@
         ]
       },
       "evidenceHash": "c48fd41fcec2db0692a06628af3a2f3940d0938bce39035e1d263f21c1d435c1",
-      "lastSuccessfulAt": "2026-12-13T15:42:20Z",
-      "ai": {
-        "status": "not_configured"
-      }
+      "lastSuccessfulAt": "2026-12-14T16:16:09Z"
     }
   ],
   "changes": [
+    {
+      "url": "https://www.designplus.vn/en/tin-tuc/414",
+      "title": "Cuộc thi Thiết kế Đồ gỗ Việt",
+      "detectedAt": "2026-12-14T16:16:09Z",
+      "kind": "evidence_changed",
+      "before": {
+        "deadline": [
+          "Entry format: Individual or team Registration deadline: 21/9/2026 Preliminary round: 15/10/2026",
+          "Recent posts VMARK Design Award 2027 is open: standard deadline 15 January 2027 Just over a month remains before the standard deadline of the VMARK International Design Award 2027. Architects, designers, companies and students with graduation projects can all take part, provided the work was made for Vietnam.",
+          "VMARK Design Award 2027 is open: standard deadline 15 January 2027 Just over a month remains before the standard deadline of the VMARK International Design Award 2027. Architects, designers, companies and students with graduation projects can all take part, provided the work was made for Vietnam. Heimtextil 2027: interiors, colour and the “Home-Maxxing” trend"
+        ],
+        "eligibility": [
+          "On August 25, 2026, the Organizing Committee of the Vietnam Furniture Design Competition 2026 held the launch program at the University of Architecture and the University of Industrial Fine Arts, continuing efforts to bring the competition closer to the design student community.",
+          "From lecture halls to the practice of the wood industry On August 25, 2026, the Organizing Committee of the Vietnam Furniture Design Competition 2026 held a launch program at the University of Architecture and the University of Industrial Fine Arts, continuing the effort to bring the competition closer to the community of design students. The program was attended by representatives of the Organizing Committee, experts and lecturers from the Institute of Wood Industry and Interiors, along with representatives of partner businesses. At both schools, many lecturers and students, especially those studying Interior Design and related fields, took part in learning about the competition.",
+          "The program was attended by representatives of the Organizing Committee, experts and lecturers from the Institute of Wood Industry and Interiors, along with representatives of partner businesses. At both schools, many lecturers and students, especially those studying Interior Design and related fields, took part in learning about the competition.",
+          "The atmosphere of the launch sessions was open and lively. Besides getting to know the theme, rules and judging criteria, students had the chance to talk directly with the Organizing Committee about product requirements and the possibility of connecting with businesses. The questions raised showed interest in a design arena tied to production practice and the market.",
+          "This approach helps students picture more clearly the journey of a furniture product: from the initial idea, design development and production feasibility research to entering the market. Thereby, design is seen not only as a creative field but also as part of the value chain in the wood and furniture industry.",
+          "From architecture, fine arts and design lecture halls, new ideas have the chance to enter a longer journey – where creativity is tested by materials, technology, usage needs and the market. The Vietnamese Furniture Design Competition 2026 therefore not only asks about a new furniture product but also suggests a way to tell Vietnam's story in the language of contemporary design. The Organizers Take a Commemorative Photo with Students of the University of Industrial Fine Arts REGISTER FOR THE 'NET Y, HON VIET' FURNITURE DESIGN COMPETITION",
+          "Preliminary round: 15/10/2026 Eligibility: Design lovers and creative enthusiasts of furniture products with Vietnamese identity Registration link: https://forms.gle/pfihfa48eTA2Tg4t7",
+          "VMARK Design Award 2027 is open: standard deadline 15 January 2027 Just over a month remains before the standard deadline of the VMARK International Design Award 2027. Architects, designers, companies and students with graduation projects can all take part, provided the work was made for Vietnam. Heimtextil 2027: interiors, colour and the “Home-Maxxing” trend"
+        ],
+        "other": [
+          "REGISTER FOR THE 'NET Y, HON VIET' FURNITURE DESIGN COMPETITION Total prize pool of 100 million VND, including a First Prize worth 30 million VND, plus online voting prizes. You can enter individually or as a team.",
+          "Theme: Italian Lines, Vietnamese Soul: From Idea to Global Market Total prize pool: 100 million VND First Prize: 30 million VND",
+          "Total prize pool: 100 million VND First Prize: 30 million VND Entry format: Individual or team"
+        ]
+      },
+      "after": {
+        "deadline": [
+          "Entry format: Individual or team Registration deadline: 21/9/2026 Preliminary round: 15/10/2026"
+        ],
+        "eligibility": [
+          "On August 25, 2026, the Organizing Committee of the Vietnam Furniture Design Competition 2026 held the launch program at the University of Architecture and the University of Industrial Fine Arts, continuing efforts to bring the competition closer to the design student community.",
+          "From lecture halls to the practice of the wood industry On August 25, 2026, the Organizing Committee of the Vietnam Furniture Design Competition 2026 held a launch program at the University of Architecture and the University of Industrial Fine Arts, continuing the effort to bring the competition closer to the community of design students. The program was attended by representatives of the Organizing Committee, experts and lecturers from the Institute of Wood Industry and Interiors, along with representatives of partner businesses. At both schools, many lecturers and students, especially those studying Interior Design and related fields, took part in learning about the competition.",
+          "The program was attended by representatives of the Organizing Committee, experts and lecturers from the Institute of Wood Industry and Interiors, along with representatives of partner businesses. At both schools, many lecturers and students, especially those studying Interior Design and related fields, took part in learning about the competition.",
+          "The atmosphere of the launch sessions was open and lively. Besides getting to know the theme, rules and judging criteria, students had the chance to talk directly with the Organizing Committee about product requirements and the possibility of connecting with businesses. The questions raised showed interest in a design arena tied to production practice and the market.",
+          "This approach helps students picture more clearly the journey of a furniture product: from the initial idea, design development and production feasibility research to entering the market. Thereby, design is seen not only as a creative field but also as part of the value chain in the wood and furniture industry.",
+          "From architecture, fine arts and design lecture halls, new ideas have the chance to enter a longer journey – where creativity is tested by materials, technology, usage needs and the market. The Vietnamese Furniture Design Competition 2026 therefore not only asks about a new furniture product but also suggests a way to tell Vietnam's story in the language of contemporary design. The Organizers Take a Commemorative Photo with Students of the University of Industrial Fine Arts REGISTER FOR THE 'NET Y, HON VIET' FURNITURE DESIGN COMPETITION",
+          "Preliminary round: 15/10/2026 Eligibility: Design lovers and creative enthusiasts of furniture products with Vietnamese identity Registration link: https://forms.gle/pfihfa48eTA2Tg4t7",
+          "Golden Pin Design Award 2026: three young concepts take top honours The ceremony in Taipei closed a season that drew entries from 26 countries and regions. In the concept award, which is open to students, proposals on farm produce, learning and luggage received the highest recognition. Da Lat Flower Festival 2026: a city turned flower space"
+        ],
+        "other": [
+          "REGISTER FOR THE 'NET Y, HON VIET' FURNITURE DESIGN COMPETITION Total prize pool of 100 million VND, including a First Prize worth 30 million VND, plus online voting prizes. You can enter individually or as a team.",
+          "Theme: Italian Lines, Vietnamese Soul: From Idea to Global Market Total prize pool: 100 million VND First Prize: 30 million VND",
+          "Total prize pool: 100 million VND First Prize: 30 million VND Entry format: Individual or team"
+        ]
+      },
+      "verified": false
+    },
+    {
+      "url": "https://tdmu.edu.vn/cuoc-song-sinh-vien/bang-tin-hoat-dong-sinh-vien-tong-hop/sinh-vien-nganh-kien-truc-dat-giai-tai-cuoc-thi-hoc-thuat-gop-vat-thanh-canh-nam-2026-1",
+      "title": "Góp Vật thành Cảnh",
+      "detectedAt": "2026-12-14T16:16:09Z",
+      "kind": "evidence_changed",
+      "before": {
+        "deadline": [],
+        "eligibility": [
+          "Sinh viên ngành Kiến trúc đạt giải tại cuộc thi học thuật “Góp Vật thành Cảnh” năm 2026 Bản tin hoạt động sinh viên",
+          "Sinh viên ngành Kiến trúc đạt giải tại cuộc thi học thuật “Góp Vật thành Cảnh” năm 2026 Bản tin hoạt động sinh viên Tổng hợp",
+          "Đoàn Thanh niên Hội Sinh viên Sinh viên ngành Kiến trúc đạt giải tại cuộc thi học thuật “Góp Vật thành Cảnh” năm 2026",
+          "Hội Sinh viên Sinh viên ngành Kiến trúc đạt giải tại cuộc thi học thuật “Góp Vật thành Cảnh” năm 2026 20/07/2026 14:32 —",
+          "Hai đội sinh viên ngành Kiến trúc, Trường Đại học Thủ Dầu Một đã đạt thành tích tại cuộc thi học thuật “Góp Vật thành Cảnh” năm 2026, do Trung tâm Khởi nghiệp Sáng tạo Thành phố Hồ Chí Minh (SIHUB) và Gallery Architecture & Materials tổ chức dưới sự chỉ đạo của Sở Khoa học và Công nghệ Thành phố Hồ Chí Minh.",
+          "Cuộc thi được phát động từ tháng 5/2026 trong khuôn khổ Smart Green Living Expo 2026 – sự kiện kết nối hệ sinh thái sống xanh và công nghệ thông minh, quy tụ các doanh nghiệp, startup, chuyên gia, nhà thiết kế, kiến trúc sư và sinh viên nhằm giới thiệu các giải pháp phát triển đô thị xanh, thông minh và bền vững. Bên cạnh không gian triển lãm, chương trình còn tổ chức các diễn đàn chuyên đề, hoạt động kết nối đổi mới sáng tạo và workshop trải nghiệm dành cho cộng đồng yêu thích thiết kế, kiến trúc và lối sống xanh.",
+          "Tham gia cuộc thi, hai đội sinh viên ngành Kiến trúc của Trường Đại học Thủ Dầu Một đã mang đến những sản phẩm thể hiện sự sáng tạo, khả năng vận dụng kiến thức chuyên môn và tinh thần hướng đến phát triển bền vững. Kết quả, tác phẩm \"Thác nguồn sinh thái\" được trao Giải Cộng đồng, trong khi tác phẩm \"Phục sinh\" đạt Giải Khuyến khích.",
+          "Thành tích đạt được tại cuộc thi là sự ghi nhận những nỗ lực học tập, nghiên cứu và sáng tạo của sinh viên ngành Kiến trúc, đồng thời khẳng định hiệu quả đào tạo theo định hướng gắn lý thuyết với thực tiễn của Trường Đại học Thủ Dầu Một. Qua các sân chơi học thuật và sáng tạo, sinh viên có cơ hội phát huy năng lực chuyên môn, tư duy thiết kế, ý thức bảo vệ môi trường và đóng góp các ý tưởng hướng đến xây dựng không gian sống xanh, thông minh và bền vững.",
+          "SDG 17 - Quan hệ đối tác vì các mục tiêu Từ khoá: Sinh viên ngành Kiến trúc, Trường Đại học Thủ Dầu Một, Góp Vật thành Cảnh 2026, Smart Green Living Expo 2026, thiết kế bền vững Bài đăng cùng chủ đề",
+          "10/12/2026 8:38:02 AM — 517 Nhằm tạo điều kiện thuận lợi để sinh viên, học viên chủ động sắp xếp kế hoạch di chuyển, mua vé tàu xe và trở về quê đón Tết Nguyên đán 2027, Trường Đại học Thủ Dầu Một triển khai hình thức giảng dạy và học tập trực tuyến trong tuần trước và tuần sau kỳ nghỉ Tết. Kế hoạch được xây dựng nhằm bảo đảm tiến độ đào tạo, đồng thời tạo điều kiện để sinh viên, học viên cân đối thời gian học tập và sinh hoạt trong dịp Tết. Talkshow cùng LC Foods: Giúp sinh viên tiếp cận thực tiễn nghề nghiệp",
+          "Nhằm tạo điều kiện thuận lợi để sinh viên, học viên chủ động sắp xếp kế hoạch di chuyển, mua vé tàu xe và trở về quê đón Tết Nguyên đán 2027, Trường Đại học Thủ Dầu Một triển khai hình thức giảng dạy và học tập trực tuyến trong tuần trước và tuần sau kỳ nghỉ Tết. Kế hoạch được xây dựng nhằm bảo đảm tiến độ đào tạo, đồng thời tạo điều kiện để sinh viên, học viên cân đối thời gian học tập và sinh hoạt trong dịp Tết. Talkshow cùng LC Foods: Giúp sinh viên tiếp cận thực tiễn nghề nghiệp 10/12/2026 8:26:07 AM — 488",
+          "10/12/2026 8:26:07 AM — 488 Từ kinh nghiệm quản lý, vận hành sản xuất đến những yêu cầu cụ thể trong tuyển dụng và phát triển nghề nghiệp, Talkshow “Định hướng nghề nghiệp – Kiến tạo tương lai cùng LC Foods” mang đến cho sinh viên Trường Đại học Thủ Dầu Một cơ hội tìm hiểu môi trường làm việc tại doanh nghiệp, nhận diện năng lực cần chuẩn bị và định hướng công việc phù hợp sau khi tốt nghiệp. Sinh viên Trường Đại học Thủ Dầu Một trang bị kỹ năng quản lý ngân sách cá nhân tại s-fintalk 05"
+        ],
+        "other": [
+          "Ngày 03/12/2026, sinh viên ngành Kỹ thuật môi trường, Trường Đại học Thủ Dầu Một tham quan, học tập thực tế tại Khu liên hợp xử lý chất thải Đa Phước thuộc Công ty TNHH Xử lý chất thải Việt Nam (VWS), xã Hưng Long, TP. Hồ Chí Minh. Chuyến đi giúp sinh viên tìm hiểu quy trình xử lý chất thải sinh hoạt, công nghệ tái chế và các giải pháp tận dụng nguồn tài nguyên từ rác thải. Đồ án quy hoạch của sinh viên Trần Như Huỳnh đạt giải Khuyến khích Giải thưởng Kiến trúc xanh năm 2026 01/12/2026 9:26:48 AM — 1019",
+          "01/12/2026 9:26:48 AM — 1019 Tại Giải thưởng Loa Thành lần thứ 38 năm 2026, sinh viên Trần Như Huỳnh, Trường Đại học Thủ Dầu Một, đạt giải Khuyến khích hạng mục Quy hoạch cộng đồng bền vững với đồ án tốt nghiệp “Quy hoạch phát triển du lịch sinh thái rừng ngập mặn tại khu vực xã Tắc Vân, tỉnh Cà Mau (cũ)”, do ThS. Phạm Việt Quang hướng dẫn. Công bố 10 đội thi vào vòng chung kết Cuộc thi sáng tác ca khúc “AI - Âm nhạc và quyền tác giả”"
+        ]
+      },
+      "after": {
+        "deadline": [],
+        "eligibility": [
+          "Sinh viên ngành Kiến trúc đạt giải tại cuộc thi học thuật “Góp Vật thành Cảnh” năm 2026 Bản tin hoạt động sinh viên",
+          "Sinh viên ngành Kiến trúc đạt giải tại cuộc thi học thuật “Góp Vật thành Cảnh” năm 2026 Bản tin hoạt động sinh viên Tổng hợp",
+          "Đoàn Thanh niên Hội Sinh viên Sinh viên ngành Kiến trúc đạt giải tại cuộc thi học thuật “Góp Vật thành Cảnh” năm 2026",
+          "Hội Sinh viên Sinh viên ngành Kiến trúc đạt giải tại cuộc thi học thuật “Góp Vật thành Cảnh” năm 2026 20/07/2026 14:32 —",
+          "Hai đội sinh viên ngành Kiến trúc, Trường Đại học Thủ Dầu Một đã đạt thành tích tại cuộc thi học thuật “Góp Vật thành Cảnh” năm 2026, do Trung tâm Khởi nghiệp Sáng tạo Thành phố Hồ Chí Minh (SIHUB) và Gallery Architecture & Materials tổ chức dưới sự chỉ đạo của Sở Khoa học và Công nghệ Thành phố Hồ Chí Minh.",
+          "Cuộc thi được phát động từ tháng 5/2026 trong khuôn khổ Smart Green Living Expo 2026 – sự kiện kết nối hệ sinh thái sống xanh và công nghệ thông minh, quy tụ các doanh nghiệp, startup, chuyên gia, nhà thiết kế, kiến trúc sư và sinh viên nhằm giới thiệu các giải pháp phát triển đô thị xanh, thông minh và bền vững. Bên cạnh không gian triển lãm, chương trình còn tổ chức các diễn đàn chuyên đề, hoạt động kết nối đổi mới sáng tạo và workshop trải nghiệm dành cho cộng đồng yêu thích thiết kế, kiến trúc và lối sống xanh.",
+          "Tham gia cuộc thi, hai đội sinh viên ngành Kiến trúc của Trường Đại học Thủ Dầu Một đã mang đến những sản phẩm thể hiện sự sáng tạo, khả năng vận dụng kiến thức chuyên môn và tinh thần hướng đến phát triển bền vững. Kết quả, tác phẩm \"Thác nguồn sinh thái\" được trao Giải Cộng đồng, trong khi tác phẩm \"Phục sinh\" đạt Giải Khuyến khích.",
+          "Thành tích đạt được tại cuộc thi là sự ghi nhận những nỗ lực học tập, nghiên cứu và sáng tạo của sinh viên ngành Kiến trúc, đồng thời khẳng định hiệu quả đào tạo theo định hướng gắn lý thuyết với thực tiễn của Trường Đại học Thủ Dầu Một. Qua các sân chơi học thuật và sáng tạo, sinh viên có cơ hội phát huy năng lực chuyên môn, tư duy thiết kế, ý thức bảo vệ môi trường và đóng góp các ý tưởng hướng đến xây dựng không gian sống xanh, thông minh và bền vững.",
+          "SDG 17 - Quan hệ đối tác vì các mục tiêu Từ khoá: Sinh viên ngành Kiến trúc, Trường Đại học Thủ Dầu Một, Góp Vật thành Cảnh 2026, Smart Green Living Expo 2026, thiết kế bền vững Bài đăng cùng chủ đề",
+          "10/12/2026 8:38:02 AM — 603 Nhằm tạo điều kiện thuận lợi để sinh viên, học viên chủ động sắp xếp kế hoạch di chuyển, mua vé tàu xe và trở về quê đón Tết Nguyên đán 2027, Trường Đại học Thủ Dầu Một triển khai hình thức giảng dạy và học tập trực tuyến trong tuần trước và tuần sau kỳ nghỉ Tết. Kế hoạch được xây dựng nhằm bảo đảm tiến độ đào tạo, đồng thời tạo điều kiện để sinh viên, học viên cân đối thời gian học tập và sinh hoạt trong dịp Tết. Talkshow cùng LC Foods: Giúp sinh viên tiếp cận thực tiễn nghề nghiệp",
+          "Nhằm tạo điều kiện thuận lợi để sinh viên, học viên chủ động sắp xếp kế hoạch di chuyển, mua vé tàu xe và trở về quê đón Tết Nguyên đán 2027, Trường Đại học Thủ Dầu Một triển khai hình thức giảng dạy và học tập trực tuyến trong tuần trước và tuần sau kỳ nghỉ Tết. Kế hoạch được xây dựng nhằm bảo đảm tiến độ đào tạo, đồng thời tạo điều kiện để sinh viên, học viên cân đối thời gian học tập và sinh hoạt trong dịp Tết. Talkshow cùng LC Foods: Giúp sinh viên tiếp cận thực tiễn nghề nghiệp 10/12/2026 8:26:07 AM — 554",
+          "10/12/2026 8:26:07 AM — 554 Từ kinh nghiệm quản lý, vận hành sản xuất đến những yêu cầu cụ thể trong tuyển dụng và phát triển nghề nghiệp, Talkshow “Định hướng nghề nghiệp – Kiến tạo tương lai cùng LC Foods” mang đến cho sinh viên Trường Đại học Thủ Dầu Một cơ hội tìm hiểu môi trường làm việc tại doanh nghiệp, nhận diện năng lực cần chuẩn bị và định hướng công việc phù hợp sau khi tốt nghiệp. Sinh viên Trường Đại học Thủ Dầu Một trang bị kỹ năng quản lý ngân sách cá nhân tại s-fintalk 05"
+        ],
+        "other": [
+          "Ngày 03/12/2026, sinh viên ngành Kỹ thuật môi trường, Trường Đại học Thủ Dầu Một tham quan, học tập thực tế tại Khu liên hợp xử lý chất thải Đa Phước thuộc Công ty TNHH Xử lý chất thải Việt Nam (VWS), xã Hưng Long, TP. Hồ Chí Minh. Chuyến đi giúp sinh viên tìm hiểu quy trình xử lý chất thải sinh hoạt, công nghệ tái chế và các giải pháp tận dụng nguồn tài nguyên từ rác thải. Đồ án quy hoạch của sinh viên Trần Như Huỳnh đạt giải Khuyến khích Giải thưởng Kiến trúc xanh năm 2026 01/12/2026 9:26:48 AM — 1024",
+          "01/12/2026 9:26:48 AM — 1024 Tại Giải thưởng Loa Thành lần thứ 38 năm 2026, sinh viên Trần Như Huỳnh, Trường Đại học Thủ Dầu Một, đạt giải Khuyến khích hạng mục Quy hoạch cộng đồng bền vững với đồ án tốt nghiệp “Quy hoạch phát triển du lịch sinh thái rừng ngập mặn tại khu vực xã Tắc Vân, tỉnh Cà Mau (cũ)”, do ThS. Phạm Việt Quang hướng dẫn. Công bố 10 đội thi vào vòng chung kết Cuộc thi sáng tác ca khúc “AI - Âm nhạc và quyền tác giả”"
+        ]
+      },
+      "verified": false
+    },
+    {
+      "url": "https://vnia.vn/giai-thuong-thiet-ke-noi-that-trinh-huu-ngoc-2026-chinh-thuc-mo-cong-nhan-ho-so-dang-ky-va-de-cu/",
+      "title": "Giải thưởng Thiết kế Nội thất Trịnh Hữu Ngọc 2026",
+      "detectedAt": "2026-12-14T16:16:09Z",
+      "kind": "evidence_changed",
+      "before": {
+        "deadline": [],
+        "eligibility": [
+          "Nhận lời mời từ Hiệp hội Thiết kế Không gian Châu Á – Thái Bình Dương (APSDA), Hội Nội thất Việt Nam (VNIA) sẽ... Tôn vinh 10 tác phẩm thiết kế nội thất xuất sắc nhất của sinh viên Ngày 18/05/2024, chuỗi sự kiện ID.Forum với các hoạt động trao đổi chuyên môn, trưng bày tác phẩm cùng Lễ trao giải Giải thưởng...",
+          "XU HƯỚNG MÀU SẮC KIẾN TRÚC 2025: KHI SẮC NÂU ĐẤT HÒA QUYỆN CÙNG TÔNG MÀU RỰC RỠ Năm 2025 đánh dấu sự lên ngôi của những bảng màu mang tinh thần tự nhiên và tràn đầy sức sống trong kiến trúc... Top 5 thiết kế nội thất độc đáo được yêu thích nhất tại NeoCon 2025",
+          "Một giải thưởng dành cho nghề vì vậy cần nhìn nhận cả kết quả sáng tạo và những giá trị làm nên kết quả ấy. BA HẠNG MỤC CỦA GIẢI THƯỞNG NĂM 2026 1. Nhà thiết kế Nội thất của năm"
+        ],
+        "other": [
+          "GIẢI THƯỞNG THIẾT KẾ NỘI THẤT TRỊNH HỮU NGỌC 2026 CHÍNH THỨC MỞ CỔNG NHẬN HỒ SƠ ĐĂNG KÝ VÀ ĐỀ CỬ | Hội Nội Thất Việt Nam Trang chủ",
+          "All Công trình đạt giải Cuộc thi thiết kế Đồ án đạt giải KHI DI SẢN ĐƯỢC VIẾT TIẾP: Giải thưởng Thiết kế Nội thất Trịnh Hữu Ngọc 2026 MỘT TÊN TUỔI.",
+          "Có... GIẢI THƯỞNG THIẾT KẾ NỘI THẤT TRỊNH HỮU NGỌC 2026 CHÍNH THỨC MỞ CỔNG NHẬN HỒ SƠ ĐĂNG KÝ VÀ ĐỀ CỬ Mỗi thời kỳ của nghề đều để lại những dấu ấn riêng. Có những giá trị được khẳng định qua thời gian, cũng có...",
+          "Tôn vinh 10 tác phẩm thiết kế nội thất xuất sắc nhất của sinh viên Ngày 18/05/2024, chuỗi sự kiện ID.Forum với các hoạt động trao đổi chuyên môn, trưng bày tác phẩm cùng Lễ trao giải Giải thưởng... Xu hướng",
+          "More Trang chủ Cuộc thi - Giải thưởng Cuộc thi thiết kế GIẢI THƯỞNG THIẾT KẾ NỘI THẤT TRỊNH HỮU NGỌC 2026 CHÍNH THỨC... Cuộc thi - Giải thưởng",
+          "Trang chủ Cuộc thi - Giải thưởng Cuộc thi thiết kế GIẢI THƯỞNG THIẾT KẾ NỘI THẤT TRỊNH HỮU NGỌC 2026 CHÍNH THỨC... Cuộc thi - Giải thưởng Cuộc thi thiết kế",
+          "Giải thưởng Thiết kế Nội thất Trịnh Hữu Ngọc 2026 được tổ chức với mong muốn ghi nhận những giá trị đó – những thành tựu, tác phẩm, sản phẩm và những cá nhân đang góp phần làm nên diện mạo của thiết kế nội thất Việt Nam đương đại.",
+          "Trong thiết kế nội thất, giá trị của một công việc không chỉ nằm ở hình thức được nhìn thấy. Đằng sau một không gian hay một sản phẩm là tư duy thiết kế, năng lực chuyên môn, sự hiểu biết về vật liệu và công năng, quá trình thực hiện, cũng như trách nhiệm đối với người sử dụng và cộng đồng. Một giải thưởng dành cho nghề vì vậy cần nhìn nhận cả kết quả sáng tạo và những giá trị làm nên kết quả ấy. BA HẠNG MỤC CỦA GIẢI THƯỞNG NĂM 2026",
+          "Một giải thưởng dành cho nghề vì vậy cần nhìn nhận cả kết quả sáng tạo và những giá trị làm nên kết quả ấy. BA HẠNG MỤC CỦA GIẢI THƯỞNG NĂM 2026 1. Nhà thiết kế Nội thất của năm",
+          "Dành cho những người trẻ có tư duy sáng tạo, năng lực chuyên môn và tiềm năng đóng góp cho tương lai của thiết kế nội thất Việt Nam. Giải thưởng được định hướng theo triết lý: TÔN VINH SÁNG TẠO · KIẾN TẠO GIÁ TRỊ · PHỤNG SỰ CỘNG ĐỒNG",
+          "ĐIÊU LUYỆN · SÁNG TẠO · CHUYÊN NGHIỆP · NHÂN VĂN · BỀN VỮNG · BẢN SẮC · HỘI NHẬP Việc mang tên Nhà giáo – Họa sĩ Trịnh Hữu Ngọc cũng đặt ra cho Giải thưởng một định hướng: trân trọng những giá trị nghề nghiệp đã được tạo dựng, đồng thời ghi nhận và khuyến khích những sáng tạo đang góp phần làm nên tương lai của thiết kế nội thất Việt Nam. Giải thưởng Thiết kế Nội thất Trịnh Hữu Ngọc 2026 do Hội Nội thất Việt Nam và Trường Đại học Mỹ thuật Công nghiệp tổ chức, với sự tham gia của KTS. Hoàng Thúc Hào , đại diện Công ty Cổ phần Kiến trúc Xây dựng Quốc tế 1+1>2, và nhà văn Trịnh Lữ , đại diện gia đình Nhà giáo – Họa sĩ Trịnh Hữu Ngọc.",
+          "Giải thưởng Thiết kế Nội thất Trịnh Hữu Ngọc 2026 do Hội Nội thất Việt Nam và Trường Đại học Mỹ thuật Công nghiệp tổ chức, với sự tham gia của KTS. Hoàng Thúc Hào , đại diện Công ty Cổ phần Kiến trúc Xây dựng Quốc tế 1+1>2, và nhà văn Trịnh Lữ , đại diện gia đình Nhà giáo – Họa sĩ Trịnh Hữu Ngọc."
+        ]
+      },
+      "after": {
+        "deadline": [
+          "All Sự kiện Tin quốc tế Tin trong nước GIA HẠN THỜI GIAN NHẬN BÀI DỰ THI GIẢI THƯỞNG THIẾT KẾ NỘI THẤT TRỊNH HỮU NGỌC 2026 Thời hạn tiếp nhận bài dự thi mới: Đến hết ngày 06/01/2027",
+          "GIA HẠN THỜI GIAN NHẬN BÀI DỰ THI GIẢI THƯỞNG THIẾT KẾ NỘI THẤT TRỊNH HỮU NGỌC 2026 Thời hạn tiếp nhận bài dự thi mới: Đến hết ngày 06/01/2027 Nhằm tạo điều kiện để các đơn vị thiết kế, nhà thiết kế...",
+          "All Công trình đạt giải Cuộc thi thiết kế Đồ án đạt giải GIA HẠN THỜI GIAN NHẬN BÀI DỰ THI GIẢI THƯỞNG THIẾT KẾ NỘI THẤT TRỊNH HỮU NGỌC 2026 Thời hạn tiếp nhận bài dự thi mới: Đến hết ngày 06/01/2027",
+          "THÔNG TIN ĐĂNG KÝ Thời gian nhận hồ sơ: Từ ngày 10/10/2026 đến hết ngày 06/01/2027 Đăng ký và đề cử: https://forms.gle/HhuGuvNhSUzEm2s67"
+        ],
+        "eligibility": [
+          "Thời hạn tiếp nhận bài dự thi mới: Đến hết ngày 06/01/2027 Nhằm tạo điều kiện để các đơn vị thiết kế, nhà thiết kế... LIXIL VIỆT NAM CÔNG BỐ KẾT QUẢ SÁU ĐỀ TÀI NGHIÊN CỨU “SỨC KHỎE ĐÔ THỊ” TỪ CHƯƠNG TRÌNH LIXIL ALP 2025–2026",
+          "Thời hạn tiếp nhận bài dự thi mới: Đến hết ngày 06/01/2027 Nhằm tạo điều kiện để các đơn vị thiết kế, nhà thiết kế... KHI DI SẢN ĐƯỢC VIẾT TIẾP: Giải thưởng Thiết kế Nội thất Trịnh Hữu Ngọc 2026",
+          "XU HƯỚNG MÀU SẮC KIẾN TRÚC 2025: KHI SẮC NÂU ĐẤT HÒA QUYỆN CÙNG TÔNG MÀU RỰC RỠ Năm 2025 đánh dấu sự lên ngôi của những bảng màu mang tinh thần tự nhiên và tràn đầy sức sống trong kiến trúc... Top 5 thiết kế nội thất độc đáo được yêu thích nhất tại NeoCon 2025",
+          "Một giải thưởng dành cho nghề vì vậy cần nhìn nhận cả kết quả sáng tạo và những giá trị làm nên kết quả ấy. BA HẠNG MỤC CỦA GIẢI THƯỞNG NĂM 2026 1. Nhà thiết kế của năm"
+        ],
+        "other": [
+          "GIẢI THƯỞNG THIẾT KẾ NỘI THẤT TRỊNH HỮU NGỌC 2026 CHÍNH THỨC MỞ CỔNG NHẬN HỒ SƠ ĐĂNG KÝ VÀ ĐỀ CỬ | Hội Nội Thất Việt Nam Trang chủ",
+          "All Sự kiện Tin quốc tế Tin trong nước GIA HẠN THỜI GIAN NHẬN BÀI DỰ THI GIẢI THƯỞNG THIẾT KẾ NỘI THẤT TRỊNH HỮU NGỌC 2026 Thời hạn tiếp nhận bài dự thi mới: Đến hết ngày 06/01/2027",
+          "All Công trình đạt giải Cuộc thi thiết kế Đồ án đạt giải GIA HẠN THỜI GIAN NHẬN BÀI DỰ THI GIẢI THƯỞNG THIẾT KẾ NỘI THẤT TRỊNH HỮU NGỌC 2026 Thời hạn tiếp nhận bài dự thi mới: Đến hết ngày 06/01/2027",
+          "Nhằm tạo điều kiện để các đơn vị thiết kế, nhà thiết kế... KHI DI SẢN ĐƯỢC VIẾT TIẾP: Giải thưởng Thiết kế Nội thất Trịnh Hữu Ngọc 2026 MỘT TÊN TUỔI.",
+          "Có... GIẢI THƯỞNG THIẾT KẾ NỘI THẤT TRỊNH HỮU NGỌC 2026 CHÍNH THỨC MỞ CỔNG NHẬN HỒ SƠ ĐĂNG KÝ VÀ ĐỀ CỬ Mỗi thời kỳ của nghề đều để lại những dấu ấn riêng. Có những giá trị được khẳng định qua thời gian, cũng có...",
+          "More Trang chủ Cuộc thi - Giải thưởng Cuộc thi thiết kế GIẢI THƯỞNG THIẾT KẾ NỘI THẤT TRỊNH HỮU NGỌC 2026 CHÍNH THỨC... Cuộc thi - Giải thưởng",
+          "Trang chủ Cuộc thi - Giải thưởng Cuộc thi thiết kế GIẢI THƯỞNG THIẾT KẾ NỘI THẤT TRỊNH HỮU NGỌC 2026 CHÍNH THỨC... Cuộc thi - Giải thưởng Cuộc thi thiết kế",
+          "Giải thưởng Thiết kế Nội thất Trịnh Hữu Ngọc 2026 được tổ chức với mong muốn ghi nhận những giá trị đó – những thành tựu, tác phẩm, sản phẩm và những cá nhân đang góp phần làm nên diện mạo của thiết kế nội thất Việt Nam đương đại.",
+          "Trong thiết kế nội thất, giá trị của một công việc không chỉ nằm ở hình thức được nhìn thấy. Đằng sau một không gian hay một sản phẩm là tư duy thiết kế, năng lực chuyên môn, sự hiểu biết về vật liệu và công năng, quá trình thực hiện, cũng như trách nhiệm đối với người sử dụng và cộng đồng. Một giải thưởng dành cho nghề vì vậy cần nhìn nhận cả kết quả sáng tạo và những giá trị làm nên kết quả ấy. BA HẠNG MỤC CỦA GIẢI THƯỞNG NĂM 2026",
+          "Một giải thưởng dành cho nghề vì vậy cần nhìn nhận cả kết quả sáng tạo và những giá trị làm nên kết quả ấy. BA HẠNG MỤC CỦA GIẢI THƯỞNG NĂM 2026 1. Nhà thiết kế của năm",
+          "Dành cho những người trẻ có tư duy sáng tạo, năng lực chuyên môn và tiềm năng đóng góp cho tương lai của thiết kế nội thất Việt Nam. Giải thưởng được định hướng theo triết lý: TÔN VINH SÁNG TẠO · KIẾN TẠO GIÁ TRỊ · PHỤNG SỰ CỘNG ĐỒNG",
+          "ĐIÊU LUYỆN · SÁNG TẠO · CHUYÊN NGHIỆP · NHÂN VĂN · BỀN VỮNG · BẢN SẮC · HỘI NHẬP Việc mang tên Nhà giáo – Họa sĩ Trịnh Hữu Ngọc cũng đặt ra cho Giải thưởng một định hướng: trân trọng những giá trị nghề nghiệp đã được tạo dựng, đồng thời ghi nhận và khuyến khích những sáng tạo đang góp phần làm nên tương lai của thiết kế nội thất Việt Nam. Giải thưởng Thiết kế Nội thất Trịnh Hữu Ngọc 2026 do Hội Nội thất Việt Nam và Trường Đại học Mỹ thuật Công nghiệp tổ chức, với sự tham gia của KTS. Hoàng Thúc Hào , đại diện Công ty Cổ phần Kiến trúc Xây dựng Quốc tế 1+1>2, và nhà văn Trịnh Lữ , đại diện gia đình Nhà giáo – Họa sĩ Trịnh Hữu Ngọc."
+        ]
+      },
+      "verified": false
+    },
+    {
+      "url": "https://www.designplus.vn/tin-tuc/413",
+      "title": "TOTO Architect Talk / Design Competition",
+      "detectedAt": "2026-12-14T16:16:09Z",
+      "kind": "evidence_changed",
+      "before": {
+        "deadline": [],
+        "eligibility": [
+          "Trong triết lý của Ryue Nishizawa, ranh giới truyền thống giữa căn phòng và cảnh quan, ngôi nhà và đô thị, nội thất và ngoại thất, cá nhân và tập thể luôn ở trạng thái linh hoạt, thẩm thấu và đảo chiều. Thí sinh được yêu cầu không dừng lại ở việc phóng to hay thu nhỏ vật thể về mặt kích thước vật lý, mà phải trích xuất logic vận hành, hành vi và xã hội của một tỷ lệ này để tái thiết lập tại một tỷ lệ hoàn toàn mới. Điểm xuất phát gợi ý: Một chi tiết nội thất, khoảng sân trong, căn phòng, nếp nhà, con ngõ cho đến một điều kiện không gian đặc thù trong đô thị. THÔNG TIN CẦN LƯU Ý CHO THÍ SINH",
+          "THÔNG TIN CẦN LƯU Ý CHO THÍ SINH 1. Điều kiện dự thi Thành phần: Công dân Việt Nam hoặc người nước ngoài đang sinh sống tại Việt Nam, dưới dạng cá nhân hoặc nhóm (tối đa 03 thành viên).",
+          "James Dyson Award 2026: cảm biến “nghe” vết nứt và kính dò chấn động não đăng quang Hai quán quân toàn cầu của giải thiết kế kỹ thuật dành cho sinh viên đã lộ diện: một cảm biến giúp phát hiện hư hại ẩn trong bê tông sau động đất và một thiết bị theo dõi chuyển động mắt để sàng lọc chấn động não ngay bên sân. Điểm chung là ý tưởng giản dị, giải quyết một mối nguy khó nhìn thấy. Trước"
+        ],
+        "other": [
+          "Trải qua 07 mùa giải gắn liền với tư duy của 07 kiến trúc sư đỉnh cao đến từ Nhật Bản, Cuộc thi Thiết kế Kiến trúc TOTO do Công ty TNHH TOTO Việt Nam phối hợp tổ chức cùng TOTO Gallery·MA, dưới sự bảo trợ chuyên môn của Hội Kiến trúc sư Việt Nam (VAA), đã trở thành bệ phóng uy tín cho nhiều thế hệ kiến trúc sư trẻ. Tiếp nối sứ mệnh ươm mầm sáng tạo, mùa giải 2026 mang đến một góc nhìn hoàn toàn mới, lấy cảm hứng từ triết lý thực hành của KTS. Ryue Nishizawa — Chủ nhân giải thưởng Pritzker 2010, đồng sáng lập SANAA và nhà sáng lập Office of Ryue Nishizawa. ĐỀ BÀI CHÍNH THỨC: “SỰ CHUYỂN DỊCH TỶ LỆ — SCALAR INVERSION”",
+          "Số lượng: Mỗi cá nhân/nhóm nộp tối đa 01 bài dự thi. Chi phí: Hoàn toàn miễn phí. 2. Yêu cầu hồ sơ bài dự thi",
+          "Cố vấn chuyên môn: KTS. Trung Mai (Founder Ad hoc Practice / Hà Nội Ad hoc). CƠ CẤU GIẢI THƯỞNG & ĐẶC QUYỀN TOP 10 Tổng giá trị giải thưởng lên đến 100.000.000 VNĐ, cùng các đặc quyền danh giá:",
+          "CƠ CẤU GIẢI THƯỞNG & ĐẶC QUYỀN TOP 10 Tổng giá trị giải thưởng lên đến 100.000.000 VNĐ, cùng các đặc quyền danh giá: 01 Giải Đặc Biệt (Do trực tiếp KTS. Ryue Nishizawa tuyển chọn): 30.000.000 VNĐ."
+        ]
+      },
+      "after": {
+        "deadline": [],
+        "eligibility": [
+          "Trong triết lý của Ryue Nishizawa, ranh giới truyền thống giữa căn phòng và cảnh quan, ngôi nhà và đô thị, nội thất và ngoại thất, cá nhân và tập thể luôn ở trạng thái linh hoạt, thẩm thấu và đảo chiều. Thí sinh được yêu cầu không dừng lại ở việc phóng to hay thu nhỏ vật thể về mặt kích thước vật lý, mà phải trích xuất logic vận hành, hành vi và xã hội của một tỷ lệ này để tái thiết lập tại một tỷ lệ hoàn toàn mới. Điểm xuất phát gợi ý: Một chi tiết nội thất, khoảng sân trong, căn phòng, nếp nhà, con ngõ cho đến một điều kiện không gian đặc thù trong đô thị. THÔNG TIN CẦN LƯU Ý CHO THÍ SINH",
+          "THÔNG TIN CẦN LƯU Ý CHO THÍ SINH 1. Điều kiện dự thi Thành phần: Công dân Việt Nam hoặc người nước ngoài đang sinh sống tại Việt Nam, dưới dạng cá nhân hoặc nhóm (tối đa 03 thành viên).",
+          "Golden Pin Design Award 2026: ba ý tưởng trẻ đoạt giải cao nhất Lễ trao giải tại Đài Bắc khép lại mùa 2026 với bài dự thi từ 26 quốc gia và vùng lãnh thổ. Ở hạng mục ý tưởng, sân chơi mở cho cả sinh viên, ba đề xuất về nông sản, giáo dục và hành lý được vinh danh cao nhất. Festival Hoa Đà Lạt 2026: cả đô thị thành không gian hoa"
+        ],
+        "other": [
+          "Trải qua 07 mùa giải gắn liền với tư duy của 07 kiến trúc sư đỉnh cao đến từ Nhật Bản, Cuộc thi Thiết kế Kiến trúc TOTO do Công ty TNHH TOTO Việt Nam phối hợp tổ chức cùng TOTO Gallery·MA, dưới sự bảo trợ chuyên môn của Hội Kiến trúc sư Việt Nam (VAA), đã trở thành bệ phóng uy tín cho nhiều thế hệ kiến trúc sư trẻ. Tiếp nối sứ mệnh ươm mầm sáng tạo, mùa giải 2026 mang đến một góc nhìn hoàn toàn mới, lấy cảm hứng từ triết lý thực hành của KTS. Ryue Nishizawa — Chủ nhân giải thưởng Pritzker 2010, đồng sáng lập SANAA và nhà sáng lập Office of Ryue Nishizawa. ĐỀ BÀI CHÍNH THỨC: “SỰ CHUYỂN DỊCH TỶ LỆ — SCALAR INVERSION”",
+          "Số lượng: Mỗi cá nhân/nhóm nộp tối đa 01 bài dự thi. Chi phí: Hoàn toàn miễn phí. 2. Yêu cầu hồ sơ bài dự thi",
+          "Cố vấn chuyên môn: KTS. Trung Mai (Founder Ad hoc Practice / Hà Nội Ad hoc). CƠ CẤU GIẢI THƯỞNG & ĐẶC QUYỀN TOP 10 Tổng giá trị giải thưởng lên đến 100.000.000 VNĐ, cùng các đặc quyền danh giá:",
+          "CƠ CẤU GIẢI THƯỞNG & ĐẶC QUYỀN TOP 10 Tổng giá trị giải thưởng lên đến 100.000.000 VNĐ, cùng các đặc quyền danh giá: 01 Giải Đặc Biệt (Do trực tiếp KTS. Ryue Nishizawa tuyển chọn): 30.000.000 VNĐ."
+        ]
+      },
+      "verified": false
+    },
+    {
+      "url": "https://saca.com.vn/vn/hiep-hoi-saca-bao-tro-truyen-thong-cuoc-thi-uah-iae-2026-kien-tao-ban-sac-do-thi-tu-nep-song-cong-dong.html",
+      "title": "UAH IAE — Interior, Architecture & Engineering",
+      "detectedAt": "2026-12-14T16:16:09Z",
+      "kind": "evidence_changed",
+      "before": {
+        "deadline": [],
+        "eligibility": [
+          "Hiệp hội Xây dựng và Vật liệu Xây dựng TP.HCM (SACA) là đơn vị bảo trợ truyền thông cho Cuộc thi học thuật liên ngành UAH IAE 2026 (Interior, Architecture & Engineering 2026) do Trường Đại học Kiến trúc TP.HCM tổ chức, với chủ đề “URBAN IDENTITY – Bản sắc đô thị từ nếp sống cộng đồng”. Cuộc thi dành cho sinh viên các ngành Kiến trúc, Nội thất, Xây dựng, Thiết kế đô thị, Quy hoạch và Cảnh quan trên toàn quốc, hướng đến khai thác giá trị văn hóa, lịch sử và đời sống cộng đồng trong phát triển đô thị.",
+          "Mở đăng ký: từ 10/10/2026 trên Fanpage UAH IAE – Interior, Architecture, and Engineering. Với vai trò đơn vị bảo trợ truyền thông, SACA đồng hành cùng chương trình trong việc lan tỏa cuộc thi đến cộng đồng kiến trúc – xây dựng – vật liệu xây dựng – nội thất, góp phần kết nối sinh viên với chuyên gia, doanh nghiệp và thực tiễn phát triển đô thị. Thông tin chi tiết chương trình vui lòng xem tại link: https://www.facebook.com/share/p/1DzCkoNU8z/",
+          "NIPPON PAINT – CXP MOST CUSTOMER TRUSTED BRAND 2026 - TỰ HÀO LÀ THƯƠNG HIỆU ĐƯỢC KHÁCH HÀNG TIN CHỌN SACA CÔNG BỐ LỊCH TRÌNH SỰ KIỆN NĂM 2027 – MỞ RỘNG KẾT NỐI, THÚC ĐẨY HỢP TÁC VÀ PHÁT TRIỂN DOANH NGHIỆP VICOSTONE VÀ TẬP ĐOÀN MẸ PHENIKAA ĐƯỢC VINH DANH TOP 100 DOANH NGHIỆP BỀN VỮNG VIỆT NAM"
+        ],
+        "other": []
+      },
+      "after": {
+        "deadline": [],
+        "eligibility": [
+          "Hiệp hội Xây dựng và Vật liệu Xây dựng TP.HCM (SACA) là đơn vị bảo trợ truyền thông cho Cuộc thi học thuật liên ngành UAH IAE 2026 (Interior, Architecture & Engineering 2026) do Trường Đại học Kiến trúc TP.HCM tổ chức, với chủ đề “URBAN IDENTITY – Bản sắc đô thị từ nếp sống cộng đồng”. Cuộc thi dành cho sinh viên các ngành Kiến trúc, Nội thất, Xây dựng, Thiết kế đô thị, Quy hoạch và Cảnh quan trên toàn quốc, hướng đến khai thác giá trị văn hóa, lịch sử và đời sống cộng đồng trong phát triển đô thị.",
+          "Mở đăng ký: từ 10/10/2026 trên Fanpage UAH IAE – Interior, Architecture, and Engineering. Với vai trò đơn vị bảo trợ truyền thông, SACA đồng hành cùng chương trình trong việc lan tỏa cuộc thi đến cộng đồng kiến trúc – xây dựng – vật liệu xây dựng – nội thất, góp phần kết nối sinh viên với chuyên gia, doanh nghiệp và thực tiễn phát triển đô thị. Thông tin chi tiết chương trình vui lòng xem tại link: https://www.facebook.com/share/p/1DzCkoNU8z/"
+        ],
+        "other": []
+      },
+      "verified": false
+    },
+    {
+      "url": "https://uah.edu.vn/phat-dong-cuoc-thi-mass-timber-design-awards-2026-by-tdc-ket-noi-dao-tao-voi-cong-trinh-thuc-te",
+      "title": "Mass Timber Design Awards — TDC",
+      "detectedAt": "2026-12-14T16:16:09Z",
+      "kind": "evidence_changed",
+      "before": {
+        "deadline": [],
+        "eligibility": [
+          "Sáng 21/4/2026, Trường Đại học Kiến trúc Thành phố Hồ Chí Minh (UAH) phối hợp cùng Tập đoàn Trần Đức đã chính thức tổ chức Lễ phát động Cuộc thi Mass Timber Design Awards 2026 by TDC. Với tổng giải thưởng lên đến hàng trăm triệu đồng, cuộc thi mang đến cơ hội hiện thực hóa bản vẽ của sinh viên thành một công trình thực tế, đón đầu xu hướng kiến trúc phát thải thấp Net Zero.",
+          "Trong bối cảnh ngành xây dựng toàn cầu đang chuyển dịch mạnh mẽ sang các giải pháp bền vững, vật liệu Mass Timber ngày càng trở thành xu hướng cốt lõi của kiến trúc đương đại. Cuộc thi tiếp nối mối quan hệ hợp tác hiệu quả giữa UAH và Tập đoàn Trần Đức, đồng thời tạo không gian sáng tạo cho sinh viên tiếp cận thực tiễn, phát triển năng lực và kết nối với doanh nghiệp.",
+          "Phát biểu tại lễ khai mạc, TS.KTS. Trương Thanh Hải - Phó Hiệu trưởng Nhà trường nhấn mạnh ý nghĩa đặc biệt của cuộc thi đối với định hướng đào tạo và xu thế ngành: “Đây là một cuộc thi lớn, thực tế và tiến bộ. Chúng ta không còn làm những đồ án “chay”, mà là những đồ án gắn với vật liệu thật, chủ đầu tư thật và môi trường xã hội thật. Định hướng này hoàn toàn phù hợp với xu thế đào tạo kiến trúc trên thế giới”. Thầy bày tỏ kỳ vọng cuộc thi sẽ tạo ra những công trình chất lượng, góp phần khẳng định năng lực và dấu ấn sáng tạo của sinh viên kiến trúc.",
+          "TS.KTS Trương Thanh Hải bày tỏ kỳ vọng sân chơi này sẽ khai phá nhiều tiềm năng của sinh viên UAH",
+          "Ông Khiêm Nguyễn nhấn mạnh vai trò của thế hệ trẻ trong việc tiếp nối và phát triển kiến trúc gỗ Không chỉ dừng lại ở giá trị giải thưởng, Mass Timber Design Awards 2026 là minh chứng cho sự hợp tác chặt chẽ giữa Nhà trường và doanh nghiệp trong đào tạo gắn với thực tiễn. Thông qua cuộc thi, sinh viên không chỉ được tiếp cận đề bài mang tính ứng dụng cao, mà còn có cơ hội tham gia vào hệ sinh thái công nghệ Mass Timber của Tập đoàn Trần Đức. Buổi phát động ghi nhận nhiều câu hỏi từ sinh viên về concept và hướng tiếp cận đề bài",
+          "Không chỉ dừng lại ở giá trị giải thưởng, Mass Timber Design Awards 2026 là minh chứng cho sự hợp tác chặt chẽ giữa Nhà trường và doanh nghiệp trong đào tạo gắn với thực tiễn. Thông qua cuộc thi, sinh viên không chỉ được tiếp cận đề bài mang tính ứng dụng cao, mà còn có cơ hội tham gia vào hệ sinh thái công nghệ Mass Timber của Tập đoàn Trần Đức. Buổi phát động ghi nhận nhiều câu hỏi từ sinh viên về concept và hướng tiếp cận đề bài Ông Nguyễn Huy Hiển đánh giá cao hướng tiếp cận và tinh thần nghiên cứu nghiêm túc của sinh viên đối với đề bài cuộc thi",
+          "Ông Nguyễn Huy Hiển đánh giá cao hướng tiếp cận và tinh thần nghiên cứu nghiêm túc của sinh viên đối với đề bài cuộc thi",
+          "Đáng chú ý, các phương án xuất sắc không chỉ được trao giải mà còn có khả năng được lựa chọn để triển khai xây dựng thực tế với sự đồng hành của doanh nghiệp và sự hỗ trợ chuyên môn từ Nhà trường. Đây được xem là bước tiến quan trọng trong việc rút ngắn khoảng cách giữa đào tạo và thị trường lao động. Song song đó, đại diện Tập đoàn Trần Đức cho biết doanh nghiệp hiện có nhu cầu tuyển dụng khoảng 50 Kiến trúc sư và Kỹ sư, trong đó luôn dành 10-15 vị trí cho sinh viên mới tốt nghiệp có năng lực, đặc biệt là các thí sinh nổi bật từ cuộc thi.",
+          "Phòng Hành chính Tổng hợp Phòng Công tác sinh viên và Truyền thông Phòng Pháp chế và Kiểm tra nội bộ",
+          "Công đoàn Đoàn Thanh niên - Hội Sinh viên Đoàn Thanh Niên",
+          "Đoàn Thanh Niên Hội Sinh viên Cơ sở vật chất - Campus tour",
+          "Thông tin Tuyển sinh Đại học Chính quy Tuyển sinh Đại học Chính quy năm 2026 Tuyển sinh Đại học Chính quy năm 2025"
+        ],
+        "other": [
+          "Sáng 21/4/2026, Trường Đại học Kiến trúc Thành phố Hồ Chí Minh (UAH) phối hợp cùng Tập đoàn Trần Đức đã chính thức tổ chức Lễ phát động Cuộc thi Mass Timber Design Awards 2026 by TDC. Với tổng giải thưởng lên đến hàng trăm triệu đồng, cuộc thi mang đến cơ hội hiện thực hóa bản vẽ của sinh viên thành một công trình thực tế, đón đầu xu hướng kiến trúc phát thải thấp Net Zero.",
+          "Ông Khiêm Nguyễn nhấn mạnh vai trò của thế hệ trẻ trong việc tiếp nối và phát triển kiến trúc gỗ Không chỉ dừng lại ở giá trị giải thưởng, Mass Timber Design Awards 2026 là minh chứng cho sự hợp tác chặt chẽ giữa Nhà trường và doanh nghiệp trong đào tạo gắn với thực tiễn. Thông qua cuộc thi, sinh viên không chỉ được tiếp cận đề bài mang tính ứng dụng cao, mà còn có cơ hội tham gia vào hệ sinh thái công nghệ Mass Timber của Tập đoàn Trần Đức. Buổi phát động ghi nhận nhiều câu hỏi từ sinh viên về concept và hướng tiếp cận đề bài"
+        ]
+      },
+      "after": {
+        "deadline": [],
+        "eligibility": [
+          "Sáng 21/4/2026, Trường Đại học Kiến trúc Thành phố Hồ Chí Minh (UAH) phối hợp cùng Tập đoàn Trần Đức đã chính thức tổ chức Lễ phát động Cuộc thi Mass Timber Design Awards 2026 by TDC. Với tổng giải thưởng lên đến hàng trăm triệu đồng, cuộc thi mang đến cơ hội hiện thực hóa bản vẽ của sinh viên thành một công trình thực tế, đón đầu xu hướng kiến trúc phát thải thấp Net Zero.",
+          "Trong bối cảnh ngành xây dựng toàn cầu đang chuyển dịch mạnh mẽ sang các giải pháp bền vững, vật liệu Mass Timber ngày càng trở thành xu hướng cốt lõi của kiến trúc đương đại. Cuộc thi tiếp nối mối quan hệ hợp tác hiệu quả giữa UAH và Tập đoàn Trần Đức, đồng thời tạo không gian sáng tạo cho sinh viên tiếp cận thực tiễn, phát triển năng lực và kết nối với doanh nghiệp.",
+          "Phát biểu tại lễ khai mạc, TS.KTS. Trương Thanh Hải - Phó Hiệu trưởng Nhà trường nhấn mạnh ý nghĩa đặc biệt của cuộc thi đối với định hướng đào tạo và xu thế ngành: “Đây là một cuộc thi lớn, thực tế và tiến bộ. Chúng ta không còn làm những đồ án “chay”, mà là những đồ án gắn với vật liệu thật, chủ đầu tư thật và môi trường xã hội thật. Định hướng này hoàn toàn phù hợp với xu thế đào tạo kiến trúc trên thế giới”. Thầy bày tỏ kỳ vọng cuộc thi sẽ tạo ra những công trình chất lượng, góp phần khẳng định năng lực và dấu ấn sáng tạo của sinh viên kiến trúc.",
+          "TS.KTS Trương Thanh Hải bày tỏ kỳ vọng sân chơi này sẽ khai phá nhiều tiềm năng của sinh viên UAH",
+          "Ông Khiêm Nguyễn nhấn mạnh vai trò của thế hệ trẻ trong việc tiếp nối và phát triển kiến trúc gỗ Không chỉ dừng lại ở giá trị giải thưởng, Mass Timber Design Awards 2026 là minh chứng cho sự hợp tác chặt chẽ giữa Nhà trường và doanh nghiệp trong đào tạo gắn với thực tiễn. Thông qua cuộc thi, sinh viên không chỉ được tiếp cận đề bài mang tính ứng dụng cao, mà còn có cơ hội tham gia vào hệ sinh thái công nghệ Mass Timber của Tập đoàn Trần Đức. Buổi phát động ghi nhận nhiều câu hỏi từ sinh viên về concept và hướng tiếp cận đề bài",
+          "Không chỉ dừng lại ở giá trị giải thưởng, Mass Timber Design Awards 2026 là minh chứng cho sự hợp tác chặt chẽ giữa Nhà trường và doanh nghiệp trong đào tạo gắn với thực tiễn. Thông qua cuộc thi, sinh viên không chỉ được tiếp cận đề bài mang tính ứng dụng cao, mà còn có cơ hội tham gia vào hệ sinh thái công nghệ Mass Timber của Tập đoàn Trần Đức. Buổi phát động ghi nhận nhiều câu hỏi từ sinh viên về concept và hướng tiếp cận đề bài Ông Nguyễn Huy Hiển đánh giá cao hướng tiếp cận và tinh thần nghiên cứu nghiêm túc của sinh viên đối với đề bài cuộc thi",
+          "Ông Nguyễn Huy Hiển đánh giá cao hướng tiếp cận và tinh thần nghiên cứu nghiêm túc của sinh viên đối với đề bài cuộc thi",
+          "Đáng chú ý, các phương án xuất sắc không chỉ được trao giải mà còn có khả năng được lựa chọn để triển khai xây dựng thực tế với sự đồng hành của doanh nghiệp và sự hỗ trợ chuyên môn từ Nhà trường. Đây được xem là bước tiến quan trọng trong việc rút ngắn khoảng cách giữa đào tạo và thị trường lao động. Song song đó, đại diện Tập đoàn Trần Đức cho biết doanh nghiệp hiện có nhu cầu tuyển dụng khoảng 50 Kiến trúc sư và Kỹ sư, trong đó luôn dành 10-15 vị trí cho sinh viên mới tốt nghiệp có năng lực, đặc biệt là các thí sinh nổi bật từ cuộc thi.",
+          "14/12/2026 Những ý tưởng xanh và lời giải công nghệ của sinh viên UAH tại Euréka 2026 Xem tất cả",
+          "Phòng Hành chính Tổng hợp Phòng Công tác sinh viên và Truyền thông Phòng Pháp chế và Kiểm tra nội bộ",
+          "Công đoàn Đoàn Thanh niên - Hội Sinh viên Đoàn Thanh Niên",
+          "Đoàn Thanh Niên Hội Sinh viên Cơ sở vật chất - Campus tour"
+        ],
+        "other": [
+          "Sáng 21/4/2026, Trường Đại học Kiến trúc Thành phố Hồ Chí Minh (UAH) phối hợp cùng Tập đoàn Trần Đức đã chính thức tổ chức Lễ phát động Cuộc thi Mass Timber Design Awards 2026 by TDC. Với tổng giải thưởng lên đến hàng trăm triệu đồng, cuộc thi mang đến cơ hội hiện thực hóa bản vẽ của sinh viên thành một công trình thực tế, đón đầu xu hướng kiến trúc phát thải thấp Net Zero.",
+          "Ông Khiêm Nguyễn nhấn mạnh vai trò của thế hệ trẻ trong việc tiếp nối và phát triển kiến trúc gỗ Không chỉ dừng lại ở giá trị giải thưởng, Mass Timber Design Awards 2026 là minh chứng cho sự hợp tác chặt chẽ giữa Nhà trường và doanh nghiệp trong đào tạo gắn với thực tiễn. Thông qua cuộc thi, sinh viên không chỉ được tiếp cận đề bài mang tính ứng dụng cao, mà còn có cơ hội tham gia vào hệ sinh thái công nghệ Mass Timber của Tập đoàn Trần Đức. Buổi phát động ghi nhận nhiều câu hỏi từ sinh viên về concept và hướng tiếp cận đề bài"
+        ]
+      },
+      "verified": false
+    },
     {
       "url": "https://archihau.edu.vn/cuoc-thi-giai-thuong/",
       "title": "V-ACARA — Vòng loại Việt Nam cuộc thi kiến trúc sinh viên châu Á",

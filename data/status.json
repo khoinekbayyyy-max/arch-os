@@ -1,8 +1,13 @@
 {
-  "checkedAt": "2026-12-13T15:42:00Z",
+  "checkedAt": "2026-12-14T16:15:43Z",
   "sourcesChecked": 42,
-  "ok": 36,
+  "ok": 35,
   "errors": [
+    {
+      "source": "AYDA Việt Nam",
+      "url": "https://ayda.com.vn/",
+      "reason": "<urlopen error timed out>"
+    },
     {
       "source": "AwardWatch Architecture",
       "url": "https://www.awardwatch.net/categories/architecture",
@@ -44,8 +49,8 @@
     {
       "source": "AYDA Việt Nam",
       "url": "https://ayda.com.vn/",
-      "status": "ok",
-      "candidatesAdded": 0
+      "status": "error",
+      "message": "<urlopen error timed out>"
     },
     {
       "source": "AZURE Competitions",
@@ -165,7 +170,7 @@
       "source": "Illustrarch Competitions",
       "url": "https://illustrarch.com/listings/competitions",
       "status": "ok",
-      "candidatesAdded": 0
+      "candidatesAdded": 1
     },
     {
       "source": "Khoa Kiến trúc DTU",
@@ -225,7 +230,7 @@
       "source": "Tạp chí Kiến trúc · Cuộc thi trong nước",
       "url": "https://www.tapchikientruc.com.vn/category/cuoc-thi/ct-trong-nuoc",
       "status": "ok",
-      "candidatesAdded": 0
+      "candidatesAdded": 1
     },
     {
       "source": "UIA-HYP CUP",
@@ -237,7 +242,7 @@
       "source": "VNIA Hội Nội thất Việt Nam",
       "url": "https://vnia.vn/",
       "status": "ok",
-      "candidatesAdded": 0
+      "candidatesAdded": 1
     },
     {
       "source": "VietnamArchi",
@@ -285,11 +290,11 @@
       "source": "ĐH Thủ Dầu Một",
       "url": "https://tdmu.edu.vn/",
       "status": "ok",
-      "candidatesAdded": 0
+      "candidatesAdded": 1
     }
   ],
-  "newCandidates": 6,
-  "candidatesInFeed": 41,
+  "newCandidates": 10,
+  "candidatesInFeed": 45,
   "mode": "discovery_only",
   "health": "partial"
 }
