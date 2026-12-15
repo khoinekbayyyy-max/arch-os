@@ -1,13 +1,8 @@
 {
-  "checkedAt": "2026-12-14T16:15:43Z",
+  "checkedAt": "2026-12-15T16:09:13Z",
   "sourcesChecked": 42,
   "ok": 35,
   "errors": [
-    {
-      "source": "AYDA Việt Nam",
-      "url": "https://ayda.com.vn/",
-      "reason": "<urlopen error timed out>"
-    },
     {
       "source": "AwardWatch Architecture",
       "url": "https://www.awardwatch.net/categories/architecture",
@@ -22,6 +17,11 @@
       "source": "INSPIRELI",
       "url": "https://www.inspireli.com/en/",
       "reason": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Khoa Kiến trúc DTU",
+      "url": "https://kkientruc.duytan.edu.vn/cac-cuoc-thi-kien-truc-thiet-ke",
+      "reason": "<urlopen error timed out>"
     },
     {
       "source": "Prime Group",
@@ -49,8 +49,8 @@
     {
       "source": "AYDA Việt Nam",
       "url": "https://ayda.com.vn/",
-      "status": "error",
-      "message": "<urlopen error timed out>"
+      "status": "ok",
+      "candidatesAdded": 0
     },
     {
       "source": "AZURE Competitions",
@@ -170,13 +170,13 @@
       "source": "Illustrarch Competitions",
       "url": "https://illustrarch.com/listings/competitions",
       "status": "ok",
-      "candidatesAdded": 1
+      "candidatesAdded": 0
     },
     {
       "source": "Khoa Kiến trúc DTU",
       "url": "https://kkientruc.duytan.edu.vn/cac-cuoc-thi-kien-truc-thiet-ke",
-      "status": "ok",
-      "candidatesAdded": 1
+      "status": "error",
+      "message": "<urlopen error timed out>"
     },
     {
       "source": "Khoa Kiến trúc HAU · Cuộc thi",
@@ -230,7 +230,7 @@
       "source": "Tạp chí Kiến trúc · Cuộc thi trong nước",
       "url": "https://www.tapchikientruc.com.vn/category/cuoc-thi/ct-trong-nuoc",
       "status": "ok",
-      "candidatesAdded": 1
+      "candidatesAdded": 0
     },
     {
       "source": "UIA-HYP CUP",
@@ -242,7 +242,7 @@
       "source": "VNIA Hội Nội thất Việt Nam",
       "url": "https://vnia.vn/",
       "status": "ok",
-      "candidatesAdded": 1
+      "candidatesAdded": 0
     },
     {
       "source": "VietnamArchi",
@@ -290,10 +290,10 @@
       "source": "ĐH Thủ Dầu Một",
       "url": "https://tdmu.edu.vn/",
       "status": "ok",
-      "candidatesAdded": 1
+      "candidatesAdded": 0
     }
   ],
-  "newCandidates": 10,
+  "newCandidates": 5,
   "candidatesInFeed": 45,
   "mode": "discovery_only",
   "health": "partial"
