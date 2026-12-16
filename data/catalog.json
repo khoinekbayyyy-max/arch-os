@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "verifiedAt": "2026-12-07",
+  "verifiedAt": "2026-12-16",
   "disclaimer": "Phân loại dành cho người học kiến trúc năm 3 tại Việt Nam. Màu đỏ/xanh theo điều kiện ngành học ở hạng mục được nêu, cần kiểm tra từng mùa. Chỉ ngày verified và deadline.date mới lên ô lịch; ngày chưa chắc chắn không đặt mốc giả.",
   "items": [
     {
@@ -488,9 +488,10 @@
         12
       ],
       "origin": "ngoai-danh-muc",
-      "verifiedAt": "2026-12-03",
-      "notes": "CHƯA XÁC MINH LỆ PHÍ. Chưa xác minh lệ phí. Đây là hạn ĐĂNG KÝ, không phải hạn nộp phương án kiến trúc.",
-      "fee": "Chưa xác minh lệ phí."
+      "verifiedAt": "2026-12-16",
+      "notes": "CHƯA XÁC MINH LỆ PHÍ. Chưa xác minh lệ phí. Đây là hạn ĐĂNG KÝ, không phải hạn nộp phương án kiến trúc. Hạn đăng ký đã qua theo thông báo chính thức ngày 11/11/2026; chưa xác nhận gia hạn.",
+      "fee": "Chưa xác minh lệ phí.",
+      "accepting": false
     },
     {
       "id": "fad-floating-2026",
@@ -1637,6 +1638,80 @@
       "origin": "ngoai-danh-muc",
       "verifiedAt": "2026-12-07",
       "watchMonths": []
+    },
+    {
+      "id": "yac-amazon-river-dwellers-2027",
+      "name": "Amazon River Dwellers — YAC",
+      "edition": "2026–2027",
+      "type": "Competition",
+      "region": "Quốc tế",
+      "theme": "Nhà ở thích ứng lũ · Cộng đồng Amazon",
+      "verified": true,
+      "accepting": true,
+      "eligibilityClass": "year3_eligible",
+      "eligibilityBasis": "YAC dành cho nhà thiết kế trẻ, gồm sinh viên; ít nhất một thành viên đội từ 18 đến 35 tuổi, thi cá nhân cũng phải đáp ứng tuổi.",
+      "eligibilitySource": "https://www.youngarchitectscompetitions.com/open-competitions/amazon-river-dwellers",
+      "fee": "Có lệ phí — 65 EUR/đội đến 20/12/2026; 85 EUR/đội 21/12–17/01/2027; 115 EUR/đội 18/01–14/02/2027; cộng 22% VAT. Mỗi phí cho một phương án; nộp thêm phương án phải trả thêm phí.",
+      "deadline": {
+        "kind": "submission",
+        "date": "2027-02-17",
+        "precision": "date_only"
+      },
+      "milestones": [
+        {
+          "kind": "registration",
+          "date": "2027-02-14",
+          "label": "Hạn đăng ký cuối"
+        },
+        {
+          "kind": "early_bird",
+          "date": "2026-12-20",
+          "label": "Hết mức phí sớm"
+        },
+        {
+          "kind": "results",
+          "date": "2027-03-29",
+          "label": "Công bố kết quả"
+        }
+      ],
+      "source": "https://www.youngarchitectscompetitions.com/open-competitions/amazon-river-dwellers",
+      "verificationUrl": "https://www.youngarchitectscompetitions.com/open-competitions/amazon-river-dwellers",
+      "verifiedAt": "2026-12-16",
+      "watchMonths": [],
+      "origin": "ngoai-danh-muc",
+      "notes": "CÓ LỆ PHÍ. 65/85/115 EUR mỗi đội + 22% VAT. Tổng giải thưởng 15.000 EUR. Giờ và múi giờ chưa xác minh trực tiếp từ thể lệ BTC; không gán giờ."
+    },
+    {
+      "id": "mindrain-architecture-of-play-2027",
+      "name": "The Architecture of Play — Mind Rain",
+      "edition": "2026–2027",
+      "type": "Competition",
+      "region": "Quốc tế",
+      "theme": "Thiết kế trường mẫu giáo · Không gian vui chơi",
+      "verified": true,
+      "accepting": true,
+      "eligibilityClass": "year3_eligible",
+      "eligibilityBasis": "BTC mời sinh viên đại học trên thế giới; bảng 2 dành cho năm 3–5; cá nhân hoặc nhóm tối đa 3.",
+      "eligibilitySource": "https://www.mindrain.org/competition/the-architecture-of-play",
+      "fee": "Có lệ phí — chưa xác minh mức phí quốc tế hiện hành. BTC có lựa chọn cá nhân/nhóm và hạng mục có hoặc không có giải tiền; giảm 35% cho đăng ký tập thể từ 30 người cùng trường theo điều kiện BTC.",
+      "deadline": {
+        "kind": "submission",
+        "date": "2027-01-20",
+        "precision": "date_only"
+      },
+      "milestones": [
+        {
+          "kind": "registration",
+          "date": "2027-01-05",
+          "label": "Hạn đăng ký cuối"
+        }
+      ],
+      "source": "https://www.mindrain.org/competition/the-architecture-of-play",
+      "verificationUrl": "https://www.mindrain.org/competition/the-architecture-of-play",
+      "verifiedAt": "2026-12-16",
+      "watchMonths": [],
+      "origin": "ngoai-danh-muc",
+      "notes": "CÓ LỆ PHÍ. Chưa xác minh mức phí quốc tế hiện hành; mức 699 INR hiển thị cho cá nhân Ấn Độ ở giai đoạn thường không áp dụng mặc định cho Việt Nam. Giờ và múi giờ chưa xác minh."
     }
   ],
   "provisionalPolicy": "Các cuộc thi chưa có lịch mới: màu xanh lá, thông tin dự kiến dựa trên mốc 2026 hoặc khoảng tháng trong tài liệu lịch sử; không thể coi là thời hạn chính thức. Không đặt ngày tùy ý."
