@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-15T16:09:13Z",
+  "checkedAt": "2026-12-16T15:18:17Z",
   "sourcesChecked": 42,
   "ok": 35,
   "errors": [
@@ -19,11 +19,6 @@
       "reason": "HTTP Error 403: Forbidden"
     },
     {
-      "source": "Khoa Kiến trúc DTU",
-      "url": "https://kkientruc.duytan.edu.vn/cac-cuoc-thi-kien-truc-thiet-ke",
-      "reason": "<urlopen error timed out>"
-    },
-    {
       "source": "Prime Group",
       "url": "https://www.prime.vn/vi/",
       "reason": "HTTP Error 403: Forbidden"
@@ -37,6 +32,11 @@
       "source": "iF Student Award",
       "url": "https://ifdesign.com/en/if-design-student-award",
       "reason": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "ĐH Kiến trúc Hà Nội",
+      "url": "https://hau.edu.vn/",
+      "reason": "<urlopen error timed out>"
     }
   ],
   "checks": [
@@ -175,14 +175,14 @@
     {
       "source": "Khoa Kiến trúc DTU",
       "url": "https://kkientruc.duytan.edu.vn/cac-cuoc-thi-kien-truc-thiet-ke",
-      "status": "error",
-      "message": "<urlopen error timed out>"
+      "status": "ok",
+      "candidatesAdded": 2
     },
     {
       "source": "Khoa Kiến trúc HAU · Cuộc thi",
       "url": "https://archihau.edu.vn/cuoc-thi-giai-thuong/",
       "status": "ok",
-      "candidatesAdded": 2
+      "candidatesAdded": 1
     },
     {
       "source": "Khoa Kiến trúc HAU · Công bố cuộc thi",
@@ -277,8 +277,8 @@
     {
       "source": "ĐH Kiến trúc Hà Nội",
       "url": "https://hau.edu.vn/",
-      "status": "ok",
-      "candidatesAdded": 0
+      "status": "error",
+      "message": "<urlopen error timed out>"
     },
     {
       "source": "ĐH Kiến trúc TP.HCM",
@@ -293,7 +293,7 @@
       "candidatesAdded": 0
     }
   ],
-  "newCandidates": 5,
+  "newCandidates": 6,
   "candidatesInFeed": 45,
   "mode": "discovery_only",
   "health": "partial"
