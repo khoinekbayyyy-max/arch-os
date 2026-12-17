@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "verifiedAt": "2026-12-16",
+  "verifiedAt": "2026-12-17",
   "disclaimer": "Phân loại dành cho người học kiến trúc năm 3 tại Việt Nam. Màu đỏ/xanh theo điều kiện ngành học ở hạng mục được nêu, cần kiểm tra từng mùa. Chỉ ngày verified và deadline.date mới lên ô lịch; ngày chưa chắc chắn không đặt mốc giả.",
   "items": [
     {
@@ -1712,6 +1712,38 @@
       "watchMonths": [],
       "origin": "ngoai-danh-muc",
       "notes": "CÓ LỆ PHÍ. Chưa xác minh mức phí quốc tế hiện hành; mức 699 INR hiển thị cho cá nhân Ấn Độ ở giai đoạn thường không áp dụng mặc định cho Việt Nam. Giờ và múi giờ chưa xác minh."
+    },
+    {
+      "id": "lagi-salt-lake-city-2027",
+      "name": "LAGI 2027 Salt Lake City",
+      "edition": "2027",
+      "type": "Competition",
+      "region": "Quốc tế",
+      "theme": "Nghệ thuật công cộng · Năng lượng tái tạo · Không gian đô thị",
+      "verified": true,
+      "accepting": false,
+      "eligibilityClass": "year3_eligible",
+      "eligibilityBasis": "BTC xác nhận mở cho mọi đối tượng; hướng dẫn chi tiết công bố 05/01/2027.",
+      "eligibilitySource": "https://landartgenerator.org/competition-2027/",
+      "fee": "Miễn phí.",
+      "deadline": {
+        "kind": "submission",
+        "date": "2027-04-12",
+        "precision": "date_only"
+      },
+      "milestones": [
+        {
+          "kind": "opening",
+          "date": "2027-01-05",
+          "label": "Mở cuộc thi và công bố hướng dẫn"
+        }
+      ],
+      "source": "https://landartgenerator.org/competition-2027/",
+      "verificationUrl": "https://www.slc.gov/blog/2026/11/18/salt-lake-city-chosen-for-land-art-generator-initiatives-2027-global-competition/",
+      "verifiedAt": "2026-12-17",
+      "watchMonths": [],
+      "origin": "ngoai-danh-muc",
+      "notes": "MIỄN PHÍ. Chưa mở; mở 05/01/2027. Hai vòng; ba đội vòng một nhận mỗi đội 50.000 USD để phát triển phương án. Chưa công bố giờ, múi giờ, hạn đăng ký riêng và quy cách hồ sơ."
     }
   ],
   "provisionalPolicy": "Các cuộc thi chưa có lịch mới: màu xanh lá, thông tin dự kiến dựa trên mốc 2026 hoặc khoảng tháng trong tài liệu lịch sử; không thể coi là thời hạn chính thức. Không đặt ngày tùy ý."
