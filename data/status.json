@@ -1,13 +1,8 @@
 {
-  "checkedAt": "2026-12-18T15:16:58Z",
+  "checkedAt": "2026-12-19T15:01:48Z",
   "sourcesChecked": 42,
-  "ok": 32,
+  "ok": 35,
   "errors": [
-    {
-      "source": "ArchUp Competitions",
-      "url": "https://archup.net/competitions/",
-      "reason": "<urlopen error [Errno 101] Network is unreachable>"
-    },
     {
       "source": "Architecture MasterPrize",
       "url": "https://architectureprize.com/",
@@ -24,19 +19,9 @@
       "reason": "HTTP Error 502: Bad Gateway"
     },
     {
-      "source": "Golden Trezzini",
-      "url": "https://www.goldtrezzini.ru/en/",
-      "reason": "<urlopen error timed out>"
-    },
-    {
       "source": "INSPIRELI",
       "url": "https://www.inspireli.com/en/",
       "reason": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "Khoa Kiến trúc DTU",
-      "url": "https://kkientruc.duytan.edu.vn/cac-cuoc-thi-kien-truc-thiet-ke",
-      "reason": "<urlopen error [Errno -3] Temporary failure in name resolution>"
     },
     {
       "source": "Prime Group",
@@ -88,8 +73,8 @@
     {
       "source": "ArchUp Competitions",
       "url": "https://archup.net/competitions/",
-      "status": "error",
-      "message": "<urlopen error [Errno 101] Network is unreachable>"
+      "status": "ok",
+      "candidatesAdded": 0
     },
     {
       "source": "Architecture MasterPrize",
@@ -142,8 +127,8 @@
     {
       "source": "Golden Trezzini",
       "url": "https://www.goldtrezzini.ru/en/",
-      "status": "error",
-      "message": "<urlopen error timed out>"
+      "status": "ok",
+      "candidatesAdded": 0
     },
     {
       "source": "HUTECH Kiến trúc Xây dựng",
@@ -161,7 +146,7 @@
       "source": "ICC AUA Competitions",
       "url": "https://competitions.iccaua.com/",
       "status": "ok",
-      "candidatesAdded": 0
+      "candidatesAdded": 1
     },
     {
       "source": "IIDA Competitions",
@@ -190,8 +175,8 @@
     {
       "source": "Khoa Kiến trúc DTU",
       "url": "https://kkientruc.duytan.edu.vn/cac-cuoc-thi-kien-truc-thiet-ke",
-      "status": "error",
-      "message": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+      "status": "ok",
+      "candidatesAdded": 3
     },
     {
       "source": "Khoa Kiến trúc HAU · Cuộc thi",
@@ -308,8 +293,8 @@
       "candidatesAdded": 0
     }
   ],
-  "newCandidates": 3,
-  "candidatesInFeed": 47,
+  "newCandidates": 7,
+  "candidatesInFeed": 48,
   "mode": "discovery_only",
   "health": "partial"
 }
