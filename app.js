@@ -2,12 +2,22 @@
 (function () {
   'use strict';
   var app=document.getElementById('app'),metrics=document.getElementById('metrics');
-  var state={view:'radar',filter:'all',region:'all',audience:'all',query:'',month:null,selected:null,catalog:[],discoveries:[],userSubmissions:[],socialSources:[],socialFindings:[],socialCheckedAt:null,intelligence:null,status:null,catalogDate:null,calendarOnlyYear3:false,saved:[],cacheUsed:false,cacheSavedAt:null};
+  var state={view:'radar',filter:'all',region:'all',audience:'all',fee:'all',query:'',month:null,selected:null,catalog:[],discoveries:[],userSubmissions:[],socialSources:[],socialFindings:[],socialCheckedAt:null,intelligence:null,status:null,catalogDate:null,calendarOnlyYear3:false,saved:[],cacheUsed:false,cacheSavedAt:null};
   var VIETNAM='Asia/Ho_Chi_Minh';
   var countries={cn:'Trung Quốc',jp:'Nhật Bản'};
+  var feeOptions={all:'Tất cả',free:'Không có phí',paid:'Có phí',unknown:'Chưa xác minh'};
   if(window.location){
-    var initialCountry=new URL(window.location.href).searchParams.get('country');
+    var params=new URL(window.location.href).searchParams;
+    var initialCountry=params.get('country'),initialFee=params.get('fee');
     if(Object.prototype.hasOwnProperty.call(countries,initialCountry))state.region=initialCountry;
+    if(Object.prototype.hasOwnProperty.call(feeOptions,initialFee))state.fee=initialFee;
+  }
+  function syncFilterLink(){
+    if(!window.history||!window.location||!/^https?:$/.test(window.location.protocol))return;
+    var url=new URL(window.location.href);
+    if(state.fee==='all')url.searchParams.delete('fee');else url.searchParams.set('fee',state.fee);
+    if(countries[state.region])url.searchParams.set('country',state.region);else url.searchParams.delete('country');
+    window.history.replaceState(window.history.state,'',url);
   }
   try { state.saved=JSON.parse(localStorage.getItem('arch_competition_saved')||'[]');if(!Array.isArray(state.saved))state.saved=[]; } catch(_){state.saved=[];}
   function saveContest(id){var idx=state.saved.indexOf(id);if(idx>=0)state.saved.splice(idx,1);else state.saved.push(id);try{localStorage.setItem('arch_competition_saved',JSON.stringify(state.saved));}catch(_){}if(state.view==='radar'){if(state.filter==='saved')updateResults();else syncBookmarks();}else if(state.view==='calendar')calendarView();}
@@ -26,6 +36,7 @@
       var inRegion=state.region==='all'||state.region===regionGroup(x)||state.region===x.country;
       var audience=x.eligibilityClass==='year3_eligible'||x.eligibilityClass==='not_year3'?x.eligibilityClass:'unknown';
       if(!inRegion||(state.audience!=='all'&&state.audience!==audience))return false;
+      if(!matchesFee(x))return false;
       if(!q)return true;
       var haystack=searchText(x);
       return q.split(/\s+/).every(function(term){return haystack.includes(term)});
@@ -88,6 +99,8 @@
     if(!target)return;
     target.innerHTML=resultsMarkup(show);
     if(count)count.textContent=show.length+' / '+activeCatalog().length+' cuộc thi';
+    updateFilterSummary();
+    document.getElementById('upcomingResults').innerHTML=upcomingMarkup(show);
     wireResults();
     syncBookmarks();
   }
@@ -97,7 +110,7 @@
     document.querySelectorAll('[data-detail]').forEach(function(b){b.onclick=function(){openDetails(b.dataset.detail)}});
     var clear=document.getElementById('clearResults');if(clear)clear.onclick=resetFilters;
   }
-  function resetFilters(){state.filter='all';state.region='all';state.audience='all';state.query='';renderRadar()}
+  function resetFilters(){state.filter='all';state.region='all';state.audience='all';state.fee='all';state.query='';syncFilterLink();renderRadar()}
 
 
   function e(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]});}
@@ -143,13 +156,21 @@
       'Đỏ/xanh dương: điều kiện tham gia của mốc chính thức. Xanh lá: thời gian dự kiến theo mùa cũ; tuyệt đối không phải hạn nộp đã công bố.';
     document.querySelectorAll('.nav-tab').forEach(function(b){var on=b.dataset.view===state.view;b.classList.toggle('active',on);b.setAttribute('aria-pressed',String(on))});
   }
-  function feeLabel(x){
+  function feeType(x){
     var fee=String(x.fee||'').trim(),notes=String(x.notes||'').trim();
-    if(/^CHƯA XÁC MINH LỆ PHÍ/i.test(notes)||/^(Chưa xác minh|Chưa kiểm|Chưa công bố|Chưa có)/i.test(fee))return 'Chưa xác minh lệ phí';
-    if(/^CÓ ĐIỀU KIỆN TRẢ PHÍ/i.test(notes)||/^Có điều kiện trả phí|thuê bao.*Campus/i.test(fee))return 'Có điều kiện trả phí';
-    if(/^CÓ LỆ PHÍ/i.test(notes)||/^(Có lệ phí|Có phí)/i.test(fee))return 'Có lệ phí';
-    if(/^MIỄN PHÍ/i.test(notes)||/^Miễn phí/i.test(fee))return 'Miễn phí';
-    return 'Chưa xác minh lệ phí';
+    if(/^CHƯA XÁC MINH LỆ PHÍ/i.test(notes)||/^(Chưa xác minh|Chưa kiểm|Chưa công bố|Chưa có)/i.test(fee))return 'unknown';
+    if(/^CÓ ĐIỀU KIỆN TRẢ PHÍ/i.test(notes)||/^Có điều kiện trả phí|thuê bao.*Campus/i.test(fee))return 'conditional';
+    if(/^CÓ LỆ PHÍ/i.test(notes)||/^(Có lệ phí|Có phí)/i.test(fee))return 'paid';
+    if(/^MIỄN PHÍ/i.test(notes)||/^Miễn phí/i.test(fee))return 'free';
+    return 'unknown';
+  }
+  function feeLabel(x){
+    return {unknown:'Chưa xác minh lệ phí',conditional:'Có điều kiện trả phí',paid:'Có lệ phí',free:'Miễn phí'}[feeType(x)];
+  }
+  function matchesFee(x){
+    if(state.fee==='all')return true;
+    var type=feeType(x);
+    return state.fee===type||(state.fee==='paid'&&type==='conditional');
   }
   function feeRow(x){
     var label=feeLabel(x),fee=String(x.fee||'').trim();
@@ -268,32 +289,45 @@
   function sourceQueue(){return '<section class="glass-panel source-queue" id="source-queue"><div class="workspace-header"><div><h2 class="section-heading">Nguồn tin & Radar</h2><p class="small">Thông báo mới, nguồn theo dõi và chứng cứ cần đối chiếu.</p></div><button type="button" id="refresh" class="secondary-action">Làm mới</button></div>'+statusPanel()+intelligenceUI()+candidatesUI()+userSubmissionsUI()+socialRadarUI()+'<div class="note"><b>Nguyên tắc an toàn:</b> mốc dự kiến không phải hạn nộp thật. Nguồn lỗi không chứng minh cuộc thi bị hủy. Luôn kiểm tra thể lệ gốc trước khi dự thi.</div></section>'}
   function renderSources(){app.innerHTML=sourceQueue();document.getElementById('refresh').onclick=load}
   function selectOptions(list,value){return list.map(function(o){return '<option value="'+e(o[0])+'"'+(o[0]===value?' selected':'')+'>'+e(o[1])+'</option>'}).join('')}
+  function updateFilterSummary(){
+    var collapsed=!document.getElementById('mobileFilters').open;
+    var value=collapsed&&state.fee!=='all'?' · '+feeOptions[state.fee]:'';
+    document.getElementById('filterSummary').textContent='Bộ lọc nâng cao'+value;
+  }
+  function upcomingMarkup(show){
+    var rows=show.filter(function(x){return validDeadline(x)&&current(x)}).sort(byDeadline).slice(0,3);
+    return rows.map(function(x){return '<button type="button" class="upcoming-row" data-detail="'+e(x.id)+'"><span class="upcoming-date">'+e(dateText(dateInVietnam(x)))+'</span><span><strong>'+e(x.name)+'</strong><small>'+e(daysLabel(x)||deadlineKind(x))+'</small><small>Lệ phí: '+e(feeLabel(x))+'</small></span></button>'}).join('')||'<p class="small">Chưa có hạn sắp tới phù hợp.</p>';
+  }
   function renderRadar(){
     var show=filteredCatalog(),all=activeCatalog();
     var tabs=[['all','Tất cả'],['official','Có hạn chính thức'],['reported','Theo bài đăng · chờ BTC'],['tentative','Chưa có lịch mới'],['saved','Đã lưu']];
-    var upcomingRows=upcoming().filter(function(x){return validDeadline(x)&&!x.archived&&!x.hiddenFromCompetitions}).slice(0,3).map(function(x){return '<button type="button" class="upcoming-row" data-detail="'+e(x.id)+'"><span class="upcoming-date">'+e(dateText(dateInVietnam(x)))+'</span><span><strong>'+e(x.name)+'</strong><small>'+e(daysLabel(x)||deadlineKind(x))+'</small><small>Lệ phí: '+e(feeLabel(x))+'</small></span></button>'}).join('');
     app.innerHTML='<div class="radar-layout">'+
       '<section class="glass-panel competition-panel" aria-label="Danh sách cuộc thi"><div class="workspace-header"><div><h1 class="section-heading">Cuộc thi</h1><span class="count-text" id="resultCount" role="status">'+show.length+' / '+all.length+' cuộc thi</span></div><button type="button" class="secondary-action" id="refresh">Làm mới</button></div>'+
       '<div class="search-row"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><input id="search" class="search" aria-label="Tìm cuộc thi" placeholder="Tìm cuộc thi, chủ đề..." value="'+e(state.query)+'"></div>'+
       '<div id="contestResults">'+resultsMarkup(show)+'</div><p class="small panel-note">Điều kiện theo thể lệ đã ghi nhận. Mốc dự kiến cần kiểm tra lại.</p></section>'+
       '<aside class="radar-sidebar" aria-label="Bộ lọc và lịch sắp tới">'+
       '<section class="glass-panel filter-panel"><div class="filter-heading"><h2 class="section-heading">Bộ lọc</h2><button type="button" id="resetFilters" class="text-button">Đặt lại</button></div>'+
-      '<details class="filter-disclosure" id="mobileFilters" open><summary>Bộ lọc nâng cao</summary><div class="filter-fields"><label for="audienceFilter">Đối tượng</label><select id="audienceFilter">'+selectOptions([['all','Tất cả'],['year3_eligible','Phù hợp năm 3'],['not_year3','Không phù hợp năm 3'],['unknown','Chờ xác minh']],state.audience)+'</select>'+
+      '<details class="filter-disclosure" id="mobileFilters" open><summary id="filterSummary">Bộ lọc nâng cao</summary><div class="filter-fields">'+
+      '<label for="feeFilter">Lệ phí</label><select id="feeFilter">'+selectOptions(Object.entries(feeOptions),state.fee)+'</select>'+
+      '<label for="audienceFilter">Đối tượng</label><select id="audienceFilter">'+selectOptions([['all','Tất cả'],['year3_eligible','Phù hợp năm 3'],['not_year3','Không phù hợp năm 3'],['unknown','Chờ xác minh']],state.audience)+'</select>'+
       '<label for="statusFilter">Thời hạn</label><select id="statusFilter">'+selectOptions(tabs,state.filter)+'</select>'+
       '<label for="regionFilter">Khu vực</label><select id="regionFilter">'+selectOptions([['all','Tất cả khu vực'],['vn','Việt Nam'],['asia','Châu Á'],['cn',countries.cn],['jp',countries.jp],['international','Quốc tế']],state.region)+'</select></div></details></section>'+
       '<section class="glass-panel saved-panel"><button type="button" class="saved-card '+(state.filter==='saved'?'active':'')+'" data-filter="saved" id="showSaved" aria-pressed="'+(state.filter==='saved')+'"><span>Đã lưu</span><span id="savedCount">'+state.saved.length+' mục</span><span aria-hidden="true">›</span></button></section>'+
-      '<section class="glass-panel upcoming-panel"><h2 class="section-heading">Hạn sắp tới</h2><p class="small">Chỉ mốc đã xác minh</p>'+(upcomingRows||'<p class="small">Chưa có hạn tương lai đã xác minh.</p>')+'</section>'+
+      '<section class="glass-panel upcoming-panel"><h2 class="section-heading">Hạn sắp tới</h2><p class="small">Chỉ mốc đã xác minh</p><div id="upcomingResults">'+upcomingMarkup(show)+'</div></section>'+
       '<section class="glass-panel health-panel"><h2 class="section-heading">Tình trạng Radar</h2>'+statusPanel()+'<button type="button" class="text-button queue-link" id="openSources">Xem nguồn tin ›</button></section>'+
       '</aside></div>';
     var mobileFilters=document.getElementById('mobileFilters');if(typeof window.matchMedia==='function'&&window.matchMedia('(max-width: 780px)').matches)mobileFilters.open=false;
+    mobileFilters.ontoggle=updateFilterSummary;
+    updateFilterSummary();
     var input=document.getElementById('search'),composing=false;
     input.addEventListener('compositionstart',function(){composing=true});
     input.addEventListener('compositionend',function(ev){composing=false;state.query=ev.target.value;updateResults()});
     input.addEventListener('input',function(ev){state.query=ev.target.value;if(!composing&&!ev.isComposing)updateResults()});
     document.getElementById('audienceFilter').onchange=function(ev){state.audience=ev.target.value;updateResults()};
-    document.getElementById('regionFilter').onchange=function(ev){state.region=ev.target.value;updateResults()};
+    document.getElementById('regionFilter').onchange=function(ev){state.region=ev.target.value;syncFilterLink();updateResults()};
+    document.getElementById('feeFilter').onchange=function(ev){state.fee=ev.target.value;syncFilterLink();updateResults()};
     document.getElementById('statusFilter').onchange=function(ev){state.filter=ev.target.value;updateResults();var s=document.getElementById('showSaved');s.setAttribute('aria-pressed',String(state.filter==='saved'));s.classList.toggle('active',state.filter==='saved')};
-    document.getElementById('showSaved').onclick=function(){state.filter=state.filter==='saved'?'all':'saved';state.region='all';state.audience='all';state.query='';renderRadar()};
+    document.getElementById('showSaved').onclick=function(){state.filter=state.filter==='saved'?'all':'saved';state.region='all';state.audience='all';state.query='';syncFilterLink();renderRadar()};
     document.getElementById('resetFilters').onclick=resetFilters;
     document.getElementById('openSources').onclick=function(){state.view='sources';render();window.scrollTo(0,0)};
     document.getElementById('refresh').addEventListener('click',load);

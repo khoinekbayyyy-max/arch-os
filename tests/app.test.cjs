@@ -248,6 +248,30 @@ test('Fee status is explicit in radar and calendar agenda',async()=>{
   assert.match(agenda,/Lệ phí: Miễn phí/);
 });
 
+test('Fee filter partitions visible contests and keeps mandatory costs out of free entries',async()=>{
+  await ready;
+  const q=sandbox.__qa,s=q.state;
+  Object.assign(s,{view:'radar',filter:'all',region:'all',audience:'all',fee:'all',query:''});
+  q.renderRadar();
+  const choose=value=>{
+    element('feeFilter').onchange({target:{value}});
+    return Array.from(q.filteredCatalog(),x=>x.id);
+  };
+  const all=choose('all'),free=choose('free'),paid=choose('paid'),unknown=choose('unknown');
+  assert.ok(free.includes('if-student-2027'));
+  assert.ok(paid.includes('buildner-museum-emotions-9'));
+  assert.ok(paid.includes('archdaily-2027')&&paid.includes('teamzero-2026'));
+  assert.ok(unknown.includes('asda')&&unknown.includes('zhonglian-cup'));
+  assert.deepEqual([...free,...paid,...unknown].sort(),all.sort());
+  s.region='jp';s.audience='year3_eligible';s.query='aoyama';
+  assert.deepEqual(choose('free'),['adf-design-2027']);
+  assert.deepEqual(choose('paid'),[]);
+  assert.match(element('contestResults').innerHTML,/Không có cuộc thi phù hợp/);
+  element('clearResults').onclick();
+  assert.equal(s.fee,'all');
+  assert.equal(q.filteredCatalog().length,all.length);
+});
+
 test('Country filters retain Asia, native names and independent eligibility',async()=>{
   await ready;
   const q=sandbox.__qa,s=q.state;

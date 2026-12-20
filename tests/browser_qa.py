@@ -57,6 +57,15 @@ try:
             assert page.locator('.contest').count()>=1
             if width<=780:
                 page.locator('#mobileFilters > summary').click()
+            search.fill('')
+            fee_filter=page.get_by_label('Lệ phí',exact=True)
+            for mode,allowed in [('free',('Miễn phí',)),('paid',('Có lệ phí','Có điều kiện trả phí')),('unknown',('Chưa xác minh lệ phí',))]:
+                fee_filter.select_option(mode)
+                rows=page.locator('#contestResults .contest-fee').all_inner_texts()
+                assert rows and all(any(label in row for label in allowed) for row in rows), (mode,rows)
+                assert page.evaluate('document.documentElement.scrollWidth <= innerWidth+1'), f'Fee filter overflow {width}'
+            fee_filter.select_option('all')
+            search.fill('cao bang')
             page.locator('#regionFilter').select_option('vn')
             page.locator('#audienceFilter').select_option('year3_eligible')
             assert page.locator('.contest').count()>=1
