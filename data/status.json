@@ -1,13 +1,8 @@
 {
-  "checkedAt": "2026-12-19T15:01:48Z",
+  "checkedAt": "2026-12-20T03:52:23Z",
   "sourcesChecked": 42,
-  "ok": 35,
+  "ok": 36,
   "errors": [
-    {
-      "source": "Architecture MasterPrize",
-      "url": "https://architectureprize.com/",
-      "reason": "<urlopen error timed out>"
-    },
     {
       "source": "AwardWatch Architecture",
       "url": "https://www.awardwatch.net/categories/architecture",
@@ -79,8 +74,8 @@
     {
       "source": "Architecture MasterPrize",
       "url": "https://architectureprize.com/",
-      "status": "error",
-      "message": "<urlopen error timed out>"
+      "status": "ok",
+      "candidatesAdded": 0
     },
     {
       "source": "AwardWatch Architecture",
@@ -176,7 +171,7 @@
       "source": "Khoa Kiến trúc DTU",
       "url": "https://kkientruc.duytan.edu.vn/cac-cuoc-thi-kien-truc-thiet-ke",
       "status": "ok",
-      "candidatesAdded": 3
+      "candidatesAdded": 2
     },
     {
       "source": "Khoa Kiến trúc HAU · Cuộc thi",
@@ -188,7 +183,7 @@
       "source": "Khoa Kiến trúc HAU · Công bố cuộc thi",
       "url": "https://archihau.edu.vn/",
       "status": "ok",
-      "candidatesAdded": 0
+      "candidatesAdded": 1
     },
     {
       "source": "Prime Group",
@@ -294,7 +289,7 @@
     }
   ],
   "newCandidates": 7,
-  "candidatesInFeed": 48,
+  "candidatesInFeed": 49,
   "mode": "discovery_only",
   "health": "partial"
 }
