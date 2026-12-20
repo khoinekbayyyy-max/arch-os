@@ -1,8 +1,18 @@
 {
-  "checkedAt": "2026-12-20T03:52:23Z",
+  "checkedAt": "2026-12-20T03:56:34Z",
   "sourcesChecked": 42,
-  "ok": 36,
+  "ok": 34,
   "errors": [
+    {
+      "source": "ArchUp Competitions",
+      "url": "https://archup.net/competitions/",
+      "reason": "<urlopen error [Errno 101] Network is unreachable>"
+    },
+    {
+      "source": "Architecture MasterPrize",
+      "url": "https://architectureprize.com/",
+      "reason": "<urlopen error timed out>"
+    },
     {
       "source": "AwardWatch Architecture",
       "url": "https://www.awardwatch.net/categories/architecture",
@@ -68,14 +78,14 @@
     {
       "source": "ArchUp Competitions",
       "url": "https://archup.net/competitions/",
-      "status": "ok",
-      "candidatesAdded": 0
+      "status": "error",
+      "message": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "source": "Architecture MasterPrize",
       "url": "https://architectureprize.com/",
-      "status": "ok",
-      "candidatesAdded": 0
+      "status": "error",
+      "message": "<urlopen error timed out>"
     },
     {
       "source": "AwardWatch Architecture",
@@ -141,7 +151,7 @@
       "source": "ICC AUA Competitions",
       "url": "https://competitions.iccaua.com/",
       "status": "ok",
-      "candidatesAdded": 1
+      "candidatesAdded": 0
     },
     {
       "source": "IIDA Competitions",
@@ -183,7 +193,7 @@
       "source": "Khoa Kiến trúc HAU · Công bố cuộc thi",
       "url": "https://archihau.edu.vn/",
       "status": "ok",
-      "candidatesAdded": 1
+      "candidatesAdded": 0
     },
     {
       "source": "Prime Group",
@@ -288,7 +298,7 @@
       "candidatesAdded": 0
     }
   ],
-  "newCandidates": 7,
+  "newCandidates": 5,
   "candidatesInFeed": 49,
   "mode": "discovery_only",
   "health": "partial"
