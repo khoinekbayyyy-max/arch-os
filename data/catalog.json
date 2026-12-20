@@ -397,7 +397,7 @@
       "theme": "Kiến trúc · Đô thị",
       "verified": true,
       "source": "https://architectureprize.com/prize-2/",
-      "notes": "CÓ LỆ PHÍ. Có lệ phí — €76 hoặc US$80/hồ sơ sinh viên theo biểu phí BTC 2027; có ưu đãi theo đợt. Nguồn đối chiếu: https://architectureprize.com/prize-2/ (08/12/2026). Các mốc 2027 đã được đăng trên website AMP; trang không nêu giờ cụ thể. Có phí dự thi.",
+      "notes": "CÓ LỆ PHÍ. Biểu phí AMP hiện hành nêu Student/Academic entry €76 hoặc US$80/hồ sơ; ưu đãi -25% đến 28/02/2027 và -15% đến 30/06/2027. Hạn cuối cùng 30/09/2027. BTC không công bố giờ chốt trên trang đã kiểm tra. Sinh viên 18+ toàn cầu được nộp vào hạng mục Student; VAT/phụ phí không được nêu.",
       "origin": "danh-muc-goc",
       "eligibilityClass": "year3_eligible",
       "eligibilityBasis": "AMP có hạng mục Student Architecture / Student profile, chấp nhận đồ án sinh viên và tác phẩm ý niệm, quốc tế.",
@@ -410,24 +410,24 @@
       "edition": "2027",
       "deadline": {
         "kind": "submission",
-        "date": "2027-08-31",
+        "date": "2027-09-30",
         "precision": "date_only",
-        "timezone": "Cần xem trang BTC để biết giờ chốt"
+        "timezone": "Trang BTC không công bố giờ chốt; ngày theo lịch công bố AMP 2027."
       },
       "milestones": [
         {
           "date": "2027-02-28",
           "kind": "early_submission",
-          "label": "Hạn ưu đãi nộp sớm"
+          "label": "Hạn ưu đãi nộp sớm (-25%)"
         },
         {
           "date": "2027-06-30",
           "kind": "regular_submission",
-          "label": "Hạn nộp tiêu chuẩn"
+          "label": "Hạn nộp tiêu chuẩn (-15%)"
         }
       ],
-      "verifiedAt": "2026-12-03",
-      "fee": "Có lệ phí — €76 hoặc US$80/hồ sơ sinh viên theo biểu phí BTC 2027; có ưu đãi theo đợt."
+      "verifiedAt": "2026-12-20",
+      "fee": "Có lệ phí — €76 hoặc US$80/hồ sơ Student/Academic theo biểu phí BTC; có ưu đãi theo mốc nộp sớm/tiêu chuẩn. Mức VAT/phụ phí không được nêu trên trang đã kiểm tra."
     },
     {
       "id": "aiac",
