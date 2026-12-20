@@ -1208,15 +1208,23 @@
       "theme": "Kiến trúc cộng đồng · Thiên tai",
       "type": "Competition",
       "region": "Việt Nam",
-      "edition": "Theo dõi mùa tiếp theo",
-      "verified": false,
+      "edition": "2026",
+      "verified": true,
       "eligibilityClass": "year3_eligible",
-      "eligibilityBasis": "Thể lệ phát động 2026 nêu sinh viên chuyên ngành kiến trúc, xây dựng, quy hoạch.",
-      "eligibilitySource": "https://mattran.org.vn/hoat-dong/phat-dong-cuoc-thi-thiet-ke-cong-trinh-va-giai-phap-thich-ung-phong-chong-thien-tai-tai-viet-nam-73306.html",
+      "eligibilityBasis": "Thông báo chính thức chia nhóm chuyên nghiệp, trong đó nêu sinh viên các chuyên ngành thiết kế kiến trúc, xây dựng, quy hoạch; sinh viên kiến trúc năm 3 đáp ứng nhóm chuyên nghiệp.",
+      "eligibilitySource": "https://mattran.org.vn/hoat-dong/thong-tin-ve-cuoc-thi-thiet-ke-cong-trinh-va-giai-phap-thich-ung-phong-chong-thien-tai-tai-viet-nam-73342.html",
       "origin": "manual-source-expansion-2026-12-03",
       "watchMonths": [],
-      "notes": "CHƯA XÁC MINH LỆ PHÍ. Chưa xác minh lệ phí. Đợt 2026 đã qua hạn nhận hồ sơ; chưa có thông báo đợt mới. Không giả định là giải thường niên.",
-      "fee": "Chưa xác minh lệ phí."
+      "notes": "Đợt 2026 đã đóng nhận hồ sơ ngày 31/08/2026; thông báo chính thức của Ủy ban Trung ương MTTQ Việt Nam nêu sinh viên chuyên ngành kiến trúc, xây dựng, quy hoạch thuộc nhóm chuyên nghiệp. Vòng sơ khảo tháng 09, chung khảo tháng 10, lễ tổng kết dự kiến 17/10/2026. Không có lịch mùa mới; không suy diễn chu kỳ thường niên. Chưa xác minh lệ phí.",
+      "fee": "Chưa xác minh lệ phí.",
+      "accepting": false,
+      "deadline": {
+        "kind": "submission",
+        "date": "2026-08-31",
+        "precision": "date_only",
+        "timezone": "Ngày theo thông báo BTC; không công bố giờ chốt."
+      },
+      "verifiedAt": "2026-12-20"
     },
     {
       "id": "prime-iconic",
