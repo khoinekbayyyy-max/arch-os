@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-20",
   "mode": "reviewed_snapshot_not_live",
   "note": "Only direct authenticated TinyFish reads; deadlines from organizer/media Facebook posts are not necessarily confirmed by official regulation. No credentials stored.",
   "checks": [
     {
       "sourceId": "aif",
-      "checkedAt": "2026-12-03",
-      "status": "read_ok",
-      "summary": "Cao Bằng call for entries and PSP03 results reviewed."
+      "checkedAt": "2026-12-20",
+      "status": "public_read_limited",
+      "summary": "Đọc công khai tối đa 5 bài gần nhất; thấy bài Cao Bằng, PSP03, Bamboo và thông tin cuộc thi thích ứng thiên tai. Phiên không xác thực; đối chiếu deadline cuộc thi thiên tai bằng MTTQ."
     },
     {
       "sourceId": "bamboo",
@@ -81,6 +81,19 @@
       "deadline": "2026-12-31",
       "sourceConfidence": "organizer_facebook_post_read_full_rules_unreviewed",
       "notes": "Cổng đăng ký đóng 23:59 31/12/2026; không đồng nhất với hạn nộp đồ án riêng. Form: https://forms.gle/Zhy19V3EQY7AWHci7"
+    },
+    {
+      "id": "aif-disaster-adaptation-2026",
+      "sourceId": "aif",
+      "title": "Thông tin về cuộc thi Thiết kế công trình và giải pháp thích ứng, phòng chống thiên tai tại Việt Nam",
+      "postUrl": "https://www.facebook.com/ArchitecturalInnovationFund/posts/pfbid02VBZf6qQM1W49xPVYCJjD43wL8FpcVs5xFCz6do7TYdNMd67Txw1iXnubQSun4XZSl",
+      "postedAt": "2026-10-20",
+      "kind": "call_for_entries",
+      "status": "cataloged_verified_closed",
+      "contestId": "disaster-adaptation-vn",
+      "deadline": "2026-08-31",
+      "sourceConfidence": "facebook_candidate_cross_checked_official_mattran",
+      "notes": "Bài AIF hiển thị ngày 20/10/2026. Đã đối chiếu với thông báo của Ủy ban Trung ương MTTQ Việt Nam: hồ sơ nhận đến 31/08/2026, mùa 2026 đã đóng. Facebook không được dùng làm căn cứ deadline; phí chưa xác minh."
     }
   ]
 }
