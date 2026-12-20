@@ -2,8 +2,23 @@ import sys
 import unittest
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"scripts"))
-from intelligence import extract, evidence_hash, allowed, targets, TextPage
+from intelligence import extract, evidence_hash, allowed, targets, TextPage, decode_page
 class IntelligenceTests(unittest.TestCase):
+    def test_legacy_organizer_pages(self):
+        jp = '<meta http-equiv="Content-Type" content="text/html; charset=Shift_JIS">提出期限 2026年10月1日'
+        self.assertEqual(decode_page(jp.encode("cp932")), jp)
+        self.assertTrue(extract(decode_page(jp.encode("cp932")))["deadline"])
+        cn = "报名截止日期 2027年7月15日"
+        self.assertEqual(decode_page(cn.encode("gbk"), "GB2312"), cn)
+        self.assertEqual(decode_page(cn.encode(), "gbk"), cn)
+        self.assertEqual(decode_page(b"\xff", "unknown"), "\ufffd")
+
+    def test_alternate_rules_are_checked_once(self):
+        base = "https://example.com/"
+        item = dict(id="test", name="Test", source=base, eligibilitySource=base,
+                    alternateRules=base+"cn", feeSource=base+"fees")
+        self.assertEqual([x["url"] for x in targets([item], [])], [base, base+"cn", base+"fees"])
+
     def test_east_asian_rules_remain_evidence_only(self):
         for rule, date in [
             ("参赛资格：本科生\n报名截止日期：2027 年 7 月 15 日24时。\n参赛费用按展板计算", "7 月 15 日"),

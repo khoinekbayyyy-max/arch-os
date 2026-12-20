@@ -25,7 +25,7 @@ DEADLINE = re.compile(
     r"|截止|截稿|提交时间|报名时间|締め?切|〆切|必着|応募期間|登録期間|登録終了|提出期間|提出期限", re.I)
 ELIGIBILITY = re.compile(
     r"eligib|who can (?:enter|apply)|student|undergraduate|graduate|sinh viên|đối tượng|năm thứ|năm [1-6]|điều kiện"
-    r"|参赛资格|参赛对象|在校生|本科生|高校学生|大学生|応募資格|参加資格|対象者|応募できる人|在籍|国内在住|海外から", re.I)
+    r"|参赛资格|参赛对象|参评者|学生组|在校生|本科生|高校学生|大学生|応募資格|参加資格|対象者|応募できる人|在籍|国内在住|海外から", re.I)
 OTHER = re.compile(
     r"prize|award money|entry fee|registration fee|giải thưởng|lệ phí|miễn phí|phí đăng ký"
     r"|报名费|参赛费|打印费|免费|费用|奖金|参加費|登録料|応募料|無料|賞金|副賞", re.I)
@@ -80,6 +80,25 @@ def evidence_hash(groups):
     # Deadline and eligibility changes, not rotating ads or page layout.
     normalized={k:sorted(set(v)) for k,v in groups.items() if k in ("deadline","eligibility")}
     return hashlib.sha256(json.dumps(normalized,ensure_ascii=False,sort_keys=True).encode()).hexdigest()
+
+def decode_page(raw, charset=None):
+    """Prefer UTF-8. Some organizer sites declare legacy encodings only in HTML."""
+    try:
+        return raw.decode("utf-8-sig")
+    except UnicodeDecodeError:
+        pass
+    declared = re.search(rb"<meta\b[^>]*?\bcharset\s*=\s*['\"]?\s*([\w-]+)", raw[:8192], re.I)
+    # Restrict encodings from public markup to supported text codecs.
+    codecs = {
+        "shift-jis": "cp932", "sjis": "cp932", "windows-31j": "cp932", "cp932": "cp932",
+        "euc-jp": "euc_jp", "gb2312": "gb18030", "gbk": "gb18030", "gb18030": "gb18030",
+    }
+    for label in (charset, declared[1].decode("ascii") if declared else ""):
+        encoding = codecs.get((label or "").strip().lower().replace("_", "-"))
+        if encoding:
+            return raw.decode(encoding, "replace")
+    return raw.decode("utf-8", "replace")
+
 def read_page(url, domains):
     if not allowed(url,domains):
         raise ValueError("unregistered or unsupported source")
@@ -90,6 +109,7 @@ def read_page(url, domains):
         if not allowed(final,domains):
             raise ValueError("unsupported final URL")
         content_type=response.headers.get_content_type()
+        charset=response.headers.get_content_charset()
         raw=response.read(MAX_BYTES+1)
     if len(raw)>MAX_BYTES:
         raise ValueError("source exceeds size limit")
@@ -104,10 +124,10 @@ def read_page(url, domains):
             raise ValueError("PDF image-only or empty; manual review needed")
     elif content_type in ("text/html","application/xhtml+xml"):
         parser=TextPage()
-        parser.feed(raw.decode("utf-8","replace"))
+        parser.feed(decode_page(raw,charset))
         text="".join(parser.parts)
     elif content_type=="text/plain":
-        text=raw.decode("utf-8","replace")
+        text=decode_page(raw,charset)
     else:
         raise ValueError("unsupported content type")
     if len(text.strip())<80:
@@ -118,7 +138,7 @@ def targets(catalog, discoveries):
     for item in catalog:
         if item.get("archived"):
             continue
-        for field in ("source","eligibilitySource"):
+        for field in ("source","eligibilitySource","alternateRules","feeSource"):
             url=item.get(field)
             if isinstance(url,str) and host(url) and not any(host(url)==d or host(url).endswith("."+d) for d in SOCIAL):
                 entry=result.setdefault(url,{"url":url,"title":item["name"],"kind":"catalog","contestIds":[]})
