@@ -247,3 +247,54 @@ test('Fee status is explicit in radar and calendar agenda',async()=>{
   assert.match(agenda,/Lệ phí: Có lệ phí/);
   assert.match(agenda,/Lệ phí: Miễn phí/);
 });
+
+test('Country filters retain Asia, native names and independent eligibility',async()=>{
+  await ready;
+  const q=sandbox.__qa,s=q.state;
+  Object.assign(s,{view:'radar',region:'cn',query:'',audience:'all',filter:'all'});
+  const find=()=>q.filteredCatalog();
+  const ids=()=>Array.from(find(),c=>c.id);
+  assert.ok(ids().includes('uia-hyp-cup'));
+  assert.ok(find().every(c=>c.country==='cn'));
+  s.query='天作奖';
+  assert.deepEqual(ids(),['teamzero-2026']);
+  s.query='trung quoc';
+  assert.ok(ids().includes('sday-shenzhen-7'));
+  Object.assign(s,{region:'jp',query:'nhat ban'});
+  assert.ok(ids().includes('polus-14'));
+  assert.ok(find().every(c=>c.country==='jp'));
+  s.audience='year3_eligible';
+  assert.ok(ids().includes('nikken-garden-2027'));
+  assert.ok(!ids().includes('polus-14'));
+  Object.assign(s,{region:'asia',query:'',audience:'all'});
+  for(const country of ['cn','jp'])assert.ok(find().some(c=>c.country===country));
+  s.region='all';
+});
+
+test('Reported deadlines stay separate from official dates and do not get countdowns',async()=>{
+  await ready;
+  const q=sandbox.__qa,s=q.state;
+  Object.assign(s,{region:'cn',filter:'reported',query:'',audience:'all'});
+  const reported=q.filteredCatalog();
+  assert.ok(reported.some(c=>c.id==='teamzero-2026'));
+  for(const c of reported){
+    assert.equal(q.validDeadline(c),false);
+    assert.equal(q.daysLabel(c),'');
+  }
+  const events=q.eventEntries(2027);
+  assert.ok(events.some(o=>o.contest.id==='ssdc-green-journey-2027'&&o.reported));
+  assert.ok(!events.some(o=>o.contest.id==='zhonglian-cup'&&!o.tentative));
+  Object.assign(s,{view:'calendar',month:'2027-03',selected:null,calendarOnlyYear3:false,region:'all',filter:'all'});
+  q.calendarView();
+  const html=element('app').innerHTML;
+  assert.match(html,/5\.000 JPY/);
+  assert.match(html,/22\/03\/2027/);
+  assert.match(html,/31\/03\/2027/);
+  assert.match(html,/21:59 giờ Việt Nam/);
+  s.month='2027-04';
+  q.calendarView();
+  assert.match(element('app').innerHTML,/Giờ chốt chưa thống nhất/);
+  s.month='2027-07';
+  q.calendarView();
+  assert.match(element('app').innerHTML,/100 CNY\/bảng/);
+});

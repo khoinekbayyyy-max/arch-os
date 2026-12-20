@@ -16,7 +16,7 @@ Không đánh đồng hạng mục sinh viên với chương trình chuyên nghi
 1. **Ngày trên ô Calendar:** cần có `verified: true`, `deadline.date`, và URL nguồn. Nếu có giờ/múi giờ, dùng `deadline.isoUtc` để đổi đúng sang giờ Việt Nam.
 2. **Mùa theo dõi:** `watchMonths` dùng lịch sử từ danh mục cuộc thi để nhắc kiểm tra tháng, **không phải lịch công bố của năm hiện tại**.
 
-Dữ liệu hiện có **25 nguồn/hạng mục** (gồm 2 workshop bị ẩn khỏi lịch cuộc thi), trong đó bốn mùa giải có mốc ngày xác minh và AMP có hai mốc nộp sớm thông báo bổ sung. FAD 2026 có nguồn đăng hạn 15/12/2026 và một nguồn khác nêu 29/12/2026; chưa đưa thành hạn chắc chắn.
+Ngày 20/12/2026, danh mục có **83 mục**, trong đó 80 mục hiển thị trên Radar. Bản cập nhật bổ sung 6 mục từ Trung Quốc, 12 mục từ Nhật Bản và giữ nguyên mã UIA-HYP Cup để người dùng không mất dấu trang. Trong 18 mục mới, 9 mục có ngày chính thức, 2 mục có lịch chờ kiểm chứng và 7 mục theo dõi mùa tiếp theo.
 
 ## Phân loại tiêu biểu
 - ASDA: thể lệ ASDA 2026 cho sinh viên kiến trúc/nội thất từ năm 2 trở lên.
@@ -26,6 +26,8 @@ Dữ liệu hiện có **25 nguồn/hạng mục** (gồm 2 workshop bị ẩn k
 - Holcim Foundation Awards: BTC thông báo chương trình Awards kết thúc chu kỳ cuối năm 2025, **không tự dự đoán có mùa 2028**.
 
 ## Hệ thống nguồn
+- Lọc theo quốc gia trong mục **Khu vực** hoặc mở thẳng [Trung Quốc](https://khoinekbayyyy-max.github.io/arch-os/?country=cn) và [Nhật Bản](https://khoinekbayyyy-max.github.io/arch-os/?country=jp). Cả hai vẫn nằm trong nhóm Châu Á. Trường `country` dùng mã `cn` hoặc `jp`. Ô tìm kiếm nhận tên tiếng Việt không dấu và tên gốc trong `nativeName`.
+- Khi hai bản thể lệ chỉ thống nhất ngày, lưu ngày với `precision: date_only` và ghi chú trong `clockNote`. Khi chỉ có bài đăng lại, giữ `verified: false` và `deadlineReported: true`. Các mốc này không được xuất sang tệp .ics.
 - `data/catalog.json`: danh mục kèm `eligibilityClass`, `eligibilityBasis`, `eligibilitySource`, `watchMonths`.
 - `data/discoveries.json`: liên kết tiềm năng mới do bộ quét phát hiện, **chưa tự động xác minh**.
 - `data/status.json`: trạng thái quét.
@@ -114,7 +116,7 @@ UX note: Calendar now has two accessible month/year dropdown controls so users c
 
 ## Radar v2 — Evidence Intelligence (03/12/2026)
 
-- Daily GitHub Actions scans registered public pages and then reads up to 70 candidate / catalog source URLs. Each read is independent and reports a real status; PDF text is supported when pdftotext is available. Scanned/image-only PDFs and login/blocked pages require manual review.
+- Daily GitHub Actions scans registered public pages and then reads up to 100 source URLs, prioritizing the catalog. The evidence scanner looks for date, eligibility, fee and prize terms in Vietnamese, English, Chinese and Japanese. Each read has its own status. PDF text is supported when pdftotext is available. Scanned PDFs, login pages and blocked sources require manual review.
 - Extracts verbatim snippets about deadline, eligibility, fees and prizes. Compares deadline/eligibility evidence hashes with prior successful snapshots and shows change alerts with before/after quotes. First successful scan establishes baseline. Source errors retain prior evidence marked stale, not a fresh finding.
 - Expands public sources using previously cataloged organizer domains. Existing source health and Facebook snapshots remain separate.
 - Optional AI review: set repository Actions secret OPENAI_API_KEY and repository variable ARCH_AI_MODEL to a model supporting JSON response format. No key is embedded; no calls without both settings. Maximum eight calls per run, only evidence snippets; outputs and exact quotes are unverified suggestions. This uses a paid API if enabled; no automatic enrollment.

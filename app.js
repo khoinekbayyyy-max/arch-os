@@ -4,20 +4,34 @@
   var app=document.getElementById('app'),metrics=document.getElementById('metrics');
   var state={view:'radar',filter:'all',region:'all',audience:'all',query:'',month:null,selected:null,catalog:[],discoveries:[],userSubmissions:[],socialSources:[],socialFindings:[],socialCheckedAt:null,intelligence:null,status:null,catalogDate:null,calendarOnlyYear3:false,saved:[],cacheUsed:false,cacheSavedAt:null};
   var VIETNAM='Asia/Ho_Chi_Minh';
+  var countries={cn:'Trung Quốc',jp:'Nhật Bản'};
+  if(window.location){
+    var initialCountry=new URL(window.location.href).searchParams.get('country');
+    if(Object.prototype.hasOwnProperty.call(countries,initialCountry))state.region=initialCountry;
+  }
   try { state.saved=JSON.parse(localStorage.getItem('arch_competition_saved')||'[]');if(!Array.isArray(state.saved))state.saved=[]; } catch(_){state.saved=[];}
   function saveContest(id){var idx=state.saved.indexOf(id);if(idx>=0)state.saved.splice(idx,1);else state.saved.push(id);try{localStorage.setItem('arch_competition_saved',JSON.stringify(state.saved));}catch(_){}if(state.view==='radar'){if(state.filter==='saved')updateResults();else syncBookmarks();}else if(state.view==='calendar')calendarView();}
   function isSaved(id){return state.saved.includes(id)}
   function normalizeSearch(s){return String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLocaleLowerCase('vi-VN').replace(/đ/g,'d').trim()}
   function regionGroup(x){return /^Việt Nam/.test(x.region||'')?'vn':x.region==='Châu Á'?'asia':'international'}
+  function regionLabel(x){return countries[x.country]||x.region||''}
+  function searchText(x){
+    return normalizeSearch([x.name,x.nativeName,x.theme,x.region,regionLabel(x),x.eligibilityBasis,x.type].join(' '));
+  }
   function activeCatalog(){return state.catalog.filter(function(x){return !x.hiddenFromCompetitions&&!x.archived})}
   function filteredCatalog(){
     var q=normalizeSearch(state.query);
     var filters={all:function(){return true},year3:function(x){return x.eligibilityClass==='year3_eligible'},official:function(x){return validDeadline(x)&&current(x)},reported:reportedDeadline,tentative:function(x){return !hasDatedDeadline(x)},ineligible:function(x){return x.eligibilityClass==='not_year3'},saved:function(x){return isSaved(x.id)}};
     return activeCatalog().filter(filters[state.filter]||filters.all).filter(function(x){
-      return (state.region==='all'||state.region===regionGroup(x))&&(state.audience==='all'||state.audience===(x.eligibilityClass==='year3_eligible'||x.eligibilityClass==='not_year3'?x.eligibilityClass:'unknown'))&&(!q||q.split(/\s+/).every(function(term){return normalizeSearch([x.name,x.theme,x.region,x.eligibilityBasis,x.type].join(' ')).includes(term)}))
+      var inRegion=state.region==='all'||state.region===regionGroup(x)||state.region===x.country;
+      var audience=x.eligibilityClass==='year3_eligible'||x.eligibilityClass==='not_year3'?x.eligibilityClass:'unknown';
+      if(!inRegion||(state.audience!=='all'&&state.audience!==audience))return false;
+      if(!q)return true;
+      var haystack=searchText(x);
+      return q.split(/\s+/).every(function(term){return haystack.includes(term)});
     }).sort(function(a,b){
       function rank(x){return validDeadline(x)&&current(x)?0:reportedDeadline(x)&&current(x)?1:!hasDatedDeadline(x)?2:3}
-      if(q){function relevance(x){return normalizeSearch(x.name).includes(q)?0:normalizeSearch(x.region).includes(q)?1:normalizeSearch([x.name,x.theme,x.region,x.eligibilityBasis,x.type].join(' ')).includes(q)?2:3}var relevanceDiff=relevance(a)-relevance(b);if(relevanceDiff)return relevanceDiff;}
+      if(q){function relevance(x){return normalizeSearch(x.name).includes(q)?0:normalizeSearch(regionLabel(x)).includes(q)?1:searchText(x).includes(q)?2:3}var relevanceDiff=relevance(a)-relevance(b);if(relevanceDiff)return relevanceDiff;}
       var d=rank(a)-rank(b);if(d)return d;
       if(hasDatedDeadline(a)&&hasDatedDeadline(b))return deadline(a)-deadline(b);
       return a.name.localeCompare(b.name,'vi');
@@ -33,22 +47,38 @@
     return days===0?'Hôm nay':days>0?'Còn '+days+' ngày':'';
   }
   function dateInfo(x){
-    if(validDeadline(x))return {tone:'official',label:current(x)?'Đã xác minh':'Đã qua hạn',date:dateText(dateInVietnam(x)),detail:deadlineDisplay(x)};
+    if(validDeadline(x))return {tone:'official',label:current(x)?'Ngày đã xác minh':'Đã qua hạn',date:dateText(dateInVietnam(x)),detail:deadlineDisplay(x)};
     if(reportedDeadline(x))return {tone:'reported',label:'THEO BÀI ĐĂNG MỚI · CHỜ BTC',date:dateText(dateInVietnam(x)),detail:deadlineDisplay(x)};
     if(x.historicalDeadline)return {tone:'tentative',label:'Dự kiến · mùa trước',date:'Tháng '+monthText(x),detail:'Chưa công bố mùa mới. Mốc tham khảo từ mùa trước: '+dateText(x.historicalDeadline.date)};
     return {tone:'pending',label:'Chưa công bố',date:(x.watchMonths||[]).length?'Tháng '+monthText(x):'Chưa rõ',detail:'Chưa có hạn nộp chính thức'};
   }
   function bookmark(x){return '<button type="button" class="bookmark" data-save="'+e(x.id)+'" aria-pressed="'+isSaved(x.id)+'" aria-label="'+(isSaved(x.id)?'Bỏ lưu cuộc thi':'Lưu cuộc thi')+'" title="'+(isSaved(x.id)?'Bỏ lưu':'Lưu')+'"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M6 4h12v16l-6-4-6 4z"/></svg></button>'}
+  function extraSources(x){
+    var links=[
+      ['organizerUrl','Trang ban tổ chức'],['announcementUrl','Thông báo trên WeChat'],
+      ['alternateRules','Thể lệ bổ sung'],['feeSource','Nguồn tra cứu phí'],
+      ['previousFeeSource','Phí mùa cũ'],['previousSchedule','Lịch mùa trước'],['resultSource','Kết quả mùa trước']
+    ];
+    return links.filter(function(pair){return x[pair[0]]&&link(x[pair[0]])!=='#'}).map(function(pair){
+      return '<p><a target="_blank" rel="noopener noreferrer" href="'+e(link(x[pair[0]]))+'">'+e(pair[1])+' ↗</a></p>';
+    }).join('');
+  }
   function openDetails(id){
     var x=state.catalog.find(function(c){return c.id===id});if(!x)return;
     var d=dateInfo(x),panel=document.getElementById('contestDialog'),content=document.getElementById('detailContent');
     if(!panel||!content)return;
-    content.innerHTML='<p class="detail-overline">'+e(x.region||'')+' · '+e(x.type||'Cuộc thi')+'</p><h2 id="detailTitle">'+e(x.name)+'</h2><div class="detail-labels"><span class="status '+eligibilityClass(x)+'">'+eligibilityLabel(x)+'</span><span class="date-status '+d.tone+'">'+e(d.label)+'</span></div><dl class="detail-data"><dt>Thời hạn</dt><dd>'+e(d.detail)+'</dd><dt>Đối tượng</dt><dd>'+e(x.eligibility||x.eligibilityBasis||'Chưa rõ')+'</dd><dt>Chủ đề</dt><dd>'+e(x.theme||'Chưa rõ')+'</dd><dt>Lệ phí</dt><dd>'+e(x.fee||feeLabel(x))+'</dd></dl>'+
+    var registration=(x.milestones||[]).find(function(m){return m.kind==='registration'&&m.date});
+    content.innerHTML='<p class="detail-overline">'+e(regionLabel(x))+' · '+e(x.type||'Cuộc thi')+'</p><h2 id="detailTitle">'+e(x.name)+'</h2>'+
+    (x.nativeName?'<p class="small">'+e(x.nativeName)+'</p>':'')+
+    '<div class="detail-labels"><span class="status '+eligibilityClass(x)+'">'+eligibilityLabel(x)+'</span><span class="date-status '+d.tone+'">'+e(d.label)+'</span></div><dl class="detail-data">'+
+    (registration?'<dt>Hạn đăng ký</dt><dd>'+e(datedText(registration))+'</dd>':'')+
+    '<dt>'+e(hasDatedDeadline(x)?deadlineKind(x):'Thời hạn')+'</dt><dd>'+e(d.detail)+'</dd><dt>Đối tượng</dt><dd>'+e(x.eligibility||x.eligibilityBasis||'Chưa rõ')+'</dd><dt>Chủ đề</dt><dd>'+e(x.theme||'Chưa rõ')+'</dd><dt>Lệ phí</dt><dd>'+e(x.fee||feeLabel(x))+'</dd></dl>'+
     (x.dateConflict?'<p class="dispute">Thông báo cũ và bài đăng mới có deadline khác nhau. Kiểm tra với BTC.</p>':'')+
     ((x.milestoneMonths||[]).length?'<p class="stage-note">Giai đoạn tiếp theo: '+e(x.milestoneMonths.map(function(m){return m.month+' · '+m.label}).join('; '))+'</p>':'')+
     (x.notes?'<p class="small">'+e(x.notes)+'</p>':'')+'<div class="detail-actions"><a class="primary-link" href="'+e(link(x.source))+'" target="_blank" rel="noopener noreferrer">'+(reportedDeadline(x)?'Mở bài đăng gốc':'Mở nguồn gốc')+' ↗</a>'+(x.registrationUrl?'<a class="primary-link" href="'+e(link(x.registrationUrl))+'" target="_blank" rel="noopener noreferrer">Đăng ký ↗</a>':'')+bookmark(x)+'</div>'+
     (x.eligibilitySource&&x.eligibilitySource!==x.source?'<p><a href="'+e(link(x.eligibilitySource))+'" target="_blank" rel="noopener noreferrer">Thể lệ đối tượng ↗</a></p>':'')+
-    (x.historicalDeadline&&x.historicalDeadline.source?'<p><a href="'+e(link(x.historicalDeadline.source))+'" target="_blank" rel="noopener noreferrer">Nguồn mùa trước ↗</a></p>':'');
+    (x.historicalDeadline&&x.historicalDeadline.source?'<p><a href="'+e(link(x.historicalDeadline.source))+'" target="_blank" rel="noopener noreferrer">Nguồn mùa trước ↗</a></p>':'')+
+    extraSources(x);
     content.querySelectorAll('[data-save]').forEach(function(btn){btn.onclick=function(){saveContest(btn.dataset.save);syncBookmarks()}});
     if(!panel.open)panel.showModal();
   }
@@ -87,9 +117,13 @@
   function upcoming(){return verified().filter(current)}
   function remaining(x){var d=deadline(x);if(!d)return '';var days=Math.ceil((d.getTime()-Date.now())/86400000);return days>0?'Còn khoảng '+days+' ngày':'Đã qua hạn'}
   function eligibilityClass(x){return x.eligibilityClass==='year3_eligible'?'red':x.eligibilityClass==='not_year3'?'blue':'gray'}
-  function eligibilityLabel(x){return x.eligibilityClass==='year3_eligible'?'PHÙ HỢP NĂM 3':x.eligibilityClass==='not_year3'?'KHÔNG DÀNH CHO NĂM 3':'CHỜ XÁC MINH'}
+  function eligibilityLabel(x){return x.eligibilityClass==='year3_eligible'?'PHÙ HỢP NĂM 3':x.eligibilityClass==='not_year3'?'KHÔNG DÀNH CHO NĂM 3':'CẦN KIỂM TRA ĐIỀU KIỆN'}
   function dateInVietnam(x){return x.deadline&&x.deadline.isoUtc?vietnamDay(x.deadline.isoUtc):(x.deadline&&x.deadline.date)||''}
-  function deadlineDisplay(x){return x.deadline&&x.deadline.isoUtc?vietnamTime(x.deadline.isoUtc):x.deadline&&x.deadline.date?dateText(x.deadline.date)+' · chưa rõ giờ':'Chưa công bố'}
+  function datedText(d){
+    if(d.isoUtc)return vietnamTime(d.isoUtc);
+    return dateText(d.date)+' · '+(d.clockNote||'chưa rõ giờ');
+  }
+  function deadlineDisplay(x){return x.deadline&&x.deadline.date?datedText(x.deadline):'Chưa công bố'}
   function deadlineKind(x){return x.deadline&&x.deadline.kind==='registration'?'Hạn đăng ký':'Hạn nộp bài'}
   function monthText(x){return (x.watchMonths||[]).length?(x.watchMonths||[]).map(function(n){return pad(n)}).join(', ') : 'Chưa rõ thời điểm'}
 
@@ -112,22 +146,22 @@
   function feeLabel(x){
     var fee=String(x.fee||'').trim(),notes=String(x.notes||'').trim();
     if(/^CHƯA XÁC MINH LỆ PHÍ/i.test(notes)||/^(Chưa xác minh|Chưa kiểm|Chưa công bố|Chưa có)/i.test(fee))return 'Chưa xác minh lệ phí';
-    if(/^CÓ ĐIỀU KIỆN TRẢ PHÍ/i.test(notes)||/thuê bao.*Campus/i.test(fee))return 'Có điều kiện trả phí';
+    if(/^CÓ ĐIỀU KIỆN TRẢ PHÍ/i.test(notes)||/^Có điều kiện trả phí|thuê bao.*Campus/i.test(fee))return 'Có điều kiện trả phí';
     if(/^CÓ LỆ PHÍ/i.test(notes)||/^(Có lệ phí|Có phí)/i.test(fee))return 'Có lệ phí';
     if(/^MIỄN PHÍ/i.test(notes)||/^Miễn phí/i.test(fee))return 'Miễn phí';
     return 'Chưa xác minh lệ phí';
   }
   function feeRow(x){
     var label=feeLabel(x),fee=String(x.fee||'').trim();
-    var detail=label==='Có lệ phí'?fee.replace(/^(Có lệ phí|Có phí)\s*[—:–.-]?\s*/i,'').split(';')[0].trim():'';
-    if(detail.length>32||!/(?:[€$£]|\b(?:USD|EUR|VND|GBP)\b|₫)/i.test(detail)||/^(Có phí|Có lệ phí)/i.test(detail))detail='';
+    var detail=label==='Có lệ phí'?fee.replace(/^(Có lệ phí|Có phí)\s*[—:–.-]?\s*/i,'').split(/;|\.\s/)[0].trim():'';
+    if(detail.length>32||!/(?:[€$£]|\b(?:USD|EUR|VND|GBP|CNY|JPY)\b|₫)/i.test(detail)||/^(Có phí|Có lệ phí)/i.test(detail))detail='';
     return '<p class="row-meta contest-fee">Lệ phí: '+e(label)+(detail?' · '+e(detail):'')+'</p>';
   }
   function contestCard(x){
     var d=dateInfo(x),tone=eligibilityClass(x),days=daysLabel(x);
     return '<article class="contest '+tone+'"><div class="contest-summary">'+
       '<button type="button" class="contest-name" data-detail="'+e(x.id)+'">'+e(x.name)+'</button>'+
-      '<p class="row-meta">'+e(x.region||'')+' · '+e(x.type||'Cuộc thi')+'</p>'+
+      '<p class="row-meta">'+e(regionLabel(x))+' · '+e(x.type||'Cuộc thi')+'</p>'+
       feeRow(x)+
       '<span class="status '+tone+'">'+eligibilityLabel(x)+'</span>'+
       (x.dateConflict?'<span class="conflict-label">Cần kiểm tra hạn</span>':'')+'</div>'+
@@ -246,7 +280,7 @@
       '<section class="glass-panel filter-panel"><div class="filter-heading"><h2 class="section-heading">Bộ lọc</h2><button type="button" id="resetFilters" class="text-button">Đặt lại</button></div>'+
       '<details class="filter-disclosure" id="mobileFilters" open><summary>Bộ lọc nâng cao</summary><div class="filter-fields"><label for="audienceFilter">Đối tượng</label><select id="audienceFilter">'+selectOptions([['all','Tất cả'],['year3_eligible','Phù hợp năm 3'],['not_year3','Không phù hợp năm 3'],['unknown','Chờ xác minh']],state.audience)+'</select>'+
       '<label for="statusFilter">Thời hạn</label><select id="statusFilter">'+selectOptions(tabs,state.filter)+'</select>'+
-      '<label for="regionFilter">Khu vực</label><select id="regionFilter">'+selectOptions([['all','Tất cả khu vực'],['vn','Việt Nam'],['asia','Châu Á'],['international','Quốc tế']],state.region)+'</select></div></details></section>'+
+      '<label for="regionFilter">Khu vực</label><select id="regionFilter">'+selectOptions([['all','Tất cả khu vực'],['vn','Việt Nam'],['asia','Châu Á'],['cn',countries.cn],['jp',countries.jp],['international','Quốc tế']],state.region)+'</select></div></details></section>'+
       '<section class="glass-panel saved-panel"><button type="button" class="saved-card '+(state.filter==='saved'?'active':'')+'" data-filter="saved" id="showSaved" aria-pressed="'+(state.filter==='saved')+'"><span>Đã lưu</span><span id="savedCount">'+state.saved.length+' mục</span><span aria-hidden="true">›</span></button></section>'+
       '<section class="glass-panel upcoming-panel"><h2 class="section-heading">Hạn sắp tới</h2><p class="small">Chỉ mốc đã xác minh</p>'+(upcomingRows||'<p class="small">Chưa có hạn tương lai đã xác minh.</p>')+'</section>'+
       '<section class="glass-panel health-panel"><h2 class="section-heading">Tình trạng Radar</h2>'+statusPanel()+'<button type="button" class="text-button queue-link" id="openSources">Xem nguồn tin ›</button></section>'+
@@ -273,9 +307,9 @@
   function eventEntries(targetYear){
     var list=[];
     verified().forEach(function(x){
-      list.push({contest:x,day:dateInVietnam(x),label:deadlineKind(x),isoUtc:x.deadline.isoUtc||null,kind:x.deadline.kind,tentative:false,reported:reportedDeadline(x)});
+      list.push({contest:x,day:dateInVietnam(x),label:deadlineKind(x),isoUtc:x.deadline.isoUtc||null,clockNote:x.deadline.clockNote,kind:x.deadline.kind,tentative:false,reported:reportedDeadline(x)});
       (x.milestones||[]).forEach(function(d){
-        if(d.date&&/^\d{4}-\d{2}-\d{2}$/.test(d.date))list.push({contest:x,day:d.date,label:d.label||'Mốc nộp bài',isoUtc:null,kind:d.kind,tentative:false});
+        if(d.date&&/^\d{4}-\d{2}-\d{2}$/.test(d.date))list.push({contest:x,day:d.date,label:d.label||'Mốc nộp bài',isoUtc:null,clockNote:d.clockNote,kind:d.kind,tentative:false,reported:reportedDeadline(x)});
       });
     });
     // Green markers are historical analogies, NOT official future deadlines.
@@ -325,7 +359,7 @@
         '<a href="'+e(link(o.contest.source))+'" target="_blank" rel="noopener noreferrer">Xem thông báo gốc ↗</a></div></div>'}).join('')+'</div>';
   }
   function eventTime(o){
-    return o.isoUtc?vietnamTime(o.isoUtc):dateText(o.day)+' · chưa công bố giờ chốt';
+    return datedText({date:o.day,isoUtc:o.isoUtc,clockNote:o.clockNote});
   }
   function calLegend(){
     return '<div class="legend" aria-label="Màu phân loại cuộc thi">'+
@@ -380,8 +414,10 @@
     var selection=state.selected?(index[state.selected]||[]):[];
     var details=state.selected?selection:upcomingList;
     var title=state.selected?'Ngày '+dateText(state.selected):'Mốc trong tháng';
-    var items=details.map(function(o){var c=o.contest;return '<div class="deadline-item '+(o.tentative?'tentative':eligibilityClass(c))+'"><span class="status '+(o.tentative?'tentative':eligibilityClass(c))+'">'+(o.tentative?'DỰ KIẾN · MÙA TRƯỚC':o.reported?'BÀI ĐĂNG · CHỜ BTC XÁC NHẬN':eligibilityLabel(c))+'</span><small>'+e(o.label)+' · '+e(c.region||'')+'</small>'+
-      '<strong>'+e(c.name)+'</strong><small>'+e(o.tentative?('Ngày tham khảo: '+dateText(o.day)+' — CHƯA XÁC NHẬN'):eventTime(o))+'</small><br>'+(o.reported?'<small class="reported-note">BÀI ĐĂNG TRUYỀN THÔNG — CHƯA ĐỐI CHIẾU BTC; khác thông báo cũ</small>':'')+'<small>Điều kiện: '+e(eligibilityLabel(c))+'</small>'+feeRow(c)+'<a href="'+e(link(o.tentative?o.source:c.source))+'" target="_blank" rel="noopener noreferrer">'+(o.tentative?'Nguồn mùa trước ↗':o.reported?'Xem bài đăng mới ↗':'Thể lệ chính thức ↗')+'</a></div>'}).join('');
+    var items=details.map(function(o){var c=o.contest;return '<div class="deadline-item '+(o.tentative?'tentative':eligibilityClass(c))+'"><span class="status '+(o.tentative?'tentative':eligibilityClass(c))+'">'+(o.tentative?'DỰ KIẾN · MÙA TRƯỚC':o.reported?'BÀI ĐĂNG · CHỜ BTC XÁC NHẬN':eligibilityLabel(c))+'</span><small>'+e(o.label)+' · '+e(regionLabel(c))+'</small>'+
+      '<strong>'+e(c.name)+'</strong><small>'+e(o.tentative?('Ngày tham khảo: '+dateText(o.day)+' — CHƯA XÁC NHẬN'):eventTime(o))+'</small><br>'+
+      (o.reported?'<small class="reported-note">'+(c.dateConflict?'Hạn trong bài đăng khác thông báo cũ. ':'')+'Cần đối chiếu với ban tổ chức.</small>':'')+
+      '<small>Điều kiện: '+e(eligibilityLabel(c))+'</small>'+feeRow(c)+'<a href="'+e(link(o.tentative?o.source:c.source))+'" target="_blank" rel="noopener noreferrer">'+(o.tentative?'Nguồn mùa trước ↗':o.reported?'Xem bài đăng mới ↗':'Thể lệ chính thức ↗')+'</a></div>'}).join('');
     // Months from the reference document are hints only, never deadlines.
     var watchers=state.catalog.filter(function(x){return !hasDatedDeadline(x)&&!x.hiddenFromCompetitions&&!x.archived&&(!state.calendarOnlyYear3||x.eligibilityClass==='year3_eligible')});
     var thisMonth=watchers.filter(function(x){return (x.watchMonths||[]).includes(m+1)});

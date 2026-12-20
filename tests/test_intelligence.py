@@ -4,6 +4,24 @@ from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"scripts"))
 from intelligence import extract, evidence_hash, allowed, targets, TextPage
 class IntelligenceTests(unittest.TestCase):
+    def test_east_asian_rules_remain_evidence_only(self):
+        for rule, date in [
+            ("参赛资格：本科生\n报名截止日期：2027 年 7 月 15 日24时。\n参赛费用按展板计算", "7 月 15 日"),
+            ("応募資格\n大学に在籍する学生\n作品提出締切\n2027年3月11日（木）17時必着\n登録料5,000円", "3月11日"),
+        ]:
+            with self.subTest(rule=rule):
+                result=extract(rule)
+                self.assertTrue(any(date in s for s in result["deadline"]))
+                self.assertTrue(result["eligibility"])
+                self.assertTrue(result["other"])
+        self.assertFalse(extract("応募締切は未定\n报名时间待定")["deadline"])
+
+    def test_all_current_catalog_sources_fit_scan(self):
+        from scan import load
+        catalog = load("catalog.json", {})["items"]
+        expected = {t["url"] for item in catalog for t in targets([item], [])}
+        self.assertEqual(expected, {t["url"] for t in targets(catalog, [])})
+
     def test_evidence_preserves_words(self):
         data=extract("Competition 2027\nSubmission deadline: 31 January 2027\nUndergraduate students are eligible.\nEntry fee: $10")
         self.assertTrue(any("31 January 2027" in q for q in data["deadline"]))

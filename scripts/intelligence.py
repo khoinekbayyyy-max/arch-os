@@ -17,13 +17,21 @@ from pathlib import Path
 from scan import SOURCES, load, dump
 
 MAX_BYTES = 5_000_000
-MAX_TARGETS = 70
+MAX_TARGETS = 100
 MAX_QUOTES = 12
 DATE = r"(?:\b20\d{2}-\d{1,2}-\d{1,2}\b|\b\d{1,2}[./-]\d{1,2}(?:[./-]20\d{2})?\b|\b\d{1,2}\s+(?:tháng\s+\d{1,2}|Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:tember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)(?:[,\s]+20\d{2})?|\b(?:January|February|March|April|May|June|July|August|September|October|November|December|Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\s+\d{1,2}(?:[,\s]+20\d{2})?)"
-DEADLINE = re.compile(r"deadline|closing date|submit by|submission date|registration closes|hạn (?:nộp|đăng ký|tiếp nhận|chót)|gia hạn|đến (?:ngày|hết)|extended", re.I)
-ELIGIBILITY = re.compile(r"eligib|who can (?:enter|apply)|student|undergraduate|graduate|sinh viên|đối tượng|năm thứ|năm [1-6]|điều kiện", re.I)
-OTHER = re.compile(r"prize|award money|entry fee|registration fee|giải thưởng|lệ phí|miễn phí|phí đăng ký", re.I)
-DATE_RE = re.compile(DATE, re.I)
+DEADLINE = re.compile(
+    r"deadline|closing date|submit by|submission date|registration closes|hạn (?:nộp|đăng ký|tiếp nhận|chót)|gia hạn|đến (?:ngày|hết)|extended"
+    r"|截止|截稿|提交时间|报名时间|締め?切|〆切|必着|応募期間|登録期間|登録終了|提出期間|提出期限", re.I)
+ELIGIBILITY = re.compile(
+    r"eligib|who can (?:enter|apply)|student|undergraduate|graduate|sinh viên|đối tượng|năm thứ|năm [1-6]|điều kiện"
+    r"|参赛资格|参赛对象|在校生|本科生|高校学生|大学生|応募資格|参加資格|対象者|応募できる人|在籍|国内在住|海外から", re.I)
+OTHER = re.compile(
+    r"prize|award money|entry fee|registration fee|giải thưởng|lệ phí|miễn phí|phí đăng ký"
+    r"|报名费|参赛费|打印费|免费|费用|奖金|参加費|登録料|応募料|無料|賞金|副賞", re.I)
+# CJK dates are often adjacent to words or split by inline HTML, with no word boundary.
+CJK_DATE = r"(?<!\d)(?:20\d{2}\s*年\s*)?(?:0?[1-9]|1[0-2])\s*月\s*(?:0?[1-9]|[12]\d|3[01])\s*日"
+DATE_RE = re.compile(DATE + "|" + CJK_DATE, re.I)
 SOCIAL = ("facebook.com", "instagram.com", "linkedin.com")
 def host(url):
     return (urllib.parse.urlsplit(url).hostname or "").lower()
