@@ -1,18 +1,8 @@
 {
-  "checkedAt": "2026-12-20T03:56:34Z",
+  "checkedAt": "2026-12-20T04:05:56Z",
   "sourcesChecked": 42,
-  "ok": 34,
+  "ok": 36,
   "errors": [
-    {
-      "source": "ArchUp Competitions",
-      "url": "https://archup.net/competitions/",
-      "reason": "<urlopen error [Errno 101] Network is unreachable>"
-    },
-    {
-      "source": "Architecture MasterPrize",
-      "url": "https://architectureprize.com/",
-      "reason": "<urlopen error timed out>"
-    },
     {
       "source": "AwardWatch Architecture",
       "url": "https://www.awardwatch.net/categories/architecture",
@@ -78,14 +68,14 @@
     {
       "source": "ArchUp Competitions",
       "url": "https://archup.net/competitions/",
-      "status": "error",
-      "message": "<urlopen error [Errno 101] Network is unreachable>"
+      "status": "ok",
+      "candidatesAdded": 0
     },
     {
       "source": "Architecture MasterPrize",
       "url": "https://architectureprize.com/",
-      "status": "error",
-      "message": "<urlopen error timed out>"
+      "status": "ok",
+      "candidatesAdded": 0
     },
     {
       "source": "AwardWatch Architecture",
@@ -151,7 +141,7 @@
       "source": "ICC AUA Competitions",
       "url": "https://competitions.iccaua.com/",
       "status": "ok",
-      "candidatesAdded": 0
+      "candidatesAdded": 1
     },
     {
       "source": "IIDA Competitions",
@@ -298,7 +288,7 @@
       "candidatesAdded": 0
     }
   ],
-  "newCandidates": 5,
+  "newCandidates": 6,
   "candidatesInFeed": 49,
   "mode": "discovery_only",
   "health": "partial"
