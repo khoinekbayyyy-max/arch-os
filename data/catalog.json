@@ -2372,6 +2372,57 @@
       "feeSource": "https://isarch.org/award/",
       "notes": "CÓ LỆ PHÍ. Phí student theo từng hồ sơ: 90 USD early bird đến 31/01/2027; 100 USD regular đến 02/05; 120 USD late đến 27/06; 150 USD final đến 04/07. Nếu được preselect vào vòng 2, thu thêm 20 USD/student đến 31/08/2027. Đây là khoản vòng sau bắt buộc cho bài được chọn, không phải phí tùy chọn; VAT/phụ phí không thấy nêu. Cổng đăng ký đóng 04/07/2027 lúc 23:59 EDT; đây là hạn đăng ký, trang không tách riêng hạn nộp dự án.",
       "organizerUrl": "https://isarch.org/award/"
+    },
+    {
+      "id": "dey-memorial-2027",
+      "name": "Dey Memorial Competition — Memorial Architecture",
+      "type": "Competition",
+      "region": "Quốc tế",
+      "theme": "Kiến trúc tưởng niệm · Không gian công cộng",
+      "edition": "2026–2027",
+      "origin": "ngoai-danh-muc",
+      "verified": true,
+      "accepting": true,
+      "verifiedAt": "2026-12-21",
+      "source": "https://www.lion-sun.de/competition",
+      "verificationUrl": "https://www.lion-sun.de/competition",
+      "registrationUrl": "https://www.lion-sun.de/competition",
+      "deadline": {
+        "kind": "submission",
+        "date": "2027-01-09",
+        "precision": "date_only",
+        "timezone": "BTC không công bố giờ/múi giờ trên trang cuộc thi."
+      },
+      "milestones": [
+        {
+          "date": "2026-12-22",
+          "kind": "registration",
+          "label": "Đóng đăng ký — cần mã dự thi"
+        },
+        {
+          "date": "2027-01-09",
+          "kind": "submission",
+          "label": "Hạn nộp bảng dự thi"
+        },
+        {
+          "date": "2027-03-21",
+          "kind": "results",
+          "label": "Công bố kết quả"
+        }
+      ],
+      "eligibilityClass": "year3_eligible",
+      "eligibility": "Mở cho mọi người trên toàn thế giới, gồm sinh viên; cá nhân hoặc nhóm tối đa 5 người; không yêu cầu chứng chỉ hành nghề.",
+      "eligibilityBasis": "BTC chính thức ghi rõ sinh viên được tham gia, cá nhân/nhóm tối đa 5 người, không yêu cầu giấy phép hành nghề; không giới hạn quốc gia.",
+      "eligibilitySource": "https://www.lion-sun.de/competition",
+      "fee": "Miễn phí — BTC xác nhận không thu phí đăng ký hoặc dự thi.",
+      "feeSource": "https://www.lion-sun.de/competition",
+      "notes": "MIỄN PHÍ. BTC xác nhận entry fee none; mở cho sinh viên quốc tế. Đăng ký đóng 22/12/2026, nộp bài riêng đến 09/01/2027; BTC không công bố giờ/múi giờ. Hạng mục kiến trúc tưởng niệm: một bảng 100 × 70 cm, PDF một trang, tiếng Anh; cuộc thi một vòng, ẩn danh. Chủ đề tưởng niệm các nạn nhân trong sự kiện tại Iran tháng 01/2026; cần xử lý đề tài với sự tôn trọng và không dùng hình ảnh bạo lực.",
+      "deliverables": "Một PDF một trang 100 × 70 cm ngang, tối đa 10 MB; thể hiện mặt bằng, mặt đứng, mặt cắt, ý tưởng, phối cảnh, đường đi/ánh sáng/kết cấu/vật liệu và bối cảnh; thuyết minh tiếng Anh tối đa 300 từ; chỉ dùng mã dự thi, không lộ danh tính.",
+      "organizerUrl": "https://www.lion-sun.de/competition",
+      "watchMonths": [
+        12,
+        1
+      ]
     }
   ],
   "provisionalPolicy": "Các cuộc thi chưa có lịch mới: màu xanh lá, thông tin dự kiến dựa trên mốc 2026 hoặc khoảng tháng trong tài liệu lịch sử; không thể coi là thời hạn chính thức. Không đặt ngày tùy ý."
