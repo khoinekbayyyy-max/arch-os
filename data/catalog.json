@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "verifiedAt": "2026-12-20",
+  "verifiedAt": "2026-12-21",
   "disclaimer": "Phân loại dành cho người học kiến trúc năm 3 tại Việt Nam. Màu đỏ/xanh theo điều kiện ngành học ở hạng mục được nêu, cần kiểm tra từng mùa. Chỉ ngày verified và deadline.date mới lên ô lịch; ngày chưa chắc chắn không đặt mốc giả.",
   "items": [
     {
@@ -97,13 +97,13 @@
       "type": "Competition",
       "region": "Việt Nam",
       "theme": "Kiến trúc · Nội thất",
-      "verified": false,
+      "verified": true,
       "source": "https://ayda.com.vn/",
-      "notes": "CHƯA XÁC MINH LỆ PHÍ. Chưa xác minh lệ phí. Đối tượng được đối chiếu theo thể lệ đã biết; cần kiểm tra lại khi có mùa giải mới.",
+      "notes": "Chưa xác minh lệ phí. Trang BTC hiện công bố AYDA Awards 2026 với hạn nộp 01/12/2026; hạn đã qua tại ngày kiểm tra 21/12/2026. Điều kiện sinh viên kiến trúc/nội thất tại Việt Nam được xác nhận ở FAQ; không tìm thấy biểu phí mùa hiện tại trên các trang đã đọc. Không suy diễn mùa kế tiếp.",
       "origin": "danh-muc-goc",
       "eligibilityClass": "year3_eligible",
-      "eligibilityBasis": "Cuộc thi dành cho sinh viên kiến trúc và nội thất; mùa AYDA Việt Nam 2026 đã đóng ngày 01/12/2026.",
-      "eligibilitySource": "https://ayda.com.vn/",
+      "eligibilityBasis": "FAQ chính thức AYDA Việt Nam xác nhận đối tượng là sinh viên kiến trúc/nội thất tại các trường cao đẳng, đại học trên toàn quốc; không loại sinh viên năm cuối nếu nộp trước thời điểm tốt nghiệp.",
+      "eligibilitySource": "https://ayda.com.vn/faqs/",
       "watchMonths": [
         6,
         7,
@@ -118,7 +118,17 @@
         "source": "https://ayda.com.vn/thiet-ke-kien-truc/",
         "notes": "Hạn nộp AYDA 2026 23:59 giờ Việt Nam, chỉ để tham khảo mùa kế tiếp."
       },
-      "fee": "Chưa xác minh lệ phí."
+      "fee": "Chưa xác minh lệ phí.",
+      "edition": "2026/27",
+      "accepting": false,
+      "verifiedAt": "2026-12-21",
+      "eligibility": "Sinh viên cao đẳng/đại học đang theo học kiến trúc hoặc nội thất tại Việt Nam; FAQ chính thức xác nhận cả sinh viên năm cuối có thể tham gia nếu nộp trước thời điểm tốt nghiệp. Sinh viên năm 3 đáp ứng điều kiện học năm.",
+      "deadline": {
+        "kind": "submission",
+        "date": "2026-12-01",
+        "precision": "date_only",
+        "timezone": "BTC không công bố giờ/múi giờ trên trang đăng ký."
+      }
     },
     {
       "id": "jc",
@@ -986,16 +996,18 @@
       "deadline": {
         "kind": "submission",
         "date": "2027-03-29",
-        "precision": "date_only"
+        "precision": "date_only",
+        "timezone": "BTC không công bố giờ/múi giờ trên trang thể lệ."
       },
-      "verifiedAt": "2026-12-03",
+      "verifiedAt": "2026-12-21",
       "verificationUrl": "https://competitions.iccaua.com/IADC",
       "eligibilityClass": "year3_eligible",
-      "eligibilityBasis": "Hạng mục sinh viên; tối thiểu một thành viên học ngành liên quan kiến trúc, quy hoạch, nội thất, cảnh quan.",
+      "eligibilityBasis": "Trang chính thức IADC2027 xác nhận cuộc thi quốc tế dành cho sinh viên, cá nhân hoặc nhóm tối đa 4 người, dự án kiến trúc/đô thị ở bất kỳ quốc gia nào.",
       "eligibilitySource": "https://competitions.iccaua.com/IADC",
       "fee": "Có lệ phí — 25 EUR đến hết 28/02/2027; kiểm tra phí giai đoạn sau.",
       "watchMonths": [],
-      "notes": "CÓ LỆ PHÍ. 25 EUR đến hết 28/02/2027; kiểm tra phí giai đoạn sau. Đã xác nhận ngày nộp trên trang BTC; chưa xác nhận giờ và múi giờ. Phí: https://competitions.iccaua.com/IADC/Registration"
+      "notes": "CÓ LỆ PHÍ. 25 EUR cho mỗi dự án đến hết 28/02/2027; một khoản cho mỗi dự án dù cá nhân hay nhóm tối đa 4 người. Phải thanh toán trước khi nộp; phí các giai đoạn sau chưa xác minh. Hạn nộp 29/03/2027; BTC không công bố giờ/múi giờ. Sinh viên toàn cầu, kiến trúc và thiết kế đô thị.",
+      "eligibility": "Sinh viên toàn cầu; cá nhân hoặc nhóm tối đa 4 người; lĩnh vực kiến trúc và thiết kế đô thị; dự án học thuật, ý niệm hoặc đã xây dựng đều được chấp nhận."
     },
     {
       "id": "iida-student-2027",
@@ -2247,6 +2259,124 @@
       ],
       "origin": "ngoai-danh-muc",
       "notes": "Mùa 2026 nhận đăng ký từ 01/07 đến 25/09. Mốc tháng 3/2027 là công bố kết quả, chưa có hạn dự thi mùa sau."
+    },
+    {
+      "id": "dbew-2027",
+      "name": "DBEW Award 2027 — 2nd Edition",
+      "region": "Quốc tế",
+      "type": "Competition",
+      "origin": "ngoai-danh-muc",
+      "verified": true,
+      "verifiedAt": "2026-12-21",
+      "accepting": true,
+      "eligibilityClass": "year3_eligible",
+      "watchMonths": [
+        12,
+        1,
+        2
+      ],
+      "theme": "Không gian · Kiến trúc · Thiết kế liên ngành",
+      "edition": "2027 (lần 2)",
+      "source": "https://www.dbewaward.com/?lang=en",
+      "verificationUrl": "https://www.dbewaward.com/how-to-apply/submission-guideline",
+      "registrationUrl": "https://dbew.awardsplatform.com/",
+      "deadline": {
+        "kind": "submission",
+        "date": "2027-02-14",
+        "time": "23:59",
+        "timezone": "KST (UTC+9)",
+        "isoUtc": "2027-02-14T14:59:00Z"
+      },
+      "milestones": [
+        {
+          "date": "2026-12-01",
+          "kind": "registration_open",
+          "label": "Mở nhận bài"
+        },
+        {
+          "date": "2027-02-14",
+          "kind": "submission",
+          "label": "Đóng nhận bài 23:59 KST"
+        },
+        {
+          "date": "2027-04-01",
+          "kind": "results",
+          "label": "Công bố kết quả trong tháng 04/2027"
+        }
+      ],
+      "eligibility": "Sinh viên đại học/cao học các ngành thiết kế trên toàn thế giới, gồm kiến trúc; cá nhân hoặc nhóm tối đa 4 sinh viên. Mỗi bài phải có ít nhất một giảng viên hướng dẫn; sinh viên ngành khác chỉ nộp sản phẩm từ khóa học/workshop thiết kế.",
+      "eligibilityBasis": "Thể lệ chính thức 2027 xác nhận sinh viên thiết kế toàn cầu, ngành không liên quan có thể nộp sản phẩm từ khóa học/workshop thiết kế; nhóm tối đa 4 và bắt buộc nêu giảng viên hướng dẫn. Sinh viên kiến trúc năm 3 đủ điều kiện.",
+      "eligibilitySource": "https://www.dbewaward.com/how-to-apply/submission-guideline",
+      "fee": "Có lệ phí — 30 USD/mỗi bài dự thi (per entry), không phải mỗi người; cá nhân/nhóm tối đa 4 người cùng một bài trả một khoản. Không nêu VAT hoặc phụ phí; không hoàn lại.",
+      "feeSource": "https://www.dbewaward.com/how-to-apply/terms",
+      "notes": "CÓ LỆ PHÍ. 30 USD/mỗi bài dự thi, không phải mỗi thành viên; nhóm tối đa 4 người nộp chung một bài trả một khoản. Thanh toán theo hóa đơn sau khi gửi bài và phải hoàn tất trước hạn; không hoàn phí. Không thấy VAT/phụ phí được nêu. Nhận bài 01/12/2026–14/02/2027 23:59 KST (UTC+9); kết quả tháng 04/2027. BTC: Kookmin University và ADI Design Museum.",
+      "deliverables": "Một ảnh chính JPG/PNG; portfolio PDF A3 ngang tối đa 10 trang; mô tả tiếng Anh; video URL tối đa 1 phút. Khai báo việc sử dụng AI tạo sinh.",
+      "organizerUrl": "https://www.dbewaward.com/how-to-apply/terms"
+    },
+    {
+      "id": "isarch-2027",
+      "name": "ISARCH Award 2027 — Student Division",
+      "region": "Quốc tế",
+      "type": "Competition",
+      "origin": "ngoai-danh-muc",
+      "verified": true,
+      "verifiedAt": "2026-12-21",
+      "accepting": true,
+      "eligibilityClass": "year3_eligible",
+      "watchMonths": [
+        12,
+        1,
+        2
+      ],
+      "theme": "Kiến trúc · Thiết kế đa ngành",
+      "edition": "2027",
+      "source": "https://isarch.org/award/",
+      "verificationUrl": "https://isarch.org/award/",
+      "deadline": {
+        "kind": "registration",
+        "date": "2027-07-04",
+        "time": "23:59",
+        "timezone": "EDT (UTC−4)"
+      },
+      "milestones": [
+        {
+          "date": "2027-01-31",
+          "kind": "registration",
+          "label": "Hạn early bird — Student USD 90"
+        },
+        {
+          "date": "2027-05-02",
+          "kind": "registration",
+          "label": "Hạn regular — Student USD 100"
+        },
+        {
+          "date": "2027-06-27",
+          "kind": "registration",
+          "label": "Hạn late — Student USD 120"
+        },
+        {
+          "date": "2027-07-04",
+          "kind": "registration",
+          "label": "Hạn final — Student USD 150"
+        },
+        {
+          "date": "2027-08-31",
+          "kind": "second_round_fee",
+          "label": "Hạn phí chấm vòng 2 — Student USD 20 nếu được preselect"
+        },
+        {
+          "date": "2027-10-01",
+          "kind": "results",
+          "label": "Công bố người thắng"
+        }
+      ],
+      "eligibility": "Sinh viên toàn cầu trên 16 tuổi thuộc chương trình thiết kế liên quan; sinh viên mới tốt nghiệp trong vòng 2 năm được tham gia hạng mục student. Cá nhân hoặc nhóm.",
+      "eligibilityBasis": "Trang chính thức 2027 mở cho sinh viên toàn cầu trên 16 tuổi; sinh viên các chương trình thiết kế liên quan, dự án không quá 5 năm. Sinh viên kiến trúc năm 3 đủ điều kiện.",
+      "eligibilitySource": "https://isarch.org/award/",
+      "fee": "Có lệ phí — Student: 90 USD/hồ sơ đến 31/01/2027; 100 USD từ 01/02–02/05; 120 USD từ 03/05–27/06; 150 USD từ 28/06–04/07. Nếu được preselect, phí chấm vòng 2 thêm 20 USD/student đến 31/08/2027. Mỗi bài/hồ sơ; không thấy VAT/phụ phí.",
+      "feeSource": "https://isarch.org/award/",
+      "notes": "CÓ LỆ PHÍ. Phí student theo từng hồ sơ: 90 USD early bird đến 31/01/2027; 100 USD regular đến 02/05; 120 USD late đến 27/06; 150 USD final đến 04/07. Nếu được preselect vào vòng 2, thu thêm 20 USD/student đến 31/08/2027. Đây là khoản vòng sau bắt buộc cho bài được chọn, không phải phí tùy chọn; VAT/phụ phí không thấy nêu. Cổng đăng ký đóng 04/07/2027 lúc 23:59 EDT; đây là hạn đăng ký, trang không tách riêng hạn nộp dự án.",
+      "organizerUrl": "https://isarch.org/award/"
     }
   ],
   "provisionalPolicy": "Các cuộc thi chưa có lịch mới: màu xanh lá, thông tin dự kiến dựa trên mốc 2026 hoặc khoảng tháng trong tài liệu lịch sử; không thể coi là thời hạn chính thức. Không đặt ngày tùy ý."
