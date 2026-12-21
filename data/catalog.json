@@ -112,12 +112,6 @@
         10,
         11
       ],
-      "historicalDeadline": {
-        "date": "2026-12-01",
-        "kind": "submission",
-        "source": "https://ayda.com.vn/thiet-ke-kien-truc/",
-        "notes": "Hạn nộp AYDA 2026 23:59 giờ Việt Nam, chỉ để tham khảo mùa kế tiếp."
-      },
       "fee": "Chưa xác minh lệ phí.",
       "edition": "2026/27",
       "accepting": false,
@@ -2336,7 +2330,8 @@
         "kind": "registration",
         "date": "2027-07-04",
         "time": "23:59",
-        "timezone": "EDT (UTC−4)"
+        "timezone": "EDT (UTC−4)",
+        "isoUtc": "2027-07-05T03:59:00Z"
       },
       "milestones": [
         {
