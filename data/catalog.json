@@ -13,7 +13,7 @@
       "verified": true,
       "accepting": true,
       "eligibility": "Sinh viên đại học hoặc thạc sĩ năm 1–6 ngành kiến trúc và lĩnh vực liên quan; cần thuê bao ArchDaily Campus đang hoạt động.",
-      "fee": "Không thu phí dự thi bổ sung; cần thuê bao ArchDaily Campus.",
+      "fee": "Có lệ phí — Cần thuê bao ArchDaily Campus đang hoạt động; không thu phí dự thi bổ sung. Giá thuê bao/VAT chưa xác minh từ trang thể lệ đã kiểm tra.",
       "deadline": {
         "kind": "submission",
         "date": "2027-01-31",
@@ -23,7 +23,7 @@
       },
       "source": "https://www.archdaily.com/campus/awards/2027/terms-conditions",
       "verifiedAt": "2026-12-03",
-      "notes": "CÓ ĐIỀU KIỆN TRẢ PHÍ. Cần thuê bao ArchDaily Campus; không thu phí dự thi bổ sung. Nguồn trực tiếp BTC. 01 dự án bằng tiếng Anh; không nhận dự án tạo hoàn toàn bằng AI.",
+      "notes": "CÓ LỆ PHÍ. Thuê bao ArchDaily Campus là điều kiện bắt buộc để dự thi; đây không phải miễn phí hoàn toàn. Không thu thêm phí nộp bài theo trang BTC. Cần thuê bao ArchDaily Campus; không thu phí dự thi bổ sung. Nguồn trực tiếp BTC. 01 dự án bằng tiếng Anh; không nhận dự án tạo hoàn toàn bằng AI.",
       "origin": "ngoai-danh-muc",
       "eligibilityClass": "year3_eligible",
       "eligibilityBasis": "Năm 1–6 ngành kiến trúc và các ngành thiết kế được nêu; yêu cầu thuê bao ArchDaily Campus.",
@@ -1782,7 +1782,7 @@
       "eligibilityClass": "year3_eligible",
       "eligibilityBasis": "Thể lệ đăng lại cho phép sinh viên đại học và sau đại học quốc tế. Tối đa 3 thí sinh và 2 giảng viên hướng dẫn.",
       "eligibilitySource": "https://www.shejijingsai.com/2026/05/1540786.html",
-      "fee": "Có điều kiện trả phí. Không thu riêng phí đăng ký. Phải trả tiền in bản vẽ để nhận mã dự thi, chưa rõ số tiền.",
+      "fee": "Có lệ phí — Không thu phí đăng ký riêng nhưng bắt buộc trả tiền in bản vẽ để nhận mã dự thi; số tiền chưa xác minh.",
       "deadline": {
         "kind": "submission",
         "date": "2026-12-30",
@@ -1794,7 +1794,7 @@
       "reviewedAt": "2026-12-20",
       "watchMonths": [],
       "origin": "ngoai-danh-muc",
-      "notes": "Gửi 1 bảng A0 dọc dạng JPG dưới 50 MB, thuyết minh và hồ sơ kèm theo. Giải nhất 80.000 CNY trước thuế. Bản đăng lại ghi hạn trước 17:00 giờ Bắc Kinh. Kiểm tra thông báo của tạp chí The Architect trước khi trả tiền in.",
+      "notes": "CÓ LỆ PHÍ. Điều kiện trả phí bắt buộc là in bản vẽ theo quy trình BTC; chưa xác minh số tiền. Gửi 1 bảng A0 dọc dạng JPG dưới 50 MB, thuyết minh và hồ sơ kèm theo. Giải nhất 80.000 CNY trước thuế. Bản đăng lại ghi hạn trước 17:00 giờ Bắc Kinh. Kiểm tra thông báo của tạp chí The Architect trước khi trả tiền in.",
       "organizerUrl": "https://jzss.cbpt.cnki.net/portal",
       "announcementUrl": "https://mp.weixin.qq.com/s?__biz=MzA5NDI4ODExMA==&mid=2650510791&idx=2&sn=1717dc2d0ca22fc3c337932bb949f63d"
     },
@@ -1868,7 +1868,7 @@
       "eligibilityClass": "needs_review",
       "eligibilityBasis": "Sinh viên chính quy đến 25 tuổi, cá nhân hoặc nhóm tối đa 4 người cùng trường. Cuộc thi cấp quốc gia, chưa rõ có nhận trường ngoài Trung Quốc. Cần xác nhận trước khi đóng phí.",
       "eligibilitySource": "https://www.ciid.com.cn/news/news_info?article_id=4291",
-      "fee": "Có lệ phí 100 CNY/bảng. Nộp 1–5 bảng, thanh toán qua WeChat và không hoàn lại.",
+      "fee": "Có lệ phí — 100 CNY/bảng; nộp 1–5 bảng, thanh toán qua WeChat, không hoàn lại.",
       "deadline": {
         "kind": "registration",
         "date": "2027-07-15",
@@ -1879,7 +1879,7 @@
       "verifiedAt": "2026-12-20",
       "watchMonths": [],
       "origin": "ngoai-danh-muc",
-      "notes": "Khi đăng ký cần có liên kết hồ sơ trên Baidu Netdisk. Mỗi bảng dọc 590 × 820 mm, định dạng JPG 300 dpi, không để lộ tên hoặc trường trên bảng.",
+      "notes": "CÓ LỆ PHÍ. Phí tính theo bảng dự thi, không phải theo người. Khi đăng ký cần có liên kết hồ sơ trên Baidu Netdisk. Mỗi bảng dọc 590 × 820 mm, định dạng JPG 300 dpi, không để lộ tên hoặc trường trên bảng.",
       "registrationUrl": "https://www.ciid.com.cn/prize/prize_sign_up?prize_id=77"
     },
     {
@@ -2046,7 +2046,7 @@
       "eligibilityClass": "needs_review",
       "eligibilityBasis": "Không giới hạn ngành hay năm học. Phải có đầu mối liên lạc tại Nhật và làm hồ sơ, đăng ký, trao đổi bằng tiếng Nhật.",
       "eligibilitySource": "https://www.udc.or.jp/relays/download/347/2244/440/0/?file=/files/libs/8185/202611181137305361.pdf",
-      "fee": "Có lệ phí 5.000 JPY. Không hoàn lại. BTC cấp mã đăng ký sau khi xác nhận thanh toán.",
+      "fee": "Có lệ phí — 5.000 JPY/hồ sơ; không hoàn lại.",
       "deadline": {
         "kind": "submission",
         "date": "2027-03-11",
@@ -2057,7 +2057,7 @@
       "verifiedAt": "2026-12-20",
       "watchMonths": [],
       "origin": "ngoai-danh-muc",
-      "notes": "Đăng ký đến 04/03/2027. Nên thanh toán sớm vì có thể mất vài ngày mới được cấp mã. BTC cần nhận đủ bảng, tệp số và giấy xác nhận tác giả.",
+      "notes": "CÓ LỆ PHÍ. Phí theo hồ sơ; BTC cấp mã sau khi xác nhận thanh toán. Đăng ký đến 04/03/2027. Nên thanh toán sớm vì có thể mất vài ngày mới được cấp mã. BTC cần nhận đủ bảng, tệp số và giấy xác nhận tác giả.",
       "milestones": [
         {
           "kind": "registration",
