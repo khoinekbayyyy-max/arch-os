@@ -2423,6 +2423,37 @@
         12,
         1
       ]
+    },
+    {
+      "id": "archconcept-2026",
+      "name": "ArchConcept 2026 — Architectural Environment. Human Scale",
+      "edition": "VI / 2026–2027",
+      "type": "Competition",
+      "region": "Quốc tế",
+      "theme": "Kiến trúc · Quy hoạch · Phục hồi di sản · Thiết kế môi trường kiến trúc",
+      "verified": true,
+      "accepting": true,
+      "eligibility": "Sinh viên đại học và cao đẳng; cá nhân hoặc nhóm sáng tạo tối đa 3 người. Thể lệ không nêu giới hạn quốc tịch; sinh viên Việt Nam năm 3 thuộc nhóm sinh viên đại học được nêu.",
+      "fee": "Miễn phí — BTC xác nhận participation is free of charge; không nêu VAT hoặc phụ phí.",
+      "deadline": {
+        "kind": "submission",
+        "date": "2027-02-10",
+        "precision": "date_only",
+        "timezone": "BTC không công bố giờ hoặc múi giờ chốt."
+      },
+      "source": "https://www.spbgasu.ru/en/university/faculties-and-departments/archconcept-2026/",
+      "verificationUrl": "https://www.spbgasu.ru/upload/medialibrary/eb6/3mhay612wvdwjz83qf4b5qmohak5uql6/Regulations-2026.pdf",
+      "verifiedAt": "2026-12-22",
+      "notes": "MIỄN PHÍ. Thể lệ VI xác nhận không thu phí; nhận bài điện tử bằng PDF theo template, tiếng Anh hoặc Nga; tối đa 1 tác phẩm mỗi hạng mục/đội. Nhóm tối đa 3 người. Đăng ký và nộp bài cùng giai đoạn 10/12/2026–10/02/2027; BTC không công bố giờ/múi giờ chốt. Triển lãm 05–13/03/2027; công bố giải 12/03/2027. Nguồn BTC SPbGASU, đồng tổ chức Zhengzhou University và St Petersburg Union of Architects.",
+      "origin": "ngoai-danh-muc",
+      "eligibilityClass": "year3_eligible",
+      "eligibilityBasis": "Thể lệ chính thức mở cho university and college students; không đặt giới hạn năm học hoặc quốc tịch. Năm 3 thuộc nhóm sinh viên đại học.",
+      "eligibilitySource": "https://www.spbgasu.ru/upload/medialibrary/eb6/3mhay612wvdwjz83qf4b5qmohak5uql6/Regulations-2026.pdf",
+      "watchMonths": [
+        12,
+        1,
+        2
+      ]
     }
   ],
   "provisionalPolicy": "Các cuộc thi chưa có lịch mới: màu xanh lá, thông tin dự kiến dựa trên mốc 2026 hoặc khoảng tháng trong tài liệu lịch sử; không thể coi là thời hạn chính thức. Không đặt ngày tùy ý."
