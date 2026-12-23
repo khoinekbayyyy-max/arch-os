@@ -191,7 +191,7 @@ test('No green forecast on archived contests or second future year',async()=>{
 });
 test('Year-3 calendar view excludes graduation-only entries',async()=>{
   await ready;const q=sandbox.__qa;
-  q.state.month='2027-08';q.state.calendarOnlyYear3=true;q.calendarView();
+  q.state.month='2027-09';q.state.calendarOnlyYear3=true;q.calendarView();
   const html=element('app').innerHTML;
   assert.match(html,/Architecture MasterPrize/);
   assert.doesNotMatch(html,/Tamayouz — International Graduation/);
