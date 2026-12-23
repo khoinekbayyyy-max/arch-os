@@ -1997,27 +1997,50 @@
       "verified": true,
       "accepting": true,
       "eligibilityClass": "year3_eligible",
-      "eligibilityBasis": "BTC mời sinh viên đại học trên thế giới; bảng 2 dành cho năm 3–5; cá nhân hoặc nhóm tối đa 3.",
+      "eligibilityBasis": "Trang BTC chia giải thành Category 1 (năm 1–2) và Category 2 (năm 3–5), nêu chào đón các trường trên toàn thế giới; entry type solo hoặc group up to 3.",
       "eligibilitySource": "https://www.mindrain.org/competition/the-architecture-of-play",
-      "fee": "Có lệ phí — chưa xác minh mức phí quốc tế hiện hành. BTC có lựa chọn cá nhân/nhóm và hạng mục có hoặc không có giải tiền; giảm 35% cho đăng ký tập thể từ 30 người cùng trường theo điều kiện BTC.",
+      "fee": "Có lệ phí — Indian solo regular ₹699 đến 15/12/2026 (đã qua); mức International không hiển thị trên trang công khai. Group discount 35% cho 30+ người cùng trường qua đại diện được công nhận.",
       "deadline": {
         "kind": "submission",
         "date": "2027-01-20",
-        "precision": "date_only"
+        "precision": "date_only",
+        "timezone": "BTC không công bố giờ/múi giờ chốt."
       },
       "milestones": [
         {
+          "date": "2026-08-10",
           "kind": "registration",
+          "label": "Mở early bird registration"
+        },
+        {
+          "date": "2026-09-16",
+          "kind": "registration",
+          "label": "Mở regular registration"
+        },
+        {
+          "date": "2026-12-15",
+          "kind": "registration",
+          "label": "Bắt đầu last-minute registration"
+        },
+        {
           "date": "2027-01-05",
-          "label": "Hạn đăng ký cuối"
+          "kind": "registration",
+          "label": "Đóng last-minute registration"
+        },
+        {
+          "date": "2027-01-20",
+          "kind": "submission",
+          "label": "Hạn nộp bài; giờ/múi giờ chưa công bố"
         }
       ],
       "source": "https://www.mindrain.org/competition/the-architecture-of-play",
       "verificationUrl": "https://www.mindrain.org/competition/the-architecture-of-play",
-      "verifiedAt": "2026-12-16",
+      "verifiedAt": "2026-12-23",
       "watchMonths": [],
       "origin": "ngoai-danh-muc",
-      "notes": "CÓ LỆ PHÍ. Chưa xác minh mức phí quốc tế hiện hành; mức 699 INR hiển thị cho cá nhân Ấn Độ ở giai đoạn thường không áp dụng mặc định cho Việt Nam. Giờ và múi giờ chưa xác minh."
+      "notes": "CÓ LỆ PHÍ. Trang BTC công khai mức Indian solo regular ₹699, kết thúc 15/12/2026 (đã qua); mức International không hiển thị nên chưa xác minh phí áp dụng cho sinh viên Việt Nam. BTC nêu group discount flat 35% cho nhóm từ 30 người cùng trường, nhưng chỉ giảng viên/nhân sự được trường công nhận mới được yêu cầu; không áp dụng như giảm giá cá nhân. Hạn đăng ký last-minute 05/01/2027; hạn nộp 20/01/2027, không công bố giờ/múi giờ. Category 2 dành cho năm 3–5; đội tối đa 3 người. Giải tiền chỉ được nêu cho Group A; định nghĩa Group A và quyền nhận tiền của thí sinh quốc tế chưa rõ, cần xác minh với BTC.",
+      "feeSource": "https://www.mindrain.org/competition/the-architecture-of-play",
+      "eligibility": "Sinh viên năm 1–5 ngành kiến trúc hoặc thiết kế liên quan; Category 2 dành riêng cho sinh viên năm 3, 4, 5. Mở cho trường đại học, cao đẳng và design school toàn cầu; cá nhân hoặc nhóm tối đa 3 người."
     },
     {
       "id": "lagi-salt-lake-city-2027",
