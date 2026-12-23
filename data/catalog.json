@@ -2977,6 +2977,192 @@
       ],
       "deliverables": "Một bảng A1 dọc (594×841 mm) PDF và JPG; một hệ parametric Rhino/Grasshopper tạo tối đa 3 biến thể từ cùng một definition; ít nhất một mô hình STL fabrication-ready; mỗi biến thể nằm trong khối 7×7×7 inch. Hồ sơ jury phải ẩn danh. Prototype vật lý không bắt buộc.",
       "notes": "CÓ LỆ PHÍ. Early bird USD 30 trong 14–23/12/2026; standard USD 50 trong 24/12/2026–12/01/2027; last-minute USD 80 trong 13/01–20/02/2027. BTC chưa nêu rõ phí tính theo cá nhân hay đội; giới hạn nhóm tối đa 2 người nên cần xem checkout trước thanh toán. VAT/phụ phí không được nêu; phí không hoàn lại sau đăng ký. Đây là cuộc thi thiết kế sản phẩm/đồ vật, không phải cuộc thi kiến trúc công trình; đưa vào Radar như cơ hội thiết kế liên ngành vì mở cho sinh viên kiến trúc và có nội dung parametric design. Early bird kết thúc 23/12/2026, giờ chốt không công bố. Workshop Rhino & Grasshopper 09–11/01/2027 miễn phí cho người đã đăng ký, tham dự tự nguyện. Hạn đăng ký và nộp bài 20/02/2027, BTC không công bố giờ cụ thể."
+    },
+    {
+      "id": "aurelia-prize-space-urbanism-2027",
+      "name": "Aurelia Prize in Design for Space Urbanism",
+      "edition": "2027",
+      "type": "Competition",
+      "region": "Quốc tế",
+      "theme": "Kiến trúc không gian · Lunar urbanism · Hạ tầng định cư ngoài Trái Đất",
+      "verified": true,
+      "accepting": true,
+      "verifiedAt": "2026-12-23",
+      "origin": "ngoai-danh-muc",
+      "source": "https://www.aureliainstitute.org/prize",
+      "verificationUrl": "https://www.aureliainstitute.org/prize-rules",
+      "registrationUrl": "https://www.aureliainstitute.org/prize",
+      "eligibilitySource": "https://www.aureliainstitute.org/prize-rules",
+      "feeSource": "https://www.aureliainstitute.org/prize-faq",
+      "eligibilityClass": "year3_eligible",
+      "eligibility": "Mở toàn cầu cho người từ 18 tuổi trở lên. Sinh viên đang theo học chương trình undergraduate được nộp miễn phí; đội miễn phí khi mọi thành viên đều là undergraduate và có bằng chứng nhập học. Đội không giới hạn số người; một hồ sơ cho mỗi cá nhân/đội. Sinh viên năm 3 ngành Kiến trúc đáp ứng cấp học nếu đủ 18 tuổi.",
+      "eligibilityBasis": "Aurelia Institute official page and FAQ explicitly allow globally enrolled undergraduate students to submit free with proof of enrollment; minimum age 18; teams may have any number of members.",
+      "fee": "Miễn phí — cá nhân undergraduate hoặc đội mà tất cả thành viên đều undergraduate; các nhóm khác (graduate/professional/freelance) trả US$200/hồ sơ. Phí tính theo submission, không phải mỗi người; VAT/phụ phí không nêu.",
+      "deadline": {
+        "kind": "submission",
+        "date": "2027-01-15",
+        "time": "23:59",
+        "timezone": "GMT (UTC+0)",
+        "isoUtc": "2027-01-15T23:59:00Z"
+      },
+      "milestones": [
+        {
+          "date": "2026-10-27",
+          "kind": "registration",
+          "label": "Công bố mùa 2027; không yêu cầu pre-registration"
+        },
+        {
+          "date": "2027-01-15",
+          "kind": "submission",
+          "label": "Hạn nộp online 23:59 GMT"
+        },
+        {
+          "date": "2027-04-01",
+          "kind": "event",
+          "label": "Beyond the Cradle Conference tại MIT, tháng 4/2027; ngày cụ thể chưa công bố"
+        }
+      ],
+      "watchMonths": [
+        10,
+        11,
+        12,
+        1,
+        4
+      ],
+      "deliverables": "Một ảnh hero chính và tối đa 6 ảnh bổ sung; mô tả dự án tối đa 500 từ; một trang addendum trích dẫn công trình nền. Nội dung bằng tiếng Anh. Có thể đề xuất căn cứ mặt trăng, rover có người ở, trạm quỹ đạo, hạ tầng năng lượng/khai thác hoặc không gian công cộng.",
+      "notes": "MIỄN PHÍ. Cá nhân undergraduate hoặc đội mà mọi thành viên đều undergraduate được nộp miễn phí khi tải bằng chứng đang theo học; graduate-level, professional, freelance hoặc đội có thành viên không phải undergraduate trả US$200/hồ sơ. FAQ xác nhận phí tính theo submission, không phải mỗi người. Mở toàn cầu, tuổi tối thiểu 18; đội không giới hạn số người; một entry cho mỗi cá nhân/đội. Không cần đăng ký trước; hoàn tất submission form trước 15/01/2027 lúc 23:59 GMT. Hồ sơ gồm 1 hero image + tối đa 6 ảnh, mô tả tối đa 500 từ và một trang addendum trích dẫn. Giải lớn tối đa US$100.000, chia sẻ theo đội; quyền nhận giải của từng thành viên theo quy chế."
+    },
+    {
+      "id": "aigc-asia-world-university-2027",
+      "name": "World University AIGC Creative Competition — Historic Buildings",
+      "edition": "2027",
+      "type": "Competition",
+      "region": "Quốc tế",
+      "theme": "Di sản kiến trúc · AIGC Poster · AI Film",
+      "verified": true,
+      "accepting": true,
+      "verifiedAt": "2026-12-23",
+      "origin": "ngoai-danh-muc",
+      "source": "https://www.aigcasia.org/events/world-university-aigc-2027?lang=en",
+      "verificationUrl": "https://www.aigcasia.org/events/world-university-aigc-2027?lang=en",
+      "registrationUrl": "https://www.aigcasia.org/events/world-university-aigc-2027?lang=en",
+      "eligibilitySource": "https://www.aigcasia.org/events/world-university-aigc-2027?lang=en",
+      "feeSource": "https://www.aigcasia.org/events/world-university-aigc-2027?lang=en",
+      "eligibilityClass": "year3_eligible",
+      "eligibility": "Sinh viên đang theo học chương trình đại học, sau đại học hoặc associate degree tại các trường trên toàn thế giới; cá nhân hoặc nhóm 2–5 người, được ghép đội liên trường/liên quốc gia. Sinh viên năm 3 HCMUT thuộc nhóm undergraduate. Mỗi cá nhân/đội được nộp tối đa 3 tác phẩm ở mỗi track.",
+      "eligibilityBasis": "Trang chính thức AIGC ASIA, mục Participant Eligibility/FAQ, ghi global undergraduate, graduate and associate-degree students; individual or 2–5-person teams; cross-school/cross-country teams allowed.",
+      "fee": "Miễn phí — sinh viên đại học/sau đại học/associate degree được tham gia không thu phí. Tối đa 3.000 Zopia creative credits miễn phí qua 3 kỳ; không nêu VAT hoặc phụ phí dự thi.",
+      "deadline": {
+        "kind": "submission",
+        "date": "2027-03-31",
+        "time": "23:59:59",
+        "timezone": "Asia/Shanghai (UTC+8)",
+        "isoUtc": "2027-03-31T15:59:59Z"
+      },
+      "milestones": [
+        {
+          "date": "2026-11-28",
+          "kind": "registration",
+          "label": "Mở ưu tiên đăng ký 18:00 giờ Trung Quốc"
+        },
+        {
+          "date": "2026-12-31",
+          "kind": "registration",
+          "label": "Đóng ưu tiên đăng ký 23:59:59 UTC+8; thời gian ưu tiên nhận credits"
+        },
+        {
+          "date": "2027-01-01",
+          "kind": "stage",
+          "label": "Bắt đầu giai đoạn sáng tác và nộp bài"
+        },
+        {
+          "date": "2027-03-31",
+          "kind": "registration",
+          "label": "Đóng cửa sổ đăng ký cuối cùng 23:59:59 UTC+8"
+        },
+        {
+          "date": "2027-03-31",
+          "kind": "submission",
+          "label": "Hạn nộp cuối 23:59:59 UTC+8"
+        },
+        {
+          "date": "2027-04-01",
+          "kind": "stage",
+          "label": "Đánh giá và công bố công khai trong tháng 4"
+        },
+        {
+          "date": "2027-04-30",
+          "kind": "results",
+          "label": "Trao giải và trình chiếu tác phẩm"
+        }
+      ],
+      "watchMonths": [
+        11,
+        12,
+        1,
+        2,
+        3,
+        4
+      ],
+      "deliverables": "Hai track độc lập: Poster — JPG/PNG cạnh dài tối thiểu 3.000 px, poster đơn hoặc series 3–6 tấm; Film — MP4 30 giây–3 phút, cạnh ngắn tối thiểu 1.080 px, có phụ đề. Kèm 200–300 từ tiếng Anh hoặc 300–500 chữ Trung văn, prompt và generation records. Mỗi cá nhân/đội tối đa 3 tác phẩm mỗi track.",
+      "notes": "MIỄN PHÍ. BTC xác nhận sinh viên đại học, sau đại học và associate degree toàn cầu tham gia miễn phí; không thu entry fee. Ưu tiên đăng ký 28/11/2026 18:00–31/12/2026 23:59:59 (Asia/Shanghai); cửa sổ đăng ký tổng thể mở đến 31/03/2027 23:59:59. Giai đoạn sáng tác/nộp bài 01/01–31/03/2027; hạn cuối 31/03/2027 23:59:59 UTC+8. Đội 2–5 người, có thể liên trường/liên quốc gia; mỗi track tối đa 3 tác phẩm. Mỗi kỳ có thể nhận 1.000 credits (200 general +800 MiniMax), ba kỳ tối đa 3.000; credits hết hạn cuối mỗi kỳ. Giải thưởng mỗi track: Gold HK$20.000, Silver HK$8.000, Bronze HK$3.000, Merit HK$1.000. Kết quả tháng 4; trao giải 30/04/2027."
+    },
+    {
+      "id": "adf-design-award-2027",
+      "name": "ADF Design Award 2027",
+      "edition": "2027",
+      "type": "Competition",
+      "region": "Quốc tế",
+      "theme": "Kiến trúc · Thiết kế khách sạn · Thương mại & văn phòng · Không gian",
+      "verified": true,
+      "accepting": true,
+      "verifiedAt": "2026-12-23",
+      "origin": "ngoai-danh-muc",
+      "source": "https://www.adf.or.jp/english/compe/?id=1796704127-976861",
+      "verificationUrl": "https://www.adf.or.jp/english/compe/?id=1796704127-976861",
+      "registrationUrl": "https://11664.evalato.com/",
+      "eligibilitySource": "https://www.adf.or.jp/english/compe/?id=1796704127-976861",
+      "feeSource": "https://www.adf.or.jp/english/compe/?id=1796704127-976861",
+      "eligibilityClass": "needs_review",
+      "eligibility": "Mở quốc tế cho architects và designers. Trang chính thức công khai không nói rõ sinh viên đang theo học có được nộp độc lập hay cần tư cách chuyên môn; năm 3 kiến trúc chưa được xác nhận đủ điều kiện, cần hỏi ADF trước khi gửi.",
+      "eligibilityBasis": "Trang NPO Aoyama Design Forum xác nhận award quốc tế dành cho architects and designers, nhưng phần guidelines công khai không nêu rõ điều kiện sinh viên/tuổi/học vị.",
+      "fee": "Miễn phí — ADF xác nhận entry fee free of charge; giải thưởng đã bao gồm thuế theo thông báo. Không nêu VAT/phụ phí dự thi.",
+      "deadline": {
+        "kind": "submission",
+        "date": "2026-12-31",
+        "precision": "date_only",
+        "timezone": "Japan Standard Time (UTC+9); giờ chốt cụ thể không công bố."
+      },
+      "milestones": [
+        {
+          "date": "2026-08-17",
+          "kind": "registration",
+          "label": "Mở nhận bài"
+        },
+        {
+          "date": "2026-12-18",
+          "kind": "registration",
+          "label": "Hạn cũ — đã được gia hạn"
+        },
+        {
+          "date": "2026-12-31",
+          "kind": "submission",
+          "label": "Hạn mới theo thông báo BTC, JST; không công bố giờ"
+        },
+        {
+          "date": "2027-03-02",
+          "kind": "results",
+          "label": "Công bố kết quả"
+        }
+      ],
+      "watchMonths": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "notes": "MIỄN PHÍ. NPO Aoyama Design Forum xác nhận không thu entry fee; các khoản giải thưởng đã bao gồm thuế. BTC gia hạn hạn nhận bài từ 18/12 sang 31/12/2026 (JST). Giải Grand Prize USD10.000 và hai Excellence Awards USD5.000 mỗi giải; kết quả 02/03/2027. Trang chính thức mô tả đối tượng là architects and designers nhưng không nói rõ sinh viên đại học có thể nộp độc lập hay không; vì vậy eligibilityClass=needs_review, chưa xếp sinh viên năm 3 vào nhóm đủ điều kiện. Cần xác nhận với ADF qua award@adf.or.jp trước khi đầu tư hồ sơ."
     }
   ],
   "provisionalPolicy": "Các cuộc thi chưa có lịch mới: màu xanh lá, thông tin dự kiến dựa trên mốc 2026 hoặc khoảng tháng trong tài liệu lịch sử; không thể coi là thời hạn chính thức. Không đặt ngày tùy ý."
