@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "verifiedAt": "2026-12-21",
+  "verifiedAt": "2026-12-23",
   "disclaimer": "Phân loại dành cho người học kiến trúc năm 3 tại Việt Nam. Màu đỏ/xanh theo điều kiện ngành học ở hạng mục được nêu, cần kiểm tra từng mùa. Chỉ ngày verified và deadline.date mới lên ô lịch; ngày chưa chắc chắn không đặt mốc giả.",
   "items": [
     {
@@ -401,7 +401,7 @@
       "theme": "Kiến trúc · Đô thị",
       "verified": true,
       "source": "https://architectureprize.com/prize-2/",
-      "notes": "CÓ LỆ PHÍ. Biểu phí AMP hiện hành nêu Student/Academic entry €76 hoặc US$80/hồ sơ; ưu đãi -25% đến 28/02/2027 và -15% đến 30/06/2027. Hạn cuối cùng 30/09/2027. BTC không công bố giờ chốt trên trang đã kiểm tra. Sinh viên 18+ toàn cầu được nộp vào hạng mục Student; VAT/phụ phí không được nêu.",
+      "notes": "CÓ LỆ PHÍ. Student/Academic entry có giá cơ bản €67 (US$80)/entry. BTC công bố early deadline 28/02/2027 (-25%), regular 30/06/2027 (-15%) và final 30/09/2027; trang phí không tách rõ số tiền Student sau các mức giảm nên không tự tính. Không có phí bổ sung cho thí sinh ngoài US/EU và không có phí dịch vụ người thắng; VAT không nêu. Hạng mục sinh viên được chấm riêng; người dự thi từ 18 tuổi, dự án concept/in-progress/realized trong 5 năm gần nhất.",
       "origin": "danh-muc-goc",
       "eligibilityClass": "year3_eligible",
       "eligibilityBasis": "AMP có hạng mục Student Architecture / Student profile, chấp nhận đồ án sinh viên và tác phẩm ý niệm, quốc tế.",
@@ -421,17 +421,24 @@
       "milestones": [
         {
           "date": "2027-02-28",
-          "kind": "early_submission",
-          "label": "Hạn ưu đãi nộp sớm (-25%)"
+          "kind": "registration",
+          "label": "Early Entry deadline (-25%)"
         },
         {
           "date": "2027-06-30",
-          "kind": "regular_submission",
-          "label": "Hạn nộp tiêu chuẩn (-15%)"
+          "kind": "registration",
+          "label": "Regular Entry deadline (-15%)"
+        },
+        {
+          "date": "2027-09-30",
+          "kind": "submission",
+          "label": "Final submission deadline"
         }
       ],
-      "verifiedAt": "2026-12-20",
-      "fee": "Có lệ phí — €76 hoặc US$80/hồ sơ Student/Academic theo biểu phí BTC; có ưu đãi theo mốc nộp sớm/tiêu chuẩn. Mức VAT/phụ phí không được nêu trên trang đã kiểm tra."
+      "verifiedAt": "2026-12-23",
+      "fee": "Có lệ phí — Student/Academic entry: €67 (US$80)/entry theo giá cơ bản; mỗi entry là một dự án/hồ sơ. BTC công bố mốc giảm giá -25%/-15% nhưng không tách rõ số tiền student sau giảm; không có phí thêm cho người ngoài US/EU và không có phí dịch vụ người thắng. VAT không nêu.",
+      "accepting": true,
+      "verificationUrl": "https://architectureprize.com/amp-faq-source/"
     },
     {
       "id": "aiac",
@@ -478,24 +485,57 @@
       "theme": "Kiến trúc xanh · Kết cấu · Mô hình",
       "verified": true,
       "eligibilityClass": "year3_eligible",
-      "eligibilityBasis": "Trường tổ chức công bố dành cho học sinh THPT và sinh viên các trường đại học/cao đẳng; có bảng sinh viên.",
-      "eligibilitySource": "https://www.hutech.edu.vn/khoaktxd/hoat-dong-sinh-vien/14636608-hutech-mo-dang-ky-cuoc-thi-sang-tao-kien-truc-xay-dung-xanh-lan-thu-i-den-ngay-1312",
-      "source": "https://www.hutech.edu.vn/khoaktxd/hoat-dong-sinh-vien/14636608-hutech-mo-dang-ky-cuoc-thi-sang-tao-kien-truc-xay-dung-xanh-lan-thu-i-den-ngay-1312",
+      "eligibilityBasis": "Thông báo chính thức HUTECH do Khoa Kiến trúc–Xây dựng phối hợp Đoàn Thanh niên tổ chức, dành cho sinh viên đại học/cao đẳng và có bảng sinh viên.",
+      "eligibilitySource": "https://www.hutech.edu.vn/homepage/hoat-dong-sinh-vien/14636579-hutech-mo-dang-ky-cuoc-thi-sang-tao-kien-truc-xay-dung-xanh-lan-thu-i-den-ngay-1312",
+      "source": "https://www.hutech.edu.vn/homepage/hoat-dong-sinh-vien/14636579-hutech-mo-dang-ky-cuoc-thi-sang-tao-kien-truc-xay-dung-xanh-lan-thu-i-den-ngay-1312",
       "deadline": {
         "kind": "registration",
         "date": "2026-12-13",
         "precision": "date_only",
-        "timezone": "Giờ Việt Nam, chưa công bố giờ chốt"
+        "timezone": "Asia/Ho_Chi_Minh (UTC+7)"
       },
       "watchMonths": [
         11,
         12
       ],
       "origin": "ngoai-danh-muc",
-      "verifiedAt": "2026-12-16",
-      "notes": "CHƯA XÁC MINH LỆ PHÍ. Chưa xác minh lệ phí. Đây là hạn ĐĂNG KÝ, không phải hạn nộp phương án kiến trúc. Hạn đăng ký đã qua theo thông báo chính thức ngày 11/11/2026; chưa xác nhận gia hạn.",
+      "verifiedAt": "2026-12-23",
+      "notes": "CHƯA XÁC MINH LỆ PHÍ. HUTECH xác nhận hạn đăng ký đã đóng ngày 13/12/2026; không có thông báo gia hạn. Các mốc sau đăng ký: khai mạc 27/12/2026 lúc 08:00; công bố đề 29/12; bán kết 10/01/2027 08:00–18:30; chấm bán kết 15/01 08:00–17:00; riêng hạng mục Nhiếp ảnh nghệ thuật nộp sản phẩm ngày 15/02/2027 (chưa công bố giờ); chung kết và trao giải 10/03/2027 08:00–17:00. Các mốc này không mở lại đăng ký cho thí sinh mới. Phí chưa được nêu trong thông báo.",
       "fee": "Chưa xác minh lệ phí.",
-      "accepting": false
+      "accepting": false,
+      "eligibility": "Học sinh THPT và sinh viên đại học/cao đẳng yêu thích kiến trúc, nội thất, xây dựng và môi trường; tùy nội dung thi đăng ký cá nhân hoặc đội 3–4 thành viên.",
+      "milestones": [
+        {
+          "date": "2026-12-27",
+          "kind": "event",
+          "label": "Khai mạc 08:00 giờ Việt Nam"
+        },
+        {
+          "date": "2026-12-29",
+          "kind": "stage",
+          "label": "Công bố nội dung và đề thi"
+        },
+        {
+          "date": "2027-01-10",
+          "kind": "stage",
+          "label": "Bán kết 08:00–18:30"
+        },
+        {
+          "date": "2027-01-15",
+          "kind": "stage",
+          "label": "Chấm vòng loại bán kết 08:00–17:00"
+        },
+        {
+          "date": "2027-02-15",
+          "kind": "submission",
+          "label": "Hạn nộp sản phẩm hạng mục Nhiếp ảnh nghệ thuật; giờ chưa công bố"
+        },
+        {
+          "date": "2027-03-10",
+          "kind": "results",
+          "label": "Chấm chung kết và trao giải 08:00–17:00"
+        }
+      ]
     },
     {
       "id": "fad-floating-2026",
@@ -1031,7 +1071,7 @@
     {
       "id": "az-awards-2027",
       "name": "AZ Awards 2027 — Student Work",
-      "source": "https://www.azuremagazine.com/article/az-awards-2027-submissions-open/",
+      "source": "https://awards.azuremagazine.com/wp-content/uploads/2026/11/AZAwards2027_SubmissionDetails-3.pdf",
       "region": "Quốc tế",
       "theme": "Kiến trúc · Nội thất · Cảnh quan",
       "type": "Award",
@@ -1041,16 +1081,57 @@
       "deadline": {
         "kind": "submission",
         "date": "2027-02-26",
-        "precision": "date_only"
+        "time": "23:59",
+        "timezone": "EST (UTC−5)",
+        "isoUtc": "2027-02-27T04:59:00Z"
       },
-      "verifiedAt": "2026-12-03",
-      "verificationUrl": "https://www.azuremagazine.com/article/az-awards-2027-submissions-open/",
-      "eligibilityClass": "needs_review",
-      "eligibilityBasis": "Giải A+ dành cho đồ án luận văn và có giải dự án học tập; cần kiểm tra điều kiện năm học và loại đồ án.",
-      "eligibilitySource": "https://www.azuremagazine.com/article/az-awards-2027-submissions-open/",
-      "fee": "Có lệ phí — Có phí, kiểm tra thể lệ 2027.",
-      "watchMonths": [],
-      "notes": "CÓ LỆ PHÍ. Có phí, kiểm tra thể lệ 2027. Trang chi tiết có bản cache mùa cũ; chỉ dùng thông báo 2027 để xác nhận ngày."
+      "verifiedAt": "2026-12-23",
+      "verificationUrl": "https://www.azuremagazine.com/competitions/az-awards-2027-call-for-submissions/",
+      "eligibilityClass": "year3_eligible",
+      "eligibilityBasis": "Thể lệ PDF chính thức 2027, trang 3 và 5, nêu rõ enrolled in a post-secondary design or architecture program in 2026; student work developed in 2026; individual or duo for thesis.",
+      "eligibilitySource": "https://awards.azuremagazine.com/wp-content/uploads/2026/11/AZAwards2027_SubmissionDetails-3.pdf",
+      "fee": "Có lệ phí — A+ Award for Student Work: US$50/bài nộp ở mức regular (sau 11/12/2026); early bird US$40/bài đến 11/12/2026 (đã qua). People's Choice là lựa chọn thêm US$50. Mỗi entry được kèm 1 năm thuê bao số AZURE. VAT/phụ phí khác không nêu.",
+      "watchMonths": [
+        11,
+        12,
+        1,
+        2
+      ],
+      "notes": "CÓ LỆ PHÍ. A+ Award for Student Work: US$50/bài nộp ở mức regular sau 11/12/2026; early bird US$40/bài đến 11/12/2026 (đã qua). People's Choice opt-in thêm US$50, không bắt buộc. Mỗi entry kèm 1 năm thuê bao số AZURE. Không thấy VAT hoặc phụ phí khác trong PDF. Sinh viên phải theo học chương trình sau phổ thông về thiết kế/kiến trúc trong năm 2026; A+ Award nhận đồ án phát triển trong 2026, cá nhân hoặc duo làm thesis. Hạn nộp 26/02/2027 lúc 23:59 EST.",
+      "accepting": true,
+      "eligibility": "A+ Award dành cho sinh viên đang theo học chương trình sau phổ thông về thiết kế hoặc kiến trúc trong năm 2026; hạng mục sinh viên nhận đồ án phát triển trong năm 2026, cá nhân hoặc cặp đôi làm luận văn. Có School Award cho dự án quy mô lớp/nhóm.",
+      "milestones": [
+        {
+          "date": "2026-11-09",
+          "kind": "registration",
+          "label": "Mở nhận bài"
+        },
+        {
+          "date": "2026-12-11",
+          "kind": "registration",
+          "label": "Hết giá early bird 11:59 PM EST"
+        },
+        {
+          "date": "2027-02-26",
+          "kind": "submission",
+          "label": "Hạn nộp 11:59 PM EST"
+        },
+        {
+          "date": "2027-03-01",
+          "kind": "stage",
+          "label": "People’s Choice voting bắt đầu trong tháng 3"
+        },
+        {
+          "date": "2027-04-15",
+          "kind": "results",
+          "label": "Dự kiến thông báo finalist giữa tháng 4"
+        },
+        {
+          "date": "2027-06-30",
+          "kind": "event",
+          "label": "Gala cuối tháng 6; ngày cụ thể chưa công bố"
+        }
+      ]
     },
     {
       "id": "graines-avenir-2027",
@@ -1087,13 +1168,64 @@
       "type": "Competition",
       "edition": "2027",
       "origin": "manual-source-expansion-2026-12-03",
-      "verified": false,
-      "eligibilityClass": "needs_review",
-      "eligibilityBasis": "Cuộc thi sinh viên qua vòng quốc gia; chưa xác nhận lịch hoặc điều kiện vòng Việt Nam.",
-      "eligibilitySource": "https://architecture-student-contest.saint-gobain.com/edition-2027-madrid",
-      "fee": "Miễn phí nộp bài vòng quốc gia và quốc tế theo quy chế chung 2027; chưa xác nhận lịch/điều kiện vòng Việt Nam.",
-      "watchMonths": [],
-      "notes": "MIỄN PHÍ. Miễn phí nộp bài vòng quốc gia và quốc tế theo quy chế chung 2027; chưa xác nhận lịch/điều kiện vòng Việt Nam. Nguồn đối chiếu: https://www.saint-gobain.es/documents/nuestros-negocios/bases-asc-2027.pdf (08/12/2026). Đã công bố đề Madrid. Không lấy lịch vòng quốc gia khác làm hạn cho sinh viên Việt Nam."
+      "verified": true,
+      "eligibilityClass": "year3_eligible",
+      "eligibilityBasis": "Quy chế 2027 cho phép undergraduate/master students enrolled during academic years 2026 and/or 2027, team 1–3 students plus one teacher. Trang liên hệ chính thức liệt kê đầu mối Saint-Gobain Vietnam; lịch vòng quốc gia Việt Nam vẫn do Local Leader xác nhận.",
+      "eligibilitySource": "https://architecture-student-contest.saint-gobain.com/sites/architecture-student-contest.saint-gobain.com/files/documents/ASC%202027%20-%20Contest%20Rules%20and%20Organization%20Guide_1.pdf",
+      "fee": "Miễn phí — Nộp hồ sơ National Stage và International Stage đều miễn phí. Với đội thắng vòng quốc gia, BTC tổ chức chỗ ở, trung chuyển và bữa ăn tại International Stage; đơn vị địa phương lo di chuyển đến địa điểm thi. Người tham gia tự lo hộ chiếu/visa. Không nêu VAT hoặc phụ phí dự thi.",
+      "watchMonths": [
+        9,
+        10,
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "notes": "MIỄN PHÍ. Quy chế 2027 xác nhận nộp hồ sơ cả National Stage và International Stage miễn phí. Đăng ký toàn cầu mở 14/09/2026, hạn chung 31/03/2027 lúc 12:00 giờ Pháp; Local Leader có thể điều chỉnh hạn theo lịch trường. Đầu mối Vietnam trong danh bạ BTC: Phuong Nguyen, Saint-Gobain Vietnam; cần xác nhận riêng ngày và quy trình National Stage Việt Nam vì BTC chưa công bố lịch địa phương. Các National Stage phải hoàn tất trước 30/04/2027. Chỉ đội thắng vòng quốc gia mới nộp hồ sơ vòng quốc tế trước 12/05/2027; International Stage diễn ra 14–16/06/2027 tại Madrid. Đội 1–3 sinh viên cùng một quốc gia và một giảng viên; không ghép thành viên từ các quốc gia khác nhau. Sinh viên từng đoạt giải ở International Stage trước đây không được dự lại.",
+      "accepting": true,
+      "verifiedAt": "2026-12-23",
+      "verificationUrl": "https://architecture-student-contest.saint-gobain.com/sites/architecture-student-contest.saint-gobain.com/files/documents/ASC%202027%20-%20Contest%20Rules%20and%20Organization%20Guide_1.pdf",
+      "eligibility": "Sinh viên đại học hoặc thạc sĩ các ngành kiến trúc, thiết kế, kỹ thuật xây dựng hoặc ngành liên quan; đội 1–3 sinh viên và 1 giảng viên hướng dẫn; thành viên phải học tại trường thuộc quốc gia có National Stage. Sinh viên năm 3 đáp ứng cấp học nếu Việt Nam tổ chức vòng quốc gia.",
+      "deadline": {
+        "kind": "registration",
+        "date": "2027-03-31",
+        "time": "12:00",
+        "timezone": "Europe/Paris (CEST, UTC+2)",
+        "isoUtc": "2027-03-31T10:00:00Z"
+      },
+      "milestones": [
+        {
+          "date": "2026-09-14",
+          "kind": "registration",
+          "label": "Mở đăng ký toàn cầu"
+        },
+        {
+          "date": "2027-03-31",
+          "kind": "registration",
+          "label": "Hạn đăng ký toàn cầu 12:00 giờ Pháp; Local Leader có thể điều chỉnh"
+        },
+        {
+          "date": "2027-04-30",
+          "kind": "stage",
+          "label": "Hạn hoàn tất các vòng quốc gia"
+        },
+        {
+          "date": "2027-05-12",
+          "kind": "submission",
+          "label": "Đội thắng quốc gia tải hồ sơ vòng quốc tế trước 12:00 giờ Pháp"
+        },
+        {
+          "date": "2027-06-14",
+          "kind": "event",
+          "label": "Bắt đầu International Stage tại Madrid"
+        },
+        {
+          "date": "2027-06-16",
+          "kind": "event",
+          "label": "Kết thúc International Stage tại Madrid"
+        }
+      ]
     },
     {
       "id": "vn-national-architecture-2026-2027",
@@ -1525,7 +1657,7 @@
       "eligibilitySource": "https://volumezerocompetitions.com/tinyhouse-2026",
       "source": "https://volumezerocompetitions.com/tinyhouse-2026",
       "verificationUrl": "https://volzero.com/news/view/call-for-ideas-tiny-house-2026-architecture-competition",
-      "fee": "Có lệ phí — USD 106,20/đội ngoài Ấn Độ theo bảng phí tiêu chuẩn.",
+      "fee": "Có lệ phí — Standard rate cho người ngoài Ấn Độ: USD 90/đội + 18% tax = USD 106,20/đội; early bird USD 70/đội + 18% tax = USD 82,60/đội. Không có mức riêng cho sinh viên; không nêu VAT riêng hoặc phụ phí khác.",
       "deadline": {
         "kind": "submission",
         "date": "2026-12-23",
@@ -1533,10 +1665,11 @@
         "timezone": "IST (UTC+5:30)",
         "isoUtc": "2026-12-23T18:29:00Z"
       },
-      "notes": "CÓ LỆ PHÍ. USD 106,20/đội ngoài Ấn Độ theo bảng phí tiêu chuẩn. Một bảng A1 ngang JPG tối đa 5 MB; nhà 2 người, tối đa 300 ft² diện tích xây dựng. Tổng giải USD 5.000. Kết quả 04/03/2027. Hạn đăng ký mâu thuẫn: mục Schedule trên trang BTC ghi 30/10/2026, bảng phí và thông báo Volume Zero ghi 10/12/2026. Chưa xác nhận cổng còn nhận đăng ký; không đưa mốc đăng ký vào lịch cho đến khi BTC làm rõ.",
+      "notes": "CÓ LỆ PHÍ. Standard rate ngoài Ấn Độ: USD 90/đội + 18% tax = USD 106,20/đội; early bird USD 70/đội + 18% tax = USD 82,60/đội. Không có mức riêng cho sinh viên; trang ghi 18% tax, không gọi riêng là VAT. Đăng ký mới đã đóng: mục Schedule ghi 30/10/2026, trong khi bảng phí ghi standard registration đến 10/12/2026; cả hai mốc đều đã qua, nên không nhận đội mới. Hạn nộp 23/12/2026 lúc 23:59 IST chỉ áp dụng cho đội đã hoàn tất đăng ký và có team code. Cá nhân hoặc nhóm tối đa 3 người; sinh viên được tham gia; nhà tối đa 300 ft².",
       "origin": "ngoai-danh-muc",
-      "verifiedAt": "2026-12-05",
-      "watchMonths": []
+      "verifiedAt": "2026-12-23",
+      "watchMonths": [],
+      "accepting": false
     },
     {
       "id": "buildner-museum-emotions-9",
@@ -2383,7 +2516,7 @@
       "origin": "ngoai-danh-muc",
       "verified": true,
       "accepting": true,
-      "verifiedAt": "2026-12-21",
+      "verifiedAt": "2026-12-23",
       "source": "https://www.lion-sun.de/competition",
       "verificationUrl": "https://www.lion-sun.de/competition",
       "registrationUrl": "https://www.lion-sun.de/competition",
@@ -2416,7 +2549,7 @@
       "eligibilitySource": "https://www.lion-sun.de/competition",
       "fee": "Miễn phí — BTC xác nhận không thu phí đăng ký hoặc dự thi.",
       "feeSource": "https://www.lion-sun.de/competition",
-      "notes": "MIỄN PHÍ. BTC xác nhận entry fee none; mở cho sinh viên quốc tế. Đăng ký đóng 22/12/2026, nộp bài riêng đến 09/01/2027; BTC không công bố giờ/múi giờ. Hạng mục kiến trúc tưởng niệm: một bảng 100 × 70 cm, PDF một trang, tiếng Anh; cuộc thi một vòng, ẩn danh. Chủ đề tưởng niệm các nạn nhân trong sự kiện tại Iran tháng 01/2026; cần xử lý đề tài với sự tôn trọng và không dùng hình ảnh bạo lực.",
+      "notes": "MIỄN PHÍ. BTC xác nhận không thu phí đăng ký hoặc dự thi. Đăng ký đã đóng 22/12/2026; hạn nộp bảng dự thi riêng đến 09/01/2027, chỉ dành cho thí sinh đã đăng ký và có mã dự thi. BTC không công bố giờ/múi giờ nộp. Hạng mục kiến trúc tưởng niệm: một bảng 100 × 70 cm, PDF một trang, tiếng Anh; cuộc thi một vòng, ẩn danh. Sinh viên được tham gia, cá nhân hoặc nhóm tối đa 5 người.",
       "deliverables": "Một PDF một trang 100 × 70 cm ngang, tối đa 10 MB; thể hiện mặt bằng, mặt đứng, mặt cắt, ý tưởng, phối cảnh, đường đi/ánh sáng/kết cấu/vật liệu và bối cảnh; thuyết minh tiếng Anh tối đa 300 từ; chỉ dùng mã dự thi, không lộ danh tính.",
       "organizerUrl": "https://www.lion-sun.de/competition",
       "watchMonths": [
@@ -2454,6 +2587,75 @@
         1,
         2
       ]
+    },
+    {
+      "id": "in-award-2027",
+      "name": "iN Award 2027 — Amphibious",
+      "edition": "2027",
+      "type": "Competition",
+      "region": "Quốc tế",
+      "theme": "Kiến trúc · Quy hoạch đô thị · Thiết kế nội thất",
+      "verified": true,
+      "accepting": true,
+      "verifiedAt": "2026-12-23",
+      "source": "https://www.unimoron.edu.ar/area/um/4257/in-award",
+      "verificationUrl": "https://nycarchitecturebiennial.org/",
+      "origin": "ngoai-danh-muc",
+      "eligibilityClass": "year3_eligible",
+      "eligibility": "Sinh viên đại học các ngành Kiến trúc, Quy hoạch đô thị và Thiết kế nội thất; dự án học thuật thực hiện từ năm 2025 trở đi; cá nhân hoặc nhóm tối đa 4 người; cần chứng minh đang là sinh viên chính quy. Đây là lời mời quốc tế; trang BTC không nêu hạn chế quốc tịch.",
+      "eligibilityBasis": "Trang chính thức Universidad de Morón nêu rõ student track, projects from 2025 onward, individual/team up to four and proof of regular student status.",
+      "eligibilitySource": "https://www.unimoron.edu.ar/area/um/4257/in-award",
+      "fee": "Chưa xác minh lệ phí — Trang BTC/đơn vị tổ chức không công bố mức phí. Bustler thứ cấp nêu USD 25/sinh viên early và USD 30/sinh viên late; chưa đối chiếu với BTC.",
+      "deadline": {
+        "kind": "submission",
+        "date": "2027-03-31",
+        "time": "22:00",
+        "timezone": "America/Argentina/Buenos_Aires (UTC−3)",
+        "isoUtc": "2027-04-01T01:00:00Z"
+      },
+      "milestones": [
+        {
+          "date": "2026-12-01",
+          "kind": "registration",
+          "label": "Mở đăng ký sớm"
+        },
+        {
+          "date": "2026-12-31",
+          "kind": "registration",
+          "label": "Kết thúc đăng ký sớm"
+        },
+        {
+          "date": "2027-01-01",
+          "kind": "registration",
+          "label": "Không nhận đăng ký trong tháng 1"
+        },
+        {
+          "date": "2027-02-01",
+          "kind": "registration",
+          "label": "Mở đăng ký muộn"
+        },
+        {
+          "date": "2027-02-28",
+          "kind": "registration",
+          "label": "Đóng đăng ký muộn"
+        },
+        {
+          "date": "2027-03-31",
+          "kind": "submission",
+          "label": "Hạn nộp 22:00 giờ Buenos Aires"
+        },
+        {
+          "date": "2027-05-03",
+          "kind": "results",
+          "label": "Công bố và trao giải"
+        }
+      ],
+      "watchMonths": [
+        12,
+        2,
+        3
+      ],
+      "notes": "CHƯA XÁC MINH LỆ PHÍ. Trang tổ chức chính thức không công bố biểu phí; Bustler thứ cấp nêu USD 25/sinh viên trong đợt sớm và USD 30/sinh viên đợt muộn, chưa đối chiếu được với BTC nên không ghi là phí đã xác nhận. Đăng ký sớm 01–31/12/2026; không nhận đăng ký tháng 01/2027; đăng ký muộn 01–28/02/2027. Hạn nộp riêng: 31/03/2027 lúc 22:00 giờ Buenos Aires (UTC−3). Kết quả/trao giải 03/05/2027. Đồ án sinh viên phải thực hiện từ 2025 trở đi; cá nhân hoặc nhóm tối đa 4 người; phải chứng minh đang là sinh viên chính quy."
     }
   ],
   "provisionalPolicy": "Các cuộc thi chưa có lịch mới: màu xanh lá, thông tin dự kiến dựa trên mốc 2026 hoặc khoảng tháng trong tài liệu lịch sử; không thể coi là thời hạn chính thức. Không đặt ngày tùy ý."
