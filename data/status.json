@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-23T14:23:37Z",
+  "checkedAt": "2026-12-23T14:25:06Z",
   "sourcesChecked": 42,
   "ok": 35,
   "errors": [
@@ -74,7 +74,7 @@
       "source": "ArchUp Competitions",
       "url": "https://archup.net/competitions/",
       "status": "ok",
-      "candidatesAdded": 1
+      "candidatesAdded": 0
     },
     {
       "source": "Architecture MasterPrize",
@@ -188,7 +188,7 @@
       "source": "Khoa Kiến trúc HAU · Công bố cuộc thi",
       "url": "https://archihau.edu.vn/",
       "status": "ok",
-      "candidatesAdded": 1
+      "candidatesAdded": 0
     },
     {
       "source": "Prime Group",
@@ -293,7 +293,7 @@
       "candidatesAdded": 0
     }
   ],
-  "newCandidates": 6,
+  "newCandidates": 4,
   "candidatesInFeed": 51,
   "mode": "discovery_only",
   "health": "partial"
