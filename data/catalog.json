@@ -436,7 +436,7 @@
         }
       ],
       "verifiedAt": "2026-12-23",
-      "fee": "Có lệ phí — Student/Academic entry: €67 (US$80)/entry theo giá cơ bản; mỗi entry là một dự án/hồ sơ. BTC công bố mốc giảm giá -25%/-15% nhưng không tách rõ số tiền student sau giảm; không có phí thêm cho người ngoài US/EU và không có phí dịch vụ người thắng. VAT không nêu.",
+      "fee": "Có lệ phí — €67/entry (US$80); Student/Academic base fee, discounts and VAT details are in notes.",
       "accepting": true,
       "verificationUrl": "https://architectureprize.com/amp-faq-source/"
     },
@@ -663,7 +663,7 @@
       "eligibilityClass": "year3_eligible",
       "eligibilityBasis": "Ban tổ chức công bố Open to all; sinh viên kiến trúc năm 3 ở Việt Nam có thể tham gia, đăng ký cá nhân hoặc nhóm (theo bài giới thiệu DTU tối đa 4 người).",
       "eligibilitySource": "https://architecturecompetitions.com/oakmoonpavilion/archd",
-      "fee": "Có lệ phí — €120/student registration hoặc €140/standard registration cho mỗi dự án/đăng ký, cộng 4.5% VAT. Có thể trả một lần hoặc chia 3 tháng. Ưu đãi nhóm từ 3 đăng ký cùng trường chỉ được yêu cầu bởi nhân sự được trường công nhận.",
+      "fee": "Có lệ phí — €120 sinh viên +4.5% VAT; €140 standard +4.5% VAT; mỗi đăng ký một dự án, có thể trả 1 lần hoặc 3 tháng.",
       "deadline": {
         "kind": "submission",
         "date": "2027-03-01",
@@ -895,7 +895,7 @@
       "eligibilityClass": "year3_eligible",
       "eligibilityBasis": "Mở toàn cầu; hạng mục sinh viên, nhóm tối đa 5 người.",
       "eligibilitySource": "https://asiadesignprize.com/rules",
-      "fee": "Có lệ phí — 75 USD/hồ sơ ở đợt cuối; nếu lọt vòng finalist thêm 185 USD cho sinh viên. Có thể phát sinh phí vận chuyển/đi lễ.",
+      "fee": "Có lệ phí — US$75/hồ sơ ở đợt cuối; finalist thêm US$185 cho sinh viên.",
       "watchMonths": [],
       "notes": "CÓ LỆ PHÍ. 75 USD/hồ sơ ở đợt cuối; nếu lọt vòng finalist thêm 185 USD cho sinh viên. Có thể phát sinh phí vận chuyển/đi lễ. 24:00 ngày 30/12 tại Hàn Quốc tương ứng 22:00 cùng ngày Việt Nam."
     },
@@ -970,7 +970,7 @@
       "eligibilityClass": "year3_eligible",
       "eligibilityBasis": "BTC mở cho mọi đối tượng, không yêu cầu bằng hành nghề; hồ sơ tiếng Anh.",
       "eligibilitySource": "https://architecturecompetitions.com/quiettower/",
-      "fee": "Có lệ phí — €120/student registration hoặc €140/standard registration cho mỗi dự án/đăng ký, cộng 4.5% VAT. Có thể trả một lần hoặc chia 3 tháng. Ưu đãi nhóm từ 3 đăng ký cùng trường chỉ được yêu cầu bởi nhân sự được trường công nhận.",
+      "fee": "Có lệ phí — €120 sinh viên +4.5% VAT; €140 standard +4.5% VAT; mỗi đăng ký một dự án, có thể trả 1 lần hoặc 3 tháng.",
       "watchMonths": [],
       "notes": "CÓ LỆ PHÍ. Student registration €120/dự án/đăng ký +4.5% VAT; standard registration €140/dự án/đăng ký +4.5% VAT. Buildner cho phép trả một lần hoặc chia 3 tháng. Đăng ký nhóm từ 3 bài cùng một trường có thể xin mức giảm đặc biệt, nhưng chỉ nhân sự được trường công nhận mới được gửi yêu cầu. Không thấy khoản phí khác. Mỗi đăng ký tương ứng một dự án; khoản thu là theo hồ sơ/đội, không phải từng thành viên. Giá Student €120, standard €140; VAT 4.5%. Để xin group discount cho 3+ bài cùng trường, chỉ nhân sự được trường công nhận mới có thể gửi yêu cầu. Không có mức early/late khác được công bố.",
       "milestones": [
@@ -1020,7 +1020,7 @@
       "eligibilityClass": "year3_eligible",
       "eligibilityBasis": "BTC mở cho mọi đối tượng, không yêu cầu bằng hành nghề; hồ sơ tiếng Anh.",
       "eligibilitySource": "https://architecturecompetitions.com/valliwinetastingroom/",
-      "fee": "Có lệ phí — €120/student registration hoặc €140/standard registration cho mỗi dự án/đăng ký, cộng 4.5% VAT. Có thể trả một lần hoặc chia 3 tháng. Ưu đãi nhóm từ 3 đăng ký cùng trường chỉ được yêu cầu bởi nhân sự được trường công nhận.",
+      "fee": "Có lệ phí — €120 sinh viên +4.5% VAT; €140 standard +4.5% VAT; mỗi đăng ký một dự án, có thể trả 1 lần hoặc 3 tháng.",
       "watchMonths": [],
       "notes": "CÓ LỆ PHÍ. Student registration €120/dự án/đăng ký +4.5% VAT; standard registration €140/dự án/đăng ký +4.5% VAT. Buildner cho phép trả một lần hoặc chia 3 tháng. Đăng ký nhóm từ 3 bài cùng một trường có thể xin mức giảm đặc biệt, nhưng chỉ nhân sự được trường công nhận mới được gửi yêu cầu. Không thấy khoản phí khác. Mỗi đăng ký tương ứng một dự án; khoản thu là theo hồ sơ/đội, không phải từng thành viên. Giá Student €120, standard €140; VAT 4.5%. Để xin group discount cho 3+ bài cùng trường, chỉ nhân sự được trường công nhận mới có thể gửi yêu cầu. Không có mức early/late khác được công bố.",
       "milestones": [
@@ -1070,7 +1070,7 @@
       "eligibilityClass": "year3_eligible",
       "eligibilityBasis": "BTC mời sinh viên, kiến trúc sư, kỹ sư và nhà thiết kế từ mọi quốc gia.",
       "eligibilitySource": "https://www.evolo.us/registration-2027-skyscraper-competition/",
-      "fee": "Có lệ phí — USD 175/đăng ký/dự án ở đợt muộn 09/12/2026–23/02/2027; USD 135/đăng ký/dự án early đến 08/12/2026 (đã qua). Một đăng ký = một dự án; không giới hạn số thành viên đội; không có mức riêng cho sinh viên. VAT/phụ phí không được nêu.",
+      "fee": "Có lệ phí — US$175/entry late; US$135 early đến 08/12/2026 (đã qua); một đăng ký = một dự án.",
       "watchMonths": [],
       "notes": "CÓ LỆ PHÍ. Late registration USD175 cho mỗi đăng ký/dự án từ 09/12/2026 đến 23/02/2027; early USD135 đến 08/12/2026 (đã qua). Một đăng ký = một dự án; không giới hạn số thành viên trong đội; không có mức riêng cho sinh viên. VAT/phụ phí không được nêu. Đối tượng: kiến trúc sư, sinh viên, kỹ sư và nhà thiết kế; khuyến khích nhóm liên ngành. Hạn đăng ký 23/02/2027; hạn nộp 09/03/2027 lúc 23:59 US Eastern Time (UTC−5); kết quả 18/05/2027.",
       "milestones": [
@@ -1124,7 +1124,7 @@
       "eligibilityClass": "year3_eligible",
       "eligibilityBasis": "Trang chính thức IADC2027 xác nhận cuộc thi quốc tế dành cho sinh viên, cá nhân hoặc nhóm tối đa 4 người, dự án kiến trúc/đô thị ở bất kỳ quốc gia nào.",
       "eligibilitySource": "https://competitions.iccaua.com/IADC",
-      "fee": "Có lệ phí — 25 EUR đến hết 28/02/2027; kiểm tra phí giai đoạn sau.",
+      "fee": "Có lệ phí — €25/dự án đến 28/02/2027; mức sau đó chưa xác minh.",
       "watchMonths": [],
       "notes": "CÓ LỆ PHÍ. 25 EUR cho mỗi dự án đến hết 28/02/2027; một khoản cho mỗi dự án dù cá nhân hay nhóm tối đa 4 người. Phải thanh toán trước khi nộp; phí các giai đoạn sau chưa xác minh. Hạn nộp 29/03/2027; BTC không công bố giờ/múi giờ. Sinh viên toàn cầu, kiến trúc và thiết kế đô thị.",
       "eligibility": "Sinh viên toàn cầu; cá nhân hoặc nhóm tối đa 4 người; lĩnh vực kiến trúc và thiết kế đô thị; dự án học thuật, ý niệm hoặc đã xây dựng đều được chấp nhận."
@@ -1176,7 +1176,7 @@
       "eligibilityClass": "year3_eligible",
       "eligibilityBasis": "Thể lệ PDF chính thức 2027, trang 3 và 5, nêu rõ enrolled in a post-secondary design or architecture program in 2026; student work developed in 2026; individual or duo for thesis.",
       "eligibilitySource": "https://awards.azuremagazine.com/wp-content/uploads/2026/11/AZAwards2027_SubmissionDetails-3.pdf",
-      "fee": "Có lệ phí — A+ Award for Student Work: US$50/bài nộp ở mức regular (sau 11/12/2026); early bird US$40/bài đến 11/12/2026 (đã qua). People's Choice là lựa chọn thêm US$50. Mỗi entry được kèm 1 năm thuê bao số AZURE. VAT/phụ phí khác không nêu.",
+      "fee": "Có lệ phí — US$50/bài; early US$40 đã qua; People's Choice tùy chọn US$50.",
       "watchMonths": [
         11,
         12,
@@ -1568,7 +1568,7 @@
         "precision": "date_only",
         "timezone": "BTC không công bố giờ/múi giờ nộp."
       },
-      "fee": "Có lệ phí — €115/đội ở đợt late registration 16/11–13/12/2026 +22% VAT; standard €85/đội 19/10–15/11; early bird €65/đội 21/09–18/10. Không có mức riêng cho sinh viên.",
+      "fee": "Có lệ phí — €115/đội late +22% VAT; €85 standard; €65 early; mỗi phí cho một đội.",
       "comparisonSource": "https://archup.net/house-of-poetry-competition-2026/",
       "accepting": false,
       "verificationUrl": "https://www.youngarchitectscompetitions.com/open-competitions/house-of-poetry",
@@ -1746,7 +1746,7 @@
       "eligibilityBasis": "FAQ BTC cho phép sinh viên và không giới hạn quốc tịch hoặc nơi cư trú.",
       "eligibilitySource": "https://www.terravivacompetitions.com/sky-to-moon-competition-2026/",
       "source": "https://www.terravivacompetitions.com/sky-to-moon-competition-2026/",
-      "fee": "Có lệ phí — €89 đến 18/12/2026; €109 đến 22/01/2027; €139 đến 05/02/2027 (đã gồm VAT).",
+      "fee": "Có lệ phí — €109/entry hiện tại; €89 early; €139 late; đã gồm VAT.",
       "deadline": {
         "kind": "submission",
         "date": "2027-02-05",
@@ -1794,7 +1794,7 @@
       "eligibilitySource": "https://volumezerocompetitions.com/tinyhouse-2026",
       "source": "https://volumezerocompetitions.com/tinyhouse-2026",
       "verificationUrl": "https://volzero.com/news/view/call-for-ideas-tiny-house-2026-architecture-competition",
-      "fee": "Có lệ phí — Standard rate cho người ngoài Ấn Độ: USD 90/đội + 18% tax = USD 106,20/đội; early bird USD 70/đội + 18% tax = USD 82,60/đội. Không có mức riêng cho sinh viên; không nêu VAT riêng hoặc phụ phí khác.",
+      "fee": "Có lệ phí — US$106.20/đội; gồm US$90 +18% tax; early US$82.60/đội.",
       "deadline": {
         "kind": "submission",
         "date": "2026-12-23",
@@ -1821,7 +1821,7 @@
       "eligibilityBasis": "BTC công bố open to all và có giải sinh viên.",
       "eligibilitySource": "https://architecturecompetitions.com/museumofemotions/",
       "source": "https://architecturecompetitions.com/museumofemotions9/",
-      "fee": "Có lệ phí — €120/student registration hoặc €140/standard registration cho mỗi dự án/đăng ký, cộng 4.5% VAT. Có thể trả một lần hoặc chia 3 tháng. Ưu đãi nhóm từ 3 đăng ký cùng trường chỉ được yêu cầu bởi nhân sự được trường công nhận.",
+      "fee": "Có lệ phí — €120 sinh viên +4.5% VAT; €140 standard +4.5% VAT; mỗi đăng ký một dự án, có thể trả 1 lần hoặc 3 tháng.",
       "deadline": {
         "kind": "submission",
         "date": "2027-02-22",
@@ -1871,7 +1871,7 @@
       "eligibilityBasis": "FAQ BTC mở cho sinh viên, không hạn chế quốc tịch hoặc nơi cư trú.",
       "eligibilitySource": "https://www.terravivacompetitions.com/rural-housing-ii-competition-2026/",
       "source": "https://www.terravivacompetitions.com/rural-housing-ii-competition-2026/",
-      "fee": "Có lệ phí — €139 đăng ký muộn.",
+      "fee": "Có lệ phí — €139/entry late; phí giai đoạn trước chưa được xác minh trong lượt này.",
       "deadline": {
         "kind": "submission",
         "date": "2026-12-11",
@@ -1957,7 +1957,7 @@
       "eligibilityClass": "year3_eligible",
       "eligibilityBasis": "YAC dành cho nhà thiết kế trẻ, gồm sinh viên; ít nhất một thành viên đội từ 18 đến 35 tuổi, thi cá nhân cũng phải đáp ứng tuổi.",
       "eligibilitySource": "https://www.youngarchitectscompetitions.com/open-competitions/amazon-river-dwellers",
-      "fee": "Có lệ phí — 65 EUR/đội đến 20/12/2026; 85 EUR/đội 21/12–17/01/2027; 115 EUR/đội 18/01–14/02/2027; cộng 22% VAT. Mỗi phí cho một phương án; nộp thêm phương án phải trả thêm phí.",
+      "fee": "Có lệ phí — €85/đội hiện tại +22% VAT; early €65, late €115.",
       "deadline": {
         "kind": "submission",
         "date": "2027-02-17",
@@ -2151,7 +2151,7 @@
       "eligibilityClass": "needs_review",
       "eligibilityBasis": "Sinh viên chính quy đến 25 tuổi, cá nhân hoặc nhóm tối đa 4 người cùng trường. Cuộc thi cấp quốc gia, chưa rõ có nhận trường ngoài Trung Quốc. Cần xác nhận trước khi đóng phí.",
       "eligibilitySource": "https://www.ciid.com.cn/news/news_info?article_id=4291",
-      "fee": "Có lệ phí — 100 CNY/bảng; nộp 1–5 bảng, thanh toán qua WeChat, không hoàn lại.",
+      "fee": "Có lệ phí — CNY100/bảng; thanh toán qua WeChat, không hoàn lại.",
       "deadline": {
         "kind": "registration",
         "date": "2027-07-15",
@@ -2329,7 +2329,7 @@
       "eligibilityClass": "needs_review",
       "eligibilityBasis": "Không giới hạn ngành hay năm học. Phải có đầu mối liên lạc tại Nhật và làm hồ sơ, đăng ký, trao đổi bằng tiếng Nhật.",
       "eligibilitySource": "https://www.udc.or.jp/relays/download/347/2244/440/0/?file=/files/libs/8185/202611181137305361.pdf",
-      "fee": "Có lệ phí — 5.000 JPY/hồ sơ; không hoàn lại.",
+      "fee": "Có lệ phí — JPY5.000/hồ sơ; không hoàn lại.",
       "deadline": {
         "kind": "submission",
         "date": "2027-03-11",
@@ -2584,7 +2584,7 @@
       "eligibility": "Sinh viên đại học/cao học các ngành thiết kế trên toàn thế giới, gồm kiến trúc; cá nhân hoặc nhóm tối đa 4 sinh viên. Mỗi bài phải có ít nhất một giảng viên hướng dẫn; sinh viên ngành khác chỉ nộp sản phẩm từ khóa học/workshop thiết kế.",
       "eligibilityBasis": "Thể lệ chính thức 2027 xác nhận sinh viên thiết kế toàn cầu, ngành không liên quan có thể nộp sản phẩm từ khóa học/workshop thiết kế; nhóm tối đa 4 và bắt buộc nêu giảng viên hướng dẫn. Sinh viên kiến trúc năm 3 đủ điều kiện.",
       "eligibilitySource": "https://www.dbewaward.com/how-to-apply/submission-guideline",
-      "fee": "Có lệ phí — 30 USD/mỗi bài dự thi (per entry), không phải mỗi người; cá nhân/nhóm tối đa 4 người cùng một bài trả một khoản. Không nêu VAT hoặc phụ phí; không hoàn lại.",
+      "fee": "Có lệ phí — US$30/bài; một khoản cho cả đội tối đa 4 người.",
       "feeSource": "https://www.dbewaward.com/how-to-apply/terms",
       "notes": "CÓ LỆ PHÍ. 30 USD/mỗi bài dự thi, không phải mỗi thành viên; nhóm tối đa 4 người nộp chung một bài trả một khoản. Thanh toán theo hóa đơn sau khi gửi bài và phải hoàn tất trước hạn; không hoàn phí. Không thấy VAT/phụ phí được nêu. Nhận bài 01/12/2026–14/02/2027 23:59 KST (UTC+9); kết quả tháng 04/2027. BTC: Kookmin University và ADI Design Museum.",
       "deliverables": "Một ảnh chính JPG/PNG; portfolio PDF A3 ngang tối đa 10 trang; mô tả tiếng Anh; video URL tối đa 1 phút. Khai báo việc sử dụng AI tạo sinh.",
@@ -2651,7 +2651,7 @@
       "eligibility": "Sinh viên toàn cầu trên 16 tuổi thuộc chương trình thiết kế liên quan; sinh viên mới tốt nghiệp trong vòng 2 năm được tham gia hạng mục student. Cá nhân hoặc nhóm.",
       "eligibilityBasis": "Trang chính thức 2027 mở cho sinh viên toàn cầu trên 16 tuổi; sinh viên các chương trình thiết kế liên quan, dự án không quá 5 năm. Sinh viên kiến trúc năm 3 đủ điều kiện.",
       "eligibilitySource": "https://isarch.org/award/",
-      "fee": "Có lệ phí — Student: 90 USD/hồ sơ đến 31/01/2027; 100 USD từ 01/02–02/05; 120 USD từ 03/05–27/06; 150 USD từ 28/06–04/07. Nếu được preselect, phí chấm vòng 2 thêm 20 USD/student đến 31/08/2027. Mỗi bài/hồ sơ; không thấy VAT/phụ phí.",
+      "fee": "Có lệ phí — US$90/hồ sơ Student early; các giai đoạn sau và vòng 2 được nêu trong notes.",
       "feeSource": "https://isarch.org/award/",
       "notes": "CÓ LỆ PHÍ. Phí student theo từng hồ sơ: 90 USD early bird đến 31/01/2027; 100 USD regular đến 02/05; 120 USD late đến 27/06; 150 USD final đến 04/07. Nếu được preselect vào vòng 2, thu thêm 20 USD/student đến 31/08/2027. Đây là khoản vòng sau bắt buộc cho bài được chọn, không phải phí tùy chọn; VAT/phụ phí không thấy nêu. Cổng đăng ký đóng 04/07/2027 lúc 23:59 EDT; đây là hạn đăng ký, trang không tách riêng hạn nộp dự án.",
       "organizerUrl": "https://isarch.org/award/"
@@ -2755,7 +2755,7 @@
       "eligibility": "Sinh viên đại học các ngành Kiến trúc, Quy hoạch đô thị và Thiết kế nội thất; dự án học thuật thực hiện từ năm 2025 trở đi; cá nhân hoặc nhóm tối đa 4 người; cần chứng minh đang là sinh viên chính quy. Đây là lời mời quốc tế; trang BTC không nêu hạn chế quốc tịch.",
       "eligibilityBasis": "Trang chính thức Universidad de Morón nêu rõ student track, projects from 2025 onward, individual/team up to four and proof of regular student status.",
       "eligibilitySource": "https://r12.unimoron.edu.ar/area/um/4257/concurso-in-award",
-      "fee": "Có lệ phí — USD 25/sinh viên trong đợt đăng ký sớm 01–31/12/2026; USD 30/sinh viên trong đợt muộn 01–28/02/2027. Mức phí được Aetwork và Bustler thứ cấp công bố; trang Universidad de Morón không hiển thị biểu phí nên chưa được BTC xác nhận trực tiếp. VAT/phụ phí chưa xác minh.",
+      "fee": "Có lệ phí — US$25/sinh viên early; US$30/sinh viên late (nguồn thứ cấp, chưa xác nhận BTC).",
       "deadline": {
         "kind": "submission",
         "date": "2027-03-31",
@@ -2827,7 +2827,7 @@
       "eligibilityClass": "year3_eligible",
       "eligibility": "Sinh viên các chương trình Kiến trúc, Quy hoạch đô thị, Thiết kế và ngành liên quan; mở quốc tế cho mọi quốc tịch và nơi cư trú; cá nhân hoặc nhóm, không giới hạn số tác giả. Không giới hạn tuổi; người dưới 18 cần văn bản đồng ý của người đại diện hợp pháp.",
       "eligibilityBasis": "Quy chế chính thức mục 4.1–4.4: students of architecture, urban planning, design and other relevant programmes; no citizenship, residence or age restrictions; no team-size limit. Under-18 participants need guardian consent.",
-      "fee": "Có lệ phí — EUR 20/dự án cho thí sinh quốc tế; RUB 1.500/dự án cho thí sinh nói tiếng Nga. Phí không phụ thuộc số thành viên; mỗi dự án/nominations phải đăng ký và trả phí riêng. BTC xác nhận không tính VAT theo chế độ thuế đơn giản; phí chuyển khoản ngân hàng không nêu.",
+      "fee": "Có lệ phí — €20/dự án quốc tế; không phụ thuộc số thành viên.",
       "deadline": {
         "kind": "submission",
         "date": "2027-01-15",
@@ -2898,7 +2898,7 @@
       "eligibilityClass": "year3_eligible",
       "eligibility": "Mở quốc tế cho sinh viên, kiến trúc sư, nhà thiết kế, nghệ sĩ, kỹ sư, nhà nghiên cứu, makers và người thuộc ngành khác; không yêu cầu bằng cấp chuyên môn hoặc kinh nghiệm computational design. Cá nhân hoặc nhóm tối đa 2 người.",
       "eligibilityBasis": "Trang BTC CLAYMIRE ghi open internationally, no professional qualification required, no prior computational-design experience required, individuals/teams up to two.",
-      "fee": "Có lệ phí — USD 30 early bird (14–23/12/2026); USD 50 standard (24/12/2026–12/01/2027); USD 80 last minute (13/01–20/02/2027). BTC không nói rõ khoản phí tính theo cá nhân hay đội; VAT/phụ phí không nêu. Phí không hoàn lại sau khi đăng ký thành công.",
+      "fee": "Có lệ phí — US$30 early; US$50 standard; US$80 last-minute; đơn vị tính chưa nêu.",
       "deadline": {
         "kind": "submission",
         "date": "2027-02-20",
