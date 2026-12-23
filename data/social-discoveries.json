@@ -1,32 +1,38 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-23",
   "mode": "reviewed_snapshot_not_live",
   "note": "Only direct authenticated TinyFish reads; deadlines from organizer/media Facebook posts are not necessarily confirmed by official regulation. No credentials stored.",
   "checks": [
     {
       "sourceId": "aif",
-      "checkedAt": "2026-12-20",
+      "checkedAt": "2026-12-23",
       "status": "public_read_limited",
-      "summary": "Đọc công khai tối đa 5 bài gần nhất; thấy bài Cao Bằng, PSP03, Bamboo và thông tin cuộc thi thích ứng thiên tai. Phiên không xác thực; đối chiếu deadline cuộc thi thiên tai bằng MTTQ."
+      "summary": "Đọc trực tiếp bài kết quả PSP03 công khai: xác nhận mùa 2026 khép lại sau hai vòng, có 11 phương án được vinh danh. Ngày đăng bài không hiển thị. Không có call 2027 được xác minh."
     },
     {
       "sourceId": "bamboo",
-      "checkedAt": "2026-12-03",
-      "status": "read_ok",
-      "summary": "2026 launch + countdown: deadline Nov 30 passed; result expected Dec 15."
+      "checkedAt": "2026-12-23",
+      "status": "public_read_limited",
+      "summary": "Đọc được phần giới thiệu trang công khai; permalink AIAC 2026 mở ra màn hình đăng nhập. Không có bài phát động/mùa 2027 nào đọc được trực tiếp."
     },
     {
       "sourceId": "kienviet",
-      "checkedAt": "2026-12-03",
-      "status": "read_ok",
-      "summary": "Sampled recent posts; no open student architecture competition in checked sample."
+      "checkedAt": "2026-12-23",
+      "status": "public_read_limited",
+      "summary": "Đọc trực tiếp bài NHẬN #2 – 2026: workshop, đăng ký 10–24/07/2026, đã đóng; không phải cuộc thi đang mở."
     },
     {
       "sourceId": "lo-ngo-design-awards",
-      "checkedAt": "2026-12-03",
-      "status": "read_ok",
-      "summary": "Đọc bài chính thức mở cổng LNDA 2027; chưa đọc được thể lệ đầy đủ."
+      "checkedAt": "2026-12-23",
+      "status": "public_read_limited",
+      "summary": "Đọc trực tiếp bài FAQ công khai: hạn nộp 23:59 ngày 31/12/2026. Ngày đăng bài không hiển thị; phí và điều kiện năm học không được nêu trong bài; thể lệ Drive chưa đọc."
+    },
+    {
+      "sourceId": "toto",
+      "checkedAt": "2026-12-23",
+      "status": "public_read_limited",
+      "summary": "Đọc trực tiếp bài Q&A TOTO 2026 đăng 08/10/2026; xác nhận hạn nộp vòng 1 14:00 ngày 12/10/2026; mùa đã qua. Chưa xác minh từ thể lệ chính thức."
     }
   ],
   "items": [
@@ -54,7 +60,7 @@
       "contestId": "psp",
       "deadline": null,
       "sourceConfidence": "facebook_post_read",
-      "notes": "PSP03 2026 closed, no new call."
+      "notes": "PSP03 2026 closed, no new call. Bài kết quả công khai khác được đọc trực tiếp 23/12: https://www.facebook.com/ArchitecturalInnovationFund/posts/psp03-qu%C3%A1n-kh%C3%A9p-l%E1%BA%A1i-m%E1%BB%99t-m%C3%B9a-thi-v%E1%BB%81-nh%E1%BB%AFng-kh%C3%B4ng-gian-nh%E1%BB%8F-c%E1%BB%A7a-%C4%91%C3%B4-th%E1%BB%8B-sau-hai-v%C3%B2ng/1626738162800631/ — ngày đăng không hiển thị; xác nhận mùa PSP03 2026 đã khép lại."
     },
     {
       "id": "bamboo-2026-launch",
@@ -80,7 +86,7 @@
       "contestId": "lo-ngo-design-awards-2027",
       "deadline": "2026-12-31",
       "sourceConfidence": "organizer_facebook_post_read_full_rules_unreviewed",
-      "notes": "Cổng đăng ký đóng 23:59 31/12/2026; không đồng nhất với hạn nộp đồ án riêng. Form: https://forms.gle/Zhy19V3EQY7AWHci7"
+      "notes": "Cổng đăng ký đóng 23:59 31/12/2026; không đồng nhất với hạn nộp đồ án riêng. Form: https://forms.gle/Zhy19V3EQY7AWHci7 FAQ công khai được đọc trực tiếp 23/12: https://www.facebook.com/longodesignawards/posts/faq-gi%E1%BA%A3i-%C4%91%C3%A1p-th%E1%BA%AFc-m%E1%BA%AFc-c%E1%BB%A7a-%C4%91%E1%BB%91i-t%C6%B0%E1%BB%A3ng-tham-gia-l%C6%A1-ng%C6%A1-design-awards-2027-the-first/122116522767547206/ xác nhận hạn nộp 23:59 31/12/2026; ngày đăng không hiển thị, bài không nêu lệ phí/điều kiện năm học, thể lệ chi tiết chưa mở."
     },
     {
       "id": "aif-disaster-adaptation-2026",
@@ -94,6 +100,19 @@
       "deadline": "2026-08-31",
       "sourceConfidence": "facebook_candidate_cross_checked_official_mattran",
       "notes": "Bài AIF hiển thị ngày 20/10/2026. Đã đối chiếu với thông báo của Ủy ban Trung ương MTTQ Việt Nam: hồ sơ nhận đến 31/08/2026, mùa 2026 đã đóng. Facebook không được dùng làm căn cứ deadline; phí chưa xác minh."
+    },
+    {
+      "id": "toto-2026-round1-deadline",
+      "sourceId": "toto",
+      "title": "TOTO 2026 – Q&A vòng 1, nhắc hạn nộp 14:00 ngày 12/10/2026",
+      "postUrl": "https://www.facebook.com/TOTOinformationcenter/posts/cu%E1%BB%99c-thi-thi%E1%BA%BFt-k%E1%BA%BF-ki%E1%BA%BFn-tr%C3%BAc-toto-2026-s%E1%BB%B1-chuy%E1%BB%83n-d%E1%BB%8Bch-c%E1%BB%A7a-t%E1%BB%B7-l%E1%BB%87-b%E1%BA%A1n-h%E1%BB%8Fi-ban-t%E1%BB%95-ch/1421776066761326/",
+      "postedAt": "2026-10-08",
+      "kind": "deadline_change",
+      "status": "closed_deadline_passed",
+      "contestId": "toto-2026",
+      "deadline": "2026-10-12",
+      "sourceConfidence": "organizer_facebook_post_read",
+      "notes": "Bài công khai của TOTO Information Center, đăng 08/10/2026, trực tiếp được đọc 23/12/2026. Nêu hạn nộp vòng 1 lúc 14:00 ngày 12/10/2026. Thể lệ được dẫn bằng tinyurl nhưng chưa mở trong lượt này; bài không nêu lệ phí hoặc điều kiện tham gia. Facebook là ứng viên đối chiếu, không tự xác minh deadline trong catalog."
     }
   ]
 }
