@@ -1,8 +1,18 @@
 {
-  "checkedAt": "2026-12-23T14:34:31Z",
+  "checkedAt": "2026-12-23T15:23:16Z",
   "sourcesChecked": 42,
-  "ok": 35,
+  "ok": 32,
   "errors": [
+    {
+      "source": "ArchUp Competitions",
+      "url": "https://archup.net/competitions/",
+      "reason": "<urlopen error [Errno 101] Network is unreachable>"
+    },
+    {
+      "source": "Architecture MasterPrize",
+      "url": "https://architectureprize.com/",
+      "reason": "<urlopen error timed out>"
+    },
     {
       "source": "AwardWatch Architecture",
       "url": "https://www.awardwatch.net/categories/architecture",
@@ -14,6 +24,11 @@
       "reason": "HTTP Error 502: Bad Gateway"
     },
     {
+      "source": "Golden Trezzini",
+      "url": "https://www.goldtrezzini.ru/en/",
+      "reason": "<urlopen error timed out>"
+    },
+    {
       "source": "INSPIRELI",
       "url": "https://www.inspireli.com/en/",
       "reason": "HTTP Error 403: Forbidden"
@@ -21,7 +36,7 @@
     {
       "source": "Khoa Kiến trúc DTU",
       "url": "https://kkientruc.duytan.edu.vn/cac-cuoc-thi-kien-truc-thiet-ke",
-      "reason": "<urlopen error timed out>"
+      "reason": "<urlopen error [Errno -3] Temporary failure in name resolution>"
     },
     {
       "source": "Prime Group",
@@ -73,14 +88,14 @@
     {
       "source": "ArchUp Competitions",
       "url": "https://archup.net/competitions/",
-      "status": "ok",
-      "candidatesAdded": 0
+      "status": "error",
+      "message": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "source": "Architecture MasterPrize",
       "url": "https://architectureprize.com/",
-      "status": "ok",
-      "candidatesAdded": 0
+      "status": "error",
+      "message": "<urlopen error timed out>"
     },
     {
       "source": "AwardWatch Architecture",
@@ -127,8 +142,8 @@
     {
       "source": "Golden Trezzini",
       "url": "https://www.goldtrezzini.ru/en/",
-      "status": "ok",
-      "candidatesAdded": 0
+      "status": "error",
+      "message": "<urlopen error timed out>"
     },
     {
       "source": "HUTECH Kiến trúc Xây dựng",
@@ -146,7 +161,7 @@
       "source": "ICC AUA Competitions",
       "url": "https://competitions.iccaua.com/",
       "status": "ok",
-      "candidatesAdded": 1
+      "candidatesAdded": 0
     },
     {
       "source": "IIDA Competitions",
@@ -176,7 +191,7 @@
       "source": "Khoa Kiến trúc DTU",
       "url": "https://kkientruc.duytan.edu.vn/cac-cuoc-thi-kien-truc-thiet-ke",
       "status": "error",
-      "message": "<urlopen error timed out>"
+      "message": "<urlopen error [Errno -3] Temporary failure in name resolution>"
     },
     {
       "source": "Khoa Kiến trúc HAU · Cuộc thi",
@@ -293,7 +308,7 @@
       "candidatesAdded": 0
     }
   ],
-  "newCandidates": 4,
+  "newCandidates": 3,
   "candidatesInFeed": 51,
   "mode": "discovery_only",
   "health": "partial"
