@@ -6,6 +6,9 @@ on:
     paths:
       - "scripts/scan.py"
       - "scripts/intelligence.py"
+      - "data/catalog.json"
+      - "data/social-sources.json"
+      - "data/social-discoveries.json"
       - "app.js"
       - "index.html"
       - ".github/workflows/competition-radar.yml"
