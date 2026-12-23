@@ -545,8 +545,8 @@
       "region": "Việt Nam",
       "theme": "Kiến trúc nổi · Nội thất công trình trên nước",
       "verified": false,
-      "eligibilityClass": "year3_eligible",
-      "eligibilityBasis": "Cuộc thi học thuật dành cho sinh viên kiến trúc, nội thất và lĩnh vực liên quan.",
+      "eligibilityClass": "not_year3",
+      "eligibilityBasis": "Thông báo chính thức HAU, mục 6, liệt kê trường được phép dự từng đề; HCMUT không có trong danh sách. Hai nguồn mốc hạn nộp mâu thuẫn: HAU 15/12/2026, Báo Xây dựng 29/12/2026; không có thông báo sửa hạn từ BTC.",
       "eligibilitySource": "https://archihau.edu.vn/floating-architecture-design-2026-cuoc-thi-hoc-thuat-chuyen-nganh-dau-tien-ve-kien-truc-noi-tai-viet-nam/",
       "source": "https://archihau.edu.vn/floating-architecture-design-2026-cuoc-thi-hoc-thuat-chuyen-nganh-dau-tien-ve-kien-truc-noi-tai-viet-nam/",
       "watchMonths": [
@@ -557,9 +557,11 @@
         "2026-12-15",
         "2026-12-29"
       ],
-      "notes": "CHƯA XÁC MINH LỆ PHÍ. Chưa xác minh lệ phí. Khoa Kiến trúc HAU đăng 09/09/2026 ghi hạn 15/12/2026; Báo Xây dựng đưa tin 29/10/2026 ghi hạn 29/12/2026. Chưa tìm được thể lệ sửa đổi của BTC. Nên chuẩn bị theo mốc sớm 15/12 và hỏi BTC; không đưa ngày xung đột lên lịch chính thức.",
+      "notes": "CHƯA XÁC MINH LỆ PHÍ. Trang Khoa Kiến trúc HAU đăng 09/09/2026 ghi hạn nộp 15/12/2026; Báo Xây dựng đăng 29/10/2026 ghi 29/12/2026. Chưa tìm được thông báo sửa hạn từ BTC, nên giữ cả hai mốc trong dateConflict và không đưa hạn lên lịch. Quan trọng: đề Kiến trúc & Quy hoạch chỉ dành cho ĐH Kiến trúc Hà Nội và ĐH Xây dựng Hà Nội; đề Công nghiệp dành cho ĐH Mỹ thuật Công nghiệp/HUCE; đề Nội thất dành cho HUCE. HCMUT không có trong danh sách, nên sinh viên HCMUT không đủ điều kiện theo thông báo hiện có. Phí chưa được công bố.",
       "comparisonSource": "https://baoxaydung.vn/dai-hoc-kien-truc-ha-noi-phat-dong-cuoc-thi-thiet-ke-noi-that-cong-trinh-noi-192261029173422071.htm",
-      "fee": "Chưa xác minh lệ phí."
+      "fee": "Chưa xác minh lệ phí.",
+      "verifiedAt": "2026-12-23",
+      "eligibility": "Hạng mục Kiến trúc & Quy hoạch chỉ liệt kê sinh viên Đại học Kiến trúc Hà Nội và Đại học Xây dựng Hà Nội; hạng mục Thiết kế tạo dáng công nghiệp dành cho Đại học Mỹ thuật Công nghiệp và Đại học Xây dựng Hà Nội; hạng mục Nội thất dành cho Đại học Xây dựng Hà Nội. Sinh viên HCMUT không nằm trong danh sách trường được giao đề."
     },
     {
       "id": "loa-thanh",
@@ -661,37 +663,49 @@
       "eligibilityClass": "year3_eligible",
       "eligibilityBasis": "Ban tổ chức công bố Open to all; sinh viên kiến trúc năm 3 ở Việt Nam có thể tham gia, đăng ký cá nhân hoặc nhóm (theo bài giới thiệu DTU tối đa 4 người).",
       "eligibilitySource": "https://architecturecompetitions.com/oakmoonpavilion/archd",
-      "fee": "Có lệ phí — Có phí đăng ký; xem mức phí hiện hành trên trang BTC.",
+      "fee": "Có lệ phí — €120/student registration hoặc €140/standard registration cho mỗi dự án/đăng ký, cộng 4.5% VAT. Có thể trả một lần hoặc chia 3 tháng. Ưu đãi nhóm từ 3 đăng ký cùng trường chỉ được yêu cầu bởi nhân sự được trường công nhận.",
       "deadline": {
         "kind": "submission",
         "date": "2027-03-01",
         "time": "23:59",
-        "timezone": "Europe/London (GMT, UTC+0 tháng 3)",
+        "timezone": "Europe/London (GMT, UTC+0)",
         "isoUtc": "2027-03-01T23:59:00Z"
       },
       "milestones": [
         {
           "date": "2027-01-28",
           "kind": "registration",
-          "label": "Hạn đăng ký cuối (chưa công bố giờ chốt)"
+          "label": "Hạn đăng ký (giờ chưa công bố)"
         },
         {
           "date": "2027-02-02",
           "kind": "questions",
-          "label": "Hạn gửi câu hỏi cho BTC"
+          "label": "Hạn gửi câu hỏi cho ban giám khảo (giờ chưa công bố)"
+        },
+        {
+          "date": "2027-03-01",
+          "kind": "submission",
+          "label": "Hạn nộp 23:59 giờ London (GMT, UTC+0)"
+        },
+        {
+          "date": "2027-04-20",
+          "kind": "results",
+          "label": "Công bố kết quả"
         }
       ],
-      "source": "https://architecturecompetitions.com/oakmoonpavilion/archd",
+      "source": "https://architecturecompetitions.com/oakmoonpavilion/",
       "discoverySource": "https://kkientruc.duytan.edu.vn/cac-cuoc-thi-kien-truc-thiet-ke",
-      "verificationUrl": "https://architecturecompetitions.com/oakmoonpavilion/archd",
-      "verifiedAt": "2026-12-03",
+      "verificationUrl": "https://architecturecompetitions.com/oakmoonpavilion/",
+      "verifiedAt": "2026-12-23",
       "watchMonths": [
         1,
         2,
         3
       ],
       "origin": "danh-muc-nguon-dtu",
-      "notes": "CÓ LỆ PHÍ. Có phí đăng ký; xem mức phí hiện hành trên trang BTC. Lưu ý 28/01 là hạn đăng ký, 01/03 là hạn nộp dự án. Giờ nộp 23:59 London GMT tương ứng 06:59 sáng 02/03/2027 ở Việt Nam. Có phí đăng ký và phải kiểm tra thể lệ trước khi tham gia."
+      "notes": "CÓ LỆ PHÍ. Student registration €120/dự án/đăng ký +4.5% VAT; standard registration €140/dự án/đăng ký +4.5% VAT. Buildner cho phép trả một lần hoặc chia 3 tháng. Đăng ký nhóm từ 3 bài cùng một trường có thể xin mức giảm đặc biệt, nhưng chỉ nhân sự được trường công nhận mới được gửi yêu cầu. Không thấy khoản phí khác. Mỗi đăng ký tương ứng một dự án; khoản thu là theo hồ sơ/đội, không phải từng thành viên. Giá Student €120, standard €140; VAT 4.5%. Để xin group discount cho 3+ bài cùng trường, chỉ nhân sự được trường công nhận mới có thể gửi yêu cầu. Không có mức early/late khác được công bố.",
+      "feeSource": "https://architecturecompetitions.com/oakmoonpavilion/",
+      "accepting": true
     },
     {
       "id": "cao-bang-public-toilet-2026",
@@ -899,24 +913,40 @@
         "kind": "submission",
         "date": "2027-01-18",
         "time": "23:59",
-        "timezone": "London (GMT, UTC+0)",
+        "timezone": "Europe/London (GMT, UTC+0)",
         "isoUtc": "2027-01-18T23:59:00Z"
       },
-      "verifiedAt": "2026-12-03",
+      "verifiedAt": "2026-12-23",
       "verificationUrl": "https://architecturecompetitions.com/newyorkmarket/",
       "eligibilityClass": "year3_eligible",
       "eligibilityBasis": "BTC mở cho mọi đối tượng, không yêu cầu bằng hành nghề; hồ sơ tiếng Anh.",
       "eligibilitySource": "https://architecturecompetitions.com/newyorkmarket/",
-      "fee": "Có lệ phí — Có phí; xem biểu phí BTC.",
+      "fee": "Có lệ phí — Trang BTC hiện xác nhận đăng ký đã đóng nhưng không còn hiển thị biểu phí. Mức tiền, giá sinh viên/tiêu chuẩn, VAT và đơn vị tính theo bài/đội chưa xác minh; không suy ra từ cuộc thi Buildner khác.",
       "watchMonths": [],
-      "notes": "CÓ LỆ PHÍ. Có phí; xem biểu phí BTC. Đăng ký trước 2026-12-10; hạn nộp theo giờ London, tại Việt Nam là 06:59 ngày kế tiếp.",
+      "notes": "CÓ LỆ PHÍ. Trang BTC hiện ghi registration closed, submission panel open cho người đã đăng ký. Trang hiện tại không hiển thị biểu phí; số tiền, giá sinh viên/tiêu chuẩn, VAT và đơn vị tính theo bài/đội chưa xác minh. Không suy ra mức giá từ cuộc thi Buildner khác. Đăng ký đóng 10/12/2026; Q&A 16/12; hạn nộp 18/01/2027 lúc 23:59 giờ London (GMT, UTC+0); kết quả 09/03/2027. Không nhận đội mới.",
       "milestones": [
         {
           "date": "2026-12-10",
           "kind": "registration",
-          "label": "Hạn đăng ký cuối (chưa xác nhận giờ chốt)"
+          "label": "Đóng đăng ký — đã qua"
+        },
+        {
+          "date": "2026-12-16",
+          "kind": "questions",
+          "label": "Hạn Q&A — đã qua"
+        },
+        {
+          "date": "2027-01-18",
+          "kind": "submission",
+          "label": "Hạn nộp 23:59 London; chỉ cho đội đã đăng ký"
+        },
+        {
+          "date": "2027-03-09",
+          "kind": "results",
+          "label": "Công bố kết quả"
         }
-      ]
+      ],
+      "accepting": false
     },
     {
       "id": "buildner-quiet-tower-2027",
@@ -932,24 +962,41 @@
         "kind": "submission",
         "date": "2027-02-15",
         "time": "23:59",
-        "timezone": "London (GMT, UTC+0)",
+        "timezone": "Europe/London (GMT, UTC+0)",
         "isoUtc": "2027-02-15T23:59:00Z"
       },
-      "verifiedAt": "2026-12-03",
+      "verifiedAt": "2026-12-23",
       "verificationUrl": "https://architecturecompetitions.com/quiettower/",
       "eligibilityClass": "year3_eligible",
       "eligibilityBasis": "BTC mở cho mọi đối tượng, không yêu cầu bằng hành nghề; hồ sơ tiếng Anh.",
       "eligibilitySource": "https://architecturecompetitions.com/quiettower/",
-      "fee": "Có lệ phí — Có phí; xem biểu phí BTC.",
+      "fee": "Có lệ phí — €120/student registration hoặc €140/standard registration cho mỗi dự án/đăng ký, cộng 4.5% VAT. Có thể trả một lần hoặc chia 3 tháng. Ưu đãi nhóm từ 3 đăng ký cùng trường chỉ được yêu cầu bởi nhân sự được trường công nhận.",
       "watchMonths": [],
-      "notes": "CÓ LỆ PHÍ. Có phí; xem biểu phí BTC. Đăng ký trước 2027-01-13; hạn nộp theo giờ London, tại Việt Nam là 06:59 ngày kế tiếp.",
+      "notes": "CÓ LỆ PHÍ. Student registration €120/dự án/đăng ký +4.5% VAT; standard registration €140/dự án/đăng ký +4.5% VAT. Buildner cho phép trả một lần hoặc chia 3 tháng. Đăng ký nhóm từ 3 bài cùng một trường có thể xin mức giảm đặc biệt, nhưng chỉ nhân sự được trường công nhận mới được gửi yêu cầu. Không thấy khoản phí khác. Mỗi đăng ký tương ứng một dự án; khoản thu là theo hồ sơ/đội, không phải từng thành viên. Giá Student €120, standard €140; VAT 4.5%. Để xin group discount cho 3+ bài cùng trường, chỉ nhân sự được trường công nhận mới có thể gửi yêu cầu. Không có mức early/late khác được công bố.",
       "milestones": [
         {
           "date": "2027-01-13",
           "kind": "registration",
-          "label": "Hạn đăng ký cuối (chưa xác nhận giờ chốt)"
+          "label": "Hạn đăng ký (giờ chưa công bố)"
+        },
+        {
+          "date": "2027-01-18",
+          "kind": "questions",
+          "label": "Hạn gửi câu hỏi cho ban giám khảo (giờ chưa công bố)"
+        },
+        {
+          "date": "2027-02-15",
+          "kind": "submission",
+          "label": "Hạn nộp 23:59 giờ London (GMT, UTC+0)"
+        },
+        {
+          "date": "2027-04-06",
+          "kind": "results",
+          "label": "Công bố kết quả"
         }
-      ]
+      ],
+      "feeSource": "https://architecturecompetitions.com/quiettower/",
+      "accepting": true
     },
     {
       "id": "buildner-valli-2027",
@@ -965,24 +1012,41 @@
         "kind": "submission",
         "date": "2027-02-15",
         "time": "23:59",
-        "timezone": "London (GMT, UTC+0)",
+        "timezone": "Europe/London (GMT, UTC+0)",
         "isoUtc": "2027-02-15T23:59:00Z"
       },
-      "verifiedAt": "2026-12-03",
+      "verifiedAt": "2026-12-23",
       "verificationUrl": "https://architecturecompetitions.com/valliwinetastingroom/",
       "eligibilityClass": "year3_eligible",
       "eligibilityBasis": "BTC mở cho mọi đối tượng, không yêu cầu bằng hành nghề; hồ sơ tiếng Anh.",
       "eligibilitySource": "https://architecturecompetitions.com/valliwinetastingroom/",
-      "fee": "Có lệ phí — Có phí; xem biểu phí BTC.",
+      "fee": "Có lệ phí — €120/student registration hoặc €140/standard registration cho mỗi dự án/đăng ký, cộng 4.5% VAT. Có thể trả một lần hoặc chia 3 tháng. Ưu đãi nhóm từ 3 đăng ký cùng trường chỉ được yêu cầu bởi nhân sự được trường công nhận.",
       "watchMonths": [],
-      "notes": "CÓ LỆ PHÍ. Có phí; xem biểu phí BTC. Đăng ký trước 2027-01-14; hạn nộp theo giờ London, tại Việt Nam là 06:59 ngày kế tiếp.",
+      "notes": "CÓ LỆ PHÍ. Student registration €120/dự án/đăng ký +4.5% VAT; standard registration €140/dự án/đăng ký +4.5% VAT. Buildner cho phép trả một lần hoặc chia 3 tháng. Đăng ký nhóm từ 3 bài cùng một trường có thể xin mức giảm đặc biệt, nhưng chỉ nhân sự được trường công nhận mới được gửi yêu cầu. Không thấy khoản phí khác. Mỗi đăng ký tương ứng một dự án; khoản thu là theo hồ sơ/đội, không phải từng thành viên. Giá Student €120, standard €140; VAT 4.5%. Để xin group discount cho 3+ bài cùng trường, chỉ nhân sự được trường công nhận mới có thể gửi yêu cầu. Không có mức early/late khác được công bố.",
       "milestones": [
         {
           "date": "2027-01-14",
           "kind": "registration",
-          "label": "Hạn đăng ký cuối (chưa xác nhận giờ chốt)"
+          "label": "Hạn đăng ký (giờ chưa công bố)"
+        },
+        {
+          "date": "2027-01-19",
+          "kind": "questions",
+          "label": "Hạn gửi câu hỏi cho ban giám khảo (giờ chưa công bố)"
+        },
+        {
+          "date": "2027-02-15",
+          "kind": "submission",
+          "label": "Hạn nộp 23:59 giờ London (GMT, UTC+0)"
+        },
+        {
+          "date": "2027-03-30",
+          "kind": "results",
+          "label": "Công bố kết quả"
         }
-      ]
+      ],
+      "feeSource": "https://architecturecompetitions.com/valliwinetastingroom/",
+      "accepting": true
     },
     {
       "id": "evolo-skyscraper-2027",
@@ -998,24 +1062,46 @@
         "kind": "submission",
         "date": "2027-03-09",
         "time": "23:59",
-        "timezone": "US Eastern Time (UTC-5)",
+        "timezone": "US Eastern Time (EST, UTC−5)",
         "isoUtc": "2027-03-10T04:59:00Z"
       },
-      "verifiedAt": "2026-12-03",
+      "verifiedAt": "2026-12-23",
       "verificationUrl": "https://www.evolo.us/registration-2027-skyscraper-competition/",
       "eligibilityClass": "year3_eligible",
       "eligibilityBasis": "BTC mời sinh viên, kiến trúc sư, kỹ sư và nhà thiết kế từ mọi quốc gia.",
       "eligibilitySource": "https://www.evolo.us/registration-2027-skyscraper-competition/",
-      "fee": "Có lệ phí — Có phí đăng ký, kiểm tra biểu phí.",
+      "fee": "Có lệ phí — USD 175/đăng ký/dự án ở đợt muộn 09/12/2026–23/02/2027; USD 135/đăng ký/dự án early đến 08/12/2026 (đã qua). Một đăng ký = một dự án; không giới hạn số thành viên đội; không có mức riêng cho sinh viên. VAT/phụ phí không được nêu.",
       "watchMonths": [],
-      "notes": "CÓ LỆ PHÍ. Có phí đăng ký, kiểm tra biểu phí. Hạn đăng ký 23/02/2027; nộp lúc 11:59 ngày 10/03 theo giờ Việt Nam.",
+      "notes": "CÓ LỆ PHÍ. Late registration USD175 cho mỗi đăng ký/dự án từ 09/12/2026 đến 23/02/2027; early USD135 đến 08/12/2026 (đã qua). Một đăng ký = một dự án; không giới hạn số thành viên trong đội; không có mức riêng cho sinh viên. VAT/phụ phí không được nêu. Đối tượng: kiến trúc sư, sinh viên, kỹ sư và nhà thiết kế; khuyến khích nhóm liên ngành. Hạn đăng ký 23/02/2027; hạn nộp 09/03/2027 lúc 23:59 US Eastern Time (UTC−5); kết quả 18/05/2027.",
       "milestones": [
+        {
+          "date": "2026-10-06",
+          "kind": "registration",
+          "label": "Mở đăng ký"
+        },
+        {
+          "date": "2026-12-08",
+          "kind": "registration",
+          "label": "Hạn early registration USD135 — đã qua"
+        },
         {
           "date": "2027-02-23",
           "kind": "registration",
-          "label": "Hạn đăng ký cuối (chưa xác nhận giờ chốt)"
+          "label": "Hạn late registration USD175"
+        },
+        {
+          "date": "2027-03-09",
+          "kind": "submission",
+          "label": "Hạn nộp 23:59 US Eastern Time (UTC−5)"
+        },
+        {
+          "date": "2027-05-18",
+          "kind": "results",
+          "label": "Công bố kết quả"
         }
-      ]
+      ],
+      "feeSource": "https://www.evolo.us/registration-2027-skyscraper-competition/",
+      "accepting": true
     },
     {
       "id": "iadc-2027",
@@ -1474,15 +1560,66 @@
       "eligibilitySource": "https://www.youngarchitectscompetitions.com/open-competitions/house-of-poetry",
       "origin": "manual-source-expansion-2026-12-03",
       "watchMonths": [],
-      "notes": "CÓ LỆ PHÍ. Có phí đăng ký; kiểm tra biểu phí BTC. Nguồn YAC công bố ngày 16/12; nguồn ArchUp ghi đăng ký cuối 13/12, nộp 12:00 GMT ngày 16/12. Chưa đọc được toàn trang BTC để xác nhận giờ; không coi giờ này là đã xác minh.",
-      "verifiedAt": "2026-12-03",
+      "notes": "CÓ LỆ PHÍ. Late registration €115/đội (16/11–13/12/2026) +22% VAT; standard €85/đội (19/10–15/11) +22% VAT; early bird €65/đội (21/09–18/10) +22% VAT. Không có mức riêng cho sinh viên. Đăng ký đã đóng 13/12/2026; hạn nộp vật liệu 16/12/2026 đã qua; BTC không công bố giờ/múi giờ. Ban giám khảo được triệu tập 21/12; dự kiến công bố kết quả 25/01/2027.",
+      "verifiedAt": "2026-12-23",
       "deadline": {
         "kind": "submission",
         "date": "2026-12-16",
-        "precision": "date_only"
+        "precision": "date_only",
+        "timezone": "BTC không công bố giờ/múi giờ nộp."
       },
-      "fee": "Có lệ phí — Có phí đăng ký; kiểm tra biểu phí BTC.",
-      "comparisonSource": "https://archup.net/house-of-poetry-competition-2026/"
+      "fee": "Có lệ phí — €115/đội ở đợt late registration 16/11–13/12/2026 +22% VAT; standard €85/đội 19/10–15/11; early bird €65/đội 21/09–18/10. Không có mức riêng cho sinh viên.",
+      "comparisonSource": "https://archup.net/house-of-poetry-competition-2026/",
+      "accepting": false,
+      "verificationUrl": "https://www.youngarchitectscompetitions.com/open-competitions/house-of-poetry",
+      "feeSource": "https://www.youngarchitectscompetitions.com/open-competitions/house-of-poetry",
+      "milestones": [
+        {
+          "date": "2026-09-21",
+          "kind": "registration",
+          "label": "Mở early bird €65/đội"
+        },
+        {
+          "date": "2026-10-18",
+          "kind": "registration",
+          "label": "Đóng early bird"
+        },
+        {
+          "date": "2026-10-19",
+          "kind": "registration",
+          "label": "Mở standard €85/đội"
+        },
+        {
+          "date": "2026-11-15",
+          "kind": "registration",
+          "label": "Đóng standard"
+        },
+        {
+          "date": "2026-11-16",
+          "kind": "registration",
+          "label": "Mở late €115/đội"
+        },
+        {
+          "date": "2026-12-13",
+          "kind": "registration",
+          "label": "Đóng đăng ký late — đã qua"
+        },
+        {
+          "date": "2026-12-16",
+          "kind": "submission",
+          "label": "Hạn nộp vật liệu — đã qua; giờ chưa công bố"
+        },
+        {
+          "date": "2026-12-21",
+          "kind": "stage",
+          "label": "Triệu tập ban giám khảo"
+        },
+        {
+          "date": "2027-01-25",
+          "kind": "results",
+          "label": "Công bố kết quả"
+        }
+      ]
     },
     {
       "id": "cie-student-2027",
@@ -1683,25 +1820,30 @@
       "eligibilityClass": "year3_eligible",
       "eligibilityBasis": "BTC công bố open to all và có giải sinh viên.",
       "eligibilitySource": "https://architecturecompetitions.com/museumofemotions/",
-      "source": "https://architecturecompetitions.com/museumofemotions9",
-      "fee": "Có lệ phí — €120 sinh viên; €140 thông thường; kiểm tra thuế/phụ phí khi thanh toán.",
+      "source": "https://architecturecompetitions.com/museumofemotions9/",
+      "fee": "Có lệ phí — €120/student registration hoặc €140/standard registration cho mỗi dự án/đăng ký, cộng 4.5% VAT. Có thể trả một lần hoặc chia 3 tháng. Ưu đãi nhóm từ 3 đăng ký cùng trường chỉ được yêu cầu bởi nhân sự được trường công nhận.",
       "deadline": {
         "kind": "submission",
         "date": "2027-02-22",
         "time": "23:59",
-        "timezone": "London (GMT)",
+        "timezone": "Europe/London (GMT, UTC+0)",
         "isoUtc": "2027-02-22T23:59:00Z"
       },
       "milestones": [
         {
           "date": "2027-01-21",
           "kind": "registration",
-          "label": "Hạn đăng ký (chưa xác minh giờ)"
+          "label": "Hạn đăng ký (giờ chưa công bố)"
         },
         {
           "date": "2027-01-26",
-          "kind": "qa",
-          "label": "Hạn hỏi đáp"
+          "kind": "questions",
+          "label": "Hạn gửi câu hỏi cho ban giám khảo (giờ chưa công bố)"
+        },
+        {
+          "date": "2027-02-22",
+          "kind": "submission",
+          "label": "Hạn nộp 23:59 giờ London (GMT, UTC+0)"
         },
         {
           "date": "2027-04-13",
@@ -1709,10 +1851,12 @@
           "label": "Công bố kết quả"
         }
       ],
-      "notes": "CÓ LỆ PHÍ. €120 sinh viên; €140 thông thường; kiểm tra thuế/phụ phí khi thanh toán. Tổng giải €8.000; giải nhất €4.000; giải sinh viên €1.000. Thi diễn họa không dùng văn bản mô tả. Chưa kiểm tra brief đầy đủ về quy cách và số thành viên.",
+      "notes": "CÓ LỆ PHÍ. Student registration €120/dự án/đăng ký +4.5% VAT; standard registration €140/dự án/đăng ký +4.5% VAT. Buildner cho phép trả một lần hoặc chia 3 tháng. Đăng ký nhóm từ 3 bài cùng một trường có thể xin mức giảm đặc biệt, nhưng chỉ nhân sự được trường công nhận mới được gửi yêu cầu. Không thấy khoản phí khác. Mỗi đăng ký tương ứng một dự án; khoản thu là theo hồ sơ/đội, không phải từng thành viên. Giá Student €120, standard €140; VAT 4.5%. Để xin group discount cho 3+ bài cùng trường, chỉ nhân sự được trường công nhận mới có thể gửi yêu cầu. Không có mức early/late khác được công bố.",
       "origin": "ngoai-danh-muc",
-      "verifiedAt": "2026-12-05",
-      "watchMonths": []
+      "verifiedAt": "2026-12-23",
+      "watchMonths": [],
+      "verificationUrl": "https://architecturecompetitions.com/museumofemotions9/",
+      "feeSource": "https://architecturecompetitions.com/museumofemotions9/"
     },
     {
       "id": "terraviva-rural-housing-ii-2026",
@@ -1760,40 +1904,46 @@
       "region": "Quốc tế",
       "theme": "Nhà hàng · Cải tạo · Cảnh quan",
       "verified": true,
-      "accepting": true,
+      "accepting": false,
       "eligibilityClass": "year3_eligible",
       "eligibilityBasis": "Danh mục BTC ghi mở cho mọi đối tượng; có lựa chọn đăng ký sinh viên.",
       "eligibilitySource": "https://architecturecompetitions.com/architecture-projects",
       "source": "https://architecturecompetitions.com/longtable/",
-      "fee": "Có lệ phí — Trang BTC hiển thị €120 và €140; chưa xác định mức áp dụng chính xác cho sinh viên.",
+      "fee": "Có lệ phí — Trang BTC hiện không còn hiển thị biểu phí sau khi đăng ký đóng. Snapshot catalog trước ghi €120/€140 nhưng mức sinh viên/tiêu chuẩn, VAT và hiệu lực cho mùa này chưa xác minh lại; không coi đó là biểu phí hiện hành.",
       "deadline": {
         "kind": "submission",
         "date": "2027-01-11",
         "time": "23:59",
-        "timezone": "London (GMT)",
+        "timezone": "Europe/London (GMT, UTC+0)",
         "isoUtc": "2027-01-11T23:59:00Z"
       },
       "milestones": [
         {
-          "kind": "registration",
           "date": "2026-12-09",
-          "label": "Hạn đăng ký (chưa rõ giờ)"
+          "kind": "registration",
+          "label": "Đóng đăng ký — đã qua"
         },
         {
-          "kind": "qa",
           "date": "2026-12-15",
-          "label": "Hạn hỏi đáp"
+          "kind": "questions",
+          "label": "Hạn Q&A — đã qua"
         },
         {
-          "kind": "results",
+          "date": "2027-01-11",
+          "kind": "submission",
+          "label": "Hạn nộp 23:59 London; chỉ cho đội đã đăng ký"
+        },
+        {
           "date": "2027-03-02",
-          "label": "Kết quả"
+          "kind": "results",
+          "label": "Công bố kết quả"
         }
       ],
-      "notes": "CÓ LỆ PHÍ. Trang BTC hiển thị €120 và €140; chưa xác định mức áp dụng chính xác cho sinh viên. Tổng giải €10.000; chưa đọc brief đầy đủ.",
+      "notes": "CÓ LỆ PHÍ. Trang BTC hiện ghi registration closed và submission panel open cho người đã đăng ký; không hiển thị biểu phí. Snapshot catalog trước ghi €120/€140 nhưng chưa xác nhận lại mức Student/standard, VAT hoặc đơn vị tính; không dùng làm giá hiện hành. Đăng ký đóng 09/12/2026; Q&A 15/12; hạn nộp 11/01/2027 lúc 23:59 giờ London (GMT, UTC+0); kết quả 02/03/2027. Không nhận đội mới.",
       "origin": "ngoai-danh-muc",
-      "verifiedAt": "2026-12-07",
-      "watchMonths": []
+      "verifiedAt": "2026-12-23",
+      "watchMonths": [],
+      "verificationUrl": "https://architecturecompetitions.com/longtable/"
     },
     {
       "id": "yac-amazon-river-dwellers-2027",
