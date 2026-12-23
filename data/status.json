@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-20T04:05:56Z",
+  "checkedAt": "2026-12-23T14:23:37Z",
   "sourcesChecked": 42,
-  "ok": 36,
+  "ok": 35,
   "errors": [
     {
       "source": "AwardWatch Architecture",
@@ -17,6 +17,11 @@
       "source": "INSPIRELI",
       "url": "https://www.inspireli.com/en/",
       "reason": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "Khoa Kiến trúc DTU",
+      "url": "https://kkientruc.duytan.edu.vn/cac-cuoc-thi-kien-truc-thiet-ke",
+      "reason": "<urlopen error timed out>"
     },
     {
       "source": "Prime Group",
@@ -69,7 +74,7 @@
       "source": "ArchUp Competitions",
       "url": "https://archup.net/competitions/",
       "status": "ok",
-      "candidatesAdded": 0
+      "candidatesAdded": 1
     },
     {
       "source": "Architecture MasterPrize",
@@ -170,8 +175,8 @@
     {
       "source": "Khoa Kiến trúc DTU",
       "url": "https://kkientruc.duytan.edu.vn/cac-cuoc-thi-kien-truc-thiet-ke",
-      "status": "ok",
-      "candidatesAdded": 2
+      "status": "error",
+      "message": "<urlopen error timed out>"
     },
     {
       "source": "Khoa Kiến trúc HAU · Cuộc thi",
@@ -183,7 +188,7 @@
       "source": "Khoa Kiến trúc HAU · Công bố cuộc thi",
       "url": "https://archihau.edu.vn/",
       "status": "ok",
-      "candidatesAdded": 0
+      "candidatesAdded": 1
     },
     {
       "source": "Prime Group",
@@ -289,7 +294,7 @@
     }
   ],
   "newCandidates": 6,
-  "candidatesInFeed": 49,
+  "candidatesInFeed": 51,
   "mode": "discovery_only",
   "health": "partial"
 }
