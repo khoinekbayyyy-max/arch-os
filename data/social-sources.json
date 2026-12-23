@@ -11,8 +11,8 @@
       "role": "organizer_media",
       "priority": 1,
       "access": "authenticated_read_tested",
-      "lastCheckedAt": "2026-12-03",
-      "notes": "Cao Bằng public toilet competition; PSP03 results 2026."
+      "lastCheckedAt": "2026-12-23",
+      "notes": "Đọc trực tiếp bài kết quả PSP03 công khai ngày 23/12; xác nhận mùa PSP03 2026 đã khép lại. Không thấy call 2027 trong bài đã đọc; ngày bài mới không hiển thị."
     },
     {
       "id": "bamboo",
@@ -21,8 +21,8 @@
       "role": "organizer",
       "priority": 1,
       "access": "authenticated_read_tested",
-      "lastCheckedAt": "2026-12-03",
-      "notes": "Mùa 2026 đóng hạn 30/11; dự kiến công bố kết quả 15/12. Mùa 2027 chưa công bố."
+      "lastCheckedAt": "2026-12-23",
+      "notes": "Lượt 23/12 chỉ đọc được phần giới thiệu trang công khai; bài AIAC 2026 qua permalink trả về màn hình đăng nhập. Không xác minh bài mới hay mùa 2027."
     },
     {
       "id": "kienviet",
@@ -31,8 +31,8 @@
       "role": "editorial",
       "priority": 2,
       "access": "authenticated_read_tested",
-      "lastCheckedAt": "2026-12-03",
-      "notes": "Chưa thấy cuộc thi mở trong mẫu bài đã kiểm; có workshop và tin nghề."
+      "lastCheckedAt": "2026-12-23",
+      "notes": "Đọc trực tiếp bài NHẬN #2 – 2026; đây là workshop, đăng ký 10–24/07/2026, đã kết thúc. Không phải cuộc thi mở."
     },
     {
       "id": "toto",
@@ -41,8 +41,8 @@
       "role": "organizer",
       "priority": 3,
       "access": "indexed_only_not_tested",
-      "lastCheckedAt": null,
-      "notes": "Đã có trong danh mục gốc, chưa thử đọc bài qua TinyFish."
+      "lastCheckedAt": "2026-12-23",
+      "notes": "Đọc trực tiếp bài Q&A TOTO 2026 đăng 08/10/2026; nêu hạn nộp vòng 1 lúc 14:00 ngày 12/10/2026. Mùa 2026 đã qua; bài không nêu lệ phí."
     },
     {
       "id": "huce-club",
@@ -61,8 +61,8 @@
       "role": "organizer",
       "priority": 1,
       "access": "authenticated_read_tested",
-      "lastCheckedAt": "2026-12-03",
-      "notes": "Mùa 2027: cổng đăng ký 02/12–31/12/2026. Theo dõi thể lệ, thời hạn nộp và mùa mới."
+      "lastCheckedAt": "2026-12-23",
+      "notes": "Đọc trực tiếp bài FAQ công khai; xác nhận hạn nộp 23:59 ngày 31/12/2026. Ngày đăng bài không được TinyFish trả về; bài không nêu phí hoặc đầy đủ điều kiện."
     },
     {
       "id": "huce-landscape",
