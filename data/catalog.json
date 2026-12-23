@@ -53,8 +53,8 @@
       },
       "source": "https://ifdesign.com/en/if-design-student-award",
       "verificationUrl": "https://ifdesign.com/en/if-design-student-award-faqs",
-      "verifiedAt": "2026-12-03",
-      "notes": "MIỄN PHÍ. Miễn phí. Hồ sơ bằng tiếng Anh, ý tưởng theo 15 mục tiêu SDG. Khác với iF Design Award dành cho chuyên nghiệp.",
+      "verifiedAt": "2026-12-23",
+      "notes": "MIỄN PHÍ. BTC xác nhận registration free of charge. Sinh viên đang theo học hoặc tốt nghiệp không quá 2 năm; nhóm tối đa 4 thành viên, cần cung cấp student ID. Hạn nộp 03/02/2027 lúc 23:59 CET. Online jury 10–19/03; kết quả vòng online 31/03; final jury 23/04 tại Berlin; công bố kết quả cuối 04/05; lễ trao giải 23/06 tại New York; công bố người thắng 24/06. Nguồn BTC iF DESIGN STUDENT AWARD 2027 và FAQ.",
       "origin": "ngoai-danh-muc",
       "eligibilityClass": "year3_eligible",
       "eligibilityBasis": "Sinh viên đang theo học hoặc tốt nghiệp không quá hai năm; hiện có mùa 2027.",
@@ -62,6 +62,43 @@
       "watchMonths": [
         1,
         2
+      ],
+      "milestones": [
+        {
+          "date": "2027-02-03",
+          "kind": "submission",
+          "label": "Hạn nộp 23:59 CET"
+        },
+        {
+          "date": "2027-03-10",
+          "kind": "jury",
+          "label": "Bắt đầu online jury (đến 19/03)"
+        },
+        {
+          "date": "2027-03-31",
+          "kind": "results",
+          "label": "Công bố kết quả online jury"
+        },
+        {
+          "date": "2027-04-23",
+          "kind": "jury",
+          "label": "Final jury tại Berlin"
+        },
+        {
+          "date": "2027-05-04",
+          "kind": "results",
+          "label": "Công bố kết quả final jury"
+        },
+        {
+          "date": "2027-06-23",
+          "kind": "event",
+          "label": "Lễ trao giải tại New York"
+        },
+        {
+          "date": "2027-06-24",
+          "kind": "results",
+          "label": "Công bố người thắng"
+        }
       ]
     },
     {
@@ -2778,7 +2815,7 @@
       "eligibility": "Sinh viên đại học các ngành Kiến trúc, Quy hoạch đô thị và Thiết kế nội thất; dự án học thuật thực hiện từ năm 2025 trở đi; cá nhân hoặc nhóm tối đa 4 người; cần chứng minh đang là sinh viên chính quy. Đây là lời mời quốc tế; trang BTC không nêu hạn chế quốc tịch.",
       "eligibilityBasis": "Trang chính thức Universidad de Morón nêu rõ student track, projects from 2025 onward, individual/team up to four and proof of regular student status.",
       "eligibilitySource": "https://r12.unimoron.edu.ar/area/um/4257/concurso-in-award",
-      "fee": "Có lệ phí — US$25/sinh viên early; US$30/sinh viên late (nguồn thứ cấp, chưa xác nhận BTC).",
+      "fee": "Chưa xác minh lệ phí — nguồn thứ cấp ghi US$25/student early và US$30/student late, nhưng BTC chưa xác nhận biểu phí.",
       "deadline": {
         "kind": "submission",
         "date": "2027-03-31",
@@ -2828,7 +2865,7 @@
         2,
         3
       ],
-      "notes": "CÓ LỆ PHÍ. Aetwork và Bustler (nguồn thứ cấp) cùng ghi USD 25/sinh viên trong đợt sớm 01–31/12/2026 và USD 30/sinh viên trong đợt muộn 01–28/02/2027; trang Universidad de Morón không hiển thị biểu phí, nên mức phí chưa được BTC xác nhận trực tiếp. Không có căn cứ về VAT/phụ phí. Đăng ký sớm 01–31/12/2026; tháng 01/2027 không nhận đăng ký; đăng ký muộn 01–28/02/2027. Hạn nộp riêng: 31/03/2027 lúc 22:00 giờ Buenos Aires (UTC−3). Kết quả/trao giải 03/05/2027. Sinh viên Kiến trúc, Quy hoạch đô thị, Thiết kế nội thất; đồ án học thuật từ 2025 trở đi; cá nhân hoặc nhóm tối đa 4 người; phải chứng minh là sinh viên chính quy. Không thấy giới hạn quốc tịch.",
+      "notes": "CHƯA XÁC MINH LỆ PHÍ. Aetwork và Bustler (nguồn thứ cấp) ghi USD 25/sinh viên trong đợt sớm 01–31/12/2026 và USD 30/sinh viên trong đợt muộn 01–28/02/2027; trang Universidad de Morón không hiển thị biểu phí, nên không thể xác nhận mức thu. VAT/phụ phí chưa có thông tin. Đăng ký sớm 01–31/12/2026; tháng 01/2027 không nhận đăng ký; đăng ký muộn 01–28/02/2027. Hạn nộp riêng: 31/03/2027 lúc 22:00 giờ Buenos Aires (UTC−3). Kết quả/trao giải 03/05/2027. Sinh viên Kiến trúc, Quy hoạch đô thị, Thiết kế nội thất; đồ án học thuật từ 2025 trở đi; cá nhân hoặc nhóm tối đa 4 người; phải chứng minh là sinh viên chính quy. Không thấy giới hạn quốc tịch.",
       "feeSource": "https://www.aetwork.com/competitions/in-award-2027-amphibious/"
     },
     {
@@ -2921,7 +2958,7 @@
       "eligibilityClass": "year3_eligible",
       "eligibility": "Mở quốc tế cho sinh viên, kiến trúc sư, nhà thiết kế, nghệ sĩ, kỹ sư, nhà nghiên cứu, makers và người thuộc ngành khác; không yêu cầu bằng cấp chuyên môn hoặc kinh nghiệm computational design. Cá nhân hoặc nhóm tối đa 2 người.",
       "eligibilityBasis": "Trang BTC CLAYMIRE ghi open internationally, no professional qualification required, no prior computational-design experience required, individuals/teams up to two.",
-      "fee": "Có lệ phí — US$30 early; US$50 standard; US$80 last-minute; đơn vị tính chưa nêu.",
+      "fee": "Có lệ phí — US$30 early bird (14–23/12/2026), US$50 standard (24/12/2026–12/01/2027), US$80 last-minute (13/01–20/02/2027); BTC chưa xác nhận tính theo cá nhân hay đội, không nêu mức riêng cho sinh viên; VAT/phụ phí không được nêu.",
       "deadline": {
         "kind": "submission",
         "date": "2027-02-20",
