@@ -17,7 +17,7 @@ from pathlib import Path
 from scan import SOURCES, load, dump
 
 MAX_BYTES = 5_000_000
-MAX_TARGETS = 100
+MAX_TARGETS = 150  # covers all 123 current catalog source URLs plus a bounded discovery buffer
 MAX_QUOTES = 12
 DATE = r"(?:\b20\d{2}-\d{1,2}-\d{1,2}\b|\b\d{1,2}[./-]\d{1,2}(?:[./-]20\d{2})?\b|\b\d{1,2}\s+(?:tháng\s+\d{1,2}|Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|Jun(?:e)?|Jul(?:y)?|Aug(?:ust)?|Sep(?:tember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)(?:[,\s]+20\d{2})?|\b(?:January|February|March|April|May|June|July|August|September|October|November|December|Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\s+\d{1,2}(?:[,\s]+20\d{2})?)"
 DEADLINE = re.compile(
