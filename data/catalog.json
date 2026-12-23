@@ -2515,7 +2515,7 @@
       "edition": "2026–2027",
       "origin": "ngoai-danh-muc",
       "verified": true,
-      "accepting": true,
+      "accepting": false,
       "verifiedAt": "2026-12-23",
       "source": "https://www.lion-sun.de/competition",
       "verificationUrl": "https://www.lion-sun.de/competition",
@@ -2549,7 +2549,7 @@
       "eligibilitySource": "https://www.lion-sun.de/competition",
       "fee": "Miễn phí — BTC xác nhận không thu phí đăng ký hoặc dự thi.",
       "feeSource": "https://www.lion-sun.de/competition",
-      "notes": "MIỄN PHÍ. BTC xác nhận không thu phí đăng ký hoặc dự thi. Đăng ký đã đóng 22/12/2026; hạn nộp bảng dự thi riêng đến 09/01/2027, chỉ dành cho thí sinh đã đăng ký và có mã dự thi. BTC không công bố giờ/múi giờ nộp. Hạng mục kiến trúc tưởng niệm: một bảng 100 × 70 cm, PDF một trang, tiếng Anh; cuộc thi một vòng, ẩn danh. Sinh viên được tham gia, cá nhân hoặc nhóm tối đa 5 người.",
+      "notes": "MIỄN PHÍ. BTC xác nhận không thu phí đăng ký hoặc dự thi. Đăng ký đã đóng 22/12/2026; hạn nộp bảng dự thi riêng đến 09/01/2027, chỉ dành cho thí sinh đã đăng ký và có mã dự thi. Vì đăng ký mới đã đóng, accepting=false dù hệ thống vẫn nhận bảng dự thi từ thí sinh đã đăng ký. BTC không công bố giờ/múi giờ nộp. Hạng mục kiến trúc tưởng niệm: một bảng 100 × 70 cm, PDF một trang, tiếng Anh; cuộc thi một vòng, ẩn danh. Sinh viên được tham gia, cá nhân hoặc nhóm tối đa 5 người.",
       "deliverables": "Một PDF một trang 100 × 70 cm ngang, tối đa 10 MB; thể hiện mặt bằng, mặt đứng, mặt cắt, ý tưởng, phối cảnh, đường đi/ánh sáng/kết cấu/vật liệu và bối cảnh; thuyết minh tiếng Anh tối đa 300 từ; chỉ dùng mã dự thi, không lộ danh tính.",
       "organizerUrl": "https://www.lion-sun.de/competition",
       "watchMonths": [
@@ -2598,14 +2598,14 @@
       "verified": true,
       "accepting": true,
       "verifiedAt": "2026-12-23",
-      "source": "https://www.unimoron.edu.ar/area/um/4257/in-award",
-      "verificationUrl": "https://nycarchitecturebiennial.org/",
+      "source": "https://r12.unimoron.edu.ar/area/um/4257/concurso-in-award",
+      "verificationUrl": "https://r12.unimoron.edu.ar/area/um/4257/concurso-in-award",
       "origin": "ngoai-danh-muc",
       "eligibilityClass": "year3_eligible",
       "eligibility": "Sinh viên đại học các ngành Kiến trúc, Quy hoạch đô thị và Thiết kế nội thất; dự án học thuật thực hiện từ năm 2025 trở đi; cá nhân hoặc nhóm tối đa 4 người; cần chứng minh đang là sinh viên chính quy. Đây là lời mời quốc tế; trang BTC không nêu hạn chế quốc tịch.",
       "eligibilityBasis": "Trang chính thức Universidad de Morón nêu rõ student track, projects from 2025 onward, individual/team up to four and proof of regular student status.",
-      "eligibilitySource": "https://www.unimoron.edu.ar/area/um/4257/in-award",
-      "fee": "Chưa xác minh lệ phí — Trang BTC/đơn vị tổ chức không công bố mức phí. Bustler thứ cấp nêu USD 25/sinh viên early và USD 30/sinh viên late; chưa đối chiếu với BTC.",
+      "eligibilitySource": "https://r12.unimoron.edu.ar/area/um/4257/concurso-in-award",
+      "fee": "Có lệ phí — USD 25/sinh viên trong đợt đăng ký sớm 01–31/12/2026; USD 30/sinh viên trong đợt muộn 01–28/02/2027. Mức phí được Aetwork và Bustler thứ cấp công bố; trang Universidad de Morón không hiển thị biểu phí nên chưa được BTC xác nhận trực tiếp. VAT/phụ phí chưa xác minh.",
       "deadline": {
         "kind": "submission",
         "date": "2027-03-31",
@@ -2655,7 +2655,155 @@
         2,
         3
       ],
-      "notes": "CHƯA XÁC MINH LỆ PHÍ. Trang tổ chức chính thức không công bố biểu phí; Bustler thứ cấp nêu USD 25/sinh viên trong đợt sớm và USD 30/sinh viên đợt muộn, chưa đối chiếu được với BTC nên không ghi là phí đã xác nhận. Đăng ký sớm 01–31/12/2026; không nhận đăng ký tháng 01/2027; đăng ký muộn 01–28/02/2027. Hạn nộp riêng: 31/03/2027 lúc 22:00 giờ Buenos Aires (UTC−3). Kết quả/trao giải 03/05/2027. Đồ án sinh viên phải thực hiện từ 2025 trở đi; cá nhân hoặc nhóm tối đa 4 người; phải chứng minh đang là sinh viên chính quy."
+      "notes": "CÓ LỆ PHÍ. Aetwork và Bustler (nguồn thứ cấp) cùng ghi USD 25/sinh viên trong đợt sớm 01–31/12/2026 và USD 30/sinh viên trong đợt muộn 01–28/02/2027; trang Universidad de Morón không hiển thị biểu phí, nên mức phí chưa được BTC xác nhận trực tiếp. Không có căn cứ về VAT/phụ phí. Đăng ký sớm 01–31/12/2026; tháng 01/2027 không nhận đăng ký; đăng ký muộn 01–28/02/2027. Hạn nộp riêng: 31/03/2027 lúc 22:00 giờ Buenos Aires (UTC−3). Kết quả/trao giải 03/05/2027. Sinh viên Kiến trúc, Quy hoạch đô thị, Thiết kế nội thất; đồ án học thuật từ 2025 trở đi; cá nhân hoặc nhóm tối đa 4 người; phải chứng minh là sinh viên chính quy. Không thấy giới hạn quốc tịch.",
+      "feeSource": "https://www.aetwork.com/competitions/in-award-2027-amphibious/"
+    },
+    {
+      "id": "a-glimpse-future-2027",
+      "name": "A Glimpse into the Future — 2027",
+      "edition": "2027",
+      "type": "Competition",
+      "region": "Quốc tế",
+      "theme": "Kiến trúc nhà ở đa căn hộ · Công viên đô thị · Cảnh quan",
+      "verified": true,
+      "accepting": true,
+      "verifiedAt": "2026-12-23",
+      "origin": "ngoai-danh-muc",
+      "source": "https://www.i-ktr.ru/2027-en",
+      "verificationUrl": "https://crm.i-ktr.ru/documents/2027/Competition_Regulations_2027_EN.pdf",
+      "registrationUrl": "https://www.i-ktr.ru/2027-en",
+      "eligibilitySource": "https://crm.i-ktr.ru/documents/2027/Competition_Regulations_2027_EN.pdf",
+      "feeSource": "https://crm.i-ktr.ru/documents/2027/Competition_Regulations_2027_EN.pdf",
+      "eligibilityClass": "year3_eligible",
+      "eligibility": "Sinh viên các chương trình Kiến trúc, Quy hoạch đô thị, Thiết kế và ngành liên quan; mở quốc tế cho mọi quốc tịch và nơi cư trú; cá nhân hoặc nhóm, không giới hạn số tác giả. Không giới hạn tuổi; người dưới 18 cần văn bản đồng ý của người đại diện hợp pháp.",
+      "eligibilityBasis": "Quy chế chính thức mục 4.1–4.4: students of architecture, urban planning, design and other relevant programmes; no citizenship, residence or age restrictions; no team-size limit. Under-18 participants need guardian consent.",
+      "fee": "Có lệ phí — EUR 20/dự án cho thí sinh quốc tế; RUB 1.500/dự án cho thí sinh nói tiếng Nga. Phí không phụ thuộc số thành viên; mỗi dự án/nominations phải đăng ký và trả phí riêng. BTC xác nhận không tính VAT theo chế độ thuế đơn giản; phí chuyển khoản ngân hàng không nêu.",
+      "deadline": {
+        "kind": "submission",
+        "date": "2027-01-15",
+        "precision": "date_only",
+        "timezone": "BTC không công bố giờ/múi giờ chốt."
+      },
+      "milestones": [
+        {
+          "date": "2026-11-01",
+          "kind": "registration",
+          "label": "Mở đăng ký và nhận dự án"
+        },
+        {
+          "date": "2027-01-15",
+          "kind": "registration",
+          "label": "Đóng đăng ký và nộp bài — cùng một hạn, ngày cuối bao gồm"
+        },
+        {
+          "date": "2027-01-16",
+          "kind": "stage",
+          "label": "Bắt đầu kiểm tra kỹ thuật (đến 31/01)"
+        },
+        {
+          "date": "2027-02-01",
+          "kind": "stage",
+          "label": "Bắt đầu chấm chuyên môn (đến 15/03)"
+        },
+        {
+          "date": "2027-03-20",
+          "kind": "results",
+          "label": "Công bố shortlist chậm nhất"
+        },
+        {
+          "date": "2027-03-25",
+          "kind": "event",
+          "label": "Bắt đầu bảo vệ trực tuyến (đến 05/04)"
+        },
+        {
+          "date": "2027-04-10",
+          "kind": "results",
+          "label": "Công bố kết quả chậm nhất"
+        }
+      ],
+      "watchMonths": [
+        11,
+        12,
+        1
+      ],
+      "deliverables": "Một album PDF tối đa 20 trang A3, tối đa 50 MB, kèm 3–5 hình trực quan chính và một ảnh xem trước JPEG/PNG. Ngôn ngữ tiếng Anh hoặc Nga. Hai hướng: Future Multifamily Residential Building (địa điểm do tác giả chọn) và Park Design in the Three Lakes Zone (Tyumen). Mỗi dự án/nominations đăng ký riêng.",
+      "notes": "CÓ LỆ PHÍ. Thí sinh quốc tế nộp EUR 20/dự án; thí sinh nói tiếng Nga nộp RUB 1.500/dự án. Phí không phụ thuộc số thành viên trong đội; không có mức riêng cho sinh viên. Nếu nộp cả hai nominations, phải đăng ký và trả phí riêng cho từng dự án. BTC xác nhận không tính VAT vì áp dụng chế độ thuế đơn giản; phí ngân hàng/chuyển khoản không được nêu. Đăng ký và nộp bài cùng một giai đoạn 01/11/2026–15/01/2027 inclusive; BTC không công bố giờ/múi giờ chốt. Mở cho sinh viên kiến trúc, quy hoạch, thiết kế và ngành liên quan ở mọi quốc gia; không giới hạn số tác giả; người dưới 18 cần đồng ý của người đại diện. Hồ sơ PDF tối đa 20 trang A3, 50 MB, kèm ảnh xem trước; tiếng Anh hoặc Nga. Vòng kỹ thuật 16–31/01; chấm 01/02–15/03; shortlist trước 20/03; bảo vệ online 25/03–05/04; kết quả trước 10/04/2027."
+    },
+    {
+      "id": "object-claymire-2027",
+      "name": "OBJECT — Rethinking the Everyday",
+      "edition": "2027",
+      "type": "Competition",
+      "region": "Quốc tế",
+      "theme": "Thiết kế sản phẩm · Thiết kế tính toán · Parametric design",
+      "verified": true,
+      "accepting": true,
+      "verifiedAt": "2026-12-23",
+      "origin": "ngoai-danh-muc",
+      "source": "https://claymire.org/competitions/object/",
+      "verificationUrl": "https://claymire.org/competitions/object/",
+      "registrationUrl": "https://claymire.org/competitions/object/",
+      "eligibilitySource": "https://claymire.org/competitions/object/",
+      "feeSource": "https://claymire.org/competitions/object/",
+      "eligibilityClass": "year3_eligible",
+      "eligibility": "Mở quốc tế cho sinh viên, kiến trúc sư, nhà thiết kế, nghệ sĩ, kỹ sư, nhà nghiên cứu, makers và người thuộc ngành khác; không yêu cầu bằng cấp chuyên môn hoặc kinh nghiệm computational design. Cá nhân hoặc nhóm tối đa 2 người.",
+      "eligibilityBasis": "Trang BTC CLAYMIRE ghi open internationally, no professional qualification required, no prior computational-design experience required, individuals/teams up to two.",
+      "fee": "Có lệ phí — USD 30 early bird (14–23/12/2026); USD 50 standard (24/12/2026–12/01/2027); USD 80 last minute (13/01–20/02/2027). BTC không nói rõ khoản phí tính theo cá nhân hay đội; VAT/phụ phí không nêu. Phí không hoàn lại sau khi đăng ký thành công.",
+      "deadline": {
+        "kind": "submission",
+        "date": "2027-02-20",
+        "precision": "date_only",
+        "timezone": "EST (GMT−5); giờ chốt cụ thể không được công bố."
+      },
+      "milestones": [
+        {
+          "date": "2026-12-14",
+          "kind": "registration",
+          "label": "Mở đăng ký"
+        },
+        {
+          "date": "2026-12-23",
+          "kind": "registration",
+          "label": "Kết thúc mức early bird USD30; BTC không nêu giờ chốt"
+        },
+        {
+          "date": "2026-12-24",
+          "kind": "registration",
+          "label": "Bắt đầu mức standard USD50"
+        },
+        {
+          "date": "2027-01-09",
+          "kind": "event",
+          "label": "Workshop Rhino & Grasshopper bắt đầu (đến 10/01)"
+        },
+        {
+          "date": "2027-01-11",
+          "kind": "event",
+          "label": "Workshop bổ sung về design exploration"
+        },
+        {
+          "date": "2027-01-12",
+          "kind": "registration",
+          "label": "Kết thúc mức standard USD50"
+        },
+        {
+          "date": "2027-01-13",
+          "kind": "registration",
+          "label": "Bắt đầu mức last-minute USD80"
+        },
+        {
+          "date": "2027-02-20",
+          "kind": "submission",
+          "label": "Đóng đăng ký và nộp bài; ngày chốt, giờ cụ thể chưa công bố"
+        }
+      ],
+      "watchMonths": [
+        12,
+        1,
+        2
+      ],
+      "deliverables": "Một bảng A1 dọc (594×841 mm) PDF và JPG; một hệ parametric Rhino/Grasshopper tạo tối đa 3 biến thể từ cùng một definition; ít nhất một mô hình STL fabrication-ready; mỗi biến thể nằm trong khối 7×7×7 inch. Hồ sơ jury phải ẩn danh. Prototype vật lý không bắt buộc.",
+      "notes": "CÓ LỆ PHÍ. Early bird USD 30 trong 14–23/12/2026; standard USD 50 trong 24/12/2026–12/01/2027; last-minute USD 80 trong 13/01–20/02/2027. BTC chưa nêu rõ phí tính theo cá nhân hay đội; giới hạn nhóm tối đa 2 người nên cần xem checkout trước thanh toán. VAT/phụ phí không được nêu; phí không hoàn lại sau đăng ký. Đây là cuộc thi thiết kế sản phẩm/đồ vật, không phải cuộc thi kiến trúc công trình; đưa vào Radar như cơ hội thiết kế liên ngành vì mở cho sinh viên kiến trúc và có nội dung parametric design. Early bird kết thúc 23/12/2026, giờ chốt không công bố. Workshop Rhino & Grasshopper 09–11/01/2027 miễn phí cho người đã đăng ký, tham dự tự nguyện. Hạn đăng ký và nộp bài 20/02/2027, BTC không công bố giờ cụ thể."
     }
   ],
   "provisionalPolicy": "Các cuộc thi chưa có lịch mới: màu xanh lá, thông tin dự kiến dựa trên mốc 2026 hoặc khoảng tháng trong tài liệu lịch sử; không thể coi là thời hạn chính thức. Không đặt ngày tùy ý."
