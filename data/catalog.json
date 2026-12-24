@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "verifiedAt": "2026-12-23",
+  "verifiedAt": "2026-12-24",
   "disclaimer": "Phân loại dành cho người học kiến trúc năm 3 tại Việt Nam. Màu đỏ/xanh theo điều kiện ngành học ở hạng mục được nêu, cần kiểm tra từng mùa. Chỉ ngày verified và deadline.date mới lên ô lịch; ngày chưa chắc chắn không đặt mốc giả.",
   "items": [
     {
@@ -1156,15 +1156,16 @@
         "precision": "date_only",
         "timezone": "BTC không công bố giờ/múi giờ trên trang thể lệ."
       },
-      "verifiedAt": "2026-12-21",
+      "verifiedAt": "2026-12-24",
       "verificationUrl": "https://competitions.iccaua.com/IADC",
       "eligibilityClass": "year3_eligible",
       "eligibilityBasis": "Trang chính thức IADC2027 xác nhận cuộc thi quốc tế dành cho sinh viên, cá nhân hoặc nhóm tối đa 4 người, dự án kiến trúc/đô thị ở bất kỳ quốc gia nào.",
       "eligibilitySource": "https://competitions.iccaua.com/IADC",
-      "fee": "Có lệ phí — €25/dự án đến 28/02/2027; mức sau đó chưa xác minh.",
+      "fee": "Có lệ phí — €25/dự án đến 28/02/2027; €70/dự án từ 01/03/2027. Một phí cho mỗi dự án, không phụ thuộc số thành viên (tối đa 4); không có mức sinh viên riêng; VAT/phụ phí không được nêu.",
       "watchMonths": [],
-      "notes": "CÓ LỆ PHÍ. 25 EUR cho mỗi dự án đến hết 28/02/2027; một khoản cho mỗi dự án dù cá nhân hay nhóm tối đa 4 người. Phải thanh toán trước khi nộp; phí các giai đoạn sau chưa xác minh. Hạn nộp 29/03/2027; BTC không công bố giờ/múi giờ. Sinh viên toàn cầu, kiến trúc và thiết kế đô thị.",
-      "eligibility": "Sinh viên toàn cầu; cá nhân hoặc nhóm tối đa 4 người; lĩnh vực kiến trúc và thiết kế đô thị; dự án học thuật, ý niệm hoặc đã xây dựng đều được chấp nhận."
+      "notes": "CÓ LỆ PHÍ. €25 cho mỗi dự án nếu thanh toán đến hết 28/02/2027; €70 cho mỗi dự án từ 01/03/2027. Một khoản cho mỗi dự án dù cá nhân hay nhóm tối đa 4 người; phải thanh toán trước khi nộp; không có mức sinh viên riêng, VAT/phụ phí không được nêu. Trang BTC ghi giai đoạn đăng ký và nộp mở từ 01/01/2027, vì vậy tại ngày kiểm tra 24/12/2026 chưa nhận đăng ký; accepting=false. Hạn cuối 29/03/2027; BTC không công bố giờ/múi giờ. Sinh viên toàn cầu; kiến trúc và thiết kế đô thị; dự án học thuật, ý niệm hoặc đã xây dựng đều được chấp nhận.",
+      "eligibility": "Sinh viên toàn cầu; cá nhân hoặc nhóm tối đa 4 người; lĩnh vực kiến trúc và thiết kế đô thị; dự án học thuật, ý niệm hoặc đã xây dựng đều được chấp nhận.",
+      "accepting": false
     },
     {
       "id": "iida-student-2027",
@@ -2948,7 +2949,7 @@
       "theme": "Thiết kế sản phẩm · Thiết kế tính toán · Parametric design",
       "verified": true,
       "accepting": true,
-      "verifiedAt": "2026-12-23",
+      "verifiedAt": "2026-12-24",
       "origin": "ngoai-danh-muc",
       "source": "https://claymire.org/competitions/object/",
       "verificationUrl": "https://claymire.org/competitions/object/",
@@ -2958,7 +2959,7 @@
       "eligibilityClass": "year3_eligible",
       "eligibility": "Mở quốc tế cho sinh viên, kiến trúc sư, nhà thiết kế, nghệ sĩ, kỹ sư, nhà nghiên cứu, makers và người thuộc ngành khác; không yêu cầu bằng cấp chuyên môn hoặc kinh nghiệm computational design. Cá nhân hoặc nhóm tối đa 2 người.",
       "eligibilityBasis": "Trang BTC CLAYMIRE ghi open internationally, no professional qualification required, no prior computational-design experience required, individuals/teams up to two.",
-      "fee": "Có lệ phí — US$30 early bird (14–23/12/2026), US$50 standard (24/12/2026–12/01/2027), US$80 last-minute (13/01–20/02/2027); BTC chưa xác nhận tính theo cá nhân hay đội, không nêu mức riêng cho sinh viên; VAT/phụ phí không được nêu.",
+      "fee": "Có lệ phí — US$50 standard (24/12/2026–12/01/2027), US$80 last-minute (13/01–20/02/2027); tính theo cá nhân hay đội chưa được BTC nêu; không có mức sinh viên riêng; VAT/phụ phí không được nêu.",
       "deadline": {
         "kind": "submission",
         "date": "2027-02-20",
@@ -2967,19 +2968,9 @@
       },
       "milestones": [
         {
-          "date": "2026-12-14",
-          "kind": "registration",
-          "label": "Mở đăng ký"
-        },
-        {
-          "date": "2026-12-23",
-          "kind": "registration",
-          "label": "Kết thúc mức early bird USD30; BTC không nêu giờ chốt"
-        },
-        {
           "date": "2026-12-24",
           "kind": "registration",
-          "label": "Bắt đầu mức standard USD50"
+          "label": "Bắt đầu mức standard US$50 (24/12/2026–12/01/2027)"
         },
         {
           "date": "2027-01-09",
@@ -3013,7 +3004,7 @@
         2
       ],
       "deliverables": "Một bảng A1 dọc (594×841 mm) PDF và JPG; một hệ parametric Rhino/Grasshopper tạo tối đa 3 biến thể từ cùng một definition; ít nhất một mô hình STL fabrication-ready; mỗi biến thể nằm trong khối 7×7×7 inch. Hồ sơ jury phải ẩn danh. Prototype vật lý không bắt buộc.",
-      "notes": "CÓ LỆ PHÍ. Early bird USD 30 trong 14–23/12/2026; standard USD 50 trong 24/12/2026–12/01/2027; last-minute USD 80 trong 13/01–20/02/2027. BTC chưa nêu rõ phí tính theo cá nhân hay đội; giới hạn nhóm tối đa 2 người nên cần xem checkout trước thanh toán. VAT/phụ phí không được nêu; phí không hoàn lại sau đăng ký. Đây là cuộc thi thiết kế sản phẩm/đồ vật, không phải cuộc thi kiến trúc công trình; đưa vào Radar như cơ hội thiết kế liên ngành vì mở cho sinh viên kiến trúc và có nội dung parametric design. Early bird kết thúc 23/12/2026, giờ chốt không công bố. Workshop Rhino & Grasshopper 09–11/01/2027 miễn phí cho người đã đăng ký, tham dự tự nguyện. Hạn đăng ký và nộp bài 20/02/2027, BTC không công bố giờ cụ thể."
+      "notes": "CÓ LỆ PHÍ. Tại ngày kiểm tra 24/12/2026, mức đang áp dụng là US$50 standard (24/12/2026–12/01/2027); mức last-minute US$80 từ 13/01 đến 20/02/2027. Mức early bird US$30 đã kết thúc ngày 23/12/2026. BTC chưa nêu rõ phí tính theo cá nhân hay đội; giới hạn nhóm tối đa 2 người; không công bố mức riêng cho sinh viên, VAT hoặc phụ phí. Phí không hoàn lại sau đăng ký. Đây là cuộc thi thiết kế sản phẩm/đồ vật, không phải cuộc thi kiến trúc công trình; đưa vào Radar như cơ hội thiết kế liên ngành vì mở quốc tế cho sinh viên kiến trúc và có nội dung parametric design. Workshop Rhino & Grasshopper 09–11/01/2027 miễn phí cho người đã đăng ký, tham dự tự nguyện. Hạn đăng ký và nộp bài 20/02/2027; BTC công bố múi giờ EST (GMT−5) nhưng không công bố giờ chốt."
     },
     {
       "id": "aurelia-prize-space-urbanism-2027",
