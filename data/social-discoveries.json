@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-25T14:05:54Z",
   "mode": "reviewed_snapshot_not_live",
-  "note": "Only direct authenticated TinyFish reads; deadlines from organizer/media Facebook posts are not necessarily confirmed by official regulation. No credentials stored.",
+  "note": "Only content from direct authenticated TinyFish reads is treated as a Facebook post candidate. Public page fetch attempts that return login_required are recorded in checks only; no post, deadline or fee is inferred. No credentials stored.",
   "checks": [
     {
       "sourceId": "aif",
@@ -33,6 +33,30 @@
       "checkedAt": "2026-12-23",
       "status": "public_read_limited",
       "summary": "Đọc trực tiếp bài Q&A TOTO 2026 đăng 08/10/2026; xác nhận hạn nộp vòng 1 14:00 ngày 12/10/2026; mùa đã qua. Chưa xác minh từ thể lệ chính thức."
+    },
+    {
+      "sourceId": "aif",
+      "checkedAt": "2026-12-25",
+      "status": "login_required",
+      "summary": "Đã thử tải trang công khai ngày 25/12/2026 bằng TinyFish; Facebook trả login_required. Không đọc được bài mới, không suy diễn permalink, ngày bài, deadline, lệ phí hoặc tư cách."
+    },
+    {
+      "sourceId": "bamboo",
+      "checkedAt": "2026-12-25",
+      "status": "login_required",
+      "summary": "Đã thử tải trang công khai ngày 25/12/2026 bằng TinyFish; Facebook trả login_required. Không đọc được bài mới, không suy diễn permalink, ngày bài, deadline, lệ phí hoặc tư cách."
+    },
+    {
+      "sourceId": "kienviet",
+      "checkedAt": "2026-12-25",
+      "status": "login_required",
+      "summary": "Đã thử tải trang công khai ngày 25/12/2026 bằng TinyFish; Facebook trả login_required. Không đọc được bài mới, không suy diễn permalink, ngày bài, deadline, lệ phí hoặc tư cách."
+    },
+    {
+      "sourceId": "toto",
+      "checkedAt": "2026-12-25",
+      "status": "login_required",
+      "summary": "Đã thử tải trang công khai ngày 25/12/2026 bằng TinyFish; Facebook trả login_required. Không đọc được bài mới, không suy diễn permalink, ngày bài, deadline, lệ phí hoặc tư cách."
     }
   ],
   "items": [
