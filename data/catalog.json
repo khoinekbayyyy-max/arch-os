@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "verifiedAt": "2026-12-24",
+  "verifiedAt": "2026-12-25",
   "disclaimer": "Phân loại dành cho người học kiến trúc năm 3 tại Việt Nam. Màu đỏ/xanh theo điều kiện ngành học ở hạng mục được nêu, cần kiểm tra từng mùa. Chỉ ngày verified và deadline.date mới lên ô lịch; ngày chưa chắc chắn không đặt mốc giả.",
   "items": [
     {
@@ -2308,9 +2308,9 @@
       "theme": "Kiến trúc dịch vụ, thương mại và văn phòng, nhà ở tập thể, giáo dục và thể thao, văn hóa, công trình công cộng.",
       "verified": true,
       "accepting": true,
-      "eligibilityClass": "year3_eligible",
-      "eligibilityBasis": "Cá nhân hoặc nhóm mọi quốc tịch, mỗi nhóm 1 phương án. Cần là thành viên ADF. Thể lệ không giới hạn năm học. Nếu dùng đồ án chưa xây, nên hỏi BTC về loại hồ sơ được nhận.",
-      "eligibilitySource": "https://www.adfwebmagazine.jp/design/adf-design-award-2027-extends-submission-deadline/",
+      "eligibilityClass": "needs_review",
+      "eligibilityBasis": "Nguồn BTC ADF xác nhận mọi quốc tịch và cá nhân/nhóm; phần eligibility chỉ mô tả architects and designers, chưa xác nhận sinh viên đại học có thể nộp độc lập.",
+      "eligibilitySource": "https://www.adf.or.jp/english/compe/?id=1796704127-976861",
       "fee": "Miễn phí dự thi và đăng ký thành viên ADF.",
       "deadline": {
         "kind": "submission",
@@ -2319,10 +2319,11 @@
         "clockNote": "Theo ngày tại Nhật Bản, chưa rõ giờ chốt"
       },
       "source": "https://11664.evalato.com/",
-      "verifiedAt": "2026-12-20",
+      "verifiedAt": "2026-12-25",
       "watchMonths": [],
       "origin": "ngoai-danh-muc",
-      "notes": "Đã gia hạn. Nộp bằng tiếng Anh, gồm đề xuất thiết kế và CV, mỗi tệp tối đa 5 trang A4 ngang. Giải lớn 10.000 USD và 2 giải xuất sắc, mỗi giải 5.000 USD."
+      "notes": "MIỄN PHÍ. BTC ADF xác nhận entry fee miễn phí và membership ADF cũng miễn phí; deadline được gia hạn đến 31/12/2026 (JST), kết quả 02/03/2027. Tuy nhiên trang BTC mô tả eligibility là architects and designers, chưa nêu rõ sinh viên đại học; không xếp sinh viên năm 3 vào nhóm đủ điều kiện cho đến khi ADF xác nhận. Cá nhân hoặc nhóm, mỗi nhóm tối đa một tác phẩm. Giải thưởng đã bao gồm thuế; không có VAT/phụ phí dự thi.",
+      "eligibility": "Mở quốc tế cho architects và designers; chưa xác minh sinh viên đang theo học có đủ điều kiện độc lập hay không. Cần hỏi BTC trước khi đầu tư hồ sơ."
     },
     {
       "id": "jidf-student-2027",
@@ -2658,7 +2659,7 @@
       "type": "Competition",
       "origin": "ngoai-danh-muc",
       "verified": true,
-      "verifiedAt": "2026-12-21",
+      "verifiedAt": "2026-12-25",
       "accepting": true,
       "eligibilityClass": "year3_eligible",
       "watchMonths": [
@@ -2712,9 +2713,9 @@
       "eligibility": "Sinh viên toàn cầu trên 16 tuổi thuộc chương trình thiết kế liên quan; sinh viên mới tốt nghiệp trong vòng 2 năm được tham gia hạng mục student. Cá nhân hoặc nhóm.",
       "eligibilityBasis": "Trang chính thức 2027 mở cho sinh viên toàn cầu trên 16 tuổi; sinh viên các chương trình thiết kế liên quan, dự án không quá 5 năm. Sinh viên kiến trúc năm 3 đủ điều kiện.",
       "eligibilitySource": "https://isarch.org/award/",
-      "fee": "Có lệ phí — US$90/hồ sơ Student early; các giai đoạn sau và vòng 2 được nêu trong notes.",
+      "fee": "Có lệ phí — US$90/hồ sơ Student Early Bird đến 31/01/2027; US$100 Regular đến 02/05; US$120 Late đến 27/06; US$150 Final đến 04/07; nếu được preselect vòng 2 thêm US$20/student.",
       "feeSource": "https://isarch.org/award/",
-      "notes": "CÓ LỆ PHÍ. Phí student theo từng hồ sơ: 90 USD early bird đến 31/01/2027; 100 USD regular đến 02/05; 120 USD late đến 27/06; 150 USD final đến 04/07. Nếu được preselect vào vòng 2, thu thêm 20 USD/student đến 31/08/2027. Đây là khoản vòng sau bắt buộc cho bài được chọn, không phải phí tùy chọn; VAT/phụ phí không thấy nêu. Cổng đăng ký đóng 04/07/2027 lúc 23:59 EDT; đây là hạn đăng ký, trang không tách riêng hạn nộp dự án.",
+      "notes": "CÓ LỆ PHÍ. BTC xác nhận registration mở 20/12/2026. Student entry: US$90 Early Bird đến 31/01/2027; US$100 Regular (01/02–02/05); US$120 Late (03/05–27/06); US$150 Final (28/06–04/07). Nếu được preselect sau vòng 1, sinh viên phải trả thêm US$20/student để tham gia vòng 2 (01–31/08/2027). Đây là phí bắt buộc ở vòng sau, không phải tùy chọn. Hạn đăng ký cuối 04/07/2027 lúc 23:59 EDT; trang không tách hạn nộp dự án. Mở toàn cầu cho người trên 16 tuổi; sinh viên và người tốt nghiệp trong 2 năm gần nhất thuộc Student Division. VAT/phụ phí không được nêu.",
       "organizerUrl": "https://isarch.org/award/"
     },
     {
@@ -3191,6 +3192,156 @@
         12
       ],
       "notes": "MIỄN PHÍ. NPO Aoyama Design Forum xác nhận không thu entry fee; các khoản giải thưởng đã bao gồm thuế. BTC gia hạn hạn nhận bài từ 18/12 sang 31/12/2026 (JST). Giải Grand Prize USD10.000 và hai Excellence Awards USD5.000 mỗi giải; kết quả 02/03/2027. Trang chính thức mô tả đối tượng là architects and designers nhưng không nói rõ sinh viên đại học có thể nộp độc lập hay không; vì vậy eligibilityClass=needs_review, chưa xếp sinh viên năm 3 vào nhóm đủ điều kiện. Cần xác nhận với ADF qua award@adf.or.jp trước khi đầu tư hồ sơ."
+    },
+    {
+      "id": "riga-design-installation-2027",
+      "name": "Riga Design Installation — Sleeping Beauty / Non-a",
+      "edition": "2027",
+      "type": "Competition",
+      "region": "Quốc tế",
+      "country": "lv",
+      "theme": "Không gian công cộng · Nature-Based Solutions · Prototype đô thị",
+      "verified": true,
+      "accepting": true,
+      "eligibility": "Mở cho mọi cá nhân và nhóm, mọi quốc tịch/độ tuổi; nhóm tối đa 4 người. Sinh viên kiến trúc Việt Nam năm 3 đủ điều kiện theo quy định mở của BTC.",
+      "eligibilityClass": "year3_eligible",
+      "eligibilityBasis": "Trang BTC ghi cuộc thi mở cho all human beings, mọi độ tuổi và nền văn hóa; cá nhân hoặc nhóm tối đa 4 người.",
+      "eligibilitySource": "https://www.non-a.com/riga-design-installation/",
+      "fee": "Miễn phí — BTC xác nhận không có registration fee; Terms of Service xác nhận không cần trả phí, membership hoặc subscription để dự thi.",
+      "deadline": {
+        "kind": "submission",
+        "date": "2027-04-16",
+        "precision": "date_only",
+        "timezone": "BTC ghi 23:59 CET; cần xác nhận UTC offset vì ngày 16/04/2027 tại Latvia nằm trong thời gian mùa hè."
+      },
+      "source": "https://www.non-a.com/riga-design-installation/",
+      "verificationUrl": "https://www.non-a.com/terms-of-service/",
+      "verifiedAt": "2026-12-25",
+      "origin": "ngoai-danh-muc",
+      "watchMonths": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "milestones": [
+        {
+          "date": "2026-12-16",
+          "kind": "registration",
+          "label": "Mở đăng ký"
+        },
+        {
+          "date": "2027-01-15",
+          "kind": "event",
+          "label": "Hạn gửi câu hỏi Q&A"
+        },
+        {
+          "date": "2027-03-15",
+          "kind": "submission",
+          "label": "Mở cổng nộp bài"
+        },
+        {
+          "date": "2027-03-16",
+          "kind": "registration",
+          "label": "Đóng đăng ký 23:59 CET theo BTC"
+        },
+        {
+          "date": "2027-04-16",
+          "kind": "submission",
+          "label": "Đóng nộp bài 23:59 CET theo BTC; offset mùa hè cần xác nhận"
+        },
+        {
+          "date": "2027-05-31",
+          "kind": "results",
+          "label": "Cửa sổ công bố kết quả bắt đầu (31/05–04/06)"
+        }
+      ],
+      "notes": "MIỄN PHÍ. Trang BTC xác nhận không có registration fee; Terms of Service nói không cần thanh toán, membership hoặc subscription để tham gia. Mở quốc tế, cá nhân hoặc nhóm tối đa 4 người. Đăng ký 16/12/2026–16/03/2027; Q&A đến 15/01/2027; nộp bài mở 15/03 và đóng 16/04/2027. BTC ghi 23:59 CET cho các mốc đóng; ngày tháng 4 nằm trong giai đoạn CEST tại Latvia nên UTC offset chưa được xác nhận, không chuyển thành giờ UTC. Kết quả dự kiến trong khoảng 31/05–04/06/2027. Nguồn BTC Non-a và Terms of Service."
+    },
+    {
+      "id": "desert-oasis-pavilion-2027",
+      "name": "Desert Oasis Pavilion — AlUla, Saudi Arabia",
+      "edition": "2027",
+      "type": "Competition",
+      "region": "Quốc tế",
+      "country": "sa",
+      "theme": "Pavilion công cộng · Kiến trúc khí hậu sa mạc · Thiết kế thụ động",
+      "verified": true,
+      "accepting": true,
+      "eligibility": "Kiến trúc sư, nhà thiết kế, urbanists và sinh viên toàn cầu; cá nhân hoặc nhóm tối đa 4 người. Sinh viên Việt Nam năm 3 đủ điều kiện.",
+      "eligibilityClass": "year3_eligible",
+      "eligibilityBasis": "BTC cho phép students globally; không đặt giới hạn năm học hoặc quốc tịch; cá nhân/nhóm tối đa 4.",
+      "eligibilitySource": "https://archicurate.com/product/desert-oasis-pavilion-alula/",
+      "fee": "Có lệ phí — US$25 Early Bird đến 31/12/2026; US$45 Standard đến 26/01/2027. Sinh viên được giảm 33% bằng mã STUDENT; phí theo cá nhân/đội, VAT và phụ phí chưa được nêu.",
+      "deadline": {
+        "kind": "submission",
+        "date": "2027-01-31",
+        "precision": "date_only"
+      },
+      "source": "https://archicurate.com/product/desert-oasis-pavilion-alula/",
+      "verificationUrl": "https://archicurate.com/product/desert-oasis-pavilion-alula/",
+      "feeSource": "https://archicurate.com/product/desert-oasis-pavilion-alula/",
+      "verifiedAt": "2026-12-25",
+      "origin": "ngoai-danh-muc",
+      "watchMonths": [
+        12,
+        1
+      ],
+      "milestones": [
+        {
+          "date": "2026-12-31",
+          "kind": "registration",
+          "label": "Hết Early Bird US$25"
+        },
+        {
+          "date": "2027-01-26",
+          "kind": "registration",
+          "label": "Hết Standard US$45"
+        },
+        {
+          "date": "2027-01-31",
+          "kind": "submission",
+          "label": "Hạn nộp bài"
+        }
+      ],
+      "notes": "CÓ LỆ PHÍ. Tại ngày kiểm tra 25/12/2026, Early Bird US$25 còn hiệu lực đến 31/12/2026; Standard US$45 đến 26/01/2027. Sinh viên được giảm 33% trên mức phí áp dụng bằng mã STUDENT. BTC cho phép cá nhân hoặc nhóm tối đa 4 người, sinh viên toàn cầu. Một bảng A1 landscape PDF, tối đa 20 MB, gồm narrative, site/floor plan, sections/elevations, perspectives và climate diagrams. Hạn nộp 31/01/2027; trang BTC không nêu giờ hoặc múi giờ chốt. Không thấy quy định phí theo cá nhân/đội, VAT hoặc phụ phí."
+    },
+    {
+      "id": "schrodingers-room-3-2027",
+      "name": "Schrödinger’s Room — Edition #3",
+      "edition": "Edition 3 / 2027",
+      "type": "Competition",
+      "region": "Quốc tế",
+      "theme": "Kiến trúc ý niệm · Nhận thức không gian · Trải nghiệm đa nghĩa",
+      "verified": true,
+      "accepting": true,
+      "eligibility": "Mở toàn cầu cho cá nhân hoặc nhóm từ 18 tuổi trở lên; không yêu cầu chứng chỉ hành nghề. Sinh viên năm 3 đủ điều kiện nếu đáp ứng tuổi tối thiểu 18.",
+      "eligibilityClass": "needs_review",
+      "eligibilityBasis": "Competition page mở cho bất kỳ ai quan tâm đến thiết kế không gian; Terms of Competition của Archcontest yêu cầu người tham gia từ 18 tuổi trở lên.",
+      "eligibilitySource": "https://www.archcontest.com/en/page/competition-terms",
+      "fee": "Có lệ phí — €90 Last Minute registration đến 18/01/2027; các giai đoạn trước €40 Early / €60 Advance. Phí theo registration; BTC chưa làm rõ tính theo cá nhân hay đội, VAT/phụ phí chưa nêu.",
+      "deadline": {
+        "kind": "submission",
+        "date": "2027-01-25",
+        "precision": "date_only"
+      },
+      "source": "https://www.archcontest.com/en/competition/18",
+      "verificationUrl": "https://www.archcontest.com/en/page/competition-terms",
+      "feeSource": "https://www.archcontest.com/en/competition/18",
+      "verifiedAt": "2026-12-25",
+      "origin": "ngoai-danh-muc",
+      "watchMonths": [
+        12,
+        1
+      ],
+      "milestones": [
+        {
+          "date": "2027-01-25",
+          "kind": "submission",
+          "label": "Hạn nộp dự án"
+        }
+      ],
+      "notes": "CÓ LỆ PHÍ. Trang BTC ghi €40 Early Registration, €60 Advance và €90 Last Minute Registration (20/11/2026–18/01/2027); trang cuộc thi ghi hạn đăng ký 19/01/2027, trong khi bảng giá ghi Last Minute đến 18/01 — có chênh một ngày giữa hai mốc, cần đối chiếu trực tiếp với cổng đăng ký và không dùng mốc mâu thuẫn để lập nhắc việc. Hạn nộp dự án 25/01/2027; BTC không nêu giờ/múi giờ trong trang đã đọc. Cuộc thi mở toàn cầu, cá nhân/đội; điều khoản chung yêu cầu từ 18 tuổi. Người năm 3 chỉ đủ điều kiện nếu đạt tuổi tối thiểu. Không thấy VAT/phụ phí; chưa rõ phí tính theo cá nhân hay nhóm."
     }
   ],
   "provisionalPolicy": "Các cuộc thi chưa có lịch mới: màu xanh lá, thông tin dự kiến dựa trên mốc 2026 hoặc khoảng tháng trong tài liệu lịch sử; không thể coi là thời hạn chính thức. Không đặt ngày tùy ý."
