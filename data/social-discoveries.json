@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T14:05:54Z",
+  "updatedAt": "2026-12-26T14:05:00Z",
   "mode": "reviewed_snapshot_not_live",
   "note": "Only content from direct authenticated TinyFish reads is treated as a Facebook post candidate. Public page fetch attempts that return login_required are recorded in checks only; no post, deadline or fee is inferred. No credentials stored.",
   "checks": [
@@ -57,6 +57,12 @@
       "checkedAt": "2026-12-25",
       "status": "login_required",
       "summary": "Đã thử tải trang công khai ngày 25/12/2026 bằng TinyFish; Facebook trả login_required. Không đọc được bài mới, không suy diễn permalink, ngày bài, deadline, lệ phí hoặc tư cách."
+    },
+    {
+      "sourceId": "aif",
+      "checkedAt": "2026-12-26",
+      "status": "public_read_limited",
+      "summary": "TinyFish đọc công khai tối đa 5 bài gần nhất; bài mới nhất HỒNG HẠC CITY — GATHER AND ENGAGE (ngày hiển thị tương đối 1d, ước tính 25/12/2026), deadline nộp 14/02/2027, lễ phát động/brief 07/01/2027. Có ứng viên trong items để chờ đối chiếu thể lệ BTC; không tự xác minh deadline hay lệ phí."
     }
   ],
   "items": [
@@ -137,6 +143,19 @@
       "deadline": "2026-10-12",
       "sourceConfidence": "organizer_facebook_post_read",
       "notes": "Bài công khai của TOTO Information Center, đăng 08/10/2026, trực tiếp được đọc 23/12/2026. Nêu hạn nộp vòng 1 lúc 14:00 ngày 12/10/2026. Thể lệ được dẫn bằng tinyurl nhưng chưa mở trong lượt này; bài không nêu lệ phí hoặc điều kiện tham gia. Facebook là ứng viên đối chiếu, không tự xác minh deadline trong catalog."
+    },
+    {
+      "id": "aif-hong-hac-gather-engage-2027",
+      "sourceId": "aif",
+      "title": "HỒNG HẠC CITY — GATHER AND ENGAGE",
+      "postUrl": "https://www.facebook.com/ArchitecturalInnovationFund/posts/pfbid0vjYpi9B18WY9sMxmDBUuS3rvPZiaPgV69ULRKovg4sVQPf8W52fpnP5rD4BMdiYsl",
+      "postedAt": "2026-12-25",
+      "kind": "call_for_entries",
+      "status": "cataloged_pending_organizer",
+      "contestId": "hong-hac-city-gather-engage-2027",
+      "deadline": "2027-02-14",
+      "sourceConfidence": "facebook_public_post_read_pending_official_crosscheck",
+      "notes": "TinyFish đọc trực tiếp bài công khai; ngày hiển thị tương đối '1d' vào 26/12/2026, ghi 25/12/2026 là ngày ước tính. Bài nêu launch & detailed brief 07/01/2027, hạn nộp online 14/02/2027; vòng sơ khảo Top 10 26/02, chung khảo/triển lãm/trao giải dự kiến 19/03/2027. Đối tượng: sinh viên ngành Kiến trúc–Quy hoạch tại các trường đại học kiến trúc; nhóm tối đa 5 gồm 1 giảng viên hoặc kiến trúc sư có kinh nghiệm + 2–4 sinh viên. Không thấy phí dự thi được nêu trong phần bài đọc; chưa xác minh lệ phí chính thức. Chưa có trang thể lệ/văn bản BTC độc lập để xác minh mùa, deadline, thành phần đội và đối tượng; KHÔNG đưa vào catalog hoặc lịch chính thức chỉ dựa trên Facebook."
     }
   ]
 }
