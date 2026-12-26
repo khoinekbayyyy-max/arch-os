@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "verifiedAt": "2026-12-25",
+  "verifiedAt": "2026-12-26",
   "disclaimer": "Phân loại dành cho người học kiến trúc năm 3 tại Việt Nam. Màu đỏ/xanh theo điều kiện ngành học ở hạng mục được nêu, cần kiểm tra từng mùa. Chỉ ngày verified và deadline.date mới lên ô lịch; ngày chưa chắc chắn không đặt mốc giả.",
   "items": [
     {
@@ -3342,6 +3342,49 @@
         }
       ],
       "notes": "CÓ LỆ PHÍ. Trang BTC ghi €40 Early Registration, €60 Advance và €90 Last Minute Registration (20/11/2026–18/01/2027); trang cuộc thi ghi hạn đăng ký 19/01/2027, trong khi bảng giá ghi Last Minute đến 18/01 — có chênh một ngày giữa hai mốc, cần đối chiếu trực tiếp với cổng đăng ký và không dùng mốc mâu thuẫn để lập nhắc việc. Hạn nộp dự án 25/01/2027; BTC không nêu giờ/múi giờ trong trang đã đọc. Cuộc thi mở toàn cầu, cá nhân/đội; điều khoản chung yêu cầu từ 18 tuổi. Người năm 3 chỉ đủ điều kiện nếu đạt tuổi tối thiểu. Không thấy VAT/phụ phí; chưa rõ phí tính theo cá nhân hay nhóm."
+    },
+    {
+      "id": "volume-zero-tiny-library-2027",
+      "name": "Tiny Library 2027 — Volume Zero",
+      "edition": "2027",
+      "type": "Competition",
+      "region": "Quốc tế",
+      "theme": "Thư viện công cộng nhỏ · Không gian học tập cộng đồng",
+      "verified": true,
+      "accepting": true,
+      "eligibility": "Cuộc thi ý tưởng mở cho mọi người; FAQ BTC xác nhận sinh viên và chuyên gia đều được tham gia. Cá nhân hoặc nhóm tối đa 3 người. Sinh viên kiến trúc Việt Nam năm 3 đủ điều kiện.",
+      "eligibilityClass": "year3_eligible",
+      "eligibilityBasis": "FAQ chính thức ghi cuộc thi open to all, sinh viên và chuyên gia từ mọi lĩnh vực có thể tham gia; nhóm tối đa 3 người.",
+      "eligibilitySource": "https://www.volumezerocompetitions.com/files/tiny-library-2027-architecture-competition.pdf",
+      "source": "https://www.volumezerocompetitions.com/tinylibrary-2027",
+      "verifiedAt": "2026-12-26",
+      "fee": "Có lệ phí — Người tham gia ngoài Ấn Độ: US$80/đội + 18% GST = US$94.40/đội (Early Bird 11/12/2026–19/02/2027); US$95/đội + 18% GST = US$112.10/đội (20/02–12/03/2027). Nhóm tối đa 3 người; không có mức sinh viên riêng. VAT không được nêu riêng; BTC ghi GST 18%.",
+      "deadline": {
+        "kind": "submission",
+        "date": "2027-04-30",
+        "time": "23:59",
+        "timezone": "IST (UTC+5:30)",
+        "isoUtc": "2027-04-30T18:29:00Z"
+      },
+      "milestones": [
+        {
+          "date": "2027-03-12",
+          "kind": "registration",
+          "label": "Hạn đăng ký 23:59 IST (UTC+5:30)"
+        },
+        {
+          "date": "2027-07-09",
+          "kind": "results",
+          "label": "Công bố người thắng"
+        }
+      ],
+      "notes": "CÓ LỆ PHÍ. Người tham gia ngoài Ấn Độ: Early Bird US$80/đội + 18% GST = US$94.40/đội, áp dụng 11/12/2026–19/02/2027; mức đăng ký thường 20/02–12/03/2027 là US$95/đội + 18% GST = US$112.10/đội. Một mức phí cho cả đội, tối đa 3 thành viên; không có mức sinh viên riêng. BTC ghi GST 18%, không nêu VAT riêng hoặc phụ phí khác. FAQ xác nhận mở cho mọi người, gồm sinh viên và chuyên gia; cá nhân hoặc nhóm tối đa 3. Mở cuộc thi 11/12/2026; hạn đăng ký 12/03/2027 23:59 IST; hạn nộp 30/04/2027 23:59 IST; công bố kết quả 09/07/2027. Giải nhất US$2,500, nhì US$1,500, ba US$1,000; tổng giải US$5,000. Nguồn trực tiếp BTC Volume Zero và FAQ trong brief.",
+      "origin": "volume-zero",
+      "watchMonths": [
+        2,
+        3,
+        4
+      ]
     }
   ],
   "provisionalPolicy": "Các cuộc thi chưa có lịch mới: màu xanh lá, thông tin dự kiến dựa trên mốc 2026 hoặc khoảng tháng trong tài liệu lịch sử; không thể coi là thời hạn chính thức. Không đặt ngày tùy ý."
