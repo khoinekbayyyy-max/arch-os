@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "verifiedAt": "2026-12-26",
+  "verifiedAt": "2026-12-27",
   "disclaimer": "Phân loại dành cho người học kiến trúc năm 3 tại Việt Nam. Màu đỏ/xanh theo điều kiện ngành học ở hạng mục được nêu, cần kiểm tra từng mùa. Chỉ ngày verified và deadline.date mới lên ô lịch; ngày chưa chắc chắn không đặt mốc giả.",
   "items": [
     {
@@ -1154,18 +1154,50 @@
         "kind": "submission",
         "date": "2027-03-29",
         "precision": "date_only",
-        "timezone": "BTC không công bố giờ/múi giờ trên trang thể lệ."
+        "timezone": "BTC không công bố giờ/múi giờ trên trang Important Dates."
       },
-      "verifiedAt": "2026-12-24",
+      "verifiedAt": "2026-12-27",
       "verificationUrl": "https://competitions.iccaua.com/IADC",
       "eligibilityClass": "year3_eligible",
       "eligibilityBasis": "Trang chính thức IADC2027 xác nhận cuộc thi quốc tế dành cho sinh viên, cá nhân hoặc nhóm tối đa 4 người, dự án kiến trúc/đô thị ở bất kỳ quốc gia nào.",
       "eligibilitySource": "https://competitions.iccaua.com/IADC",
       "fee": "Có lệ phí — €25/dự án đến 28/02/2027; €70/dự án từ 01/03/2027. Một phí cho mỗi dự án, không phụ thuộc số thành viên (tối đa 4); không có mức sinh viên riêng; VAT/phụ phí không được nêu.",
       "watchMonths": [],
-      "notes": "CÓ LỆ PHÍ. €25 cho mỗi dự án nếu thanh toán đến hết 28/02/2027; €70 cho mỗi dự án từ 01/03/2027. Một khoản cho mỗi dự án dù cá nhân hay nhóm tối đa 4 người; phải thanh toán trước khi nộp; không có mức sinh viên riêng, VAT/phụ phí không được nêu. Trang BTC ghi giai đoạn đăng ký và nộp mở từ 01/01/2027, vì vậy tại ngày kiểm tra 24/12/2026 chưa nhận đăng ký; accepting=false. Hạn cuối 29/03/2027; BTC không công bố giờ/múi giờ. Sinh viên toàn cầu; kiến trúc và thiết kế đô thị; dự án học thuật, ý niệm hoặc đã xây dựng đều được chấp nhận.",
+      "notes": "CÓ LỆ PHÍ. €25 cho mỗi dự án nếu thanh toán đến hết 28/02/2027; €70 cho mỗi dự án từ 01/03/2027. Một khoản cho mỗi dự án dù cá nhân hay nhóm tối đa 4 người; phải thanh toán trước khi nộp; không có mức sinh viên riêng, VAT/phụ phí không được nêu. Trang Important Dates chính thức hiện ghi đăng ký và nộp bài mở từ 15/09/2026; hạn cuối 29/03/2027; BTC không công bố giờ/múi giờ. Một ghi chú cũ trong catalog từng ghi ngày mở 01/01/2027, mâu thuẫn với trang Important Dates hiện tại; dùng mốc 15/09/2026 từ trang lịch chính thức đang công bố và giữ cảnh báo về sai khác. Trang chủ và lịch chính thức đang hoạt động, nên accepting=true tại 27/12/2026. Sinh viên toàn cầu; cá nhân hoặc nhóm tối đa 4 người; ít nhất một thành viên học hoặc có bằng trong kiến trúc, quy hoạch đô thị, nội thất, cảnh quan hoặc ngành môi trường xây dựng liên quan. Một vòng đánh giá ẩn danh; hồ sơ gồm mô tả tiếng Anh tối đa 200 từ, một poster A2 ngang PDF tối đa 20MB và biên nhận phí. Kết quả 05/05/2027.",
       "eligibility": "Sinh viên toàn cầu; cá nhân hoặc nhóm tối đa 4 người; lĩnh vực kiến trúc và thiết kế đô thị; dự án học thuật, ý niệm hoặc đã xây dựng đều được chấp nhận.",
-      "accepting": false
+      "accepting": true,
+      "milestones": [
+        {
+          "date": "2026-09-15",
+          "kind": "registration",
+          "label": "Mở đăng ký và nộp bài theo trang Important Dates BTC"
+        },
+        {
+          "date": "2027-02-28",
+          "kind": "registration",
+          "label": "Hết mức phí Early Registration €25/dự án"
+        },
+        {
+          "date": "2027-03-01",
+          "kind": "registration",
+          "label": "Mức phí Late Registration €70/dự án bắt đầu"
+        },
+        {
+          "date": "2027-03-29",
+          "kind": "submission",
+          "label": "Hạn đăng ký và nộp dự án; BTC không công bố giờ"
+        },
+        {
+          "date": "2027-04-07",
+          "kind": "jury",
+          "label": "Đánh giá dự án"
+        },
+        {
+          "date": "2027-05-05",
+          "kind": "results",
+          "label": "Công bố kết quả và chứng nhận người thắng"
+        }
+      ]
     },
     {
       "id": "iida-student-2027",
