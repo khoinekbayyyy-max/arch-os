@@ -3130,7 +3130,7 @@
       "theme": "Di sản kiến trúc · AIGC Poster · AI Film",
       "verified": true,
       "accepting": true,
-      "verifiedAt": "2026-12-23",
+      "verifiedAt": "2026-12-28",
       "origin": "ngoai-danh-muc",
       "source": "https://www.aigcasia.org/events/world-university-aigc-2027?lang=en",
       "verificationUrl": "https://www.aigcasia.org/events/world-university-aigc-2027?lang=en",
@@ -3140,7 +3140,7 @@
       "eligibilityClass": "year3_eligible",
       "eligibility": "Sinh viên đang theo học chương trình đại học, sau đại học hoặc associate degree tại các trường trên toàn thế giới; cá nhân hoặc nhóm 2–5 người, được ghép đội liên trường/liên quốc gia. Sinh viên năm 3 HCMUT thuộc nhóm undergraduate. Mỗi cá nhân/đội được nộp tối đa 3 tác phẩm ở mỗi track.",
       "eligibilityBasis": "Trang chính thức AIGC ASIA, mục Participant Eligibility/FAQ, ghi global undergraduate, graduate and associate-degree students; individual or 2–5-person teams; cross-school/cross-country teams allowed.",
-      "fee": "Miễn phí — sinh viên đại học/sau đại học/associate degree được tham gia không thu phí. Tối đa 3.000 Zopia creative credits miễn phí qua 3 kỳ; không nêu VAT hoặc phụ phí dự thi.",
+      "fee": "Miễn phí tham gia — AIGC ASIA xác nhận sinh viên tham gia miễn phí, không thu entry fee. Tối đa 3.000 Zopia creative credits miễn phí theo các đợt, giới hạn 3.000 người đầu; chi phí/credit nếu vượt quota hoặc không nhận đủ credits chưa được công bố.",
       "deadline": {
         "kind": "submission",
         "date": "2027-03-31",
@@ -3175,11 +3175,6 @@
           "label": "Hạn nộp cuối 23:59:59 UTC+8"
         },
         {
-          "date": "2027-04-01",
-          "kind": "stage",
-          "label": "Đánh giá và công bố công khai trong tháng 4"
-        },
-        {
           "date": "2027-04-30",
           "kind": "results",
           "label": "Trao giải và trình chiếu tác phẩm"
@@ -3194,7 +3189,7 @@
         4
       ],
       "deliverables": "Hai track độc lập: Poster — JPG/PNG cạnh dài tối thiểu 3.000 px, poster đơn hoặc series 3–6 tấm; Film — MP4 30 giây–3 phút, cạnh ngắn tối thiểu 1.080 px, có phụ đề. Kèm 200–300 từ tiếng Anh hoặc 300–500 chữ Trung văn, prompt và generation records. Mỗi cá nhân/đội tối đa 3 tác phẩm mỗi track.",
-      "notes": "MIỄN PHÍ. BTC xác nhận sinh viên đại học, sau đại học và associate degree toàn cầu tham gia miễn phí; không thu entry fee. Ưu tiên đăng ký 28/11/2026 18:00–31/12/2026 23:59:59 (Asia/Shanghai); cửa sổ đăng ký tổng thể mở đến 31/03/2027 23:59:59. Giai đoạn sáng tác/nộp bài 01/01–31/03/2027; hạn cuối 31/03/2027 23:59:59 UTC+8. Đội 2–5 người, có thể liên trường/liên quốc gia; mỗi track tối đa 3 tác phẩm. Mỗi kỳ có thể nhận 1.000 credits (200 general +800 MiniMax), ba kỳ tối đa 3.000; credits hết hạn cuối mỗi kỳ. Giải thưởng mỗi track: Gold HK$20.000, Silver HK$8.000, Bronze HK$3.000, Merit HK$1.000. Kết quả tháng 4; trao giải 30/04/2027."
+      "notes": "MIỄN PHÍ. AIGC ASIA xác nhận sinh viên đại học, sau đại học và associate degree toàn cầu tham gia miễn phí; không thu entry fee. Ưu tiên đăng ký 28/11/2026 18:00–31/12/2026 23:59:59 (Asia/Shanghai); cửa sổ đăng ký tổng thể mở đến 31/03/2027 23:59:59. Giai đoạn sáng tác/nộp bài 01/01–31/03/2027; hạn cuối 31/03/2027 23:59:59 UTC+8. Đội 2–5 người, có thể liên trường/liên quốc gia; mỗi track tối đa 3 tác phẩm. Bắt buộc tạo nội dung AI cốt lõi bằng MiniMax trên nền tảng Zopia. Zopia nêu tối đa 3.000 credits miễn phí cho 3.000 người đầu: 1.000 sau đăng ký, 1.000 trong tháng 02 nếu hoàn thành một tác phẩm tháng 01, 1.000 trong tháng 03 nếu hoàn thành một tác phẩm tháng 02; credits hết hạn một tuần sau khi đóng nộp bài (07/04/2027). Không thấy phí tham gia hoặc thuê bao bắt buộc; chi phí nếu vượt quota credits chưa công bố. Giải thưởng mỗi track: Gold HK$20.000, Silver HK$8.000, Bronze HK$3.000, Excellence HK$1.000. Chấm và công bố kết quả trong tháng 04 (không có ngày cụ thể); trao giải/trình chiếu 30/04/2027."
     },
     {
       "id": "adf-design-award-2027",
