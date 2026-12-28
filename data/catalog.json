@@ -167,21 +167,26 @@
       "type": "Workshop",
       "region": "Việt Nam",
       "theme": "Workshop thiết kế",
-      "verified": false,
-      "source": "https://jcworkshop.vn/",
+      "verified": true,
+      "source": "https://jcgroup.vn/jc-workshop-2026-relive-the-city-tai-sinh-do-thi/",
       "origin": "danh-muc-goc",
       "hiddenFromCompetitions": true,
       "eligibilityClass": "needs_review",
       "watchMonths": [
-        3,
-        4,
-        5,
-        6,
-        7,
-        8
+        8,
+        9
       ],
-      "notes": "CHƯA XÁC MINH LỆ PHÍ. Chưa xác minh lệ phí. Workshop, không phải cuộc thi độc lập; không hiển thị trên lịch cuộc thi.",
-      "fee": "Chưa xác minh lệ phí."
+      "notes": "CHƯA XÁC MINH LỆ PHÍ. BTC JC Group xác nhận JC Workshop 2026 — RE:LIVE THE CITY mở đơn 22/08–12/09/2026; đã đóng. Đây là workshop/chuỗi hoạt động thiết kế, không phải cuộc thi độc lập để đưa vào lịch thi. Giải thưởng được công bố: 40 triệu, 20 triệu, 10 triệu và giải bình chọn 5 triệu đồng. Trang BTC không nêu lệ phí; không suy đoán miễn phí. Nguồn kiểm tra 28/12/2026.",
+      "fee": "Chưa xác minh lệ phí.",
+      "accepting": false,
+      "edition": "2026",
+      "verifiedAt": "2026-12-28",
+      "deadline": {
+        "kind": "registration",
+        "date": "2026-09-12",
+        "precision": "date_only",
+        "timezone": "Asia/Ho_Chi_Minh (UTC+7)"
+      }
     },
     {
       "id": "iaute",
@@ -208,7 +213,7 @@
       "type": "Competition",
       "region": "Việt Nam",
       "theme": "Kết cấu · Vật liệu gỗ",
-      "verified": false,
+      "verified": true,
       "source": "https://www.facebook.com/Tranduccom",
       "origin": "danh-muc-goc",
       "eligibilityClass": "year3_eligible",
@@ -221,7 +226,11 @@
         6
       ],
       "fee": "Chưa xác minh lệ phí.",
-      "notes": "CHƯA XÁC MINH LỆ PHÍ. Chưa xác minh lệ phí."
+      "notes": "CHƯA XÁC MINH LỆ PHÍ. TDC đăng thông báo kết quả chính thức cho Mass Timber Design Awards 2026; BTC cho biết cuộc thi đã kết thúc sau hơn hai tháng, kết quả được Hội đồng Giám khảo quốc tế thông qua. Mùa 2026 có hạng mục sinh viên kiến trúc/thiết kế/quy hoạch/xây dựng; không yêu cầu đồ án tốt nghiệp. Không tìm thấy mùa 2027 hoặc ngày hạn nộp chính xác trong thông báo kết quả đã đọc. Không suy diễn lịch mùa sau. Nguồn phát động UAH và kết quả TDC; kiểm tra 28/12/2026.",
+      "accepting": false,
+      "edition": "2026",
+      "verifiedAt": "2026-12-28",
+      "verificationUrl": "https://www.linkedin.com/posts/tranduccorp_%F0%9D%90%8C%F0%9D%90%80%F0%9D%90%92%F0%9D%90%92-%F0%9D%90%93%F0%9D%90%88%F0%9D%90%8C%F0%9D%90%81%F0%9D%90%84%F0%9D%90%91-%F0%9D%90%83%F0%9D%90%84%F0%9D%90%92%F0%9D%90%88%F0%9D%90%86%F0%9D%90%8D-%F0%9D%90%80%F0%9D%90%96%F0%9D%90%80-activity-7475805713265504256-yPcA"
     },
     {
       "id": "insee",
@@ -229,7 +238,7 @@
       "type": "Competition",
       "region": "Việt Nam",
       "theme": "Kiến trúc bền vững · Cộng đồng",
-      "verified": false,
+      "verified": true,
       "source": "https://www.facebook.com/inseevietnam",
       "origin": "danh-muc-goc",
       "eligibilityClass": "needs_review",
@@ -241,7 +250,11 @@
         6
       ],
       "fee": "Chưa xác minh lệ phí.",
-      "notes": "CHƯA XÁC MINH LỆ PHÍ. Chưa xác minh lệ phí."
+      "notes": "CHƯA XÁC MINH LỆ PHÍ. Nguồn chính thức Trường Đại học Cần Thơ xác nhận INSEE Prize 2026 đã tổ chức vòng chung kết xếp hạng ngày 14/12/2026 và công bố nhóm sinh viên đạt giải Khuyến khích; mùa 2026 đã khép lại. Chưa tìm thấy thông báo phát động mùa 2027 hoặc thể lệ mùa mới. Nguồn trường tham gia, không thay thế thể lệ BTC; phí và điều kiện năm học chưa được xác minh. Kiểm tra 28/12/2026.",
+      "accepting": false,
+      "edition": "2026",
+      "verifiedAt": "2026-12-28",
+      "verificationUrl": "https://coe.ctu.edu.vn/ktxd/tin-tuc/88-nhom-sinh-vien-khoa-k-thu-t-xay-d-ng-d-t-gi-i-khuy-n-khich-t-i-cu-c-thi-insee-prize-2026"
     },
     {
       "id": "netzero",
@@ -249,11 +262,11 @@
       "type": "Competition",
       "region": "Việt Nam",
       "theme": "Phát thải ròng bằng 0",
-      "verified": false,
-      "source": "https://luma.com/0k6sfvio",
+      "verified": true,
+      "source": "https://vgba.edu.vn/su-kien/cuoc-thi-mo-phong-nang-luong-huong-toi-cong-trinh-net-zero-2026/",
       "origin": "danh-muc-goc",
-      "eligibilityClass": "needs_review",
-      "eligibilityBasis": "Chưa tìm thấy thể lệ mùa mới và yêu cầu năm học được xác nhận.",
+      "eligibilityClass": "year3_eligible",
+      "eligibilityBasis": "Thông báo BTC phối hợp VILANDCO/VGBA mùa 2026 chấp nhận sinh viên toàn quốc các ngành Kiến trúc, Xây dựng, Môi trường và liên quan; đội 4–5 thành viên.",
       "watchMonths": [
         3,
         4,
@@ -261,7 +274,19 @@
         6
       ],
       "fee": "Chưa xác minh lệ phí.",
-      "notes": "CHƯA XÁC MINH LỆ PHÍ. Chưa xác minh lệ phí."
+      "notes": "CHƯA XÁC MINH LỆ PHÍ. Cuộc thi học thuật “Mô phỏng năng lượng hướng tới Công trình Net-Zero 2026” do VILANDCO phối hợp VGBA/VGBA EDU và đối tác IES, VGBC tổ chức; hạn đăng ký 15/05/2026, đã đóng. Đối tượng là sinh viên toàn quốc ngành Kiến trúc, Xây dựng, Môi trường và ngành liên quan; đội 4–5 người (4 sinh viên + 1 giảng viên theo trang sự kiện). Lộ trình gồm đăng ký/workshop, phát triển phương án và trình bày trước hội đồng. Không tìm thấy thông báo mùa 2027. Lệ phí không được nêu; không suy đoán miễn phí. Lưu ý phân biệt với chương trình Net Zero Challenge toàn cầu về climate-tech; bản ghi này là cuộc thi mô phỏng năng lượng dành cho sinh viên.",
+      "accepting": false,
+      "edition": "2026",
+      "verifiedAt": "2026-12-28",
+      "verificationUrl": "https://vilandco.vn/en/cuoc-thi-mo-phong-nang-luong-huong-toi-cong-trinh-net-zero-2026/",
+      "eligibility": "Sinh viên toàn quốc các ngành Kiến trúc, Xây dựng, Môi trường và ngành liên quan; đội 4–5 thành viên, có thể liên kết liên trường; cần đọc thể lệ mùa mới khi phát động.",
+      "eligibilitySource": "https://vgba.edu.vn/su-kien/cuoc-thi-mo-phong-nang-luong-huong-toi-cong-trinh-net-zero-2026/",
+      "deadline": {
+        "kind": "registration",
+        "date": "2026-05-15",
+        "precision": "date_only",
+        "timezone": "Asia/Ho_Chi_Minh (UTC+7)"
+      }
     },
     {
       "id": "uah-iae",
@@ -377,9 +402,9 @@
       "type": "Award",
       "region": "Quốc tế",
       "theme": "Đồ án sinh viên · Kiến trúc",
-      "verified": false,
-      "source": "https://www.inspireli.com/en/",
-      "notes": "CHƯA XÁC MINH LỆ PHÍ MÙA MỚI. Chưa xác minh lệ phí mùa mới. Mùa 2026: miễn phí. Nguồn đối chiếu: https://www.inspireli.com/en/awards/photogallery?realProject=1 (08/12/2026). Mùa 2026 có lịch gia hạn khác nhau theo khu vực; nguồn INSPIRELI liệt kê 30/06 cho Âu/Phi/Bắc Mỹ và cuối tháng 07 cho châu Á. Vì vậy không dự kiến một ngày cố định cho sinh viên Việt Nam.",
+      "verified": true,
+      "source": "https://www.inspireli.com/en/awards/photogallery?annual=11",
+      "notes": "CHƯA XÁC MINH LỆ PHÍ MÙA MỚI. INSPIRELI AWARDS mùa 11 (2025–2026) đã qua thời hạn nhận bài: lịch chính thức ghi mở 01/10/2025; gia hạn khu vực Âu/Phi/Bắc Mỹ đến 30/06/2026 và Mỹ Latinh/Úc/Châu Đại Dương/Châu Á đến 30/07/2026; bán kết/chung kết tháng 09/2026; công bố người thắng mùa thu 2026. Trang gallery chính thức ghi tham gia miễn phí, nhận đồ án môn học ở các hạng mục Architecture, Interior, Urban Design; cá nhân hoặc nhóm. Chưa tìm thấy thông báo chính thức mùa 12/2027. Không lấy lịch 11th edition để dự báo mùa mới.",
       "origin": "danh-muc-goc",
       "eligibilityClass": "year3_eligible",
       "eligibilityBasis": "Inspireli Awards chấp nhận sinh viên đang học kiến trúc, thiết kế đô thị, nội thất toàn cầu; dùng đồ án môn học.",
@@ -390,7 +415,10 @@
         7
       ],
       "historicalDateReview": "Regional deadlines differed in 2026; Asia was reported as July 30/31. Do not project June 30 to Vietnam.",
-      "fee": "Chưa xác minh lệ phí mùa mới. Mùa 2026: miễn phí."
+      "fee": "Chưa xác minh lệ phí mùa mới. Mùa 11 (2025–2026): miễn phí theo trang INSPIRELI.",
+      "accepting": false,
+      "edition": "11th / 2025–2026",
+      "verifiedAt": "2026-12-28"
     },
     {
       "id": "holcim",
@@ -398,16 +426,20 @@
       "type": "Award",
       "region": "Quốc tế",
       "theme": "Thiết kế bền vững",
-      "verified": false,
-      "source": "https://awards.holcimfoundation.org/faqs",
-      "notes": "CHƯA XÁC MINH LỆ PHÍ MÙA MỚI. Chưa xác minh lệ phí mùa mới. Mùa 2025: miễn phí nộp bài. Nguồn đối chiếu: https://www.holcimfoundation.org/news/2025/awards-last-call (08/12/2026). Không còn căn cứ về mùa 2028 như tài liệu tham khảo cũ. Chỉ lưu để tra cứu lịch sử.",
+      "verified": true,
+      "source": "https://www.holcimfoundation.org/our-history/awards",
+      "notes": "ĐÃ KẾT THÚC — KHÔNG CÒN MÙA AWARDS ĐANG MỞ. Holcim Foundation xác nhận Awards diễn ra qua 8 chu kỳ từ 2004 đến 2025; chu kỳ 2025 là chu kỳ cuối và Foundation hiện chuyển trọng tâm sang tái sử dụng, đổi mới và phát triển đô thị. Chỉ lưu để tra cứu lịch sử; không tạo lịch mùa 2028 hoặc các năm sau. Phí không áp dụng cho chương trình đã kết thúc. Nguồn Foundation chính thức, kiểm tra 28/12/2026.",
       "origin": "danh-muc-goc",
       "eligibilityClass": "needs_review",
       "eligibilityBasis": "Holcim Foundation đã thông báo chu kỳ thứ 8 năm 2025 là chu kỳ cuối của giải thưởng; không lập lịch giả cho 2028.",
       "eligibilitySource": "https://www.holcimfoundation.org/news/2026/20-years-awards-announcement",
       "watchMonths": [],
       "archived": true,
-      "fee": "Chưa xác minh lệ phí mùa mới. Mùa 2025: miễn phí nộp bài."
+      "fee": "Không áp dụng — Holcim Foundation Awards đã kết thúc sau chu kỳ cuối năm 2025; không có mùa đang mở.",
+      "accepting": false,
+      "edition": "2025 — chu kỳ cuối",
+      "verifiedAt": "2026-12-28",
+      "verificationUrl": "https://www.holcimfoundation.org/our-vision-mission"
     },
     {
       "id": "timber",
