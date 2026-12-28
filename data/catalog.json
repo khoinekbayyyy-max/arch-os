@@ -226,11 +226,17 @@
         6
       ],
       "fee": "Chưa xác minh lệ phí.",
-      "notes": "CHƯA XÁC MINH LỆ PHÍ. TDC đăng thông báo kết quả chính thức cho Mass Timber Design Awards 2026; BTC cho biết cuộc thi đã kết thúc sau hơn hai tháng, kết quả được Hội đồng Giám khảo quốc tế thông qua. Mùa 2026 có hạng mục sinh viên kiến trúc/thiết kế/quy hoạch/xây dựng; không yêu cầu đồ án tốt nghiệp. Không tìm thấy mùa 2027 hoặc ngày hạn nộp chính xác trong thông báo kết quả đã đọc. Không suy diễn lịch mùa sau. Nguồn phát động UAH và kết quả TDC; kiểm tra 28/12/2026.",
+      "notes": "CHƯA XÁC MINH LỆ PHÍ. TDC thông báo gia hạn hạn nộp Mass Timber Design Awards 2026 đến 17/06/2026; đã đóng. TDC sau đó công bố kết quả chính thức và xác nhận cuộc thi đã kết thúc sau hơn hai tháng, kết quả được Hội đồng Giám khảo quốc tế thông qua. Mùa 2026 có hạng mục sinh viên kiến trúc/thiết kế/quy hoạch/xây dựng; không yêu cầu đồ án tốt nghiệp. Không tìm thấy mùa 2027. Lệ phí chưa được công bố trong các nguồn chính thức đã đọc. Nguồn phát động UAH và thông báo gia hạn/kết quả TDC; kiểm tra 28/12/2026.",
       "accepting": false,
       "edition": "2026",
       "verifiedAt": "2026-12-28",
-      "verificationUrl": "https://www.linkedin.com/posts/tranduccorp_%F0%9D%90%8C%F0%9D%90%80%F0%9D%90%92%F0%9D%90%92-%F0%9D%90%93%F0%9D%90%88%F0%9D%90%8C%F0%9D%90%81%F0%9D%90%84%F0%9D%90%91-%F0%9D%90%83%F0%9D%90%84%F0%9D%90%92%F0%9D%90%88%F0%9D%90%86%F0%9D%90%8D-%F0%9D%90%80%F0%9D%90%96%F0%9D%90%80-activity-7475805713265504256-yPcA"
+      "verificationUrl": "https://www.linkedin.com/posts/tranduccorp_%F0%9D%90%8C%F0%9D%90%80%F0%9D%90%92%F0%9D%90%92-%F0%9D%90%93%F0%9D%90%88%F0%9D%90%8C%F0%9D%90%81%F0%9D%90%84%F0%9D%90%91-%F0%9D%90%83%F0%9D%90%84%F0%9D%90%92%F0%9D%90%88%F0%9D%90%86%F0%9D%90%8D-%F0%9D%90%80%F0%9D%90%96%F0%9D%90%80-activity-7475805713265504256-yPcA",
+      "deadline": {
+        "kind": "submission",
+        "date": "2026-06-17",
+        "precision": "date_only"
+      },
+      "deadlineSource": "https://www.linkedin.com/company/tranduccorp"
     },
     {
       "id": "insee",
@@ -238,7 +244,7 @@
       "type": "Competition",
       "region": "Việt Nam",
       "theme": "Kiến trúc bền vững · Cộng đồng",
-      "verified": true,
+      "verified": false,
       "source": "https://www.facebook.com/inseevietnam",
       "origin": "danh-muc-goc",
       "eligibilityClass": "needs_review",
@@ -250,11 +256,11 @@
         6
       ],
       "fee": "Chưa xác minh lệ phí.",
-      "notes": "CHƯA XÁC MINH LỆ PHÍ. Nguồn chính thức Trường Đại học Cần Thơ xác nhận INSEE Prize 2026 đã tổ chức vòng chung kết xếp hạng ngày 14/12/2026 và công bố nhóm sinh viên đạt giải Khuyến khích; mùa 2026 đã khép lại. Chưa tìm thấy thông báo phát động mùa 2027 hoặc thể lệ mùa mới. Nguồn trường tham gia, không thay thế thể lệ BTC; phí và điều kiện năm học chưa được xác minh. Kiểm tra 28/12/2026.",
+      "notes": "CHƯA XÁC MINH LỆ PHÍ. Nguồn chính thức Trường Đại học Cần Thơ xác nhận INSEE Prize 2026 đã tổ chức vòng chung kết xếp hạng ngày 14/12/2026 và công bố nhóm sinh viên đạt giải Khuyến khích; mùa 2026 đã khép lại. Chưa tìm thấy thông báo phát động mùa 2027 hoặc thể lệ BTC có ngày đăng ký/hạn nộp chính xác, vì vậy giữ verified=false và không đưa ngày kết quả vào trường deadline. Nguồn trường tham gia, không thay thế thể lệ BTC; phí và điều kiện năm học chưa được xác minh. Kiểm tra 28/12/2026.",
       "accepting": false,
       "edition": "2026",
-      "verifiedAt": "2026-12-28",
-      "verificationUrl": "https://coe.ctu.edu.vn/ktxd/tin-tuc/88-nhom-sinh-vien-khoa-k-thu-t-xay-d-ng-d-t-gi-i-khuy-n-khich-t-i-cu-c-thi-insee-prize-2026"
+      "verificationUrl": "https://coe.ctu.edu.vn/ktxd/tin-tuc/88-nhom-sinh-vien-khoa-k-thu-t-xay-d-ng-d-t-gi-i-khuy-n-khich-t-i-cu-c-thi-insee-prize-2026",
+      "lastCheckedAt": "2026-12-28"
     },
     {
       "id": "netzero",
@@ -404,7 +410,7 @@
       "theme": "Đồ án sinh viên · Kiến trúc",
       "verified": true,
       "source": "https://www.inspireli.com/en/awards/photogallery?annual=11",
-      "notes": "CHƯA XÁC MINH LỆ PHÍ MÙA MỚI. INSPIRELI AWARDS mùa 11 (2025–2026) đã qua thời hạn nhận bài: lịch chính thức ghi mở 01/10/2025; gia hạn khu vực Âu/Phi/Bắc Mỹ đến 30/06/2026 và Mỹ Latinh/Úc/Châu Đại Dương/Châu Á đến 30/07/2026; bán kết/chung kết tháng 09/2026; công bố người thắng mùa thu 2026. Trang gallery chính thức ghi tham gia miễn phí, nhận đồ án môn học ở các hạng mục Architecture, Interior, Urban Design; cá nhân hoặc nhóm. Chưa tìm thấy thông báo chính thức mùa 12/2027. Không lấy lịch 11th edition để dự báo mùa mới.",
+      "notes": "CHƯA XÁC MINH LỆ PHÍ MÙA MỚI. INSPIRELI AWARDS mùa 11 (2025–2026) đã qua thời hạn nhận bài: lịch chính thức ghi mở 01/10/2025; gia hạn khu vực Âu/Phi/Bắc Mỹ đến 30/06/2026 và Mỹ Latinh/Úc/Châu Đại Dương/Châu Á đến 30/07/2026 (ngày, không công bố giờ/múi giờ); bán kết/chung kết tháng 09/2026; công bố người thắng mùa thu 2026. Trang gallery chính thức ghi tham gia miễn phí, nhận đồ án môn học ở các hạng mục Architecture, Interior, Urban Design; cá nhân hoặc nhóm. Chưa tìm thấy thông báo chính thức mùa 12/2027. Không lấy lịch 11th edition để dự báo mùa mới.",
       "origin": "danh-muc-goc",
       "eligibilityClass": "year3_eligible",
       "eligibilityBasis": "Inspireli Awards chấp nhận sinh viên đang học kiến trúc, thiết kế đô thị, nội thất toàn cầu; dùng đồ án môn học.",
@@ -418,7 +424,12 @@
       "fee": "Chưa xác minh lệ phí mùa mới. Mùa 11 (2025–2026): miễn phí theo trang INSPIRELI.",
       "accepting": false,
       "edition": "11th / 2025–2026",
-      "verifiedAt": "2026-12-28"
+      "verifiedAt": "2026-12-28",
+      "deadline": {
+        "kind": "registration",
+        "date": "2026-07-30",
+        "precision": "date_only"
+      }
     },
     {
       "id": "holcim",
@@ -426,9 +437,9 @@
       "type": "Award",
       "region": "Quốc tế",
       "theme": "Thiết kế bền vững",
-      "verified": true,
+      "verified": false,
       "source": "https://www.holcimfoundation.org/our-history/awards",
-      "notes": "ĐÃ KẾT THÚC — KHÔNG CÒN MÙA AWARDS ĐANG MỞ. Holcim Foundation xác nhận Awards diễn ra qua 8 chu kỳ từ 2004 đến 2025; chu kỳ 2025 là chu kỳ cuối và Foundation hiện chuyển trọng tâm sang tái sử dụng, đổi mới và phát triển đô thị. Chỉ lưu để tra cứu lịch sử; không tạo lịch mùa 2028 hoặc các năm sau. Phí không áp dụng cho chương trình đã kết thúc. Nguồn Foundation chính thức, kiểm tra 28/12/2026.",
+      "notes": "ĐÃ KẾT THÚC — KHÔNG CÒN MÙA AWARDS ĐANG MỞ. Holcim Foundation xác nhận Awards diễn ra qua 8 chu kỳ từ 2004 đến 2025; chu kỳ 2025 là chu kỳ cuối và Foundation hiện chuyển trọng tâm sang tái sử dụng, đổi mới và phát triển đô thị. Lưu để tra cứu lịch sử; không tạo lịch mùa 2028 hoặc các năm sau. Không áp dụng lệ phí cho chương trình đã kết thúc. Bản ghi lưu trữ, verified=false theo quy tắc archived của schema; nguồn Foundation chính thức, kiểm tra 28/12/2026.",
       "origin": "danh-muc-goc",
       "eligibilityClass": "needs_review",
       "eligibilityBasis": "Holcim Foundation đã thông báo chu kỳ thứ 8 năm 2025 là chu kỳ cuối của giải thưởng; không lập lịch giả cho 2028.",
@@ -438,8 +449,8 @@
       "fee": "Không áp dụng — Holcim Foundation Awards đã kết thúc sau chu kỳ cuối năm 2025; không có mùa đang mở.",
       "accepting": false,
       "edition": "2025 — chu kỳ cuối",
-      "verifiedAt": "2026-12-28",
-      "verificationUrl": "https://www.holcimfoundation.org/our-vision-mission"
+      "verificationUrl": "https://www.holcimfoundation.org/our-vision-mission",
+      "lastCheckedAt": "2026-12-28"
     },
     {
       "id": "timber",
