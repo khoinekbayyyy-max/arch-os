@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T14:05:52Z",
+  "updatedAt": "2026-12-28T14:33:42Z",
   "mode": "reviewed_snapshot_not_live",
   "note": "Only content from direct TinyFish browser reads of publicly accessible Facebook posts is treated as a post candidate. Public page fetch attempts that return login_required are recorded in checks only; no post, deadline or fee is inferred. No credentials stored.",
   "checks": [
@@ -87,6 +87,30 @@
       "checkedAt": "2026-12-28",
       "status": "public_read_limited",
       "summary": "TinyFish đọc 5 bài công khai. TOTO 2026 đã trao giải 19/12/2026; talkshow TOTO Architect Talk 08/01/2027 miễn phí tham dự. Không có call mùa 2027 hoặc deadline thi mới."
+    },
+    {
+      "sourceId": "aif",
+      "checkedAt": "2026-12-28",
+      "status": "login_required",
+      "summary": "Lượt Radar 28/12/2026: TinyFish fetch_content trả login_required cho trang Facebook; không đọc bài mới, không suy luận ngày đăng, permalink, deadline, phí hoặc điều kiện. Snapshot công khai trước đó trong cùng ngày được giữ nguyên."
+    },
+    {
+      "sourceId": "bamboo",
+      "checkedAt": "2026-12-28",
+      "status": "login_required",
+      "summary": "Lượt Radar 28/12/2026: TinyFish fetch_content trả login_required cho trang Facebook; không đọc bài mới, không suy luận ngày đăng, permalink, deadline, phí hoặc điều kiện. Snapshot công khai trước đó trong cùng ngày được giữ nguyên."
+    },
+    {
+      "sourceId": "kienviet",
+      "checkedAt": "2026-12-28",
+      "status": "login_required",
+      "summary": "Lượt Radar 28/12/2026: TinyFish fetch_content trả login_required cho trang Facebook; không đọc bài mới, không suy luận ngày đăng, permalink, deadline, phí hoặc điều kiện. Snapshot công khai trước đó trong cùng ngày được giữ nguyên."
+    },
+    {
+      "sourceId": "toto",
+      "checkedAt": "2026-12-28",
+      "status": "login_required",
+      "summary": "Lượt Radar 28/12/2026: TinyFish fetch_content trả login_required cho trang Facebook; không đọc bài mới, không suy luận ngày đăng, permalink, deadline, phí hoặc điều kiện. Snapshot công khai trước đó trong cùng ngày được giữ nguyên."
     }
   ],
   "items": [
