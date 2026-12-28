@@ -69,6 +69,24 @@
       "checkedAt": "2026-12-28",
       "status": "public_read_limited",
       "summary": "TinyFish mở được trang AIF công khai không cần đăng nhập và đọc tối đa 5 bài mới nhất. Phát hiện bài phát động HỒNG HẠC CITY — GATHER AND ENGAGE (giao diện 3d, không lưu postedAt chính xác), cùng bài tuyển dụng, kết quả PSP03 và Bamboo Expo 2026 đã qua. Hồng Hạc được cập nhật permalink mới trong candidate hiện có; deadline 14/02/2027, launch/brief 07/01, vòng Top 10 26/02, chung kết dự kiến 19/03 theo nội dung bài. Phí không đề cập, chưa xác minh. Chờ thể lệ/nguồn tổ chức độc lập; không đưa vào catalog."
+    },
+    {
+      "sourceId": "bamboo",
+      "checkedAt": "2026-12-28",
+      "status": "public_read_limited",
+      "summary": "TinyFish đọc được 4/5 bài gần nhất công khai; một bài 02/11 không khả dụng. Xác nhận Bamboo Expo 2026 đã qua deadline 30/11/2026 23:00 VN; bài phát động có điều chỉnh bỏ vòng tuyển chọn quốc gia/khu vực, nộp thẳng BTC quốc tế. Workshop giảng đề 02/11. Không có mùa mới hoặc kết quả mới; phí không đề cập."
+    },
+    {
+      "sourceId": "kienviet",
+      "checkedAt": "2026-12-28",
+      "status": "public_read_limited",
+      "summary": "TinyFish đọc 5 bài gần nhất; cả 5 là editorial giới thiệu công trình/phỏng vấn KTS. Không có thông báo cuộc thi/workshop trong 5 bài; không tạo discovery."
+    },
+    {
+      "sourceId": "toto",
+      "checkedAt": "2026-12-28",
+      "status": "public_read_limited",
+      "summary": "TinyFish đọc 5 bài công khai. TOTO 2026 đã trao giải 19/12/2026; talkshow TOTO Architect Talk 08/01/2027 miễn phí tham dự. Không có call mùa 2027 hoặc deadline thi mới."
     }
   ],
   "items": [
@@ -102,14 +120,14 @@
       "id": "bamboo-2026-launch",
       "sourceId": "bamboo",
       "title": "Bamboo Expo 2026 – Lifestyle Market Pavilion",
-      "postUrl": "https://www.facebook.com/VNbamboocompetition/posts/pfbid02j5XPC7dn4oKuDAViQpeYnMdanQUBjDK83CAPDAXhQnm99HM4r28tkPH4dqD3Awasl",
+      "postUrl": "https://www.facebook.com/VNbamboocompetition/posts/pfbid02jDHxAVyCXURXfTbpZtqoBaRdQimBRvTPS7YWnvqA6aP3sYTBXukdbYsRJ4v6kFx1l",
       "postedAt": "2026-10-22",
       "kind": "call_for_entries",
       "status": "closed_deadline_passed",
       "contestId": "bamboo",
       "deadline": "2026-11-30",
       "sourceConfidence": "organizer_facebook_post_read",
-      "notes": "Deadline Nov 30 at 23:00 Vietnam; results expected Dec 15, 2026."
+      "notes": "TinyFish đọc trực tiếp 5 bài công khai gần nhất ngày 28/12/2026. Bài phát động ngày 22/10: https://www.facebook.com/VNbamboocompetition/posts/pfbid02jDHxAVyCXURXfTbpZtqoBaRdQimBRvTPS7YWnvqA6aP3sYTBXukdbYsRJ4v6kFx1l; bài countdown ngày 27/11: https://www.facebook.com/VNbamboocompetition/posts/pfbid0357Xy2VmETnHjo8ESN1KVPd4uyGtbtz1hKjxTwpFKKA2EuPmy5Gg8yP3XjDMkjSsWl. Bài countdown nhắc hạn nộp 30/11/2026 lúc 23:00 giờ Việt Nam (24:00 giờ Bắc Kinh). Bài phát động ghi đăng ký 22–30/10, tối đa 5 thành viên gồm GVHD; điều chỉnh thể thức: bỏ vòng tuyển chọn từng quốc gia/khu vực, nộp thẳng BTC quốc tế. Bài 31/10 thông báo workshop giảng đề 02/11 lúc 20:30; bài 02/11 không đọc được công khai; bài 11/10 là share từ AIF. Không có thông báo mùa mới hoặc kết quả trong 5 bài mới nhất. Lệ phí không được nêu; không suy đoán miễn phí. Đây là snapshot Facebook; không dùng bài đơn lẻ để tạo deadline verified trong catalog."
     },
     {
       "id": "lnda-2027-launch",
@@ -148,7 +166,7 @@
       "contestId": "toto-2026",
       "deadline": "2026-10-12",
       "sourceConfidence": "organizer_facebook_post_read",
-      "notes": "Bài công khai của TOTO Information Center, đăng 08/10/2026, trực tiếp được đọc 23/12/2026. Nêu hạn nộp vòng 1 lúc 14:00 ngày 12/10/2026. Thể lệ được dẫn bằng tinyurl nhưng chưa mở trong lượt này; bài không nêu lệ phí hoặc điều kiện tham gia. Facebook là ứng viên đối chiếu, không tự xác minh deadline trong catalog."
+      "notes": "Bài công khai của TOTO Information Center, đăng 08/10/2026, trực tiếp được đọc 23/12/2026. Nêu hạn nộp vòng 1 lúc 14:00 ngày 12/10/2026. Thể lệ được dẫn bằng tinyurl nhưng chưa mở trong lượt này; bài không nêu lệ phí hoặc điều kiện tham gia. Facebook là ứng viên đối chiếu, không tự xác minh deadline trong catalog. Lượt TinyFish 28/12/2026 xác nhận mùa TOTO 2026 đã kết thúc; lễ trao giải TOP 10 diễn ra 19/12/2026. Bài mới nhất: https://www.facebook.com/TOTOinformationcenter/posts/pfbid0Bq68RrhepcGVqa3usDsvXK4QXVzL9VCq8juni2CZNDKCq4UUoum8BsS97pgBYQ9pl. Talkshow TOTO Architect Talk 2026 diễn ra 08/01/2027, 14:30–19:00, miễn phí tham dự; đây không phải cuộc thi mới. Không suy diễn lệ phí thi hoặc deadline 2027."
     },
     {
       "id": "aif-hong-hac-gather-engage-2027",
