@@ -12,7 +12,7 @@
       "priority": 1,
       "access": "authenticated_read_tested",
       "lastCheckedAt": "2026-12-28",
-      "notes": "TinyFish đọc trực tiếp 5 bài công khai mới nhất ngày 28/12/2026 mà không đăng nhập. Bài mới nhất là phát động HỒNG HẠC CITY — GATHER AND ENGAGE, giao diện hiển thị 3d (~25/12, không lưu ngày chính xác); các bài còn lại gồm tuyển dụng, kết quả PSP03 và Bamboo Expo 2026 đã qua. Hạn/điều kiện của Hồng Hạc vẫn là ứng viên Facebook, chờ thể lệ/nguồn tổ chức độc lập trước khi đưa vào catalog."
+      "notes": "TinyFish đọc trực tiếp 5 bài công khai mới nhất ngày 28/12/2026 mà không đăng nhập. Bài mới nhất là phát động HỒNG HẠC CITY — GATHER AND ENGAGE, giao diện hiển thị 3d (~25/12, không lưu ngày chính xác); các bài còn lại gồm tuyển dụng, kết quả PSP03 và Bamboo Expo 2026 đã qua. Hạn/điều kiện của Hồng Hạc vẫn là ứng viên Facebook, chờ thể lệ/nguồn tổ chức độc lập trước khi đưa vào catalog. Lượt kiểm tra 28/12/2026 qua TinyFish fetch_content: URL trang Facebook trả login_required; không đọc bài mới trong lượt này. Kết quả này không phủ định snapshot đọc công khai trước đó ngày 28/12."
     },
     {
       "id": "bamboo",
@@ -22,7 +22,7 @@
       "priority": 1,
       "access": "authenticated_read_tested",
       "lastCheckedAt": "2026-12-28",
-      "notes": "TinyFish đọc 5 bài công khai gần nhất ngày 28/12/2026. Bài mới nhất là countdown 27/11, xác nhận hạn nộp Bamboo Expo 2026 là 30/11/2026 23:00 giờ Việt Nam; bài phát động 22/10 có điều chỉnh quan trọng: bỏ vòng tuyển chọn quốc gia/khu vực, gửi hồ sơ trực tiếp BTC quốc tế. Bài 31/10 là workshop giảng đề 02/11; bài 02/11 không hiển thị nội dung công khai; bài 11/10 là share từ AIF. Không có thông báo mùa 2027 hoặc kết quả mới trong 5 bài. Lệ phí không được đề cập; không suy đoán miễn phí."
+      "notes": "TinyFish đọc 5 bài công khai gần nhất ngày 28/12/2026. Bài mới nhất là countdown 27/11, xác nhận hạn nộp Bamboo Expo 2026 là 30/11/2026 23:00 giờ Việt Nam; bài phát động 22/10 có điều chỉnh quan trọng: bỏ vòng tuyển chọn quốc gia/khu vực, gửi hồ sơ trực tiếp BTC quốc tế. Bài 31/10 là workshop giảng đề 02/11; bài 02/11 không hiển thị nội dung công khai; bài 11/10 là share từ AIF. Không có thông báo mùa 2027 hoặc kết quả mới trong 5 bài. Lệ phí không được đề cập; không suy đoán miễn phí. Lượt kiểm tra 28/12/2026 qua TinyFish fetch_content: URL trang Facebook trả login_required; không đọc bài mới trong lượt này. Kết quả này không phủ định snapshot đọc công khai trước đó ngày 28/12."
     },
     {
       "id": "kienviet",
@@ -32,7 +32,7 @@
       "priority": 2,
       "access": "authenticated_read_tested",
       "lastCheckedAt": "2026-12-28",
-      "notes": "TinyFish đọc 5 bài công khai gần nhất ngày 28/12/2026. Cả 5 đều là editorial giới thiệu công trình/phỏng vấn KTS; không có phát động, gia hạn, kết quả hoặc workshop trong 5 bài. Không có contestId, mùa, deadline, lệ phí hoặc điều kiện thi mới."
+      "notes": "TinyFish đọc 5 bài công khai gần nhất ngày 28/12/2026. Cả 5 đều là editorial giới thiệu công trình/phỏng vấn KTS; không có phát động, gia hạn, kết quả hoặc workshop trong 5 bài. Không có contestId, mùa, deadline, lệ phí hoặc điều kiện thi mới. Lượt kiểm tra 28/12/2026 qua TinyFish fetch_content: URL trang Facebook trả login_required; không đọc bài mới trong lượt này. Kết quả này không phủ định snapshot đọc công khai trước đó ngày 28/12."
     },
     {
       "id": "toto",
@@ -42,7 +42,7 @@
       "priority": 3,
       "access": "authenticated_read_tested",
       "lastCheckedAt": "2026-12-28",
-      "notes": "TinyFish đọc 5 bài công khai gần nhất ngày 28/12/2026. TOTO 2026 đã kết thúc: TOP 10/trao giải diễn ra 19/12/2026; bài mới nhất là album tổng kết, không phải call mới. Có TOTO Architect Talk 2026 ngày 08/01/2027, 14:30–19:00 tại Trung tâm Hội nghị Quốc gia, đăng ký miễn phí; đây là talkshow, không phải cuộc thi. Các bài không nêu phí dự thi, deadline hoặc điều kiện của mùa 2027."
+      "notes": "TinyFish đọc 5 bài công khai gần nhất ngày 28/12/2026. TOTO 2026 đã kết thúc: TOP 10/trao giải diễn ra 19/12/2026; bài mới nhất là album tổng kết, không phải call mới. Có TOTO Architect Talk 2026 ngày 08/01/2027, 14:30–19:00 tại Trung tâm Hội nghị Quốc gia, đăng ký miễn phí; đây là talkshow, không phải cuộc thi. Các bài không nêu phí dự thi, deadline hoặc điều kiện của mùa 2027. Lượt kiểm tra 28/12/2026 qua TinyFish fetch_content: URL trang Facebook trả login_required; không đọc bài mới trong lượt này. Kết quả này không phủ định snapshot đọc công khai trước đó ngày 28/12."
     },
     {
       "id": "huce-club",
