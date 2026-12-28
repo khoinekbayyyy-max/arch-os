@@ -12,7 +12,7 @@
       "theme": "Kiến trúc · Không gian đô thị",
       "verified": true,
       "accepting": true,
-      "eligibility": "Sinh viên đại học hoặc thạc sĩ năm 1–6 ngành kiến trúc và lĩnh vực liên quan; cần thuê bao ArchDaily Campus đang hoạt động.",
+      "eligibility": "Sinh viên đang học năm 1–6 ở chương trình đại học hoặc thạc sĩ thuộc kiến trúc, quy hoạch đô thị, kiến trúc cảnh quan, thiết kế nội thất hoặc thiết kế sản phẩm; sinh viên năm 3 thuộc Tier 2 (Years 3–4). Bắt buộc có thuê bao ArchDaily Campus đang hoạt động.",
       "fee": "Có lệ phí — Cần thuê bao ArchDaily Campus đang hoạt động; không thu phí dự thi bổ sung. Giá thuê bao/VAT chưa xác minh từ trang thể lệ đã kiểm tra.",
       "deadline": {
         "kind": "submission",
@@ -22,15 +22,42 @@
         "isoUtc": "2027-01-31T22:59:00Z"
       },
       "source": "https://www.archdaily.com/campus/awards/2027/terms-conditions",
-      "verifiedAt": "2026-12-03",
-      "notes": "CÓ LỆ PHÍ. Thuê bao ArchDaily Campus là điều kiện bắt buộc để dự thi; đây không phải miễn phí hoàn toàn. Không thu thêm phí nộp bài theo trang BTC. Cần thuê bao ArchDaily Campus; không thu phí dự thi bổ sung. Nguồn trực tiếp BTC. 01 dự án bằng tiếng Anh; không nhận dự án tạo hoàn toàn bằng AI.",
+      "verifiedAt": "2026-12-28",
+      "notes": "CÓ LỆ PHÍ. Thuê bao ArchDaily Campus đang hoạt động là điều kiện bắt buộc; trang thể lệ không nêu giá thuê bao hoặc VAT và xác nhận không thu thêm phí dự thi. Năm 3 thuộc Tier 2 (Years 3–4); sinh viên năm 1–6 ngành kiến trúc, quy hoạch đô thị, cảnh quan, nội thất hoặc thiết kế sản phẩm được tham gia. Mở nộp bài 02/11/2026; hạn nộp 31/01/2027 lúc 23:59 CET (UTC+1); BTC không công bố hạn đăng ký riêng. Mỗi người chỉ được tham gia một hồ sơ; dự án học phần được chấp nhận; AI không được là tác giả của concept/nội dung thiết kế, chỉ hỗ trợ hình ảnh. Kết quả dự kiến giữa tháng 03/2027. Nguồn trực tiếp BTC: https://www.archdaily.com/campus/awards/2027/terms-conditions. Kiểm tra 28/12/2026.",
       "origin": "ngoai-danh-muc",
       "eligibilityClass": "year3_eligible",
-      "eligibilityBasis": "Năm 1–6 ngành kiến trúc và các ngành thiết kế được nêu; yêu cầu thuê bao ArchDaily Campus.",
+      "eligibilityBasis": "Thể lệ BTC chia Tier 1: năm 1–2; Tier 2: năm 3–4; Tier 3: năm 5–6. Sinh viên kiến trúc năm 3 tại Việt Nam thuộc Tier 2; cần thuê bao ArchDaily Campus.",
       "eligibilitySource": "https://www.archdaily.com/campus/awards/2027/terms-conditions",
       "watchMonths": [
         1,
         2
+      ],
+      "milestones": [
+        {
+          "date": "2026-11-02",
+          "kind": "submission",
+          "label": "Mở cổng nộp bài"
+        },
+        {
+          "date": "2027-01-31",
+          "kind": "submission",
+          "label": "Hạn nộp bài 23:59 CET (UTC+1)"
+        },
+        {
+          "date": "2027-02-15",
+          "kind": "results",
+          "label": "Longlist dự kiến giữa tháng 02"
+        },
+        {
+          "date": "2027-03-05",
+          "kind": "results",
+          "label": "Shortlist dự kiến đầu tháng 03"
+        },
+        {
+          "date": "2027-03-15",
+          "kind": "results",
+          "label": "Công bố người thắng dự kiến giữa tháng 03"
+        }
       ]
     },
     {
@@ -1195,7 +1222,7 @@
         "precision": "date_only",
         "timezone": "BTC không công bố giờ/múi giờ trên trang Important Dates."
       },
-      "verifiedAt": "2026-12-27",
+      "verifiedAt": "2026-12-28",
       "verificationUrl": "https://competitions.iccaua.com/IADC",
       "eligibilityClass": "year3_eligible",
       "eligibilityBasis": "Trang chính thức IADC2027 xác nhận cuộc thi quốc tế dành cho sinh viên, cá nhân hoặc nhóm tối đa 4 người, dự án kiến trúc/đô thị ở bất kỳ quốc gia nào.",
@@ -2730,7 +2757,7 @@
       "type": "Competition",
       "origin": "ngoai-danh-muc",
       "verified": true,
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-28",
       "accepting": true,
       "eligibilityClass": "year3_eligible",
       "watchMonths": [
@@ -3282,7 +3309,7 @@
       },
       "source": "https://www.non-a.com/riga-design-installation/",
       "verificationUrl": "https://www.non-a.com/terms-of-service/",
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-28",
       "origin": "ngoai-danh-muc",
       "watchMonths": [
         1,
