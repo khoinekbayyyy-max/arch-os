@@ -536,8 +536,8 @@
         12
       ],
       "origin": "ngoai-danh-muc",
-      "verifiedAt": "2026-12-23",
-      "notes": "CHƯA XÁC MINH LỆ PHÍ. HUTECH xác nhận hạn đăng ký đã đóng ngày 13/12/2026; không có thông báo gia hạn. Các mốc sau đăng ký: khai mạc 27/12/2026 lúc 08:00; công bố đề 29/12; bán kết 10/01/2027 08:00–18:30; chấm bán kết 15/01 08:00–17:00; riêng hạng mục Nhiếp ảnh nghệ thuật nộp sản phẩm ngày 15/02/2027 (chưa công bố giờ); chung kết và trao giải 10/03/2027 08:00–17:00. Các mốc này không mở lại đăng ký cho thí sinh mới. Phí chưa được nêu trong thông báo.",
+      "verifiedAt": "2026-12-28",
+      "notes": "CHƯA XÁC MINH LỆ PHÍ. Nguồn chính thức HUTECH xác nhận cuộc thi khai mạc 27/12/2026 với 305 đội từ 45 cơ sở giáo dục (224 đội sinh viên, 26 trường ĐH/CĐ/học viện). Đăng ký đã đóng 13/12/2026; không có thông báo gia hạn nên accepting=false. Thông báo đăng ký HUTECH nêu lịch: công bố đề 29/12/2026; bán kết 10/01/2027 08:00–18:30; chấm bán kết 15/01/2027 08:00–17:00; riêng hạng mục Nhiếp ảnh nghệ thuật nộp sản phẩm 15/02/2027 (giờ chưa công bố). Mâu thuẫn lịch chung kết: thông báo chi tiết ngày 13/11 ghi 10/03/2027 08:00–17:00, nhưng tin HUTECH ngày 28/12 ghi chung kết dự kiến 07/03/2027. Giữ cả hai mốc trong notes, không đưa mốc chung kết lên Calendar cho đến khi BTC làm rõ. Lệ phí không được nêu; không suy đoán miễn phí. Đối tượng gồm học sinh THPT và sinh viên ĐH/CĐ; tùy nội dung thi cá nhân hoặc đội 3–4 người.",
       "fee": "Chưa xác minh lệ phí.",
       "accepting": false,
       "eligibility": "Học sinh THPT và sinh viên đại học/cao đẳng yêu thích kiến trúc, nội thất, xây dựng và môi trường; tùy nội dung thi đăng ký cá nhân hoặc đội 3–4 thành viên.",
@@ -566,13 +566,9 @@
           "date": "2027-02-15",
           "kind": "submission",
           "label": "Hạn nộp sản phẩm hạng mục Nhiếp ảnh nghệ thuật; giờ chưa công bố"
-        },
-        {
-          "date": "2027-03-10",
-          "kind": "results",
-          "label": "Chấm chung kết và trao giải 08:00–17:00"
         }
-      ]
+      ],
+      "verificationUrl": "https://www.hutech.edu.vn/homepage/hoat-dong-sinh-vien/14637461-hutech-khoi-dong-san-choi-sang-tao-kien-truc-xanh-voi-hon-300-doi-thi-toan-quoc"
     },
     {
       "id": "fad-floating-2026",
