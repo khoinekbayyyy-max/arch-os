@@ -23,7 +23,7 @@
       },
       "source": "https://www.archdaily.com/campus/awards/2027/terms-conditions",
       "verifiedAt": "2026-12-28",
-      "notes": "CÓ LỆ PHÍ. Thuê bao ArchDaily Campus đang hoạt động là điều kiện bắt buộc; trang thể lệ không nêu giá thuê bao hoặc VAT và xác nhận không thu thêm phí dự thi. Năm 3 thuộc Tier 2 (Years 3–4); sinh viên năm 1–6 ngành kiến trúc, quy hoạch đô thị, cảnh quan, nội thất hoặc thiết kế sản phẩm được tham gia. Mở nộp bài 02/11/2026; hạn nộp 31/01/2027 lúc 23:59 CET (UTC+1); BTC không công bố hạn đăng ký riêng. Mỗi người chỉ được tham gia một hồ sơ; dự án học phần được chấp nhận; AI không được là tác giả của concept/nội dung thiết kế, chỉ hỗ trợ hình ảnh. Kết quả dự kiến giữa tháng 03/2027. Nguồn trực tiếp BTC: https://www.archdaily.com/campus/awards/2027/terms-conditions. Kiểm tra 28/12/2026.",
+      "notes": "CÓ LỆ PHÍ. Thuê bao ArchDaily Campus đang hoạt động là điều kiện bắt buộc; trang thể lệ không nêu giá thuê bao hoặc VAT và xác nhận không thu thêm phí dự thi. Năm 3 thuộc Tier 2 (Years 3–4); sinh viên năm 1–6 ngành kiến trúc, quy hoạch đô thị, cảnh quan, nội thất hoặc thiết kế sản phẩm được tham gia. Mở nộp bài 02/11/2026; hạn nộp 31/01/2027 lúc 23:59 CET (UTC+1); BTC không công bố hạn đăng ký riêng. Mỗi người chỉ được tham gia một hồ sơ; dự án học phần được chấp nhận; AI không được là tác giả của concept/nội dung thiết kế, chỉ hỗ trợ hình ảnh. Longlist dự kiến giữa tháng 02, shortlist đầu tháng 03 và người thắng giữa tháng 03/2027; BTC chỉ công bố khoảng thời gian, không gán ngày cụ thể. Nguồn trực tiếp BTC: https://www.archdaily.com/campus/awards/2027/terms-conditions. Kiểm tra 28/12/2026.",
       "origin": "ngoai-danh-muc",
       "eligibilityClass": "year3_eligible",
       "eligibilityBasis": "Thể lệ BTC chia Tier 1: năm 1–2; Tier 2: năm 3–4; Tier 3: năm 5–6. Sinh viên kiến trúc năm 3 tại Việt Nam thuộc Tier 2; cần thuê bao ArchDaily Campus.",
@@ -42,21 +42,6 @@
           "date": "2027-01-31",
           "kind": "submission",
           "label": "Hạn nộp bài 23:59 CET (UTC+1)"
-        },
-        {
-          "date": "2027-02-15",
-          "kind": "results",
-          "label": "Longlist dự kiến giữa tháng 02"
-        },
-        {
-          "date": "2027-03-05",
-          "kind": "results",
-          "label": "Shortlist dự kiến đầu tháng 03"
-        },
-        {
-          "date": "2027-03-15",
-          "kind": "results",
-          "label": "Công bố người thắng dự kiến giữa tháng 03"
         }
       ]
     },
@@ -3336,12 +3321,12 @@
         {
           "date": "2027-03-16",
           "kind": "registration",
-          "label": "Đóng đăng ký 23:59 CET theo BTC"
+          "label": "Đóng đăng ký; giờ/múi giờ cần đối chiếu"
         },
         {
           "date": "2027-04-16",
           "kind": "submission",
-          "label": "Đóng nộp bài 23:59 CET theo BTC; offset mùa hè cần xác nhận"
+          "label": "Đóng nộp bài; giờ/múi giờ cần đối chiếu"
         },
         {
           "date": "2027-05-31",
@@ -3349,7 +3334,7 @@
           "label": "Cửa sổ công bố kết quả bắt đầu (31/05–04/06)"
         }
       ],
-      "notes": "MIỄN PHÍ. Trang BTC xác nhận không có registration fee; Terms of Service nói không cần thanh toán, membership hoặc subscription để tham gia. Mở quốc tế, cá nhân hoặc nhóm tối đa 4 người. Đăng ký 16/12/2026–16/03/2027; Q&A đến 15/01/2027; nộp bài mở 15/03 và đóng 16/04/2027. BTC ghi 23:59 CET cho các mốc đóng; ngày tháng 4 nằm trong giai đoạn CEST tại Latvia nên UTC offset chưa được xác nhận, không chuyển thành giờ UTC. Kết quả dự kiến trong khoảng 31/05–04/06/2027. Nguồn BTC Non-a và Terms of Service."
+      "notes": "MIỄN PHÍ. Trang BTC xác nhận không có registration fee; Terms of Service nói không cần thanh toán, membership hoặc subscription để tham gia. Mở quốc tế, cá nhân hoặc nhóm tối đa 4 người. Đăng ký 16/12/2026–16/03/2027; Q&A đến 15/01/2027; nộp bài mở 15/03 và đóng 16/04/2027. Có mâu thuẫn về giờ chốt: trang BTC Non-a ghi 23:59 CET, Bustler ghi 23:59 CEST; vì ngày tháng 3–4 tại Latvia có DST, không dùng giờ này để tạo lịch/ICS, chỉ giữ ngày 16/03 và 16/04. Kết quả dự kiến trong khoảng 31/05–04/06/2027. Nguồn BTC Non-a và nguồn tổng hợp Bustler; kiểm tra 28/12/2026."
     },
     {
       "id": "desert-oasis-pavilion-2027",
