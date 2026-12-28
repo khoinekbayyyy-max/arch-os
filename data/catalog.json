@@ -2135,7 +2135,7 @@
       "eligibilityClass": "year3_eligible",
       "eligibilityBasis": "Trang BTC chia giải thành Category 1 (năm 1–2) và Category 2 (năm 3–5), nêu chào đón các trường trên toàn thế giới; entry type solo hoặc group up to 3.",
       "eligibilitySource": "https://www.mindrain.org/competition/the-architecture-of-play",
-      "fee": "Có lệ phí — Indian solo regular ₹699 đến 15/12/2026 (đã qua); mức International không hiển thị trên trang công khai. Group discount 35% cho 30+ người cùng trường qua đại diện được công nhận.",
+      "fee": "Có lệ phí — Indian solo Regular ₹699 đến 15/12/2026 (đã hết); mức Last Minute từ 15/12/2026 đến 05/01/2027 và mức International chưa hiển thị/xác minh. Ưu đãi 35% chỉ cho nhóm từ 30 người cùng trường, do đại diện trường được công nhận đăng ký; không mặc định áp dụng cho nhóm tối đa 3. VAT/phụ phí không được nêu.",
       "deadline": {
         "kind": "submission",
         "date": "2027-01-20",
@@ -2171,10 +2171,10 @@
       ],
       "source": "https://www.mindrain.org/competition/the-architecture-of-play",
       "verificationUrl": "https://www.mindrain.org/competition/the-architecture-of-play",
-      "verifiedAt": "2026-12-25",
+      "verifiedAt": "2026-12-28",
       "watchMonths": [],
       "origin": "ngoai-danh-muc",
-      "notes": "CÓ LỆ PHÍ. Trang BTC đã được kiểm tra lại ngày 25/12/2026. Giai đoạn Last Minute registration hiện mở từ 15/12/2026 đến 05/01/2027; hạn nộp 20/01/2027, không công bố giờ/múi giờ. Trang BTC công khai mức Indian solo regular ₹699 đã kết thúc 15/12/2026; mức phí Last Minute và bảng giá International không hiển thị trong nội dung công khai đã tải, vì vậy chưa xác minh mức phí áp dụng cho sinh viên Việt Nam. BTC nêu group discount flat 35% cho nhóm từ 30 người cùng trường; chỉ giảng viên/nhân sự được trường công nhận mới có thể yêu cầu, không áp dụng như giảm giá cá nhân. Category 2 dành cho năm 3–5; đội tối đa 3 người. Giải tiền chỉ được nêu cho Group A; định nghĩa Group A và quyền nhận tiền của thí sinh quốc tế chưa rõ, cần xác minh với BTC.",
+      "notes": "CÓ LỆ PHÍ. Đã kiểm tra lại trang BTC 28/12/2026. Last Minute registration mở từ 15/12/2026 đến 05/01/2027; hạn nộp 20/01/2027, BTC không công bố giờ/múi giờ. Trang BTC hiển thị Indian solo Regular ₹699, giá kết thúc 15/12/2026; mức Last Minute hiện hành và biểu phí International chưa hiển thị/xác minh, không suy diễn từ mức Regular. Group discount 35% chỉ dành cho nhóm từ 30 người cùng trường; giảng viên/nhân sự được trường công nhận phải yêu cầu bằng email chính thức. Category 2 dành cho sinh viên năm 3–5; entry solo hoặc nhóm tối đa 3 người; BTC có lựa chọn International Application và chào đón trường toàn cầu. Tiền thưởng chỉ cho Group A; định nghĩa/điều kiện Group A đối với thí sinh quốc tế cần hỏi BTC. Nguồn trực tiếp: https://www.mindrain.org/competition/the-architecture-of-play.",
       "feeSource": "https://www.mindrain.org/competition/the-architecture-of-play",
       "eligibility": "Sinh viên năm 1–5 ngành kiến trúc hoặc thiết kế liên quan; Category 2 dành riêng cho sinh viên năm 3, 4, 5. Mở cho trường đại học, cao đẳng và design school toàn cầu; cá nhân hoặc nhóm tối đa 3 người."
     },
