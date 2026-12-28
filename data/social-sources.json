@@ -40,7 +40,7 @@
       "url": "https://www.facebook.com/TOTOinformationcenter",
       "role": "organizer",
       "priority": 3,
-      "access": "indexed_only_not_tested",
+      "access": "authenticated_read_tested",
       "lastCheckedAt": "2026-12-28",
       "notes": "TinyFish đọc 5 bài công khai gần nhất ngày 28/12/2026. TOTO 2026 đã kết thúc: TOP 10/trao giải diễn ra 19/12/2026; bài mới nhất là album tổng kết, không phải call mới. Có TOTO Architect Talk 2026 ngày 08/01/2027, 14:30–19:00 tại Trung tâm Hội nghị Quốc gia, đăng ký miễn phí; đây là talkshow, không phải cuộc thi. Các bài không nêu phí dự thi, deadline hoặc điều kiện của mùa 2027."
     },

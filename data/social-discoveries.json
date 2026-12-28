@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "updatedAt": "2026-12-28T14:05:52Z",
   "mode": "reviewed_snapshot_not_live",
-  "note": "Only content from direct authenticated TinyFish reads is treated as a Facebook post candidate. Public page fetch attempts that return login_required are recorded in checks only; no post, deadline or fee is inferred. No credentials stored.",
+  "note": "Only content from direct TinyFish browser reads of publicly accessible Facebook posts is treated as a post candidate. Public page fetch attempts that return login_required are recorded in checks only; no post, deadline or fee is inferred. No credentials stored.",
   "checks": [
     {
       "sourceId": "aif",
