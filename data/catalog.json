@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "verifiedAt": "2026-12-27",
+  "verifiedAt": "2026-12-28",
   "disclaimer": "Phân loại dành cho người học kiến trúc năm 3 tại Việt Nam. Màu đỏ/xanh theo điều kiện ngành học ở hạng mục được nêu, cần kiểm tra từng mùa. Chỉ ngày verified và deadline.date mới lên ô lịch; ngày chưa chắc chắn không đặt mốc giả.",
   "items": [
     {
@@ -1784,7 +1784,7 @@
       "region": "Quốc tế",
       "theme": "Cải tạo · Tái sử dụng công trình",
       "verified": true,
-      "accepting": true,
+      "accepting": false,
       "eligibility": "Từ 18 tuổi, toàn thế giới, cá nhân hoặc nhóm tối đa 10 người.",
       "fee": "Miễn phí, cần tài khoản xFigura miễn phí.",
       "deadline": {
@@ -1795,8 +1795,8 @@
         "isoUtc": "2026-12-10T04:59:00Z"
       },
       "source": "https://xfigura.ai/rework",
-      "verifiedAt": "2026-12-03",
-      "notes": "MIỄN PHÍ. Miễn phí, cần tài khoản xFigura miễn phí. Tổng giải thưởng 15.000 USD; giải sinh viên 1.000 USD. Bắt buộc sử dụng xFigura, nộp board, ảnh, thuyết minh và video 30–60 giây. Chưa công bố hạn đăng ký riêng; kết quả 22/12/2026.",
+      "verifiedAt": "2026-12-28",
+      "notes": "MIỄN PHÍ. Đã đóng nhận bài theo điều khoản BTC: submissions closed 09/12/2026 lúc 23:59 ET; không còn nhận đăng ký/nộp. Ngày công bố người thắng đã được BTC dời sang 12/01/2027 (Eastern Time); thay cho mốc dự kiến cũ 22/12/2026. Cần tài khoản xFigura miễn phí; giải sinh viên US$1.000, tổng giải US$15.000. Nguồn trực tiếp: https://xfigura.ai/rework và https://xfigura.ai/rework-competition/terms. Kiểm tra 28/12/2026.",
       "origin": "ngoai-danh-muc",
       "eligibilityClass": "year3_eligible",
       "eligibilityBasis": "Sinh viên từ 18 tuổi trên toàn thế giới.",
