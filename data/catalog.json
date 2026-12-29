@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "verifiedAt": "2026-12-28",
+  "verifiedAt": "2026-12-29",
   "disclaimer": "Phân loại dành cho người học kiến trúc năm 3 tại Việt Nam. Màu đỏ/xanh theo điều kiện ngành học ở hạng mục được nêu, cần kiểm tra từng mùa. Chỉ ngày verified và deadline.date mới lên ô lịch; ngày chưa chắc chắn không đặt mốc giả.",
   "items": [
     {
@@ -3463,6 +3463,55 @@
         3,
         4
       ]
+    },
+    {
+      "id": "ifa-compact-living-2027",
+      "name": "IFA Compact Living 2026/27",
+      "edition": "2026/27",
+      "type": "Competition",
+      "region": "Quốc tế",
+      "theme": "Nhà ở diện tích nhỏ · Đô thị · Bền vững",
+      "verified": true,
+      "accepting": true,
+      "eligibility": "Mở toàn cầu cho mọi đối tượng, bao gồm sinh viên kiến trúc, người thiết kế mới, kiến trúc sư hành nghề, nhóm đa ngành và người quan tâm. Cá nhân hoặc nhóm không giới hạn số thành viên; sinh viên năm 3 Việt Nam đủ điều kiện.",
+      "fee": "Miễn phí — BTC xác nhận không có phí đăng ký hoặc nộp bài, không có phí ẩn ở bất kỳ giai đoạn nào.",
+      "deadline": {
+        "kind": "submission",
+        "date": "2027-03-15",
+        "precision": "date_only",
+        "timezone": "GMT (UTC+0)"
+      },
+      "source": "https://internationalforumforarchitecture.com/compete/",
+      "verificationUrl": "https://internationalforumforarchitecture.com/wp-content/uploads/2026/06/IFA_Compact-Living_Brief_2027.pdf",
+      "verifiedAt": "2026-12-29",
+      "eligibilityClass": "year3_eligible",
+      "eligibilityBasis": "Brief chính thức mở cho mọi đối tượng toàn cầu, nêu rõ sinh viên kiến trúc; không giới hạn năm học.",
+      "eligibilitySource": "https://internationalforumforarchitecture.com/wp-content/uploads/2026/06/IFA_Compact-Living_Brief_2027.pdf",
+      "watchMonths": [
+        12,
+        1,
+        2,
+        3,
+        4
+      ],
+      "milestones": [
+        {
+          "date": "2026-11-01",
+          "kind": "registration",
+          "label": "Mở đăng ký"
+        },
+        {
+          "date": "2027-03-15",
+          "kind": "submission",
+          "label": "Hạn nộp bài; GMT (UTC+0)"
+        },
+        {
+          "date": "2027-04-01",
+          "kind": "results",
+          "label": "Công bố người thắng"
+        }
+      ],
+      "notes": "MIỄN PHÍ. Brief chính thức ghi rõ không có phí đăng ký, phí nộp bài hoặc phí ẩn ở bất kỳ giai đoạn nào. Mở toàn cầu cho sinh viên, emerging designers, kiến trúc sư hành nghề, nhóm đa ngành và người quan tâm; cá nhân hoặc nhóm không giới hạn số thành viên. Đăng ký mở 01/11/2026; hạn đăng ký không được ghi ngày cụ thể trong lịch BTC nên không tự điền. Hạn nộp 15/03/2027, múi giờ GMT (UTC+0); công bố người thắng 01/04/2027. Hồ sơ tối đa 4 board JPEG, mỗi file tối đa 10 MB, tiếng Anh, không ghi tên cá nhân/công ty/trường trên board; gửi email competition@internationalforumforarchitecture.com. Dự án studio cũ được chấp nhận; AI được phép nhưng phải khai báo. Nguồn BTC: trang cuộc thi và brief PDF. Kiểm tra 29/12/2026."
     }
   ],
   "provisionalPolicy": "Các cuộc thi chưa có lịch mới: màu xanh lá, thông tin dự kiến dựa trên mốc 2026 hoặc khoảng tháng trong tài liệu lịch sử; không thể coi là thời hạn chính thức. Không đặt ngày tùy ý."
