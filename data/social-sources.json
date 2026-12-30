@@ -11,8 +11,8 @@
       "role": "organizer_media",
       "priority": 1,
       "access": "authenticated_read_tested",
-      "lastCheckedAt": "2026-12-28",
-      "notes": "TinyFish đọc trực tiếp 5 bài công khai mới nhất ngày 28/12/2026 mà không đăng nhập. Bài mới nhất là phát động HỒNG HẠC CITY — GATHER AND ENGAGE, giao diện hiển thị 3d (~25/12, không lưu ngày chính xác); các bài còn lại gồm tuyển dụng, kết quả PSP03 và Bamboo Expo 2026 đã qua. Hạn/điều kiện của Hồng Hạc vẫn là ứng viên Facebook, chờ thể lệ/nguồn tổ chức độc lập trước khi đưa vào catalog. Lượt kiểm tra 28/12/2026 qua TinyFish fetch_content: URL trang Facebook trả login_required; không đọc bài mới trong lượt này. Kết quả này không phủ định snapshot đọc công khai trước đó ngày 28/12."
+      "lastCheckedAt": "2026-12-30",
+      "notes": "TinyFish đọc trực tiếp 5 bài công khai mới nhất ngày 28/12/2026 mà không đăng nhập. Bài mới nhất là phát động HỒNG HẠC CITY — GATHER AND ENGAGE, giao diện hiển thị 3d (~25/12, không lưu ngày chính xác); các bài còn lại gồm tuyển dụng, kết quả PSP03 và Bamboo Expo 2026 đã qua. Hạn/điều kiện của Hồng Hạc vẫn là ứng viên Facebook, chờ thể lệ/nguồn tổ chức độc lập trước khi đưa vào catalog. Lượt kiểm tra 28/12/2026 qua TinyFish fetch_content: URL trang Facebook trả login_required; không đọc bài mới trong lượt này. Kết quả này không phủ định snapshot đọc công khai trước đó ngày 28/12. Lượt 30/12/2026: TinyFish đọc công khai tối đa 5 bài mới nhất, không cần đăng nhập. Bài mới nhất hiển thị '1 day ago' (29/12/2026), permalink https://www.facebook.com/ArchitecturalInnovationFund/posts/pfbid0EuyaLJEhApGJEA5iMTC3tJmy8SWyeDfJY5QPSF2M2pjLp2QxTvuVp1Yu3cN4Depzl, nội dung mở đăng ký tham dự lễ phát động HỒNG HẠC CITY; đây là đăng ký dự sự kiện phát động, không tự xác nhận cổng đăng ký dự thi. Các bài còn lại: tuyển dụng 24/12, tổng kết PSP03 25/10, chung khảo PSP03 24/10 và phát động Bamboo Expo 22/10. Không có gia hạn hoặc workshop mới trong 5 bài."
     },
     {
       "id": "bamboo",
