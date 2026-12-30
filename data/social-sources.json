@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2026-12-30",
   "mode": "authenticated_browser_review_not_github_action",
   "note": "Facebook is read through a ChatGPT TinyFish logged-in session when available. GitHub Actions does NOT possess Facebook login, and these checks are snapshots, not live feeds.",
   "sources": [
