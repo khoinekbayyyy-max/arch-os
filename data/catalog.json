@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "verifiedAt": "2026-12-29",
+  "verifiedAt": "2026-12-30",
   "disclaimer": "Phân loại dành cho người học kiến trúc năm 3 tại Việt Nam. Màu đỏ/xanh theo điều kiện ngành học ở hạng mục được nêu, cần kiểm tra từng mùa. Chỉ ngày verified và deadline.date mới lên ô lịch; ngày chưa chắc chắn không đặt mốc giả.",
   "items": [
     {
@@ -2234,25 +2234,51 @@
       "region": "Châu Á",
       "country": "cn",
       "theme": "Thiết kế nhà chờ mở 10–15 m² cho người đi bộ ở vùng cận nhiệt đới. Chọn một địa điểm cụ thể, giải quyết nắng, mưa và giảm phát thải.",
-      "verified": false,
+      "verified": true,
       "deadlineReported": true,
       "eligibilityClass": "year3_eligible",
-      "eligibilityBasis": "Bản thể lệ đăng lại nhận sinh viên toàn cầu và người tốt nghiệp năm 2026. Đại diện 10 phương án lọt vào chung kết được mời trình bày trực tiếp tại Đại học Công nghệ Hoa Nam.",
-      "eligibilitySource": "https://www.shejijingsai.com/2026/12/1695445.html",
-      "fee": "Chưa xác minh lệ phí.",
+      "eligibilityBasis": "Thông báo chính thức của Khoa Kiến trúc SCUT, dòng 83–90, mở cho undergraduate/master/doctoral students enrolled at universities worldwide và 2026 graduates.",
+      "eligibilitySource": "https://www2.scut.edu.cn/architecture/2026/1221/c2883a643438/page.htm",
+      "fee": "Chưa xác minh lệ phí. Thông báo chính thức mùa 2 không nêu lệ phí; không ghi miễn phí.",
       "deadline": {
         "kind": "submission",
         "date": "2027-03-12",
         "precision": "date_only",
-        "clockNote": "Bài đăng ghi 24:00, chưa rõ múi giờ"
+        "clockNote": "BTC ghi trước 24:00 ngày 12/03/2027; không công bố múi giờ."
       },
-      "source": "https://www.shejijingsai.com/2026/12/1695445.html",
-      "reviewedAt": "2026-12-20",
-      "watchMonths": [],
+      "source": "https://www2.scut.edu.cn/architecture/2026/1221/c2883a643438/page.htm",
+      "reviewedAt": "2026-12-30",
+      "watchMonths": [
+        1,
+        2,
+        3
+      ],
       "origin": "ngoai-danh-muc",
-      "notes": "Lễ phát động dự kiến ngày 21/12/2026. Hồ sơ gồm 1 bảng A0 dọc có ảnh mô hình thật, thuyết minh, thông tin tác giả và cam kết bản quyền. Giải nhất 60.000 CNY. Cần đối chiếu thông báo của khoa Kiến trúc trước khi nộp.",
+      "notes": "CHƯA XÁC MINH LỆ PHÍ. Thông báo mùa 2 do Khoa Kiến trúc, South China University of Technology đăng ngày 25/12/2026 xác nhận cuộc thi chính thức khởi động tháng 12/2026. Mở cho sinh viên đại học, thạc sĩ và tiến sĩ đang theo học tại các trường đại học trên toàn thế giới, gồm người tốt nghiệp năm 2026; sinh viên năm 3 Việt Nam đủ điều kiện. Người vào chung kết phải nộp bằng chứng đang theo học dạng JPG trước vòng cuối. Hạn gửi bài qua email là trước 24:00 ngày 12/03/2027; BTC không công bố múi giờ và không nêu hạn đăng ký riêng. Vòng sơ loại online cuối tháng 03 chọn 10 phương án; vòng cuối thuyết trình trực tiếp tại SCUT và trao giải trong tháng 04, ngày cụ thể sẽ thông báo. Lệ phí không được nêu trong thông báo BTC; chưa xác minh, không ghi miễn phí. Hồ sơ: 1 board A0 dọc JPG có ảnh mô hình thật, thuyết minh khoảng 300 chữ, form thông tin tác giả và tuyên bố bản quyền. Giải nhất RMB 60.000; 2 giải nhì RMB 30.000; 3 giải ba RMB 10.000; 4 giải shortlist RMB 5.000. Lưu ý người đoạt giải và nhận tiền chuyển giao quyền tài sản tác giả cho đơn vị tổ chức theo điều khoản BTC. Nguồn chính thức: https://www2.scut.edu.cn/architecture/2026/1221/c2883a643438/page.htm; đăng 25/12/2026; kiểm tra 30/12/2026.",
       "organizerUrl": "https://www2.scut.edu.cn/architecture/",
-      "announcementUrl": "https://mp.weixin.qq.com/s?__biz=MzA4NzUzOTkwMg==&mid=2650829151&idx=1&sn=4754da5eeec12fb75137e1f7dead8c6a"
+      "announcementUrl": "https://mp.weixin.qq.com/s?__biz=MzA4NzUzOTkwMg==&mid=2650829151&idx=1&sn=4754da5eeec12fb75137e1f7dead8c6a",
+      "accepting": true,
+      "verificationUrl": "https://www2.scut.edu.cn/architecture/2026/1221/c2883a643438/page.htm",
+      "verifiedAt": "2026-12-30",
+      "eligibility": "Mở cho sinh viên đại học, thạc sĩ và tiến sĩ đang theo học tại các trường đại học trên toàn thế giới; bao gồm người tốt nghiệp năm 2026. Sinh viên năm 3 Việt Nam đủ điều kiện. Người vào chung kết phải nộp giấy xác nhận đang học trước vòng cuối.",
+      "registrationDeadline": null,
+      "milestones": [
+        {
+          "date": "2027-03-12",
+          "kind": "submission",
+          "label": "Hạn gửi bài trước 24:00; múi giờ không công bố"
+        },
+        {
+          "date": "2027-03-31",
+          "kind": "jury",
+          "label": "Vòng sơ loại online dự kiến cuối tháng 03; ngày cụ thể chưa công bố"
+        },
+        {
+          "date": "2027-04-01",
+          "kind": "event",
+          "label": "Vòng cuối và trao giải trong tháng 04; ngày cụ thể chưa công bố"
+        }
+      ]
     },
     {
       "id": "sday-shenzhen-7",
