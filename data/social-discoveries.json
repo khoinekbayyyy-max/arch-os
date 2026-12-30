@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T14:06:09Z",
+  "updatedAt": "2026-12-30T14:05:52Z",
   "mode": "reviewed_snapshot_not_live",
   "note": "Only content from direct TinyFish browser reads of publicly accessible Facebook posts is treated as a post candidate. Public page fetch attempts that return login_required are recorded in checks only; no post, deadline or fee is inferred. No credentials stored.",
   "checks": [
@@ -135,6 +135,12 @@
       "checkedAt": "2026-12-29",
       "status": "login_required",
       "summary": "TinyFish thử đọc trang Facebook công khai trong lượt Radar 29/12/2026 nhưng trả login_required. Không đọc được bài mới; không suy diễn permalink, ngày đăng, contestId, deadline, lệ phí hoặc tư cách. Không tạo ứng viên."
+    },
+    {
+      "sourceId": "aif",
+      "checkedAt": "2026-12-30",
+      "status": "public_read_limited",
+      "summary": "TinyFish đọc trực tiếp tối đa 5 bài công khai mới nhất, không cần đăng nhập. Bài 29/12/2026: mở đăng ký tham dự lễ phát động HỒNG HẠC CITY, permalink https://www.facebook.com/ArchitecturalInnovationFund/posts/pfbid0EuyaLJEhApGJEA5iMTC3tJmy8SWyeDfJY5QPSF2M2pjLp2QxTvuVp1Yu3cN4Depzl; chỉ là đăng ký tham dự lễ phát động, không xác nhận mở cổng dự thi hoặc thay đổi deadline. Bài tuyển dụng 24/12; kết quả/chung khảo PSP03 25/10 và 24/10; phát động Bamboo Expo 22/10. Không thấy gia hạn/workshop mới."
     }
   ],
   "items": [
@@ -227,7 +233,7 @@
       "contestId": "hong-hac-city-gather-engage-2027",
       "deadline": "2027-02-14",
       "sourceConfidence": "organizer_facebook_public_post_read_pending_independent_official_rules",
-      "notes": "TinyFish đọc trực tiếp bài công khai mới nhất trên trang AIF ngày 28/12/2026; permalink mới: https://www.facebook.com/ArchitecturalInnovationFund/posts/pfbid0vZPpQzuGJvqqDgr2UMagvk6vpA6zahjbEBz88TLheWvhyXPKhu1cnivsTMGdUCDwl. Giao diện hiển thị '3d' (~25/12/2026), không có ngày đăng tuyệt đối nên postedAt=null. Bài nêu công bố 25/12/2026; lễ phát động và công bố brief 07/01/2027; hạn nộp trực tuyến 14/02/2027; sơ loại Top 10 26/02; chung kết và trao giải dự kiến 19/03/2027. Tổ chức được bài ghi: Khoa Kiến trúc và Quy hoạch – HUCE, ICCEC, NREV, PMH. Đối tượng được bài nêu: sinh viên Kiến trúc–Quy hoạch toàn quốc; nhóm tối đa 5 gồm 1 giảng viên/KTS có kinh nghiệm và 2–4 sinh viên. Bài không đề cập lệ phí; chưa xác minh miễn phí hay có phí. Hạn đăng ký riêng không nêu. Bài AIF là nguồn Facebook của đơn vị truyền thông/đầu mối tổ chức, nhưng chưa có thể lệ độc lập hoặc trang chính thức của HUCE/BTC để xác nhận các điều kiện và deadline; KHÔNG đưa vào catalog/calendar chỉ dựa trên Facebook."
+      "notes": "TinyFish đọc trực tiếp bài công khai mới nhất trên trang AIF ngày 28/12/2026; permalink mới: https://www.facebook.com/ArchitecturalInnovationFund/posts/pfbid0vZPpQzuGJvqqDgr2UMagvk6vpA6zahjbEBz88TLheWvhyXPKhu1cnivsTMGdUCDwl. Giao diện hiển thị '3d' (~25/12/2026), không có ngày đăng tuyệt đối nên postedAt=null. Bài nêu công bố 25/12/2026; lễ phát động và công bố brief 07/01/2027; hạn nộp trực tuyến 14/02/2027; sơ loại Top 10 26/02; chung kết và trao giải dự kiến 19/03/2027. Tổ chức được bài ghi: Khoa Kiến trúc và Quy hoạch – HUCE, ICCEC, NREV, PMH. Đối tượng được bài nêu: sinh viên Kiến trúc–Quy hoạch toàn quốc; nhóm tối đa 5 gồm 1 giảng viên/KTS có kinh nghiệm và 2–4 sinh viên. Bài không đề cập lệ phí; chưa xác minh miễn phí hay có phí. Hạn đăng ký riêng không nêu. Bài AIF là nguồn Facebook của đơn vị truyền thông/đầu mối tổ chức, nhưng chưa có thể lệ độc lập hoặc trang chính thức của HUCE/BTC để xác nhận các điều kiện và deadline; KHÔNG đưa vào catalog/calendar chỉ dựa trên Facebook. Lượt 30/12: AIF đăng bài mới 29/12/2026 về mở đăng ký THAM DỰ LỄ PHÁT ĐỘNG, permalink https://www.facebook.com/ArchitecturalInnovationFund/posts/pfbid0EuyaLJEhApGJEA5iMTC3tJmy8SWyeDfJY5QPSF2M2pjLp2QxTvuVp1Yu3cN4Depzl. Không coi đây là thông báo mở đăng ký dự thi hoặc bằng chứng độc lập xác nhận hạn nộp; giữ status chờ nguồn tổ chức/brief chính thức."
     }
   ]
 }
