@@ -2267,16 +2267,6 @@
           "date": "2027-03-12",
           "kind": "submission",
           "label": "Hạn gửi bài trước 24:00; múi giờ không công bố"
-        },
-        {
-          "date": "2027-03-31",
-          "kind": "jury",
-          "label": "Vòng sơ loại online dự kiến cuối tháng 03; ngày cụ thể chưa công bố"
-        },
-        {
-          "date": "2027-04-01",
-          "kind": "event",
-          "label": "Vòng cuối và trao giải trong tháng 04; ngày cụ thể chưa công bố"
         }
       ]
     },
