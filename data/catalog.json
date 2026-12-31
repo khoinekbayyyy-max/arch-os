@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "verifiedAt": "2026-12-30",
+  "verifiedAt": "2026-12-31",
   "disclaimer": "Phân loại dành cho người học kiến trúc năm 3 tại Việt Nam. Màu đỏ/xanh theo điều kiện ngành học ở hạng mục được nêu, cần kiểm tra từng mùa. Chỉ ngày verified và deadline.date mới lên ô lịch; ngày chưa chắc chắn không đặt mốc giả.",
   "items": [
     {
@@ -3528,6 +3528,67 @@
         }
       ],
       "notes": "MIỄN PHÍ. Brief chính thức ghi rõ không có phí đăng ký, phí nộp bài hoặc phí ẩn ở bất kỳ giai đoạn nào. Mở toàn cầu cho sinh viên, emerging designers, kiến trúc sư hành nghề, nhóm đa ngành và người quan tâm; cá nhân hoặc nhóm không giới hạn số thành viên. Đăng ký mở 01/11/2026; hạn đăng ký không được ghi ngày cụ thể trong lịch BTC nên không tự điền. Hạn nộp 15/03/2027, múi giờ GMT (UTC+0); công bố người thắng 01/04/2027. Hồ sơ tối đa 4 board JPEG, mỗi file tối đa 10 MB, tiếng Anh, không ghi tên cá nhân/công ty/trường trên board; gửi email competition@internationalforumforarchitecture.com. Dự án studio cũ được chấp nhận; AI được phép nhưng phải khai báo. Nguồn BTC: trang cuộc thi và brief PDF. Kiểm tra 29/12/2026."
+    },
+    {
+      "id": "hutech-green-architecture-2026",
+      "name": "Cuộc thi Sáng tạo Kiến trúc – Xây dựng Xanh lần thứ I",
+      "edition": "2026–2027",
+      "type": "Competition",
+      "region": "Việt Nam",
+      "theme": "Kiến trúc xanh · Xây dựng bền vững · Vật liệu · Mô hình · Mỹ thuật",
+      "verified": true,
+      "accepting": false,
+      "eligibility": "Bảng sinh viên dành cho sinh viên các trường đại học, cao đẳng trên toàn quốc; gồm 6 nội dung thi. Sinh viên kiến trúc năm 3 tại Việt Nam thuộc nhóm sinh viên đại học được BTC nêu; cá nhân hoặc đội 3–4 người tùy nội dung.",
+      "fee": "Chưa xác minh lệ phí — Trang BTC không công bố mức phí hoặc xác nhận miễn phí.",
+      "deadline": {
+        "kind": "registration",
+        "date": "2026-12-13",
+        "precision": "date_only",
+        "timezone": "Asia/Ho_Chi_Minh (UTC+7)"
+      },
+      "source": "https://www.hutech.edu.vn/khoaktxd/hoat-dong-sinh-vien/14636608-hutech-mo-dang-ky-cuoc-thi-sang-tao-kien-truc-xay-dung-xanh-lan-thu-i-den-ngay-1312",
+      "verificationUrl": "https://www.hutech.edu.vn/khoaktxd/tin-tuc-su-kien/14637468-hutech-khoi-dong-san-choi-sang-tao-kien-truc-xanh-voi-hon-300-doi-thi-toan-quoc",
+      "verifiedAt": "2026-12-31",
+      "origin": "ngoai-danh-muc",
+      "eligibilityClass": "year3_eligible",
+      "eligibilityBasis": "BTC HUTECH ghi rõ bảng sinh viên dành cho sinh viên các trường đại học, cao đẳng; không giới hạn năm học trong thông báo phát động.",
+      "eligibilitySource": "https://www.hutech.edu.vn/khoaktxd/hoat-dong-sinh-vien/14636608-hutech-mo-dang-ky-cuoc-thi-sang-tao-kien-truc-xay-dung-xanh-lan-thu-i-den-ngay-1312",
+      "watchMonths": [
+        10,
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "notes": "CHƯA XÁC MINH LỆ PHÍ. BTC HUTECH không nêu lệ phí hoặc xác nhận miễn phí trong thông báo đã kiểm tra. Đăng ký mở 01/11–13/12/2026; đã đóng. Bảng sinh viên dành cho sinh viên đại học/cao đẳng trên toàn quốc; 6 nội dung thi, cá nhân hoặc đội 3–4 người tùy nội dung. Khai mạc 27/12/2026; BTC công bố nội dung và đề thi 29/12/2026. Bán kết 10/01/2027; chấm vòng loại bán kết 15/01/2027. Nộp sản phẩm riêng cho nội dung Nhiếp ảnh nghệ thuật ngày 15/02/2027. Mốc chung kết/trao giải có mâu thuẫn: kế hoạch lịch chi tiết trên bài phát động ghi 10/03/2027, bài cập nhật chính thức ngày 27/12/2026 ghi dự kiến 07/03/2027; không đưa ngày chung kết lên deadline/milestones cho đến khi BTC làm rõ. Nguồn BTC HUTECH; kiểm tra 31/12/2026.",
+      "milestones": [
+        {
+          "date": "2026-12-27",
+          "kind": "event",
+          "label": "Khai mạc cuộc thi tại HUTECH"
+        },
+        {
+          "date": "2026-12-29",
+          "kind": "event",
+          "label": "Công bố nội dung và đề thi"
+        },
+        {
+          "date": "2027-01-10",
+          "kind": "jury",
+          "label": "Vòng bán kết"
+        },
+        {
+          "date": "2027-01-15",
+          "kind": "jury",
+          "label": "Chấm vòng loại bán kết"
+        },
+        {
+          "date": "2027-02-15",
+          "kind": "submission",
+          "label": "Hạn nộp riêng nội dung Nhiếp ảnh nghệ thuật"
+        }
+      ]
     }
   ],
   "provisionalPolicy": "Các cuộc thi chưa có lịch mới: màu xanh lá, thông tin dự kiến dựa trên mốc 2026 hoặc khoảng tháng trong tài liệu lịch sử; không thể coi là thời hạn chính thức. Không đặt ngày tùy ý."
