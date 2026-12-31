@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T14:05:52Z",
+  "updatedAt": "2026-12-31",
   "mode": "reviewed_snapshot_not_live",
   "note": "Only content from direct TinyFish browser reads of publicly accessible Facebook posts is treated as a post candidate. Public page fetch attempts that return login_required are recorded in checks only; no post, deadline or fee is inferred. No credentials stored.",
   "checks": [
@@ -141,6 +141,30 @@
       "checkedAt": "2026-12-30",
       "status": "public_read_limited",
       "summary": "TinyFish đọc trực tiếp tối đa 5 bài công khai mới nhất, không cần đăng nhập. Bài 29/12/2026: mở đăng ký tham dự lễ phát động HỒNG HẠC CITY, permalink https://www.facebook.com/ArchitecturalInnovationFund/posts/pfbid0EuyaLJEhApGJEA5iMTC3tJmy8SWyeDfJY5QPSF2M2pjLp2QxTvuVp1Yu3cN4Depzl; chỉ là đăng ký tham dự lễ phát động, không xác nhận mở cổng dự thi hoặc thay đổi deadline. Bài tuyển dụng 24/12; kết quả/chung khảo PSP03 25/10 và 24/10; phát động Bamboo Expo 22/10. Không thấy gia hạn/workshop mới."
+    },
+    {
+      "sourceId": "aif",
+      "checkedAt": "2026-12-31",
+      "status": "login_required",
+      "summary": "Kiểm tra phiên truy cập Facebook trong lượt Radar 31/12/2026: profile hiện tại không có trạng thái đăng nhập Facebook đã lưu. Không đọc bài, không suy diễn permalink/ngày đăng/contestId/deadline/phí/tư cách và không tạo ứng viên. Đã mở luồng kết nối Facebook để người dùng tự đăng nhập; chỉ tiếp tục đọc sau khi phiên được lưu."
+    },
+    {
+      "sourceId": "bamboo",
+      "checkedAt": "2026-12-31",
+      "status": "login_required",
+      "summary": "Kiểm tra phiên truy cập Facebook trong lượt Radar 31/12/2026: profile hiện tại không có trạng thái đăng nhập Facebook đã lưu. Không đọc bài, không suy diễn permalink/ngày đăng/contestId/deadline/phí/tư cách và không tạo ứng viên. Đã mở luồng kết nối Facebook để người dùng tự đăng nhập; chỉ tiếp tục đọc sau khi phiên được lưu."
+    },
+    {
+      "sourceId": "kienviet",
+      "checkedAt": "2026-12-31",
+      "status": "login_required",
+      "summary": "Kiểm tra phiên truy cập Facebook trong lượt Radar 31/12/2026: profile hiện tại không có trạng thái đăng nhập Facebook đã lưu. Không đọc bài, không suy diễn permalink/ngày đăng/contestId/deadline/phí/tư cách và không tạo ứng viên. Đã mở luồng kết nối Facebook để người dùng tự đăng nhập; chỉ tiếp tục đọc sau khi phiên được lưu."
+    },
+    {
+      "sourceId": "toto",
+      "checkedAt": "2026-12-31",
+      "status": "login_required",
+      "summary": "Kiểm tra phiên truy cập Facebook trong lượt Radar 31/12/2026: profile hiện tại không có trạng thái đăng nhập Facebook đã lưu. Không đọc bài, không suy diễn permalink/ngày đăng/contestId/deadline/phí/tư cách và không tạo ứng viên. Đã mở luồng kết nối Facebook để người dùng tự đăng nhập; chỉ tiếp tục đọc sau khi phiên được lưu."
     }
   ],
   "items": [
