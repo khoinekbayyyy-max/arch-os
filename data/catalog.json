@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "verifiedAt": "2026-12-31",
+  "verifiedAt": "2027-01-01",
   "disclaimer": "Phân loại dành cho người học kiến trúc năm 3 tại Việt Nam. Màu đỏ/xanh theo điều kiện ngành học ở hạng mục được nêu, cần kiểm tra từng mùa. Chỉ ngày verified và deadline.date mới lên ô lịch; ngày chưa chắc chắn không đặt mốc giả.",
   "items": [
     {
@@ -2705,7 +2705,7 @@
       "type": "Competition",
       "origin": "ngoai-danh-muc",
       "verified": true,
-      "verifiedAt": "2026-12-21",
+      "verifiedAt": "2027-01-01",
       "accepting": true,
       "eligibilityClass": "year3_eligible",
       "watchMonths": [
@@ -2715,8 +2715,8 @@
       ],
       "theme": "Không gian · Kiến trúc · Thiết kế liên ngành",
       "edition": "2027 (lần 2)",
-      "source": "https://www.dbewaward.com/?lang=en",
-      "verificationUrl": "https://www.dbewaward.com/how-to-apply/submission-guideline",
+      "source": "https://www.dbewaward.com/about-dbew-award/notice",
+      "verificationUrl": "https://www.dbewaward.com/about-dbew-award/notice",
       "registrationUrl": "https://dbew.awardsplatform.com/",
       "deadline": {
         "kind": "submission",
@@ -2734,7 +2734,7 @@
         {
           "date": "2027-02-14",
           "kind": "submission",
-          "label": "Đóng nhận bài 23:59 KST"
+          "label": "Hạn nộp 23:59 KST (UTC+9), không gia hạn"
         },
         {
           "date": "2027-04-01",
@@ -2742,12 +2742,12 @@
           "label": "Công bố kết quả trong tháng 04/2027"
         }
       ],
-      "eligibility": "Sinh viên đại học/cao học các ngành thiết kế trên toàn thế giới, gồm kiến trúc; cá nhân hoặc nhóm tối đa 4 sinh viên. Mỗi bài phải có ít nhất một giảng viên hướng dẫn; sinh viên ngành khác chỉ nộp sản phẩm từ khóa học/workshop thiết kế.",
-      "eligibilityBasis": "Thể lệ chính thức 2027 xác nhận sinh viên thiết kế toàn cầu, ngành không liên quan có thể nộp sản phẩm từ khóa học/workshop thiết kế; nhóm tối đa 4 và bắt buộc nêu giảng viên hướng dẫn. Sinh viên kiến trúc năm 3 đủ điều kiện.",
-      "eligibilitySource": "https://www.dbewaward.com/how-to-apply/submission-guideline",
-      "fee": "Có lệ phí — US$30/bài; một khoản cho cả đội tối đa 4 người.",
-      "feeSource": "https://www.dbewaward.com/how-to-apply/terms",
-      "notes": "CÓ LỆ PHÍ. 30 USD/mỗi bài dự thi, không phải mỗi thành viên; nhóm tối đa 4 người nộp chung một bài trả một khoản. Thanh toán theo hóa đơn sau khi gửi bài và phải hoàn tất trước hạn; không hoàn phí. Không thấy VAT/phụ phí được nêu. Nhận bài 01/12/2026–14/02/2027 23:59 KST (UTC+9); kết quả tháng 04/2027. BTC: Kookmin University và ADI Design Museum.",
+      "eligibility": "Sinh viên đại học và sau đại học đang học các chương trình liên quan đến thiết kế trên toàn thế giới, gồm sinh viên đang bảo lưu; người tốt nghiệp trong vòng 2 năm. Hạng mục Spatial & Architecture phù hợp với sinh viên kiến trúc năm 3 tại Việt Nam.",
+      "eligibilityBasis": "Thông báo chính thức DBEW Award 2027 xác nhận sinh viên undergraduate/graduate ngành liên quan thiết kế trên toàn thế giới; có hạng mục Spatial & Architecture. Không giới hạn quốc gia học tập.",
+      "eligibilitySource": "https://www.dbewaward.com/about-dbew-award/notice",
+      "fee": "Có lệ phí — US$30/bài dự thi, không hoàn lại; tính theo bài/entry, không theo người. VAT/phụ phí khác chưa được BTC nêu.",
+      "feeSource": "https://www.dbewaward.com/about-dbew-award/notice",
+      "notes": "CÓ LỆ PHÍ. US$30 cho mỗi bài dự thi, không hoàn lại; tính theo bài/entry, không theo từng thành viên. BTC không nêu VAT hoặc phụ phí khác trong thông báo. Nhận bài từ 01/12/2026 đến 14/02/2027 lúc 23:59 KST (UTC+9); BTC xác nhận không gia hạn. Hạn đăng ký riêng không được công bố ngoài thời hạn nộp bài. Sinh viên đại học/cao học ngành liên quan thiết kế trên toàn thế giới, gồm sinh viên đang bảo lưu, và người tốt nghiệp trong vòng 2 năm; hạng mục Spatial & Architecture phù hợp với sinh viên kiến trúc năm 3 Việt Nam. BTC: Kookmin University và ADI Design Museum. Kết quả tháng 04/2027; lễ trao giải và triển lãm tháng 05/2027 tại Seoul. Nguồn chính thức: https://www.dbewaward.com/about-dbew-award/notice. Kiểm tra 01/01/2027.",
       "deliverables": "Một ảnh chính JPG/PNG; portfolio PDF A3 ngang tối đa 10 trang; mô tả tiếng Anh; video URL tối đa 1 phút. Khai báo việc sử dụng AI tạo sinh.",
       "organizerUrl": "https://www.dbewaward.com/how-to-apply/terms"
     },
