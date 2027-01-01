@@ -3589,6 +3589,38 @@
           "label": "Hạn nộp riêng nội dung Nhiếp ảnh nghệ thuật"
         }
       ]
+    },
+    {
+      "id": "vmark-architecture-design-2027",
+      "name": "VMARK Architecture Design Award 2027",
+      "edition": "2027",
+      "type": "Award",
+      "region": "Việt Nam",
+      "theme": "Kiến trúc · Công trình · Thiết kế ý tưởng · Bền vững",
+      "verified": true,
+      "accepting": true,
+      "eligibility": "BTC ghi tất cả đối tượng trên thế giới có liên quan ngành thiết kế nội thất, kiến trúc, thiết kế sản phẩm; có hạng mục Concept cho thiết kế ý tưởng. Tuy nhiên phần mô tả cũng nhấn mạnh công ty kiến trúc, văn phòng thiết kế, nhóm kiến trúc sư trẻ và cá nhân hành nghề; chưa có câu xác nhận rõ sinh viên đại học năm 3 được dự thi.",
+      "eligibilityClass": "needs_review",
+      "eligibilityBasis": "Trang chính thức công bố phạm vi đối tượng rộng liên quan ngành thiết kế và hạng mục concept, nhưng chưa xác nhận rõ tư cách sinh viên đang học; cần hỏi BTC trước khi xem là đủ điều kiện năm 3.",
+      "eligibilitySource": "https://www.vietnamdesignweek.org/vi/architecture-design",
+      "fee": "Có lệ phí — 2.000.000 VND/dự án, chưa bao gồm VAT; phí áp dụng cho giai đoạn xét chọn và tổ chức giải thưởng. Vé Gala trao giải mua riêng; phí vận chuyển chứng nhận quốc tế nếu phát sinh. Thành viên VDAS được giảm 50% theo điều kiện BTC.",
+      "deadline": {
+        "kind": "submission",
+        "date": "2027-01-15",
+        "precision": "date_only",
+        "timezone": "BTC không công bố giờ hoặc múi giờ."
+      },
+      "source": "https://www.vietnamdesignweek.org/vi/architecture-design",
+      "verificationUrl": "https://www.vietnamdesignweek.org/vi/architecture-design",
+      "feeSource": "https://www.vietnamdesignweek.org/vi/architecture-design",
+      "verifiedAt": "2027-01-01",
+      "origin": "ngoai-danh-muc",
+      "watchMonths": [
+        1,
+        2,
+        6
+      ],
+      "notes": "CÓ LỆ PHÍ. 2.000.000 VND/dự án, chưa bao gồm VAT; áp dụng cho giai đoạn xét chọn và tổ chức giải thưởng. Hội viên VDAS được giảm 50% theo điều kiện BTC; ưu đãi early bird 50% có hạn 15/08/2026 nên đã qua. Vé Gala trao giải mua riêng; nếu người tham gia quốc tế yêu cầu gửi chứng nhận thì có thể phát sinh phí vận chuyển. BTC công bố hạn cuối đăng ký và nộp dự án 15/01/2027; không công bố giờ hoặc múi giờ. Có hạng mục Concept cho thiết kế ý tưởng. Điều kiện sinh viên chưa rõ: trang ghi tất cả đối tượng trên thế giới có liên quan ngành thiết kế, nhưng mô tả đối tượng cũng nhấn mạnh công ty kiến trúc, văn phòng thiết kế, nhóm kiến trúc sư trẻ và cá nhân hành nghề; chưa xác nhận sinh viên năm 3 đang học có thể tham gia. Giữ eligibilityClass needs_review, cần BTC xác nhận trước khi khuyến nghị nộp. Hai vòng sàng lọc; vòng đánh giá cuối tháng 02/2027; Gala tháng 06/2027, không có ngày cụ thể. Nguồn chính thức VMARK: https://www.vietnamdesignweek.org/vi/architecture-design. Kiểm tra 01/01/2027."
     }
   ],
   "provisionalPolicy": "Các cuộc thi chưa có lịch mới: màu xanh lá, thông tin dự kiến dựa trên mốc 2026 hoặc khoảng tháng trong tài liệu lịch sử; không thể coi là thời hạn chính thức. Không đặt ngày tùy ý."
