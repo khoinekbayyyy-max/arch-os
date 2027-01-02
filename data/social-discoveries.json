@@ -189,6 +189,30 @@
       "checkedAt": "2027-01-01",
       "status": "login_required",
       "summary": "Lượt Radar 01/01/2027: không có phiên Facebook đã xác thực khả dụng trong runtime hiện tại. Không đọc được bài công khai; không suy luận permalink, ngày đăng, contestId, deadline, phí hoặc tư cách; không tạo ứng viên."
+    },
+    {
+      "sourceId": "aif",
+      "checkedAt": "2027-01-02",
+      "status": "login_required",
+      "summary": "Lượt Radar 02/01/2027: phiên Facebook do người dùng thiết lập hiện không có signed-in site facebook.com. Không đọc bài công khai trong phiên này; không suy luận permalink, ngày đăng, contestId, deadline, phí hoặc tư cách; không tạo ứng viên."
+    },
+    {
+      "sourceId": "bamboo",
+      "checkedAt": "2027-01-02",
+      "status": "login_required",
+      "summary": "Lượt Radar 02/01/2027: phiên Facebook do người dùng thiết lập hiện không có signed-in site facebook.com. Không đọc bài công khai trong phiên này; không suy luận permalink, ngày đăng, contestId, deadline, phí hoặc tư cách; không tạo ứng viên."
+    },
+    {
+      "sourceId": "kienviet",
+      "checkedAt": "2027-01-02",
+      "status": "login_required",
+      "summary": "Lượt Radar 02/01/2027: phiên Facebook do người dùng thiết lập hiện không có signed-in site facebook.com. Không đọc bài công khai trong phiên này; không suy luận permalink, ngày đăng, contestId, deadline, phí hoặc tư cách; không tạo ứng viên."
+    },
+    {
+      "sourceId": "toto",
+      "checkedAt": "2027-01-02",
+      "status": "login_required",
+      "summary": "Lượt Radar 02/01/2027: phiên Facebook do người dùng thiết lập hiện không có signed-in site facebook.com. Không đọc bài công khai trong phiên này; không suy luận permalink, ngày đăng, contestId, deadline, phí hoặc tư cách; không tạo ứng viên."
     }
   ],
   "items": [
