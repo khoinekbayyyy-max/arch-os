@@ -3622,6 +3622,58 @@
         6
       ],
       "notes": "CÓ LỆ PHÍ. 2.000.000 VND/dự án, chưa bao gồm VAT; áp dụng cho giai đoạn xét chọn và tổ chức giải thưởng. Hội viên VDAS được giảm 50% theo điều kiện BTC; ưu đãi early bird 50% có hạn 15/08/2026 nên đã qua. Vé Gala trao giải mua riêng; nếu người tham gia quốc tế yêu cầu gửi chứng nhận thì có thể phát sinh phí vận chuyển. BTC công bố hạn cuối đăng ký và nộp dự án 15/01/2027; không công bố giờ hoặc múi giờ. Có hạng mục Concept cho thiết kế ý tưởng. Điều kiện sinh viên chưa rõ: trang ghi tất cả đối tượng trên thế giới có liên quan ngành thiết kế, nhưng mô tả đối tượng cũng nhấn mạnh công ty kiến trúc, văn phòng thiết kế, nhóm kiến trúc sư trẻ và cá nhân hành nghề; chưa xác nhận sinh viên năm 3 đang học có thể tham gia. Giữ eligibilityClass needs_review, cần BTC xác nhận trước khi khuyến nghị nộp. Hai vòng sàng lọc; vòng đánh giá cuối tháng 02/2027; Gala tháng 06/2027, không có ngày cụ thể. Nguồn chính thức VMARK: https://www.vietnamdesignweek.org/vi/architecture-design. Kiểm tra 01/01/2027."
+    },
+    {
+      "id": "cappadocia-oasis-2027",
+      "name": "Cappadocia Oasis — World Architecture Competitions",
+      "edition": "2027",
+      "type": "Competition",
+      "origin": "ngoai-danh-muc",
+      "region": "Quốc tế",
+      "theme": "Teahouse · Cảnh quan · Trải nghiệm du khách",
+      "verified": true,
+      "verifiedAt": "2027-01-02",
+      "accepting": true,
+      "eligibilityClass": "year3_eligible",
+      "eligibility": "BTC mời tất cả kiến trúc sư và sinh viên kiến trúc trên toàn thế giới. Sinh viên kiến trúc năm 3 đang học tại Việt Nam thuộc nhóm được mời tham gia.",
+      "eligibilityBasis": "Trang cuộc thi hiện tại của BTC ghi rõ 'All Architects and Architecture Students in the World are invited'.",
+      "eligibilitySource": "https://www.worldarchitecturecompetitions.com/",
+      "source": "https://www.worldarchitecturecompetitions.com/",
+      "verificationUrl": "https://www.worldarchitecturecompetitions.com/",
+      "fee": "Có lệ phí — US$97 cho Late Registration, áp dụng 20/12/2026–06/01/2027. Trang công khai chưa làm rõ tính theo người hay đội; VAT và phụ phí không được nêu.",
+      "feeSource": "https://www.worldarchitecturecompetitions.com/",
+      "deadline": {
+        "kind": "submission",
+        "date": "2027-01-22",
+        "precision": "date_only",
+        "timezone": "BTC không công bố giờ hoặc múi giờ trên trang hiện tại."
+      },
+      "milestones": [
+        {
+          "date": "2027-01-06",
+          "kind": "registration",
+          "label": "Hạn kết thúc Late Registration — US$97"
+        },
+        {
+          "date": "2027-01-22",
+          "kind": "submission",
+          "label": "Hạn nộp đề xuất; BTC không công bố giờ"
+        },
+        {
+          "date": "2027-02-08",
+          "kind": "jury",
+          "label": "Đánh giá của hội đồng"
+        },
+        {
+          "date": "2027-02-10",
+          "kind": "results",
+          "label": "Công bố kết quả và trao giải"
+        }
+      ],
+      "notes": "CÓ LỆ PHÍ. Trang cuộc thi hiện tại của BTC ghi Late Registration US$97, áp dụng 20/12/2026–06/01/2027. Trang hiển thị không làm rõ khoản phí tính theo cá nhân hay đội; VAT và phụ phí không được nêu. Đăng ký kết thúc 06/01/2027; hạn nộp đề xuất 22/01/2027; BTC không công bố giờ/múi giờ cho hai mốc. Đánh giá 08/02/2027; công bố kết quả và trao giải 10/02/2027. BTC mời tất cả kiến trúc sư và sinh viên kiến trúc trên toàn thế giới; sinh viên kiến trúc năm 3 tại Việt Nam thuộc nhóm được mời. Chủ đề Cappadocia Oasis: thiết kế trải nghiệm teahouse kết nối du khách với cảnh quan qua thư giãn, ẩm thực và chiêm nghiệm. Giải nhất US$9,000 và 3 Honourable Mentions. Trang hiện hiển thị cuộc thi đang nhận đăng ký giai đoạn Late Registration; không suy diễn giờ chốt.",
+      "watchMonths": [
+        1
+      ]
     }
   ],
   "provisionalPolicy": "Các cuộc thi chưa có lịch mới: màu xanh lá, thông tin dự kiến dựa trên mốc 2026 hoặc khoảng tháng trong tài liệu lịch sử; không thể coi là thời hạn chính thức. Không đặt ngày tùy ý."
