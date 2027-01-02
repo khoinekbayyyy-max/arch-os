@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "verifiedAt": "2027-01-01",
+  "verifiedAt": "2027-01-02",
   "disclaimer": "Phân loại dành cho người học kiến trúc năm 3 tại Việt Nam. Màu đỏ/xanh theo điều kiện ngành học ở hạng mục được nêu, cần kiểm tra từng mùa. Chỉ ngày verified và deadline.date mới lên ô lịch; ngày chưa chắc chắn không đặt mốc giả.",
   "items": [
     {
@@ -1207,14 +1207,14 @@
         "precision": "date_only",
         "timezone": "BTC không công bố giờ/múi giờ trên trang Important Dates."
       },
-      "verifiedAt": "2026-12-28",
+      "verifiedAt": "2027-01-02",
       "verificationUrl": "https://competitions.iccaua.com/IADC",
       "eligibilityClass": "year3_eligible",
       "eligibilityBasis": "Trang chính thức IADC2027 xác nhận cuộc thi quốc tế dành cho sinh viên, cá nhân hoặc nhóm tối đa 4 người, dự án kiến trúc/đô thị ở bất kỳ quốc gia nào.",
-      "eligibilitySource": "https://competitions.iccaua.com/IADC",
-      "fee": "Có lệ phí — €25/dự án đến 28/02/2027; €70/dự án từ 01/03/2027. Một phí cho mỗi dự án, không phụ thuộc số thành viên (tối đa 4); không có mức sinh viên riêng; VAT/phụ phí không được nêu.",
+      "eligibilitySource": "https://competitions.iccaua.com/IADC/criteria",
+      "fee": "Có lệ phí — €25/dự án nếu thanh toán đến 28/02/2027; €70/dự án từ 01/03/2027. Một phí cho mỗi dự án, không phụ thuộc số thành viên (tối đa 4); không có mức sinh viên riêng. VAT và phụ phí không được nêu.",
       "watchMonths": [],
-      "notes": "CÓ LỆ PHÍ. €25 cho mỗi dự án nếu thanh toán đến hết 28/02/2027; €70 cho mỗi dự án từ 01/03/2027. Một khoản cho mỗi dự án dù cá nhân hay nhóm tối đa 4 người; phải thanh toán trước khi nộp; không có mức sinh viên riêng, VAT/phụ phí không được nêu. Trang Important Dates chính thức hiện ghi đăng ký và nộp bài mở từ 15/09/2026; hạn cuối 29/03/2027; BTC không công bố giờ/múi giờ. Một ghi chú cũ trong catalog từng ghi ngày mở 01/01/2027, mâu thuẫn với trang Important Dates hiện tại; dùng mốc 15/09/2026 từ trang lịch chính thức đang công bố và giữ cảnh báo về sai khác. Trang chủ và lịch chính thức đang hoạt động, nên accepting=true tại 27/12/2026. Sinh viên toàn cầu; cá nhân hoặc nhóm tối đa 4 người; ít nhất một thành viên học hoặc có bằng trong kiến trúc, quy hoạch đô thị, nội thất, cảnh quan hoặc ngành môi trường xây dựng liên quan. Một vòng đánh giá ẩn danh; hồ sơ gồm mô tả tiếng Anh tối đa 200 từ, một poster A2 ngang PDF tối đa 20MB và biên nhận phí. Kết quả 05/05/2027.",
+      "notes": "CÓ LỆ PHÍ. Trang phí chính thức xác nhận €25/dự án nếu thanh toán đến 28/02/2027 (Early Registration); €70/dự án từ 01/03/2027 (Late Registration). Một khoản phí cho mỗi dự án, bất kể cá nhân hay nhóm tối đa 4 người; không có mức phí sinh viên riêng. VAT và phụ phí không được nêu. Trang Important Dates chính thức ghi mở đăng ký và nộp dự án 15/09/2026; hạn đăng ký và nộp chung 29/03/2027, không công bố giờ/múi giờ; đánh giá 07/04; công bố kết quả 05/05; chứng nhận tất cả người tham gia 30/05; sách cuộc thi 05/06/2027. Có mâu thuẫn với ghi chú cũ trong catalog từng nêu ngày mở 01/01/2027; ưu tiên bảng Important Dates chính thức hiện công bố 15/09/2026 và ghi nhận sai khác để truy vết. Cuộc thi chỉ có Student Category, mở cho sinh viên toàn cầu; cá nhân hoặc nhóm tối đa 4. Ít nhất một thành viên phải đang học hoặc có bằng trong kiến trúc, thiết kế đô thị, kiến trúc nội thất, kiến trúc cảnh quan, quy hoạch đô thị hoặc ngành liên quan môi trường xây dựng. Sinh viên kiến trúc năm 3 tại Việt Nam đủ điều kiện; dự án học phần/studio, concept, chưa xây dựng và đã xây dựng đều được chấp nhận. Hồ sơ gồm mô tả tiếng Anh tối đa 200 từ, một poster A2 ngang PDF tối đa 20MB và biên nhận phí; poster phải ẩn danh. Quyền sở hữu thiết kế vẫn thuộc tác giả; BTC được quyền tái hiện/trưng bày tư liệu cho mục đích cuộc thi và truyền thông liên quan.",
       "eligibility": "Sinh viên toàn cầu; cá nhân hoặc nhóm tối đa 4 người; lĩnh vực kiến trúc và thiết kế đô thị; dự án học thuật, ý niệm hoặc đã xây dựng đều được chấp nhận.",
       "accepting": true,
       "milestones": [
@@ -1248,7 +1248,8 @@
           "kind": "results",
           "label": "Công bố kết quả và chứng nhận người thắng"
         }
-      ]
+      ],
+      "feeSource": "https://competitions.iccaua.com/IADC/Registration"
     },
     {
       "id": "iida-student-2027",
